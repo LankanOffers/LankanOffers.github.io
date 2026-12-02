@@ -703,3 +703,67 @@ describe("offer pages: the bank's own name is not the offer name", () => {
     expect(extractDetailWithRules(named, merchants, new Set()).map((o) => o.title)).toEqual(["Pinnacle Showroom – 0% instalments up to 12 months"]);
   });
 });
+
+// ---------------------------------------------------------------------------
+// Regression: BOC card offers (third preview against the real sites)
+// ---------------------------------------------------------------------------
+import { dateRange, isNotAName } from "../scripts/refresh/rules";
+
+describe("BOC-style offer cards", () => {
+  const boc = merchants.find((m) => m.id === "boc") as Merchant;
+  const run = (text: string) => extractWithRules({ merchant: boc, url: "https://www.boc.lk/x", text, today: TODAY }, merchants);
+  const page = [
+    "25% OFF*",
+    "## Keells",
+    "25% off on Fresh Vegetables, Fruits, Seafood & Meat for BOC Credit Cardholders On Thursdays from 03rd to 31st December 2026",
+    "20% OFF*",
+    "## Andriyala, Haputale",
+    "Haputale, Sri Lanka",
+    "20% off for BOC Credit & Debit Cardholders",
+    "15% OFF*",
+    "## Centauria Lake",
+    "Embilipitiya, Sri Lanka",
+    "Reservations - 077 765 3402 / 047 223 0514",
+    "15% off for BOC Credit Cardholders. Commercial Bank cards not eligible.",
+    "## Supermarkets",
+    "25% off for BOC Credit Cardholders",
+  ].join("\n");
+
+  it("names offers after the card heading, not locations, phone lines or categories", () => {
+    expect(run(page).map((o) => o.title)).toEqual(["Keells – 25% off", "Andriyala, Haputale – 20% off", "Centauria Lake – 15% off"]);
+  });
+
+  it("only the publishing bank's cards, and the right dates and days", () => {
+    const [keells] = run(page);
+    expect(keells).toMatchObject({ banks: [], merchants: ["Keells"], days: ["thu"], validFrom: "2026-12-03", validUntil: "2026-12-31" });
+    const accepted = acceptExtracted(keells!, { merchant: boc, merchants, pageUrl: "https://www.boc.lk/x", pageText: page, today: TODAY });
+    expect(accepted.offer?.bankIds).toEqual(["boc"]);
+  });
+
+  it("dateRange", () => {
+    expect(dateRange("On 13th & 27th December 2026", TODAY)).toMatchObject({ validFrom: "2026-12-13", validUntil: "2026-12-27" });
+    expect(dateRange("Valid till 31st January 2027", TODAY)).toMatchObject({ validFrom: null, validUntil: "2027-01-31" });
+    expect(dateRange("Starting from 05th January 2027", TODAY)).toMatchObject({ validFrom: "2027-01-05", validUntil: null });
+    expect(dateRange("Expiration - 31/12/2026", TODAY)).toMatchObject({ validUntil: "2026-12-31" });
+    expect(dateRange("no dates here", TODAY)).toMatchObject({ validFrom: null, validUntil: null, count: 0 });
+  });
+
+  it("isNotAName", () => {
+    for (const bad of ["Supermarkets", "Category", "Travel and Leisure", "Haputale, Sri Lanka", "Reservations - 081 220 4646", "Inquiries: 077 422 3430"]) {
+      expect(isNotAName(bad), bad).toBe(true);
+    }
+    for (const good of ["Keells", "Andriyala, Haputale", "Lavanga Resort & Spa", "Cargills Food City"]) expect(isNotAName(good), good).toBe(false);
+  });
+});
+
+describe("lists of days", () => {
+  it("reads 'On 02nd, 06th, … & 30th December 2026' as 2–30 December", () => {
+    expect(dateRange("On 02nd, 06th, 09th, 23rd, 27th & 30th December 2026", TODAY)).toMatchObject({ validFrom: "2026-12-02", validUntil: "2026-12-30" });
+  });
+  it("'Merchant' is not a name", () => {
+    expect(isNotAName("Merchant")).toBe(true);
+    expect(isNotAName("Participating outlets")).toBe(true);
+    expect(isNotAName("Cash Advances")).toBe(true);
+    expect(isNotAName("Balance Transfer")).toBe(true);
+  });
+});
