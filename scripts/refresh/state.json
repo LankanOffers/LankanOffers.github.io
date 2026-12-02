@@ -1,4 +1,170 @@
 {
   "version": 1,
-  "pages": {}
+  "pages": {
+    "https://buyabans.com/bundle-offers-new": {
+      "merchantId": "abans",
+      "hash": "a42a88b9e0",
+      "extractor": "rules"
+    },
+    "https://buyabans.com/todays-offer": {
+      "merchantId": "abans",
+      "hash": "3df8773578",
+      "extractor": "rules"
+    },
+    "https://buyabans.com/todays-offer/jvc-audio-flash-sale": {
+      "merchantId": "abans",
+      "hash": "cb52dfd226",
+      "extractor": "rules"
+    },
+    "https://cargillsonline.com/Offers": {
+      "merchantId": "cargills-food-city",
+      "hash": "94d0312674",
+      "extractor": "rules"
+    },
+    "https://glomark.lk/deal-page": {
+      "merchantId": "glomark",
+      "hash": "1b09ab82ab",
+      "extractor": "rules"
+    },
+    "https://glomark.lk/special-deals": {
+      "merchantId": "glomark",
+      "hash": "a144aa0f67",
+      "extractor": "rules"
+    },
+    "https://myarpico.com/index.php": {
+      "merchantId": "arpico",
+      "hash": "efd538ddbe",
+      "extractor": "rules"
+    },
+    "https://pages.daraz.lk/wow/gcp/route/daraz/lk/upr/router": {
+      "merchantId": "daraz",
+      "hash": "9fab7d73eb",
+      "extractor": "rules"
+    },
+    "https://www.cargillsbank.com/product_type/card-offers/": {
+      "merchantId": "cargills-bank",
+      "hash": "60bf2515cb",
+      "extractor": "rules"
+    },
+    "https://www.cargillsbank.com/products/cargills-bank-cards-promotions/": {
+      "merchantId": "cargills-bank",
+      "hash": "d183fd6988",
+      "extractor": "rules"
+    },
+    "https://www.cargillsbank.com/products/mastercard-promotions/": {
+      "merchantId": "cargills-bank",
+      "hash": "f28ea3f797",
+      "extractor": "rules"
+    },
+    "https://www.dfcc.lk/cards/card-offers": {
+      "merchantId": "dfcc",
+      "hash": "3cfc75f27c",
+      "extractor": "rules"
+    },
+    "https://www.dfcc.lk/personal/dfcc-promotions": {
+      "merchantId": "dfcc",
+      "hash": "fd87ca7592",
+      "extractor": "rules"
+    },
+    "https://www.dfcc.lk/properties-for-sale": {
+      "merchantId": "dfcc",
+      "hash": "7cfd37682c",
+      "extractor": "rules"
+    },
+    "https://www.kapruka.com/online/christmas": {
+      "merchantId": "kapruka",
+      "hash": "6fc8c2e161",
+      "extractor": "rules"
+    },
+    "https://www.kapruka.com/online/promotions": {
+      "merchantId": "kapruka",
+      "hash": "04e9bba848",
+      "extractor": "rules"
+    },
+    "https://www.kfc.lk/menu/mains/hot-and-crispy-chicken": {
+      "merchantId": "kfc",
+      "hash": "d660f6f25c",
+      "extractor": "rules"
+    },
+    "https://www.kfc.lk/menu/promotions/promtn--others": {
+      "merchantId": "kfc",
+      "hash": "ba4857ae6a",
+      "extractor": "rules"
+    },
+    "https://www.lolcfinance.com/credit-card-offers": {
+      "merchantId": "lolc-finance",
+      "hash": "0b72c93ef4",
+      "extractor": "rules"
+    },
+    "https://www.lolcfinance.com/rates-and-returns/rates-and-tariffs-savings": {
+      "merchantId": "lolc-finance",
+      "hash": "fb2acc3e7a",
+      "extractor": "rules"
+    },
+    "https://www.lolcfinance.com/savings-and-deposits": {
+      "merchantId": "lolc-finance",
+      "hash": "7c5ed7be04",
+      "extractor": "rules"
+    },
+    "https://www.peoplesbank.lk/promotion-category/travel/": {
+      "merchantId": "peoples-bank",
+      "hash": "ec8ff76cea",
+      "extractor": "rules"
+    },
+    "https://www.peoplesbank.lk/special-offers-debit/": {
+      "merchantId": "peoples-bank",
+      "hash": "ffff6244d0",
+      "extractor": "rules"
+    },
+    "https://www.peoplesbank.lk/special-offers/": {
+      "merchantId": "peoples-bank",
+      "hash": "0c568a85ac",
+      "extractor": "rules"
+    },
+    "https://www.sampath.lk/business-banking": {
+      "merchantId": "sampath",
+      "hash": "fc32113e65",
+      "extractor": "rules"
+    },
+    "https://www.sampath.lk/business-banking/business-savings/savings/Sampath-Double-S": {
+      "merchantId": "sampath",
+      "hash": "fc0542c5eb",
+      "extractor": "rules"
+    },
+    "https://www.sampath.lk/sampath-cards/credit-card-offer": {
+      "merchantId": "sampath",
+      "hash": "d7d996ec44",
+      "extractor": "rules"
+    },
+    "https://www.seylan.lk/jetwing-collection-Premier-offer-1": {
+      "merchantId": "seylan",
+      "hash": "06ec0662b9",
+      "extractor": "rules"
+    },
+    "https://www.seylan.lk/promotions/cards": {
+      "merchantId": "seylan",
+      "hash": "3fa25ed0cf",
+      "extractor": "rules"
+    },
+    "https://www.singersl.com/products?availability=-%401&offers=-%402090%402091%402097%402119&order_by=popular": {
+      "merchantId": "singer",
+      "hash": "f1ae193d93",
+      "extractor": "rules"
+    },
+    "https://www.singersl.com/products/gifts": {
+      "merchantId": "singer",
+      "hash": "674e0f265a",
+      "extractor": "rules"
+    },
+    "https://www.singersl.com/products/gifts/bundle-offers": {
+      "merchantId": "singer",
+      "hash": "c32637a511",
+      "extractor": "rules"
+    },
+    "https://www.ubereats.com/promo": {
+      "merchantId": "uber-eats",
+      "hash": "5a5ac2123f",
+      "extractor": "rules"
+    }
+  }
 }

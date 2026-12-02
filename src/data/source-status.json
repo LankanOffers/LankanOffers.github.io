@@ -1,3 +1,296 @@
 {
-  "pages": {}
+  "pages": {
+    "https://buyabans.com/bundle-offers-new": {
+      "merchantId": "abans",
+      "origin": "discovered",
+      "result": "no-offers",
+      "offers": 0,
+      "extractor": "rules",
+      "checkedOn": "2026-12-02"
+    },
+    "https://buyabans.com/todays-offer": {
+      "merchantId": "abans",
+      "origin": "discovered",
+      "result": "no-offers",
+      "offers": 0,
+      "extractor": "rules",
+      "checkedOn": "2026-12-02"
+    },
+    "https://buyabans.com/todays-offer/jvc-audio-flash-sale": {
+      "merchantId": "abans",
+      "origin": "discovered",
+      "result": "no-offers",
+      "offers": 0,
+      "extractor": "rules",
+      "checkedOn": "2026-12-02"
+    },
+    "https://cargillsonline.com/Offers": {
+      "merchantId": "cargills-food-city",
+      "origin": "discovered",
+      "result": "no-offers",
+      "offers": 0,
+      "extractor": "rules",
+      "checkedOn": "2026-12-02"
+    },
+    "https://cargillsonline.com/ProductDetails/%7B%7BremoveExp(cat.MENUCATEGORYNAME)%7D%7D/%7B%7BremoveExp(product.ItemName)%7D%7D": {
+      "merchantId": "cargills-food-city",
+      "origin": "discovered",
+      "result": "error",
+      "offers": 0,
+      "message": "https://cargillsonline.com/ProductDetails/%7B%7BremoveExp(cat.MENUCATEGORYNAME)%7D%7D/%7B%7BremoveExp(product.ItemName)%7D%7D answered 502",
+      "checkedOn": "2026-12-02"
+    },
+    "https://cargillsonline.com/ProductDetails/%7B%7BremoveExp(DS.SectionName)%7D%7D/%7B%7BremoveExp(product.ItemName)%7D%7D": {
+      "merchantId": "cargills-food-city",
+      "origin": "discovered",
+      "result": "error",
+      "offers": 0,
+      "message": "https://cargillsonline.com/ProductDetails/%7B%7BremoveExp(DS.SectionName)%7D%7D/%7B%7BremoveExp(product.ItemName)%7D%7D answered 502",
+      "checkedOn": "2026-12-02"
+    },
+    "https://glomark.lk/deal-page": {
+      "merchantId": "glomark",
+      "origin": "discovered",
+      "result": "no-offers",
+      "offers": 0,
+      "extractor": "rules",
+      "checkedOn": "2026-12-02"
+    },
+    "https://glomark.lk/special-deals": {
+      "merchantId": "glomark",
+      "origin": "discovered",
+      "result": "no-offers",
+      "offers": 0,
+      "extractor": "rules",
+      "checkedOn": "2026-12-02"
+    },
+    "https://myarpico.com/index.php": {
+      "merchantId": "arpico",
+      "origin": "discovered",
+      "result": "no-offers",
+      "offers": 0,
+      "extractor": "rules",
+      "checkedOn": "2026-12-02"
+    },
+    "https://pages.daraz.lk/wow/gcp/route/daraz/lk/upr/router": {
+      "merchantId": "daraz",
+      "origin": "discovered",
+      "result": "no-offers",
+      "offers": 0,
+      "extractor": "rules",
+      "checkedOn": "2026-12-02"
+    },
+    "https://www.cargillsbank.com/product_type/card-offers": {
+      "merchantId": "cargills-bank",
+      "origin": "discovered",
+      "result": "no-offers",
+      "offers": 0,
+      "extractor": "rules",
+      "checkedOn": "2026-12-02"
+    },
+    "https://www.cargillsbank.com/products/cargills-bank-cards-promotion": {
+      "merchantId": "cargills-bank",
+      "origin": "discovered",
+      "result": "ok",
+      "offers": 2,
+      "finalUrl": "https://www.cargillsbank.com/products/cargills-bank-cards-promotions/",
+      "extractor": "rules",
+      "checkedOn": "2026-12-02"
+    },
+    "https://www.cargillsbank.com/products/mastercard-promotions": {
+      "merchantId": "cargills-bank",
+      "origin": "discovered",
+      "result": "no-offers",
+      "offers": 0,
+      "extractor": "rules",
+      "checkedOn": "2026-12-02"
+    },
+    "https://www.dfcc.lk/cards/card-offers": {
+      "merchantId": "dfcc",
+      "origin": "discovered",
+      "result": "no-offers",
+      "offers": 0,
+      "extractor": "rules",
+      "checkedOn": "2026-12-02"
+    },
+    "https://www.dfcc.lk/personal/dfcc-promotions": {
+      "merchantId": "dfcc",
+      "origin": "discovered",
+      "result": "no-offers",
+      "offers": 0,
+      "extractor": "rules",
+      "checkedOn": "2026-12-02"
+    },
+    "https://www.dfcc.lk/properties-for-sale": {
+      "merchantId": "dfcc",
+      "origin": "discovered",
+      "result": "no-offers",
+      "offers": 0,
+      "extractor": "rules",
+      "checkedOn": "2026-12-02"
+    },
+    "https://www.kapruka.com/online/christmas": {
+      "merchantId": "kapruka",
+      "origin": "discovered",
+      "result": "no-offers",
+      "offers": 0,
+      "extractor": "rules",
+      "checkedOn": "2026-12-02"
+    },
+    "https://www.kapruka.com/online/promotions": {
+      "merchantId": "kapruka",
+      "origin": "discovered",
+      "result": "no-offers",
+      "offers": 0,
+      "extractor": "rules",
+      "checkedOn": "2026-12-02"
+    },
+    "https://www.kfc.lk/menu/promo": {
+      "merchantId": "kfc",
+      "origin": "discovered",
+      "result": "no-offers",
+      "offers": 0,
+      "finalUrl": "https://www.kfc.lk/menu/mains/hot-and-crispy-chicken",
+      "extractor": "rules",
+      "checkedOn": "2026-12-02"
+    },
+    "https://www.kfc.lk/menu/promotions": {
+      "merchantId": "kfc",
+      "origin": "discovered",
+      "result": "no-offers",
+      "offers": 0,
+      "finalUrl": "https://www.kfc.lk/menu/promotions/promtn--others",
+      "extractor": "rules",
+      "checkedOn": "2026-12-02"
+    },
+    "https://www.lolcfinance.com/credit-card-offers": {
+      "merchantId": "lolc-finance",
+      "origin": "discovered",
+      "result": "ok",
+      "offers": 22,
+      "extractor": "rules",
+      "checkedOn": "2026-12-02"
+    },
+    "https://www.lolcfinance.com/rates-and-returns/rates-and-tariffs-savings": {
+      "merchantId": "lolc-finance",
+      "origin": "discovered",
+      "result": "no-offers",
+      "offers": 0,
+      "extractor": "rules",
+      "checkedOn": "2026-12-02"
+    },
+    "https://www.lolcfinance.com/savings-and-deposits": {
+      "merchantId": "lolc-finance",
+      "origin": "discovered",
+      "result": "no-offers",
+      "offers": 0,
+      "extractor": "rules",
+      "checkedOn": "2026-12-02"
+    },
+    "https://www.peoplesbank.lk/promotion-category/travel": {
+      "merchantId": "peoples-bank",
+      "origin": "discovered",
+      "result": "ok",
+      "offers": 1,
+      "extractor": "rules",
+      "checkedOn": "2026-12-02"
+    },
+    "https://www.peoplesbank.lk/special-offers": {
+      "merchantId": "peoples-bank",
+      "origin": "discovered",
+      "result": "no-offers",
+      "offers": 0,
+      "extractor": "rules",
+      "checkedOn": "2026-12-02"
+    },
+    "https://www.peoplesbank.lk/special-offers-debit": {
+      "merchantId": "peoples-bank",
+      "origin": "discovered",
+      "result": "no-offers",
+      "offers": 0,
+      "extractor": "rules",
+      "checkedOn": "2026-12-02"
+    },
+    "https://www.sampath.lk/business-banking": {
+      "merchantId": "sampath",
+      "origin": "discovered",
+      "result": "no-offers",
+      "offers": 0,
+      "extractor": "rules",
+      "checkedOn": "2026-12-02"
+    },
+    "https://www.sampath.lk/business-banking/business-savings/savings/Sampath-Double-S": {
+      "merchantId": "sampath",
+      "origin": "discovered",
+      "result": "no-offers",
+      "offers": 0,
+      "extractor": "rules",
+      "checkedOn": "2026-12-02"
+    },
+    "https://www.sampath.lk/sampath-cards/credit-card-offer": {
+      "merchantId": "sampath",
+      "origin": "discovered",
+      "result": "no-offers",
+      "offers": 0,
+      "extractor": "rules",
+      "checkedOn": "2026-12-02"
+    },
+    "https://www.seylan.lk/https://www.seylan.lk/promotions/cards": {
+      "merchantId": "seylan",
+      "origin": "discovered",
+      "result": "error",
+      "offers": 0,
+      "message": "https://www.seylan.lk/https://www.seylan.lk/promotions/cards answered 404",
+      "checkedOn": "2026-12-02"
+    },
+    "https://www.seylan.lk/jetwing-collection-Premier-offer-1": {
+      "merchantId": "seylan",
+      "origin": "discovered",
+      "result": "ok",
+      "offers": 7,
+      "extractor": "rules",
+      "checkedOn": "2026-12-02"
+    },
+    "https://www.seylan.lk/promotions/cards": {
+      "merchantId": "seylan",
+      "origin": "discovered",
+      "result": "ok",
+      "offers": 11,
+      "extractor": "rules",
+      "checkedOn": "2026-12-02"
+    },
+    "https://www.singersl.com/offers": {
+      "merchantId": "singer",
+      "origin": "discovered",
+      "result": "ok",
+      "offers": 16,
+      "finalUrl": "https://www.singersl.com/products?availability=-%401&offers=-%402090%402091%402097%402119&order_by=popular",
+      "extractor": "rules",
+      "checkedOn": "2026-12-02"
+    },
+    "https://www.singersl.com/products/gifts": {
+      "merchantId": "singer",
+      "origin": "discovered",
+      "result": "ok",
+      "offers": 10,
+      "extractor": "rules",
+      "checkedOn": "2026-12-02"
+    },
+    "https://www.singersl.com/products/gifts/bundle-offers": {
+      "merchantId": "singer",
+      "origin": "discovered",
+      "result": "ok",
+      "offers": 10,
+      "extractor": "rules",
+      "checkedOn": "2026-12-02"
+    },
+    "https://www.ubereats.com/promo": {
+      "merchantId": "uber-eats",
+      "origin": "discovered",
+      "result": "no-offers",
+      "offers": 0,
+      "extractor": "rules",
+      "checkedOn": "2026-12-02"
+    }
+  }
 }

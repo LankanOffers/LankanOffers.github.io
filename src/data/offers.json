@@ -113,98 +113,6 @@
     "isSample": true
   },
   {
-    "id": "singer-emi-tv-2026-12",
-    "merchantId": "singer",
-    "title": "Sample: 0% instalments on TVs, up to 24 months",
-    "description": "Example: 0% instalment plans on selected televisions with participating bank credit cards.",
-    "kind": "emi",
-    "emiMonths": 24,
-    "minSpendLKR": 50000,
-    "bankIds": [
-      "sampath",
-      "combank",
-      "hnb",
-      "ntb"
-    ],
-    "merchantIds": [],
-    "cardTypes": [
-      "credit"
-    ],
-    "channel": [
-      "in_store",
-      "online"
-    ],
-    "category": "electronics",
-    "validFrom": "2026-11-15",
-    "validUntil": "2027-02-28",
-    "sourceUrl": "https://www.singersl.com",
-    "lastVerified": "2026-11-28",
-    "terms": "Illustrative example only, not real offer terms. Check the official page for the actual conditions, eligible cards and exclusions.",
-    "isSample": true,
-    "featured": true
-  },
-  {
-    "id": "singer-christmas-appliances-2026",
-    "merchantId": "singer",
-    "title": "Sample: Christmas sale on home appliances",
-    "description": "Example: seasonal discount on selected refrigerators, washing machines and kitchen appliances.",
-    "kind": "percent",
-    "discountPercent": 20,
-    "bankIds": [],
-    "merchantIds": [],
-    "channel": [
-      "in_store",
-      "online"
-    ],
-    "category": "appliances",
-    "validFrom": "2026-11-15",
-    "validUntil": "2026-12-31",
-    "sourceUrl": "https://www.singersl.com",
-    "lastVerified": "2026-11-28",
-    "terms": "Illustrative example only, not real offer terms. Check the official page for the actual conditions, eligible cards and exclusions.",
-    "isSample": true
-  },
-  {
-    "id": "singer-exchange-old-fridge-2026",
-    "merchantId": "singer",
-    "title": "Sample: LKR 15,000 off when you exchange an old fridge",
-    "description": "Example of an exchange offer: trade in an old refrigerator for a fixed discount on a new one.",
-    "kind": "flat",
-    "discountAmountLKR": 15000,
-    "bankIds": [],
-    "merchantIds": [],
-    "channel": [
-      "in_store"
-    ],
-    "category": "appliances",
-    "validFrom": "2026-11-15",
-    "validUntil": "2027-01-15",
-    "sourceUrl": "https://www.singersl.com",
-    "lastVerified": "2026-11-28",
-    "terms": "Illustrative example only, not real offer terms. Check the official page for the actual conditions, eligible cards and exclusions.",
-    "isSample": true
-  },
-  {
-    "id": "singer-avurudu-2027",
-    "merchantId": "singer",
-    "title": "Sample: Avurudu appliance festival",
-    "description": "Example of a Sinhala and Tamil New Year sale on appliances, with gifts on selected purchases.",
-    "kind": "bundle",
-    "bankIds": [],
-    "merchantIds": [],
-    "channel": [
-      "in_store",
-      "online"
-    ],
-    "category": "appliances",
-    "validFrom": "2027-03-25",
-    "validUntil": "2027-04-20",
-    "sourceUrl": "https://www.singersl.com",
-    "lastVerified": "2026-11-28",
-    "terms": "Illustrative example only, not real offer terms. Check the official page for the actual conditions, eligible cards and exclusions.",
-    "isSample": true
-  },
-  {
     "id": "abans-emi-phones-2026-12",
     "merchantId": "abans",
     "title": "Sample: 0% EMI on smartphones, up to 12 months",
@@ -2063,210 +1971,6 @@
     "isSample": true
   },
   {
-    "id": "peoples-bank-supermarket-2026",
-    "merchantId": "peoples-bank",
-    "title": "Sample: Monday and Thursday grocery savings",
-    "description": "Example: grocery discount on selected days with People's Bank credit cards.",
-    "kind": "percent",
-    "discountPercent": 10,
-    "maxDiscountLKR": 2000,
-    "bankIds": [
-      "peoples-bank"
-    ],
-    "merchantIds": [
-      "laugfs-supermarket"
-    ],
-    "cardTypes": [
-      "credit"
-    ],
-    "days": [
-      "mon",
-      "thu"
-    ],
-    "channel": [
-      "in_store",
-      "online"
-    ],
-    "category": "groceries",
-    "validFrom": "2026-11-15",
-    "validUntil": "2027-02-28",
-    "sourceUrl": "https://www.peoplesbank.lk",
-    "lastVerified": "2026-11-28",
-    "terms": "Illustrative example only, not real offer terms. Check the official page for the actual conditions, eligible cards and exclusions.",
-    "isSample": true
-  },
-  {
-    "id": "peoples-bank-emi-2026",
-    "merchantId": "peoples-bank",
-    "title": "Sample: 0% instalments on phones",
-    "description": "Example: 0% instalment plans at a smartphone partner.",
-    "kind": "emi",
-    "emiMonths": 12,
-    "minSpendLKR": 30000,
-    "bankIds": [
-      "peoples-bank"
-    ],
-    "merchantIds": [
-      "abans"
-    ],
-    "cardTypes": [
-      "credit"
-    ],
-    "channel": [
-      "in_store",
-      "online"
-    ],
-    "category": "electronics",
-    "validFrom": "2026-11-15",
-    "validUntil": "2027-01-31",
-    "sourceUrl": "https://www.peoplesbank.lk",
-    "lastVerified": "2026-11-28",
-    "terms": "Illustrative example only, not real offer terms. Check the official page for the actual conditions, eligible cards and exclusions.",
-    "isSample": true
-  },
-  {
-    "id": "peoples-bank-avurudu-2027",
-    "merchantId": "peoples-bank",
-    "title": "Sample: Avurudu shopping offer",
-    "description": "Example of a New Year shopping promotion at selected partners.",
-    "kind": "percent",
-    "discountPercent": 15,
-    "bankIds": [
-      "peoples-bank"
-    ],
-    "merchantIds": [
-      "arpico",
-      "singer"
-    ],
-    "cardTypes": [
-      "credit",
-      "debit"
-    ],
-    "channel": [
-      "in_store",
-      "online"
-    ],
-    "category": "groceries",
-    "validFrom": "2027-04-01",
-    "validUntil": "2027-04-20",
-    "sourceUrl": "https://www.peoplesbank.lk",
-    "lastVerified": "2026-11-28",
-    "terms": "Illustrative example only, not real offer terms. Check the official page for the actual conditions, eligible cards and exclusions.",
-    "isSample": true
-  },
-  {
-    "id": "seylan-weekend-food-2026",
-    "merchantId": "seylan",
-    "title": "Sample: Weekend food delivery",
-    "description": "Example: weekend discount on food delivery with Seylan credit cards.",
-    "kind": "percent",
-    "discountPercent": 15,
-    "maxDiscountLKR": 750,
-    "bankIds": [
-      "seylan"
-    ],
-    "merchantIds": [
-      "pickme-food"
-    ],
-    "cardTypes": [
-      "credit"
-    ],
-    "days": [
-      "sat",
-      "sun"
-    ],
-    "channel": [
-      "app"
-    ],
-    "category": "food",
-    "validFrom": "2026-11-15",
-    "validUntil": "2026-12-06",
-    "sourceUrl": "https://www.seylan.lk",
-    "lastVerified": "2026-11-28",
-    "terms": "Illustrative example only, not real offer terms. Check the official page for the actual conditions, eligible cards and exclusions.",
-    "isSample": true
-  },
-  {
-    "id": "seylan-emi-2026",
-    "merchantId": "seylan",
-    "title": "Sample: 0% instalments on phones",
-    "description": "Example: 0% instalments at an electronics partner.",
-    "kind": "emi",
-    "emiMonths": 12,
-    "minSpendLKR": 30000,
-    "bankIds": [
-      "seylan"
-    ],
-    "merchantIds": [
-      "abans"
-    ],
-    "cardTypes": [
-      "credit"
-    ],
-    "channel": [
-      "in_store",
-      "online"
-    ],
-    "category": "electronics",
-    "validFrom": "2026-11-15",
-    "validUntil": "2027-01-31",
-    "sourceUrl": "https://www.seylan.lk",
-    "lastVerified": "2026-11-28",
-    "terms": "Illustrative example only, not real offer terms. Check the official page for the actual conditions, eligible cards and exclusions.",
-    "isSample": true
-  },
-  {
-    "id": "seylan-travel-2026",
-    "merchantId": "seylan",
-    "title": "Sample: Holiday hotel savings",
-    "description": "Example: discount on selected local hotel stays over the holiday season.",
-    "kind": "percent",
-    "discountPercent": 25,
-    "bankIds": [
-      "seylan"
-    ],
-    "merchantIds": [],
-    "cardTypes": [
-      "credit"
-    ],
-    "channel": [
-      "in_store",
-      "online"
-    ],
-    "category": "travel",
-    "validFrom": "2026-11-15",
-    "validUntil": "2027-01-05",
-    "sourceUrl": "https://www.seylan.lk",
-    "lastVerified": "2026-11-28",
-    "terms": "Illustrative example only, not real offer terms. Check the official page for the actual conditions, eligible cards and exclusions.",
-    "isSample": true
-  },
-  {
-    "id": "seylan-1111-2026",
-    "merchantId": "seylan",
-    "title": "Sample: 11.11 online card offer",
-    "description": "Example of a one-day 11.11 online card offer.",
-    "kind": "percent",
-    "discountPercent": 11,
-    "bankIds": [
-      "seylan"
-    ],
-    "merchantIds": [],
-    "cardTypes": [
-      "credit"
-    ],
-    "channel": [
-      "online"
-    ],
-    "category": "electronics",
-    "validFrom": "2026-11-11",
-    "validUntil": "2026-11-11",
-    "sourceUrl": "https://www.seylan.lk",
-    "lastVerified": "2026-11-28",
-    "terms": "Illustrative example only, not real offer terms. Check the official page for the actual conditions, eligible cards and exclusions.",
-    "isSample": true
-  },
-  {
     "id": "dfcc-weekend-supermarket-2026",
     "merchantId": "dfcc",
     "title": "Sample: Weekend supermarket offer",
@@ -2356,160 +2060,1246 @@
     "isSample": true
   },
   {
-    "id": "cargills-bank-food-city-2026",
-    "merchantId": "cargills-bank",
-    "title": "Sample: Supermarket savings with Cargills Bank cards",
-    "description": "Example: card discount at a supermarket partner.",
+    "id": "auto-singer-b35c382547",
+    "merchantId": "singer",
+    "title": "Rs 289,999",
+    "description": "Rs 299,999 3.33% Off",
     "kind": "percent",
-    "discountPercent": 12,
-    "maxDiscountLKR": 3000,
+    "discountPercent": 3.33,
+    "bankIds": [],
+    "merchantIds": [],
+    "channel": [
+      "in_store"
+    ],
+    "category": "electronics",
+    "validFrom": null,
+    "validUntil": null,
+    "sourceUrl": "https://www.singersl.com/products?availability=-%401&offers=-%402090%402091%402097%402119&order_by=popular",
+    "lastVerified": "2026-12-02",
+    "terms": "Imported automatically from the official page. Check it before you buy.",
+    "isSample": false
+  },
+  {
+    "id": "auto-singer-215ad173d6",
+    "merchantId": "singer",
+    "title": "Rs 219,999",
+    "description": "Rs 229,999 4.35% Off",
+    "kind": "percent",
+    "discountPercent": 4.35,
+    "bankIds": [],
+    "merchantIds": [],
+    "channel": [
+      "in_store"
+    ],
+    "category": "electronics",
+    "validFrom": null,
+    "validUntil": null,
+    "sourceUrl": "https://www.singersl.com/products?availability=-%401&offers=-%402090%402091%402097%402119&order_by=popular",
+    "lastVerified": "2026-12-02",
+    "terms": "Imported automatically from the official page. Check it before you buy.",
+    "isSample": false
+  },
+  {
+    "id": "auto-singer-4c17de12c2",
+    "merchantId": "singer",
+    "title": "Rs 19,999",
+    "description": "Rs 24,999 20.00% Off",
+    "kind": "percent",
+    "discountPercent": 20,
+    "bankIds": [],
+    "merchantIds": [],
+    "channel": [
+      "in_store"
+    ],
+    "category": "electronics",
+    "validFrom": null,
+    "validUntil": null,
+    "sourceUrl": "https://www.singersl.com/products?availability=-%401&offers=-%402090%402091%402097%402119&order_by=popular",
+    "lastVerified": "2026-12-02",
+    "terms": "Imported automatically from the official page. Check it before you buy.",
+    "isSample": false
+  },
+  {
+    "id": "auto-singer-bda5b89242",
+    "merchantId": "singer",
+    "title": "Rs 10,499",
+    "description": "Rs 12,499 16.00% Off",
+    "kind": "percent",
+    "discountPercent": 16,
+    "bankIds": [],
+    "merchantIds": [],
+    "channel": [
+      "in_store"
+    ],
+    "category": "electronics",
+    "validFrom": null,
+    "validUntil": null,
+    "sourceUrl": "https://www.singersl.com/products?availability=-%401&offers=-%402090%402091%402097%402119&order_by=popular",
+    "lastVerified": "2026-12-02",
+    "terms": "Imported automatically from the official page. Check it before you buy.",
+    "isSample": false
+  },
+  {
+    "id": "auto-singer-bdc7f1b090",
+    "merchantId": "singer",
+    "title": "Rs 12,499",
+    "description": "Rs 14,499 13.79% Off",
+    "kind": "percent",
+    "discountPercent": 13.79,
+    "bankIds": [],
+    "merchantIds": [],
+    "channel": [
+      "in_store"
+    ],
+    "category": "electronics",
+    "validFrom": null,
+    "validUntil": null,
+    "sourceUrl": "https://www.singersl.com/products?availability=-%401&offers=-%402090%402091%402097%402119&order_by=popular",
+    "lastVerified": "2026-12-02",
+    "terms": "Imported automatically from the official page. Check it before you buy.",
+    "isSample": false
+  },
+  {
+    "id": "auto-singer-bde79cf30d",
+    "merchantId": "singer",
+    "title": "Rs 9,499",
+    "description": "Rs 10,999 13.64% Off",
+    "kind": "percent",
+    "discountPercent": 13.64,
+    "bankIds": [],
+    "merchantIds": [],
+    "channel": [
+      "in_store"
+    ],
+    "category": "electronics",
+    "validFrom": null,
+    "validUntil": null,
+    "sourceUrl": "https://www.singersl.com/products?availability=-%401&offers=-%402090%402091%402097%402119&order_by=popular",
+    "lastVerified": "2026-12-02",
+    "terms": "Imported automatically from the official page. Check it before you buy.",
+    "isSample": false
+  },
+  {
+    "id": "auto-singer-819be873d5",
+    "merchantId": "singer",
+    "title": "Rs 57,999",
+    "description": "Rs 67,999 14.71% Off",
+    "kind": "percent",
+    "discountPercent": 14.71,
+    "bankIds": [],
+    "merchantIds": [],
+    "channel": [
+      "in_store"
+    ],
+    "category": "electronics",
+    "validFrom": null,
+    "validUntil": null,
+    "sourceUrl": "https://www.singersl.com/products?availability=-%401&offers=-%402090%402091%402097%402119&order_by=popular",
+    "lastVerified": "2026-12-02",
+    "terms": "Imported automatically from the official page. Check it before you buy.",
+    "isSample": false
+  },
+  {
+    "id": "auto-singer-fa349eed08",
+    "merchantId": "singer",
+    "title": "Rs 16,999",
+    "description": "Rs 17,999 5.56% Off",
+    "kind": "percent",
+    "discountPercent": 5.56,
+    "bankIds": [],
+    "merchantIds": [],
+    "channel": [
+      "in_store"
+    ],
+    "category": "electronics",
+    "validFrom": null,
+    "validUntil": null,
+    "sourceUrl": "https://www.singersl.com/products?availability=-%401&offers=-%402090%402091%402097%402119&order_by=popular",
+    "lastVerified": "2026-12-02",
+    "terms": "Imported automatically from the official page. Check it before you buy.",
+    "isSample": false
+  },
+  {
+    "id": "auto-singer-2eecd3ae58",
+    "merchantId": "singer",
+    "title": "Rs 56,999",
+    "description": "Rs 59,999 5.00% Off",
+    "kind": "percent",
+    "discountPercent": 5,
+    "bankIds": [],
+    "merchantIds": [],
+    "channel": [
+      "in_store"
+    ],
+    "category": "electronics",
+    "validFrom": null,
+    "validUntil": null,
+    "sourceUrl": "https://www.singersl.com/products?availability=-%401&offers=-%402090%402091%402097%402119&order_by=popular",
+    "lastVerified": "2026-12-02",
+    "terms": "Imported automatically from the official page. Check it before you buy.",
+    "isSample": false
+  },
+  {
+    "id": "auto-singer-65f8d0be2c",
+    "merchantId": "singer",
+    "title": "Rs 128,699",
+    "description": "Rs 142,999 10% Off",
+    "kind": "percent",
+    "discountPercent": 10,
+    "bankIds": [],
+    "merchantIds": [],
+    "channel": [
+      "in_store"
+    ],
+    "category": "electronics",
+    "validFrom": null,
+    "validUntil": null,
+    "sourceUrl": "https://www.singersl.com/products?availability=-%401&offers=-%402090%402091%402097%402119&order_by=popular",
+    "lastVerified": "2026-12-02",
+    "terms": "Imported automatically from the official page. Check it before you buy.",
+    "isSample": false
+  },
+  {
+    "id": "auto-singer-bd28f539e8",
+    "merchantId": "singer",
+    "title": "Rs 127,799",
+    "description": "Rs 141,999 10% Off",
+    "kind": "percent",
+    "discountPercent": 10,
+    "bankIds": [],
+    "merchantIds": [],
+    "channel": [
+      "in_store"
+    ],
+    "category": "electronics",
+    "validFrom": null,
+    "validUntil": null,
+    "sourceUrl": "https://www.singersl.com/products?availability=-%401&offers=-%402090%402091%402097%402119&order_by=popular",
+    "lastVerified": "2026-12-02",
+    "terms": "Imported automatically from the official page. Check it before you buy.",
+    "isSample": false
+  },
+  {
+    "id": "auto-singer-39d3fed1f0",
+    "merchantId": "singer",
+    "title": "Rs 350,999",
+    "description": "Rs 389,999 10% Off",
+    "kind": "percent",
+    "discountPercent": 10,
+    "bankIds": [],
+    "merchantIds": [],
+    "channel": [
+      "in_store"
+    ],
+    "category": "electronics",
+    "validFrom": null,
+    "validUntil": null,
+    "sourceUrl": "https://www.singersl.com/products?availability=-%401&offers=-%402090%402091%402097%402119&order_by=popular",
+    "lastVerified": "2026-12-02",
+    "terms": "Imported automatically from the official page. Check it before you buy.",
+    "isSample": false
+  },
+  {
+    "id": "auto-singer-75f3fbba0b",
+    "merchantId": "singer",
+    "title": "Rs 61,749",
+    "description": "Rs 64,999 5% Off",
+    "kind": "percent",
+    "discountPercent": 5,
+    "bankIds": [],
+    "merchantIds": [],
+    "channel": [
+      "in_store"
+    ],
+    "category": "electronics",
+    "validFrom": null,
+    "validUntil": null,
+    "sourceUrl": "https://www.singersl.com/products?availability=-%401&offers=-%402090%402091%402097%402119&order_by=popular",
+    "lastVerified": "2026-12-02",
+    "terms": "Imported automatically from the official page. Check it before you buy.",
+    "isSample": false
+  },
+  {
+    "id": "auto-singer-bdd23ce2dc",
+    "merchantId": "singer",
+    "title": "Rs 56,049",
+    "description": "Rs 58,999 5% Off",
+    "kind": "percent",
+    "discountPercent": 5,
+    "bankIds": [],
+    "merchantIds": [],
+    "channel": [
+      "in_store"
+    ],
+    "category": "electronics",
+    "validFrom": null,
+    "validUntil": null,
+    "sourceUrl": "https://www.singersl.com/products?availability=-%401&offers=-%402090%402091%402097%402119&order_by=popular",
+    "lastVerified": "2026-12-02",
+    "terms": "Imported automatically from the official page. Check it before you buy.",
+    "isSample": false
+  },
+  {
+    "id": "auto-singer-d60287760e",
+    "merchantId": "singer",
+    "title": "Rs 339,999",
+    "description": "Rs 409,999 17.07% Off",
+    "kind": "percent",
+    "discountPercent": 17.07,
+    "bankIds": [],
+    "merchantIds": [],
+    "channel": [
+      "in_store"
+    ],
+    "category": "electronics",
+    "validFrom": null,
+    "validUntil": null,
+    "sourceUrl": "https://www.singersl.com/products?availability=-%401&offers=-%402090%402091%402097%402119&order_by=popular",
+    "lastVerified": "2026-12-02",
+    "terms": "Imported automatically from the official page. Check it before you buy.",
+    "isSample": false
+  },
+  {
+    "id": "auto-singer-d4f63ba87f",
+    "merchantId": "singer",
+    "title": "Rs 259,999",
+    "description": "Rs 359,999 27.78% Off",
+    "kind": "percent",
+    "discountPercent": 27.78,
+    "bankIds": [],
+    "merchantIds": [],
+    "channel": [
+      "in_store"
+    ],
+    "category": "electronics",
+    "validFrom": null,
+    "validUntil": null,
+    "sourceUrl": "https://www.singersl.com/products?availability=-%401&offers=-%402090%402091%402097%402119&order_by=popular",
+    "lastVerified": "2026-12-02",
+    "terms": "Imported automatically from the official page. Check it before you buy.",
+    "isSample": false
+  },
+  {
+    "id": "auto-singer-fd0bc4e8cb",
+    "merchantId": "singer",
+    "title": "Rs 259,998",
+    "description": "19.23% Off",
+    "kind": "percent",
+    "discountPercent": 19.23,
+    "bankIds": [],
+    "merchantIds": [],
+    "channel": [
+      "in_store"
+    ],
+    "category": "electronics",
+    "validFrom": null,
+    "validUntil": null,
+    "sourceUrl": "https://www.singersl.com/products/gifts",
+    "lastVerified": "2026-12-02",
+    "terms": "Imported automatically from the official page. Check it before you buy.",
+    "isSample": false
+  },
+  {
+    "id": "auto-singer-09f35b6e39",
+    "merchantId": "singer",
+    "title": "Rs 74,998",
+    "description": "25.33% Off",
+    "kind": "percent",
+    "discountPercent": 25.33,
+    "bankIds": [],
+    "merchantIds": [],
+    "channel": [
+      "in_store"
+    ],
+    "category": "electronics",
+    "validFrom": null,
+    "validUntil": null,
+    "sourceUrl": "https://www.singersl.com/products/gifts",
+    "lastVerified": "2026-12-02",
+    "terms": "Imported automatically from the official page. Check it before you buy.",
+    "isSample": false
+  },
+  {
+    "id": "auto-singer-d4bfc64298",
+    "merchantId": "singer",
+    "title": "Rs 94,998",
+    "description": "15.79% Off",
+    "kind": "percent",
+    "discountPercent": 15.79,
+    "bankIds": [],
+    "merchantIds": [],
+    "channel": [
+      "in_store"
+    ],
+    "category": "electronics",
+    "validFrom": null,
+    "validUntil": null,
+    "sourceUrl": "https://www.singersl.com/products/gifts",
+    "lastVerified": "2026-12-02",
+    "terms": "Imported automatically from the official page. Check it before you buy.",
+    "isSample": false
+  },
+  {
+    "id": "auto-singer-0d089566f1",
+    "merchantId": "singer",
+    "title": "Rs 104,998",
+    "description": "23.81% Off",
+    "kind": "percent",
+    "discountPercent": 23.81,
+    "bankIds": [],
+    "merchantIds": [],
+    "channel": [
+      "in_store"
+    ],
+    "category": "electronics",
+    "validFrom": null,
+    "validUntil": null,
+    "sourceUrl": "https://www.singersl.com/products/gifts",
+    "lastVerified": "2026-12-02",
+    "terms": "Imported automatically from the official page. Check it before you buy.",
+    "isSample": false
+  },
+  {
+    "id": "auto-singer-9eab974a30",
+    "merchantId": "singer",
+    "title": "Rs 119,998",
+    "description": "21.67% Off",
+    "kind": "percent",
+    "discountPercent": 21.67,
+    "bankIds": [],
+    "merchantIds": [],
+    "channel": [
+      "in_store"
+    ],
+    "category": "electronics",
+    "validFrom": null,
+    "validUntil": null,
+    "sourceUrl": "https://www.singersl.com/products/gifts",
+    "lastVerified": "2026-12-02",
+    "terms": "Imported automatically from the official page. Check it before you buy.",
+    "isSample": false
+  },
+  {
+    "id": "auto-singer-bf9129a2fd",
+    "merchantId": "singer",
+    "title": "Rs 124,998",
+    "description": "18.40% Off",
+    "kind": "percent",
+    "discountPercent": 18.4,
+    "bankIds": [],
+    "merchantIds": [],
+    "channel": [
+      "in_store"
+    ],
+    "category": "electronics",
+    "validFrom": null,
+    "validUntil": null,
+    "sourceUrl": "https://www.singersl.com/products/gifts",
+    "lastVerified": "2026-12-02",
+    "terms": "Imported automatically from the official page. Check it before you buy.",
+    "isSample": false
+  },
+  {
+    "id": "auto-singer-49c0ec3ffc",
+    "merchantId": "singer",
+    "title": "Rs 139,998",
+    "description": "16.43% Off",
+    "kind": "percent",
+    "discountPercent": 16.43,
+    "bankIds": [],
+    "merchantIds": [],
+    "channel": [
+      "in_store"
+    ],
+    "category": "electronics",
+    "validFrom": null,
+    "validUntil": null,
+    "sourceUrl": "https://www.singersl.com/products/gifts",
+    "lastVerified": "2026-12-02",
+    "terms": "Imported automatically from the official page. Check it before you buy.",
+    "isSample": false
+  },
+  {
+    "id": "auto-singer-7411ac5f9b",
+    "merchantId": "singer",
+    "title": "Rs 149,998",
+    "description": "22.67% Off",
+    "kind": "percent",
+    "discountPercent": 22.67,
+    "bankIds": [],
+    "merchantIds": [],
+    "channel": [
+      "in_store"
+    ],
+    "category": "electronics",
+    "validFrom": null,
+    "validUntil": null,
+    "sourceUrl": "https://www.singersl.com/products/gifts",
+    "lastVerified": "2026-12-02",
+    "terms": "Imported automatically from the official page. Check it before you buy.",
+    "isSample": false
+  },
+  {
+    "id": "auto-singer-6dc5aeed27",
+    "merchantId": "singer",
+    "title": "Rs 169,998",
+    "description": "17.65% Off",
+    "kind": "percent",
+    "discountPercent": 17.65,
+    "bankIds": [],
+    "merchantIds": [],
+    "channel": [
+      "in_store"
+    ],
+    "category": "electronics",
+    "validFrom": null,
+    "validUntil": null,
+    "sourceUrl": "https://www.singersl.com/products/gifts",
+    "lastVerified": "2026-12-02",
+    "terms": "Imported automatically from the official page. Check it before you buy.",
+    "isSample": false
+  },
+  {
+    "id": "auto-singer-2821a13037",
+    "merchantId": "singer",
+    "title": "Rs 114,998",
+    "description": "24.78% Off",
+    "kind": "percent",
+    "discountPercent": 24.78,
+    "bankIds": [],
+    "merchantIds": [],
+    "channel": [
+      "in_store"
+    ],
+    "category": "electronics",
+    "validFrom": null,
+    "validUntil": null,
+    "sourceUrl": "https://www.singersl.com/products/gifts",
+    "lastVerified": "2026-12-02",
+    "terms": "Imported automatically from the official page. Check it before you buy.",
+    "isSample": false
+  },
+  {
+    "id": "auto-singer-dc415c7d55",
+    "merchantId": "singer",
+    "title": "Rs 74,998",
+    "description": "25.33% Off",
+    "kind": "percent",
+    "discountPercent": 25.33,
+    "bankIds": [],
+    "merchantIds": [],
+    "channel": [
+      "in_store"
+    ],
+    "category": "electronics",
+    "validFrom": null,
+    "validUntil": null,
+    "sourceUrl": "https://www.singersl.com/products/gifts/bundle-offers",
+    "lastVerified": "2026-12-02",
+    "terms": "Imported automatically from the official page. Check it before you buy.",
+    "isSample": false
+  },
+  {
+    "id": "auto-singer-259837d8cc",
+    "merchantId": "singer",
+    "title": "Rs 94,998",
+    "description": "15.79% Off",
+    "kind": "percent",
+    "discountPercent": 15.79,
+    "bankIds": [],
+    "merchantIds": [],
+    "channel": [
+      "in_store"
+    ],
+    "category": "electronics",
+    "validFrom": null,
+    "validUntil": null,
+    "sourceUrl": "https://www.singersl.com/products/gifts/bundle-offers",
+    "lastVerified": "2026-12-02",
+    "terms": "Imported automatically from the official page. Check it before you buy.",
+    "isSample": false
+  },
+  {
+    "id": "auto-singer-bcc6a2b8b4",
+    "merchantId": "singer",
+    "title": "Rs 104,998",
+    "description": "23.81% Off",
+    "kind": "percent",
+    "discountPercent": 23.81,
+    "bankIds": [],
+    "merchantIds": [],
+    "channel": [
+      "in_store"
+    ],
+    "category": "electronics",
+    "validFrom": null,
+    "validUntil": null,
+    "sourceUrl": "https://www.singersl.com/products/gifts/bundle-offers",
+    "lastVerified": "2026-12-02",
+    "terms": "Imported automatically from the official page. Check it before you buy.",
+    "isSample": false
+  },
+  {
+    "id": "auto-singer-df772fd7a2",
+    "merchantId": "singer",
+    "title": "Rs 119,998",
+    "description": "21.67% Off",
+    "kind": "percent",
+    "discountPercent": 21.67,
+    "bankIds": [],
+    "merchantIds": [],
+    "channel": [
+      "in_store"
+    ],
+    "category": "electronics",
+    "validFrom": null,
+    "validUntil": null,
+    "sourceUrl": "https://www.singersl.com/products/gifts/bundle-offers",
+    "lastVerified": "2026-12-02",
+    "terms": "Imported automatically from the official page. Check it before you buy.",
+    "isSample": false
+  },
+  {
+    "id": "auto-singer-688af59293",
+    "merchantId": "singer",
+    "title": "Rs 124,998",
+    "description": "18.40% Off",
+    "kind": "percent",
+    "discountPercent": 18.4,
+    "bankIds": [],
+    "merchantIds": [],
+    "channel": [
+      "in_store"
+    ],
+    "category": "electronics",
+    "validFrom": null,
+    "validUntil": null,
+    "sourceUrl": "https://www.singersl.com/products/gifts/bundle-offers",
+    "lastVerified": "2026-12-02",
+    "terms": "Imported automatically from the official page. Check it before you buy.",
+    "isSample": false
+  },
+  {
+    "id": "auto-singer-1b65874f5b",
+    "merchantId": "singer",
+    "title": "Rs 139,998",
+    "description": "16.43% Off",
+    "kind": "percent",
+    "discountPercent": 16.43,
+    "bankIds": [],
+    "merchantIds": [],
+    "channel": [
+      "in_store"
+    ],
+    "category": "electronics",
+    "validFrom": null,
+    "validUntil": null,
+    "sourceUrl": "https://www.singersl.com/products/gifts/bundle-offers",
+    "lastVerified": "2026-12-02",
+    "terms": "Imported automatically from the official page. Check it before you buy.",
+    "isSample": false
+  },
+  {
+    "id": "auto-singer-f9e199bd1e",
+    "merchantId": "singer",
+    "title": "Rs 149,998",
+    "description": "22.67% Off",
+    "kind": "percent",
+    "discountPercent": 22.67,
+    "bankIds": [],
+    "merchantIds": [],
+    "channel": [
+      "in_store"
+    ],
+    "category": "electronics",
+    "validFrom": null,
+    "validUntil": null,
+    "sourceUrl": "https://www.singersl.com/products/gifts/bundle-offers",
+    "lastVerified": "2026-12-02",
+    "terms": "Imported automatically from the official page. Check it before you buy.",
+    "isSample": false
+  },
+  {
+    "id": "auto-singer-dec9e76680",
+    "merchantId": "singer",
+    "title": "Rs 169,998",
+    "description": "17.65% Off",
+    "kind": "percent",
+    "discountPercent": 17.65,
+    "bankIds": [],
+    "merchantIds": [],
+    "channel": [
+      "in_store"
+    ],
+    "category": "electronics",
+    "validFrom": null,
+    "validUntil": null,
+    "sourceUrl": "https://www.singersl.com/products/gifts/bundle-offers",
+    "lastVerified": "2026-12-02",
+    "terms": "Imported automatically from the official page. Check it before you buy.",
+    "isSample": false
+  },
+  {
+    "id": "auto-singer-a83bb44ef3",
+    "merchantId": "singer",
+    "title": "Rs 259,998",
+    "description": "19.23% Off",
+    "kind": "percent",
+    "discountPercent": 19.23,
+    "bankIds": [],
+    "merchantIds": [],
+    "channel": [
+      "in_store"
+    ],
+    "category": "electronics",
+    "validFrom": null,
+    "validUntil": null,
+    "sourceUrl": "https://www.singersl.com/products/gifts/bundle-offers",
+    "lastVerified": "2026-12-02",
+    "terms": "Imported automatically from the official page. Check it before you buy.",
+    "isSample": false
+  },
+  {
+    "id": "auto-singer-6bc6860117",
+    "merchantId": "singer",
+    "title": "Rs 114,998",
+    "description": "24.78% Off",
+    "kind": "percent",
+    "discountPercent": 24.78,
+    "bankIds": [],
+    "merchantIds": [],
+    "channel": [
+      "in_store"
+    ],
+    "category": "electronics",
+    "validFrom": null,
+    "validUntil": null,
+    "sourceUrl": "https://www.singersl.com/products/gifts/bundle-offers",
+    "lastVerified": "2026-12-02",
+    "terms": "Imported automatically from the official page. Check it before you buy.",
+    "isSample": false
+  },
+  {
+    "id": "auto-peoples-bank-4ac8d643f0",
+    "merchantId": "peoples-bank",
+    "title": "SriLankan Airlines",
+    "description": "Discount: 20% off on return tickets to Colombo and all SriLankan Airlines direct destinations",
+    "kind": "percent",
+    "discountPercent": 20,
     "bankIds": [
-      "cargills-bank"
+      "peoples-bank"
     ],
-    "merchantIds": [
-      "cargills-food-city"
+    "merchantIds": [],
+    "channel": [
+      "in_store"
     ],
+    "category": "travel",
+    "validFrom": "2027-02-01",
+    "validUntil": "2027-11-15",
+    "sourceUrl": "https://www.peoplesbank.lk/promotion-category/travel/",
+    "lastVerified": "2026-12-02",
+    "terms": "Imported automatically from the official page. Check it before you buy.",
+    "isSample": false
+  },
+  {
+    "id": "auto-seylan-d71fe439d8",
+    "merchantId": "seylan",
+    "title": "Discount Range",
+    "description": "Up to 80%",
+    "kind": "percent",
+    "discountPercent": 80,
+    "bankIds": [
+      "seylan"
+    ],
+    "merchantIds": [],
+    "channel": [
+      "in_store"
+    ],
+    "category": "other",
+    "validFrom": null,
+    "validUntil": null,
+    "sourceUrl": "https://www.seylan.lk/promotions/cards",
+    "lastVerified": "2026-12-02",
+    "terms": "Imported automatically from the official page. Check it before you buy.",
+    "isSample": false
+  },
+  {
+    "id": "auto-seylan-97ff1e915e",
+    "merchantId": "seylan",
+    "title": "Up to 60%",
+    "description": "Up to 60%",
+    "kind": "percent",
+    "discountPercent": 60,
+    "bankIds": [
+      "seylan"
+    ],
+    "merchantIds": [],
+    "channel": [
+      "in_store"
+    ],
+    "category": "other",
+    "validFrom": null,
+    "validUntil": null,
+    "sourceUrl": "https://www.seylan.lk/promotions/cards",
+    "lastVerified": "2026-12-02",
+    "terms": "Imported automatically from the official page. Check it before you buy.",
+    "isSample": false
+  },
+  {
+    "id": "auto-seylan-ae541b5ead",
+    "merchantId": "seylan",
+    "title": "Up to 40%",
+    "description": "Up to 40%",
+    "kind": "percent",
+    "discountPercent": 40,
+    "bankIds": [
+      "seylan"
+    ],
+    "merchantIds": [],
+    "channel": [
+      "in_store"
+    ],
+    "category": "other",
+    "validFrom": null,
+    "validUntil": null,
+    "sourceUrl": "https://www.seylan.lk/promotions/cards",
+    "lastVerified": "2026-12-02",
+    "terms": "Imported automatically from the official page. Check it before you buy.",
+    "isSample": false
+  },
+  {
+    "id": "auto-seylan-9e93df2c03",
+    "merchantId": "seylan",
+    "title": "Up to 20%",
+    "description": "Up to 20%",
+    "kind": "percent",
+    "discountPercent": 20,
+    "bankIds": [
+      "seylan"
+    ],
+    "merchantIds": [],
+    "channel": [
+      "in_store"
+    ],
+    "category": "other",
+    "validFrom": null,
+    "validUntil": null,
+    "sourceUrl": "https://www.seylan.lk/promotions/cards",
+    "lastVerified": "2026-12-02",
+    "terms": "Imported automatically from the official page. Check it before you buy.",
+    "isSample": false
+  },
+  {
+    "id": "auto-seylan-9c0bea1f31",
+    "merchantId": "seylan",
+    "title": "Up to 10%",
+    "description": "Up to 10% Card Type",
+    "kind": "percent",
+    "discountPercent": 10,
+    "bankIds": [
+      "seylan"
+    ],
+    "merchantIds": [],
+    "channel": [
+      "in_store"
+    ],
+    "category": "other",
+    "validFrom": null,
+    "validUntil": null,
+    "sourceUrl": "https://www.seylan.lk/promotions/cards",
+    "lastVerified": "2026-12-02",
+    "terms": "Imported automatically from the official page. Check it before you buy.",
+    "isSample": false
+  },
+  {
+    "id": "auto-seylan-c039b29e51",
+    "merchantId": "seylan",
+    "title": "slug}}\">GALIS",
+    "description": "20% off for Seylan Credit Cards & 10% Debit Cards...",
+    "kind": "percent",
+    "discountPercent": 20,
+    "bankIds": [
+      "seylan"
+    ],
+    "merchantIds": [],
     "cardTypes": [
       "credit",
       "debit"
     ],
     "channel": [
-      "in_store",
-      "online"
+      "in_store"
     ],
-    "category": "groceries",
-    "validFrom": "2026-11-15",
-    "validUntil": "2027-03-31",
-    "sourceUrl": "https://www.cargillsbank.com",
-    "lastVerified": "2026-11-28",
-    "terms": "Illustrative example only, not real offer terms. Check the official page for the actual conditions, eligible cards and exclusions.",
-    "isSample": true
+    "category": "other",
+    "validFrom": null,
+    "validUntil": null,
+    "sourceUrl": "https://www.seylan.lk/promotions/cards",
+    "lastVerified": "2026-12-02",
+    "terms": "Imported automatically from the official page. Check it before you buy.",
+    "isSample": false
   },
   {
-    "id": "cargills-bank-kfc-2026",
-    "merchantId": "cargills-bank",
-    "title": "Sample: Fast food weekday offer",
-    "description": "Example: weekday discount at a fast-food partner.",
+    "id": "auto-seylan-58097597c5",
+    "merchantId": "seylan",
+    "title": "slug}}\">DSI OFFER",
+    "description": "Upto 25% off on total bill for Credit Card & 10% off for Debit Cards...",
     "kind": "percent",
-    "discountPercent": 10,
+    "discountPercent": 25,
     "bankIds": [
-      "cargills-bank"
+      "seylan"
     ],
-    "merchantIds": [
-      "kfc"
+    "merchantIds": [],
+    "cardTypes": [
+      "credit",
+      "debit"
     ],
+    "channel": [
+      "in_store"
+    ],
+    "category": "other",
+    "validFrom": null,
+    "validUntil": null,
+    "sourceUrl": "https://www.seylan.lk/promotions/cards",
+    "lastVerified": "2026-12-02",
+    "terms": "Imported automatically from the official page. Check it before you buy.",
+    "isSample": false
+  },
+  {
+    "id": "auto-seylan-5b4702e1ba",
+    "merchantId": "seylan",
+    "title": "slug}}\">Prasad Fashion Square",
+    "description": "Enjoy 20% off with your Seylan Credit & 10% off with Debit Cards...",
+    "kind": "percent",
+    "discountPercent": 20,
+    "bankIds": [
+      "seylan"
+    ],
+    "merchantIds": [],
     "cardTypes": [
       "debit"
     ],
-    "days": [
-      "mon",
-      "tue",
-      "wed"
-    ],
     "channel": [
-      "in_store",
-      "online"
+      "in_store"
     ],
-    "category": "food",
-    "validFrom": "2026-11-15",
-    "validUntil": "2027-01-31",
-    "sourceUrl": "https://www.cargillsbank.com",
-    "lastVerified": "2026-11-28",
-    "terms": "Illustrative example only, not real offer terms. Check the official page for the actual conditions, eligible cards and exclusions.",
-    "isSample": true
+    "category": "fashion",
+    "validFrom": null,
+    "validUntil": null,
+    "sourceUrl": "https://www.seylan.lk/promotions/cards",
+    "lastVerified": "2026-12-02",
+    "terms": "Imported automatically from the official page. Check it before you buy.",
+    "isSample": false
   },
   {
-    "id": "cargills-bank-christmas-cashback-2026",
-    "merchantId": "cargills-bank",
-    "title": "Sample: Christmas cashback",
-    "description": "Example: cashback on card spending during December, up to a cap.",
-    "kind": "cashback",
-    "discountPercent": 3,
-    "maxDiscountLKR": 2500,
+    "id": "auto-seylan-76ff85d042",
+    "merchantId": "seylan",
+    "title": "slug}}\">Prasad Textiles",
+    "description": "Enjoy 10% off with your Seylan Credit & 10% off for Debit Cards...",
+    "kind": "percent",
+    "discountPercent": 10,
     "bankIds": [
-      "cargills-bank"
+      "seylan"
+    ],
+    "merchantIds": [],
+    "cardTypes": [
+      "debit"
+    ],
+    "channel": [
+      "in_store"
+    ],
+    "category": "other",
+    "validFrom": null,
+    "validUntil": null,
+    "sourceUrl": "https://www.seylan.lk/promotions/cards",
+    "lastVerified": "2026-12-02",
+    "terms": "Imported automatically from the official page. Check it before you buy.",
+    "isSample": false
+  },
+  {
+    "id": "auto-seylan-52ccd2502f",
+    "merchantId": "seylan",
+    "title": "slug}}\">SOFTLOGIC BRANDS",
+    "description": "Upto 30% off for Seylan Credit Cards...",
+    "kind": "percent",
+    "discountPercent": 30,
+    "bankIds": [
+      "seylan"
+    ],
+    "merchantIds": [
+      "softlogic"
+    ],
+    "cardTypes": [
+      "credit"
+    ],
+    "channel": [
+      "in_store"
+    ],
+    "category": "other",
+    "validFrom": null,
+    "validUntil": null,
+    "sourceUrl": "https://www.seylan.lk/promotions/cards",
+    "lastVerified": "2026-12-02",
+    "terms": "Imported automatically from the official page. Check it before you buy.",
+    "isSample": false
+  },
+  {
+    "id": "auto-seylan-58ddf0f97e",
+    "merchantId": "seylan",
+    "title": "slug}}\">Piyarathna Tex",
+    "description": "Enjoy 20% off with Seylan Credit & 10% off with Debit Cards...",
+    "kind": "percent",
+    "discountPercent": 20,
+    "bankIds": [
+      "seylan"
+    ],
+    "merchantIds": [],
+    "cardTypes": [
+      "debit"
+    ],
+    "channel": [
+      "in_store"
+    ],
+    "category": "other",
+    "validFrom": null,
+    "validUntil": null,
+    "sourceUrl": "https://www.seylan.lk/promotions/cards",
+    "lastVerified": "2026-12-02",
+    "terms": "Imported automatically from the official page. Check it before you buy.",
+    "isSample": false
+  },
+  {
+    "id": "auto-seylan-46528371ca",
+    "merchantId": "seylan",
+    "title": "Jetwing Collection – Premier Cards Offer",
+    "description": "Enjoy up to 40% Off with your Seylan Premier Credit Card.",
+    "kind": "percent",
+    "discountPercent": 40,
+    "bankIds": [
+      "seylan"
     ],
     "merchantIds": [],
     "cardTypes": [
       "credit"
     ],
     "channel": [
-      "in_store",
-      "online"
+      "in_store"
     ],
-    "category": "gifts",
-    "validFrom": "2026-12-01",
-    "validUntil": "2026-12-31",
-    "sourceUrl": "https://www.cargillsbank.com",
-    "lastVerified": "2026-11-28",
-    "terms": "Illustrative example only, not real offer terms. Check the official page for the actual conditions, eligible cards and exclusions.",
-    "isSample": true
+    "category": "other",
+    "validFrom": null,
+    "validUntil": null,
+    "sourceUrl": "https://www.seylan.lk/jetwing-collection-Premier-offer-1",
+    "lastVerified": "2026-12-02",
+    "terms": "Imported automatically from the official page. Check it before you buy.",
+    "isSample": false
   },
   {
-    "id": "lolc-finance-emi-appliances-2026",
-    "merchantId": "lolc-finance",
-    "title": "Sample: Easy payment plan on appliances",
-    "description": "Example: instalment plan on appliances at a partner retailer.",
+    "id": "auto-seylan-4eae876e01",
+    "merchantId": "seylan",
+    "title": "slug}}\">Joes Resorts",
+    "description": "20% Off with your Seylan Cards...",
+    "kind": "percent",
+    "discountPercent": 20,
+    "bankIds": [
+      "seylan"
+    ],
+    "merchantIds": [],
+    "channel": [
+      "in_store"
+    ],
+    "category": "travel",
+    "validFrom": null,
+    "validUntil": null,
+    "sourceUrl": "https://www.seylan.lk/jetwing-collection-Premier-offer-1",
+    "lastVerified": "2026-12-02",
+    "terms": "Imported automatically from the official page. Check it before you buy.",
+    "isSample": false
+  },
+  {
+    "id": "auto-seylan-baf5e38631",
+    "merchantId": "seylan",
+    "title": "slug}}\">TRIO LODGE,HABARANA",
+    "description": "35% Off on Room Rate with your Seylan Cards...",
+    "kind": "percent",
+    "discountPercent": 35,
+    "bankIds": [
+      "seylan"
+    ],
+    "merchantIds": [],
+    "channel": [
+      "in_store"
+    ],
+    "category": "other",
+    "validFrom": null,
+    "validUntil": null,
+    "sourceUrl": "https://www.seylan.lk/jetwing-collection-Premier-offer-1",
+    "lastVerified": "2026-12-02",
+    "terms": "Imported automatically from the official page. Check it before you buy.",
+    "isSample": false
+  },
+  {
+    "id": "auto-seylan-247bafb65b",
+    "merchantId": "seylan",
+    "title": "slug}}\">Centauria Resorts",
+    "description": "UP TO 20% OFF WITH YOUR SEYLAN CARDS...",
+    "kind": "percent",
+    "discountPercent": 20,
+    "bankIds": [
+      "seylan"
+    ],
+    "merchantIds": [],
+    "channel": [
+      "in_store"
+    ],
+    "category": "travel",
+    "validFrom": null,
+    "validUntil": null,
+    "sourceUrl": "https://www.seylan.lk/jetwing-collection-Premier-offer-1",
+    "lastVerified": "2026-12-02",
+    "terms": "Imported automatically from the official page. Check it before you buy.",
+    "isSample": false
+  },
+  {
+    "id": "auto-seylan-4906d2690a",
+    "merchantId": "seylan",
+    "title": "slug}}\">ORIENT HOTEL BANDARAWELA",
+    "description": "Up to 25% off on Room Rates with your Seylan Cards...",
+    "kind": "percent",
+    "discountPercent": 25,
+    "bankIds": [
+      "seylan"
+    ],
+    "merchantIds": [],
+    "channel": [
+      "in_store"
+    ],
+    "category": "travel",
+    "validFrom": null,
+    "validUntil": null,
+    "sourceUrl": "https://www.seylan.lk/jetwing-collection-Premier-offer-1",
+    "lastVerified": "2026-12-02",
+    "terms": "Imported automatically from the official page. Check it before you buy.",
+    "isSample": false
+  },
+  {
+    "id": "auto-seylan-b6d133da4f",
+    "merchantId": "seylan",
+    "title": "slug}}\">Wattura Resort",
+    "description": "35% off on room rates with your Seylan Credit/Debit Cards...",
+    "kind": "percent",
+    "discountPercent": 35,
+    "bankIds": [
+      "seylan"
+    ],
+    "merchantIds": [],
+    "cardTypes": [
+      "debit"
+    ],
+    "channel": [
+      "in_store"
+    ],
+    "category": "travel",
+    "validFrom": null,
+    "validUntil": null,
+    "sourceUrl": "https://www.seylan.lk/jetwing-collection-Premier-offer-1",
+    "lastVerified": "2026-12-02",
+    "terms": "Imported automatically from the official page. Check it before you buy.",
+    "isSample": false
+  },
+  {
+    "id": "auto-seylan-4905faaad3",
+    "merchantId": "seylan",
+    "title": "slug}}\">AMAARA HOTELS",
+    "description": "Up to 40% off or Seylan Credit & Debit Cards...",
+    "kind": "percent",
+    "discountPercent": 40,
+    "bankIds": [
+      "seylan"
+    ],
+    "merchantIds": [],
+    "cardTypes": [
+      "debit"
+    ],
+    "channel": [
+      "in_store"
+    ],
+    "category": "travel",
+    "validFrom": null,
+    "validUntil": null,
+    "sourceUrl": "https://www.seylan.lk/jetwing-collection-Premier-offer-1",
+    "lastVerified": "2026-12-02",
+    "terms": "Imported automatically from the official page. Check it before you buy.",
+    "isSample": false
+  },
+  {
+    "id": "auto-cargills-bank-eb60e32668",
+    "merchantId": "cargills-bank",
+    "title": "36 months Solar Terms and Conditions",
+    "description": "IPP 0% Interest 24 months Terms and Conditions",
+    "kind": "emi",
+    "emiMonths": 24,
+    "bankIds": [
+      "cargills-bank"
+    ],
+    "merchantIds": [],
+    "channel": [
+      "in_store"
+    ],
+    "category": "other",
+    "validFrom": null,
+    "validUntil": null,
+    "sourceUrl": "https://www.cargillsbank.com/products/cargills-bank-cards-promotions/",
+    "lastVerified": "2026-12-02",
+    "terms": "Imported automatically from the official page. Check it before you buy.",
+    "isSample": false
+  },
+  {
+    "id": "auto-cargills-bank-075dc773b9",
+    "merchantId": "cargills-bank",
+    "title": "IPP 0% Interest 12 Months Terms and Conditions",
+    "description": "IPP 0% Interest 12 Months Terms and Conditions Terms and Conditions EMI",
     "kind": "emi",
     "emiMonths": 12,
-    "minSpendLKR": 40000,
+    "bankIds": [
+      "cargills-bank"
+    ],
+    "merchantIds": [],
+    "channel": [
+      "in_store"
+    ],
+    "category": "other",
+    "validFrom": null,
+    "validUntil": null,
+    "sourceUrl": "https://www.cargillsbank.com/products/cargills-bank-cards-promotions/",
+    "lastVerified": "2026-12-02",
+    "terms": "Imported automatically from the official page. Check it before you buy.",
+    "isSample": false
+  },
+  {
+    "id": "auto-lolc-finance-c4f789e70f",
+    "merchantId": "lolc-finance",
+    "title": "View Deals",
+    "description": "0% EMI - Partner Offers",
+    "kind": "other",
     "bankIds": [
       "lolc-finance"
     ],
-    "merchantIds": [
-      "singer"
-    ],
-    "cardTypes": [
-      "credit"
-    ],
+    "merchantIds": [],
     "channel": [
-      "in_store",
-      "online"
+      "in_store"
     ],
-    "category": "appliances",
-    "validFrom": "2026-11-15",
-    "validUntil": "2027-02-28",
-    "sourceUrl": "https://www.lolcfinance.com",
-    "lastVerified": "2026-11-28",
-    "terms": "Illustrative example only, not real offer terms. Check the official page for the actual conditions, eligible cards and exclusions.",
-    "isSample": true
+    "category": "other",
+    "validFrom": null,
+    "validUntil": null,
+    "sourceUrl": "https://www.lolcfinance.com/credit-card-offers",
+    "lastVerified": "2026-12-02",
+    "terms": "Imported automatically from the official page. Check it before you buy.",
+    "isSample": false
   },
   {
-    "id": "lolc-finance-online-cashback-2026",
+    "id": "auto-lolc-finance-b2fc2b9bd2",
     "merchantId": "lolc-finance",
-    "title": "Sample: Cashback on online gift orders",
-    "description": "Example: cashback on online gift purchases.",
-    "kind": "cashback",
-    "discountPercent": 5,
-    "maxDiscountLKR": 1000,
-    "bankIds": [
-      "lolc-finance"
-    ],
-    "merchantIds": [
-      "kapruka",
-      "lassana"
-    ],
-    "cardTypes": [
-      "credit"
-    ],
-    "channel": [
-      "online"
-    ],
-    "category": "gifts",
-    "validFrom": "2026-11-15",
-    "validUntil": "2026-12-31",
-    "sourceUrl": "https://www.lolcfinance.com",
-    "lastVerified": "2026-11-28",
-    "terms": "Illustrative example only, not real offer terms. Check the official page for the actual conditions, eligible cards and exclusions.",
-    "isSample": true
-  },
-  {
-    "id": "lolc-finance-vesak-2027",
-    "merchantId": "lolc-finance",
-    "title": "Sample: Vesak season offer",
-    "description": "Example of a Vesak season card promotion at selected partners.",
+    "title": "Applicable on purchases made using LOLC Credit Cards.",
+    "description": "Cardholders can enjoy up to 40% off at participating",
     "kind": "percent",
-    "discountPercent": 10,
+    "discountPercent": 40,
     "bankIds": [
       "lolc-finance"
     ],
@@ -2520,15 +3310,469 @@
       "credit"
     ],
     "channel": [
-      "in_store",
-      "online"
+      "in_store"
     ],
-    "category": "home",
-    "validFrom": "2027-05-10",
-    "validUntil": "2027-05-25",
-    "sourceUrl": "https://www.lolcfinance.com",
-    "lastVerified": "2026-11-28",
-    "terms": "Illustrative example only, not real offer terms. Check the official page for the actual conditions, eligible cards and exclusions.",
-    "isSample": true
+    "category": "other",
+    "validFrom": null,
+    "validUntil": null,
+    "sourceUrl": "https://www.lolcfinance.com/credit-card-offers",
+    "lastVerified": "2026-12-02",
+    "terms": "Imported automatically from the official page. Check it before you buy.",
+    "isSample": false
+  },
+  {
+    "id": "auto-lolc-finance-866c92f120",
+    "merchantId": "lolc-finance",
+    "title": "only.",
+    "description": "Cardholders can enjoy up to 60% discount and an",
+    "kind": "percent",
+    "discountPercent": 60,
+    "bankIds": [
+      "lolc-finance"
+    ],
+    "merchantIds": [],
+    "channel": [
+      "in_store"
+    ],
+    "category": "other",
+    "validFrom": null,
+    "validUntil": null,
+    "sourceUrl": "https://www.lolcfinance.com/credit-card-offers",
+    "lastVerified": "2026-12-02",
+    "terms": "Imported automatically from the official page. Check it before you buy.",
+    "isSample": false
+  },
+  {
+    "id": "auto-lolc-finance-80d6d6344d",
+    "merchantId": "lolc-finance",
+    "title": "additional discount of up to 10% when making payments",
+    "description": "additional discount of up to 10% when making payments using eligible credit cards.",
+    "kind": "percent",
+    "discountPercent": 10,
+    "bankIds": [
+      "lolc-finance"
+    ],
+    "merchantIds": [],
+    "cardTypes": [
+      "credit"
+    ],
+    "channel": [
+      "in_store"
+    ],
+    "category": "other",
+    "validFrom": null,
+    "validUntil": null,
+    "sourceUrl": "https://www.lolcfinance.com/credit-card-offers",
+    "lastVerified": "2026-12-02",
+    "terms": "Imported automatically from the official page. Check it before you buy.",
+    "isSample": false
+  },
+  {
+    "id": "auto-lolc-finance-1b11f67b27",
+    "merchantId": "lolc-finance",
+    "title": "Applicable for all LOLC Credit Cards.",
+    "description": "Cardholders can enjoy up to 20% additional discount on",
+    "kind": "percent",
+    "discountPercent": 20,
+    "bankIds": [
+      "lolc-finance"
+    ],
+    "merchantIds": [],
+    "cardTypes": [
+      "credit"
+    ],
+    "channel": [
+      "in_store"
+    ],
+    "category": "other",
+    "validFrom": null,
+    "validUntil": null,
+    "sourceUrl": "https://www.lolcfinance.com/credit-card-offers",
+    "lastVerified": "2026-12-02",
+    "terms": "Imported automatically from the official page. Check it before you buy.",
+    "isSample": false
+  },
+  {
+    "id": "auto-lolc-finance-0004de6035",
+    "merchantId": "lolc-finance",
+    "title": "eligible purchases at BigDeals.lk.",
+    "description": "0% instalment plans up to 24 months are available on",
+    "kind": "emi",
+    "emiMonths": 24,
+    "bankIds": [
+      "lolc-finance"
+    ],
+    "merchantIds": [],
+    "channel": [
+      "in_store"
+    ],
+    "category": "other",
+    "validFrom": null,
+    "validUntil": null,
+    "sourceUrl": "https://www.lolcfinance.com/credit-card-offers",
+    "lastVerified": "2026-12-02",
+    "terms": "Imported automatically from the official page. Check it before you buy.",
+    "isSample": false
+  },
+  {
+    "id": "auto-lolc-finance-691e721ea5",
+    "merchantId": "lolc-finance",
+    "title": "Close",
+    "description": "0% EMI - Partner Offers",
+    "kind": "other",
+    "bankIds": [
+      "lolc-finance"
+    ],
+    "merchantIds": [],
+    "channel": [
+      "in_store"
+    ],
+    "category": "other",
+    "validFrom": null,
+    "validUntil": null,
+    "sourceUrl": "https://www.lolcfinance.com/credit-card-offers",
+    "lastVerified": "2026-12-02",
+    "terms": "Imported automatically from the official page. Check it before you buy.",
+    "isSample": false
+  },
+  {
+    "id": "auto-lolc-finance-4a9e6730c7",
+    "merchantId": "lolc-finance",
+    "title": "CrazyJets.com",
+    "description": "0% EMI Up to 24 months",
+    "kind": "emi",
+    "emiMonths": 24,
+    "bankIds": [
+      "lolc-finance"
+    ],
+    "merchantIds": [],
+    "channel": [
+      "in_store"
+    ],
+    "category": "other",
+    "validFrom": null,
+    "validUntil": null,
+    "sourceUrl": "https://www.lolcfinance.com/credit-card-offers",
+    "lastVerified": "2026-12-02",
+    "terms": "Imported automatically from the official page. Check it before you buy.",
+    "isSample": false
+  },
+  {
+    "id": "auto-lolc-finance-c9d858949b",
+    "merchantId": "lolc-finance",
+    "title": "www.thi.lk",
+    "description": "0% EMI Up to 24 months",
+    "kind": "emi",
+    "emiMonths": 24,
+    "bankIds": [
+      "lolc-finance"
+    ],
+    "merchantIds": [],
+    "channel": [
+      "in_store"
+    ],
+    "category": "other",
+    "validFrom": null,
+    "validUntil": null,
+    "sourceUrl": "https://www.lolcfinance.com/credit-card-offers",
+    "lastVerified": "2026-12-02",
+    "terms": "Imported automatically from the official page. Check it before you buy.",
+    "isSample": false
+  },
+  {
+    "id": "auto-lolc-finance-c0cb51e20d",
+    "merchantId": "lolc-finance",
+    "title": "Singer",
+    "description": "0% EMI Up to 24 months",
+    "kind": "emi",
+    "emiMonths": 24,
+    "bankIds": [
+      "lolc-finance"
+    ],
+    "merchantIds": [
+      "singer"
+    ],
+    "channel": [
+      "in_store"
+    ],
+    "category": "other",
+    "validFrom": null,
+    "validUntil": null,
+    "sourceUrl": "https://www.lolcfinance.com/credit-card-offers",
+    "lastVerified": "2026-12-02",
+    "terms": "Imported automatically from the official page. Check it before you buy.",
+    "isSample": false
+  },
+  {
+    "id": "auto-lolc-finance-39eca51fa4",
+    "merchantId": "lolc-finance",
+    "title": "Singer Mega",
+    "description": "0% EMI Up to 24 months",
+    "kind": "emi",
+    "emiMonths": 24,
+    "bankIds": [
+      "lolc-finance"
+    ],
+    "merchantIds": [
+      "singer"
+    ],
+    "channel": [
+      "in_store"
+    ],
+    "category": "other",
+    "validFrom": null,
+    "validUntil": null,
+    "sourceUrl": "https://www.lolcfinance.com/credit-card-offers",
+    "lastVerified": "2026-12-02",
+    "terms": "Imported automatically from the official page. Check it before you buy.",
+    "isSample": false
+  },
+  {
+    "id": "auto-lolc-finance-f6d1b74492",
+    "merchantId": "lolc-finance",
+    "title": "Singer Homes",
+    "description": "0% EMI Up to 24 months",
+    "kind": "emi",
+    "emiMonths": 24,
+    "bankIds": [
+      "lolc-finance"
+    ],
+    "merchantIds": [
+      "singer"
+    ],
+    "channel": [
+      "in_store"
+    ],
+    "category": "other",
+    "validFrom": null,
+    "validUntil": null,
+    "sourceUrl": "https://www.lolcfinance.com/credit-card-offers",
+    "lastVerified": "2026-12-02",
+    "terms": "Imported automatically from the official page. Check it before you buy.",
+    "isSample": false
+  },
+  {
+    "id": "auto-lolc-finance-7dc564ac95",
+    "merchantId": "lolc-finance",
+    "title": "Singer.lk",
+    "description": "0% EMI Up to 24 months",
+    "kind": "emi",
+    "emiMonths": 24,
+    "bankIds": [
+      "lolc-finance"
+    ],
+    "merchantIds": [
+      "singer"
+    ],
+    "channel": [
+      "in_store"
+    ],
+    "category": "other",
+    "validFrom": null,
+    "validUntil": null,
+    "sourceUrl": "https://www.lolcfinance.com/credit-card-offers",
+    "lastVerified": "2026-12-02",
+    "terms": "Imported automatically from the official page. Check it before you buy.",
+    "isSample": false
+  },
+  {
+    "id": "auto-lolc-finance-d822dbe90c",
+    "merchantId": "lolc-finance",
+    "title": "iCanFly.lk",
+    "description": "0% EMI Up to 12 months",
+    "kind": "emi",
+    "emiMonths": 12,
+    "bankIds": [
+      "lolc-finance"
+    ],
+    "merchantIds": [],
+    "channel": [
+      "in_store"
+    ],
+    "category": "other",
+    "validFrom": null,
+    "validUntil": null,
+    "sourceUrl": "https://www.lolcfinance.com/credit-card-offers",
+    "lastVerified": "2026-12-02",
+    "terms": "Imported automatically from the official page. Check it before you buy.",
+    "isSample": false
+  },
+  {
+    "id": "auto-lolc-finance-8ab822b081",
+    "merchantId": "lolc-finance",
+    "title": "Arpico",
+    "description": "0% EMI Up to 24 months",
+    "kind": "emi",
+    "emiMonths": 24,
+    "bankIds": [
+      "lolc-finance"
+    ],
+    "merchantIds": [
+      "arpico"
+    ],
+    "channel": [
+      "in_store"
+    ],
+    "category": "groceries",
+    "validFrom": null,
+    "validUntil": null,
+    "sourceUrl": "https://www.lolcfinance.com/credit-card-offers",
+    "lastVerified": "2026-12-02",
+    "terms": "Imported automatically from the official page. Check it before you buy.",
+    "isSample": false
+  },
+  {
+    "id": "auto-lolc-finance-93d4930265",
+    "merchantId": "lolc-finance",
+    "title": "Supun Super Centre (Pvt) Ltd",
+    "description": "0% EMI Up to 24 months",
+    "kind": "emi",
+    "emiMonths": 24,
+    "bankIds": [
+      "lolc-finance"
+    ],
+    "merchantIds": [],
+    "channel": [
+      "in_store"
+    ],
+    "category": "other",
+    "validFrom": null,
+    "validUntil": null,
+    "sourceUrl": "https://www.lolcfinance.com/credit-card-offers",
+    "lastVerified": "2026-12-02",
+    "terms": "Imported automatically from the official page. Check it before you buy.",
+    "isSample": false
+  },
+  {
+    "id": "auto-lolc-finance-5694d172f3",
+    "merchantId": "lolc-finance",
+    "title": "Anything at Supun",
+    "description": "0% EMI Up to 24 months",
+    "kind": "emi",
+    "emiMonths": 24,
+    "bankIds": [
+      "lolc-finance"
+    ],
+    "merchantIds": [],
+    "channel": [
+      "in_store"
+    ],
+    "category": "other",
+    "validFrom": null,
+    "validUntil": null,
+    "sourceUrl": "https://www.lolcfinance.com/credit-card-offers",
+    "lastVerified": "2026-12-02",
+    "terms": "Imported automatically from the official page. Check it before you buy.",
+    "isSample": false
+  },
+  {
+    "id": "auto-lolc-finance-f392ff5ba6",
+    "merchantId": "lolc-finance",
+    "title": "dialog.lk",
+    "description": "0% EMI Up to 30 months",
+    "kind": "emi",
+    "emiMonths": 30,
+    "bankIds": [
+      "lolc-finance"
+    ],
+    "merchantIds": [],
+    "channel": [
+      "in_store"
+    ],
+    "category": "other",
+    "validFrom": null,
+    "validUntil": null,
+    "sourceUrl": "https://www.lolcfinance.com/credit-card-offers",
+    "lastVerified": "2026-12-02",
+    "terms": "Imported automatically from the official page. Check it before you buy.",
+    "isSample": false
+  },
+  {
+    "id": "auto-lolc-finance-7117545075",
+    "merchantId": "lolc-finance",
+    "title": "Toyota Lanka",
+    "description": "0% EMI Up to 30 months",
+    "kind": "emi",
+    "emiMonths": 30,
+    "bankIds": [
+      "lolc-finance"
+    ],
+    "merchantIds": [],
+    "channel": [
+      "in_store"
+    ],
+    "category": "other",
+    "validFrom": null,
+    "validUntil": null,
+    "sourceUrl": "https://www.lolcfinance.com/credit-card-offers",
+    "lastVerified": "2026-12-02",
+    "terms": "Imported automatically from the official page. Check it before you buy.",
+    "isSample": false
+  },
+  {
+    "id": "auto-lolc-finance-9195d17169",
+    "merchantId": "lolc-finance",
+    "title": "Ceylix Electronics",
+    "description": "0% EMI Up to 24 months",
+    "kind": "emi",
+    "emiMonths": 24,
+    "bankIds": [
+      "lolc-finance"
+    ],
+    "merchantIds": [],
+    "channel": [
+      "in_store"
+    ],
+    "category": "electronics",
+    "validFrom": null,
+    "validUntil": null,
+    "sourceUrl": "https://www.lolcfinance.com/credit-card-offers",
+    "lastVerified": "2026-12-02",
+    "terms": "Imported automatically from the official page. Check it before you buy.",
+    "isSample": false
+  },
+  {
+    "id": "auto-lolc-finance-712e5c834a",
+    "merchantId": "lolc-finance",
+    "title": "Jetwing Journeys",
+    "description": "0% EMI Up to 24 months",
+    "kind": "emi",
+    "emiMonths": 24,
+    "bankIds": [
+      "lolc-finance"
+    ],
+    "merchantIds": [],
+    "channel": [
+      "in_store"
+    ],
+    "category": "other",
+    "validFrom": null,
+    "validUntil": null,
+    "sourceUrl": "https://www.lolcfinance.com/credit-card-offers",
+    "lastVerified": "2026-12-02",
+    "terms": "Imported automatically from the official page. Check it before you buy.",
+    "isSample": false
+  },
+  {
+    "id": "auto-lolc-finance-7d62170526",
+    "merchantId": "lolc-finance",
+    "title": "Premadasa & Co.,(Jewellers) Pvt Limited",
+    "description": "0% EMI Up to 24 months",
+    "kind": "emi",
+    "emiMonths": 24,
+    "bankIds": [
+      "lolc-finance"
+    ],
+    "merchantIds": [],
+    "channel": [
+      "in_store"
+    ],
+    "category": "other",
+    "validFrom": null,
+    "validUntil": null,
+    "sourceUrl": "https://www.lolcfinance.com/credit-card-offers",
+    "lastVerified": "2026-12-02",
+    "terms": "Imported automatically from the official page. Check it before you buy.",
+    "isSample": false
   }
 ]
