@@ -35,6 +35,25 @@ jobs:
 
       - run: npm ci
 
+      - name: Check GitHub Models access
+        continue-on-error: true
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          body='{"model":"openai/gpt-4.1-mini","messages":[{"role":"user","content":"Reply with the word hi"}],"max_tokens":5}'
+          probe() {
+            echo "== $1"
+            curl -sS -o /tmp/probe.out -w "status=%{http_code} type=%{content_type} redirect=%{redirect_url}\n" "${@:2}" || true
+            head -c 300 /tmp/probe.out; echo
+          }
+          probe "POST models.github.ai (vnd accept)" -X POST https://models.github.ai/inference/chat/completions \
+            -H "Authorization: Bearer $GITHUB_TOKEN" -H "Accept: application/vnd.github+json" -H "X-GitHub-Api-Version: 2022-11-28" -H "Content-Type: application/json" -d "$body"
+          probe "POST models.github.ai (json accept)" -X POST https://models.github.ai/inference/chat/completions \
+            -H "Authorization: Bearer $GITHUB_TOKEN" -H "Accept: application/json" -H "Content-Type: application/json" -d "$body"
+          probe "GET models.github.ai catalog" https://models.github.ai/catalog/models -H "Authorization: Bearer $GITHUB_TOKEN" -H "Accept: application/vnd.github+json"
+          probe "POST models.inference.ai.azure.com (legacy)" -X POST https://models.inference.ai.azure.com/chat/completions \
+            -H "Authorization: Bearer $GITHUB_TOKEN" -H "Content-Type: application/json" -d '{"model":"gpt-4o-mini","messages":[{"role":"user","content":"Reply with the word hi"}],"max_tokens":5}'
+
       - name: Refresh from the real websites (not committed)
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
