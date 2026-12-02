@@ -61,6 +61,8 @@ jobs:
           GITHUB_MODELS_MODEL: ${{ vars.GITHUB_MODELS_MODEL }}
           REFRESH_MAX_MODEL_CALLS: ${{ vars.REFRESH_MAX_MODEL_CALLS }}
           REFRESH_CONTACT_URL: ${{ github.server_url }}/${{ github.repository }}
+          # Print each page's text into the log so extraction can be reviewed and tuned.
+          REFRESH_DUMP_TEXT: "1"
         run: npm run refresh
 
       - name: Report what would be published

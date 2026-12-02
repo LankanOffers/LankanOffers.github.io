@@ -167,6 +167,9 @@ export async function refreshOfficialPages(ctx: AdapterContext, options: Officia
         report("no-text", { finalUrl, message: "The page has almost no text without JavaScript, so offers can't be read from it." });
         continue;
       }
+      if (process.env.REFRESH_DUMP_TEXT === "1") {
+        log(`<<<PAGE ${page.url}\n${text.slice(0, 12_000)}\n>>>PAGE`);
+      }
       const hash = shortHash(text);
       const canUseAi = !aiDisabled && ai !== null && aiCalls < ai.budget;
       const target: ExtractorName = canUseAi ? ai!.name : RULES_ID;
