@@ -259,10 +259,18 @@ export async function refreshOfficialPages(ctx: AdapterContext, options: Officia
 
   log(`AI calls: ${aiCalls}. Offers kept: ${offers.length}. Rejected by verification: ${rejected}.`);
 
-  // The same offer is often listed on several of a site's pages; keep it once.
+  // The same offer is often listed on several of a site's pages (a card on a listing and its own
+  // page); keep it once, preferring the copy with more detail (dates).
   const sameOffer = (o: Offer) =>
-    [o.merchantId, o.title.toLowerCase(), o.kind, o.discountPercent ?? "", o.discountAmountLKR ?? "", o.emiMonths ?? "", o.validUntil ?? ""].join("|");
-  const unique = [...new Map([...offers].reverse().map((o) => [sameOffer(o), o])).values()].reverse();
+    [o.merchantId, o.title.toLowerCase(), o.kind, o.discountPercent ?? "", o.discountAmountLKR ?? "", o.emiMonths ?? ""].join("|");
+  const detail = (o: Offer) => (o.validUntil ? 2 : 0) + (o.validFrom ? 1 : 0) + (o.minSpendLKR ? 1 : 0);
+  const best = new Map<string, Offer>();
+  for (const o of offers) {
+    const key = sameOffer(o);
+    const current = best.get(key);
+    if (!current || detail(o) > detail(current)) best.set(key, o);
+  }
+  const unique = offers.filter((o) => best.get(sameOffer(o)) === o);
 
   return {
     offers: [...new Map(unique.map((o) => [o.id, o])).values()],

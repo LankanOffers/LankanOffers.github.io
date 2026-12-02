@@ -768,3 +768,13 @@ describe("lists of days", () => {
     expect(isNotAName("Utility Payments")).toBe(true);
   });
 });
+
+describe("offer page with a related-promotions box", () => {
+  it("takes the nearest heading above the discount line, even if the listing shows it too", () => {
+    const seylan = merchants.find((m) => m.id === "seylan") as Merchant;
+    const chrome = new Set(["## Prasad Fashion Square", "## Avirate", "Menu", "Contact Us"]);
+    const text = ["Menu", "## Prasad Fashion Square", "Enjoy 20% off with your Seylan Credit & 10% off with Debit Cards", "Valid from 24th to 25th December 2026", "## Related Promotions", "## Avirate", "Enjoy 20% off at Avirate", "Contact Us"].join("\n");
+    const [offer] = extractDetailWithRules({ merchant: seylan, url: "https://x.lk/p", text, today: TODAY }, merchants, chrome);
+    expect(offer).toMatchObject({ title: "Prasad Fashion Square – 20% off", validFrom: "2026-12-24", validUntil: "2026-12-25" });
+  });
+});

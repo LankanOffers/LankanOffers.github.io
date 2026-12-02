@@ -404,7 +404,8 @@ export function extractDetailWithRules(
   const lines = text
     .split("\n")
     .map((l) => l.trim())
-    .filter((l) => l && !chrome.has(l));
+    // Headings stay even if the listing shows them too: the offer's own title is usually on both pages.
+    .filter((l) => l && (l.startsWith("## ") || !chrome.has(l)));
   if (lines.length === 0 || looksLikeProductList(lines)) return [];
 
   const index = lines.findIndex((l) => l.length <= 400 && detect(l) !== null);
@@ -413,10 +414,13 @@ export function extractDetailWithRules(
   const found = detect(line)!;
 
   const isPublisher = (n: string) => findMentions(n, [merchant], merchant.type === "bank" ? "bank" : "shop").length > 0 && n.split(" ").length <= 2;
-  const headings = lines.filter((l) => l.startsWith("## ")).map(cleanName);
+  const goodHeading = (h: string) => h.length >= 3 && !isGenericHeading(h) && !detect(h) && !isPublisher(h);
+  // The offer's own title is the nearest good heading above its discount line (not, say, a
+  // "Related promotions" box further down the page).
+  const above = lines.slice(0, index).reverse();
   const name =
-    headings.find((h) => h.length >= 3 && !isGenericHeading(h) && !detect(h) && !isPublisher(h)) ??
-    lines.slice(0, index).reverse().find((l) => isNameLike(l) && !isPublisher(cleanName(l)));
+    above.filter((l) => l.startsWith("## ")).map(cleanName).find(goodHeading) ??
+    above.find((l) => isNameLike(l) && !isPublisher(cleanName(l)));
   if (!name) return [];
   const title = shorten(composeTitle(cleanName(name), found), 80);
   if (!isGoodTitle(title)) return [];
