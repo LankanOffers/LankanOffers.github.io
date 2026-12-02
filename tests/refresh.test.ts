@@ -21,7 +21,8 @@ describe("html helpers", () => {
   it("htmlToText drops scripts and styles and keeps blocks on lines", () => {
     const html = `<html><head><title>x</title><style>.a{}</style></head><body><script>alert(1)</script>
       <h1>Card&nbsp;Offers</h1><p>20% off at <b>Keells</b> &amp; more</p><!-- hidden --><li>Valid till 31/12/2026</li></body></html>`;
-    expect(htmlToText(html)).toBe("Card Offers\n20% off at Keells & more\nValid till 31/12/2026");
+    expect(htmlToText(html)).toBe("## Card Offers\n20% off at Keells & more\nValid till 31/12/2026");
+    expect(htmlToText("<h2> </h2><p>x</p>")).toBe("x");
   });
   it("decodeEntities handles numeric and named entities", () => {
     expect(decodeEntities("Rs&#46; 1&#x2C;000 &rsquo;&unknown;")).toBe("Rs. 1,000 ’&unknown;");

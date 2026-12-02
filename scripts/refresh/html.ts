@@ -44,11 +44,15 @@ export function htmlToText(html: string): string {
     html
       .replace(/<!--[\s\S]*?-->/g, " ")
       .replace(DROP_ELEMENTS, " ")
+      // Keep headings recognisable ("## Name"): they usually name the shop, hotel or offer.
+      .replace(/<h[1-6]\b[^>]*>/gi, "\n## ")
       .replace(BLOCK_TAGS, "\n")
       .replace(/<[^>]+>/g, " "),
   )
     .replace(/[ \t\f\v ]+/g, " ")
     .replace(/ *\n[\s\n]*/g, "\n")
+    .replace(/^##\s*$/gm, "")
+    .replace(/\n{2,}/g, "\n")
     .trim();
 }
 
