@@ -17,6 +17,8 @@ const POSITIVE: [RegExp, number][] = [
 const NEGATIVE = /login|log-in|sign[-_ ]?(in|up)|register|account|cart|checkout|basket|wishlist|careers?|jobs|vacanc|investor|annual[-_ ]report|privacy|cookie|terms|faq|contact/i;
 /** Product catalogues and unfilled page templates ({{…}}) are never offer pages. */
 const NOT_OFFER_PAGE = /\/(?:products?|product-?details|productdetails|items?|category|categories|cart|search)(?:\/|$)|\{\{|\}\}|%7B%7B/i;
+/** Banking product pages (accounts, deposits, loans…) aren't card or shop promotions. */
+const BANKING_PRODUCT = /(?:^|[/_-])(?:accounts?|deposits?|loans?|savings?|saver|leasing|insurance|pawning|remittances?|business-banking|corporate-banking|clubs-and-societies|treasury|rates?-and)(?:[/_-]|$)/i;
 const NON_PAGE_FILE = /\.(?:pdf|jpe?g|png|gif|webp|zip|docx?|xlsx?)$/i;
 
 function siteKey(hostname: string): string {
@@ -35,7 +37,7 @@ export function isSameSite(url: string, homepage: string): boolean {
 
 export function scoreLink(link: PageLink): number {
   const pathname = new URL(link.url).pathname;
-  if (NON_PAGE_FILE.test(pathname) || NOT_OFFER_PAGE.test(pathname)) return 0;
+  if (NON_PAGE_FILE.test(pathname) || NOT_OFFER_PAGE.test(pathname) || BANKING_PRODUCT.test(pathname)) return 0;
   let decoded = pathname;
   try {
     decoded = decodeURIComponent(pathname);
@@ -90,7 +92,7 @@ export function discoverOfferDetailLinks(links: PageLink[], listingUrl: string, 
     url.hash = "";
     const path = url.pathname.replace(/\/+$/, "");
     if (!path || path === listingPath || path === "") continue;
-    if (NON_PAGE_FILE.test(path) || NOT_OFFER_PAGE.test(path) || LISTING_ONLY.test(path) || NEGATIVE.test(path)) continue;
+    if (NON_PAGE_FILE.test(path) || NOT_OFFER_PAGE.test(path) || LISTING_ONLY.test(path) || NEGATIVE.test(path) || BANKING_PRODUCT.test(path)) continue;
     const segments = path.split("/").filter(Boolean);
     const last = segments.at(-1) ?? "";
     // An offer detail page usually has a descriptive slug (several words) under an offer-ish path,

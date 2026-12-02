@@ -259,8 +259,13 @@ export async function refreshOfficialPages(ctx: AdapterContext, options: Officia
 
   log(`AI calls: ${aiCalls}. Offers kept: ${offers.length}. Rejected by verification: ${rejected}.`);
 
+  // The same offer is often listed on several of a site's pages; keep it once.
+  const sameOffer = (o: Offer) =>
+    [o.merchantId, o.title.toLowerCase(), o.kind, o.discountPercent ?? "", o.discountAmountLKR ?? "", o.emiMonths ?? "", o.validUntil ?? ""].join("|");
+  const unique = [...new Map([...offers].reverse().map((o) => [sameOffer(o), o])).values()].reverse();
+
   return {
-    offers: [...new Map(offers.map((o) => [o.id, o])).values()],
+    offers: [...new Map(unique.map((o) => [o.id, o])).values()],
     replaces: (offer) => {
       if (!offer.id.startsWith("auto-")) return false;
       if (reprocessed.has(offer.sourceUrl)) return true;

@@ -18,6 +18,10 @@ const NAMED_ENTITIES: Record<string, string> = {
   rdquo: "”",
   ldquo: "“",
   hellip: "…",
+  laquo: "«",
+  raquo: "»",
+  lsaquo: "‹",
+  rsaquo: "›",
   bull: "•",
   middot: "·",
   copy: "©",
@@ -51,6 +55,9 @@ export function htmlToText(html: string): string {
   )
     .replace(/[ \t\f\v ]+/g, " ")
     .replace(/ *\n[\s\n]*/g, "\n")
+    // Unfilled client-side templates ({{promo.slug}}) and attribute leftovers ('slug}}">').
+    .replace(/\{\{[^}]*\}\}/g, "")
+    .replace(/[^\s]*\}\}["']?>?/g, "")
     .replace(/^##\s*$/gm, "")
     .replace(/\n{2,}/g, "\n")
     .trim();

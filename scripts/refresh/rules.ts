@@ -121,6 +121,8 @@ interface Detected {
 function detect(line: string): Detected | null {
   const emi = EMI.exec(line);
   if (emi) return { kind: "emi", percent: null, amount: null, months: toNumber(MONTHS_N.exec(line)?.[1]) };
+  // Interest, returns and rates are banking products, not discounts.
+  if (/\binterest\b|\bp\.?\s?a\.?(?=\s|$)|per\s+annum|\bAER\b|dividend|\byield|returns?\s+(?:of|up\s?to)|fixed\s+deposit|\bFDs?\b/i.test(line)) return null;
   const pct = PERCENT_OFF.exec(line) ?? UP_TO_PERCENT.exec(line);
   if (pct) {
     const value = Number(pct[1]);
@@ -173,52 +175,137 @@ export function isGoodTitle(title: string): boolean {
   return withoutPrices.length >= 8;
 }
 
+/** "## SOFTLOGIC BRANDS" → "Softlogic Brands"; drops heading markers and template leftovers. */
+export function cleanName(raw: string): string {
+  const text = raw
+    .replace(/^#+\s*/, "")
+    .replace(/[^\s]*\}\}["']?>?/g, "")
+    .replace(/[\s.…:–-]+$/, "")
+    .replace(/\s+/g, " ")
+    .trim();
+  return text
+    .split(" ")
+    .map((w) => (w.length > 3 && w === w.toUpperCase() && /\p{Lu}/u.test(w) ? w.charAt(0) + w.slice(1).toLowerCase() : w))
+    .join(" ");
+}
+
+/** Headings that describe a page or section, not one offer ("Credit Card Offers", "Related Promotions"). */
+export function isGenericHeading(name: string): boolean {
+  return (
+    GENERIC_TITLE.test(name) ||
+    /\b(?:offers|promotions|deals|discounts|privileges)\W*(?:\p{Script=Sinhala}+|\p{Script=Tamil}+)?\W*$/iu.test(name) ||
+    /^(?:related|latest|other|more|featured|special|all|our|today'?s?|current|new)\b/i.test(name) ||
+    /^(?:packages?|terms|conditions|how to|note|important|eligibility|details?)\b/i.test(name)
+  );
+}
+
+/** Looks like the name of a shop, hotel or brand ("Singer Mega", "Hotel Galadari"), not a sentence or a price. */
+export function isNameLike(raw: string): boolean {
+  const name = cleanName(raw);
+  if (name.length < 3 || name.length > 60) return false;
+  if (/[.!?]$/.test(raw.trim()) || /:/.test(name) || /^\d|^(?:LKR|Rs|US\$)/i.test(name)) return false;
+  if (findDates(name, "2026-01-01").length > 0 || detect(name)) return false;
+  if (isGenericHeading(name)) return false;
+  const words = name.split(" ").filter((w) => /\p{L}/u.test(w));
+  if (words.length === 0 || words.length > 7) return false;
+  const small = /^(?:and|of|the|at|by|for|in|on|&|de|la|du)$/i;
+  const capitalised = words.filter((w) => small.test(w) || /^[\p{Lu}\d]/u.test(w)).length;
+  return capitalised / words.length >= 0.75;
+}
+
+function valueText(found: Detected): string {
+  switch (found.kind) {
+    case "percent":
+      return `${found.percent}% off`;
+    case "cashback":
+      return found.percent !== null ? `${found.percent}% cashback` : `LKR ${found.amount?.toLocaleString("en-US")} cashback`;
+    case "flat":
+      return `LKR ${found.amount?.toLocaleString("en-US")} off`;
+    case "emi":
+      return found.months ? `0% instalments up to ${found.months} months` : "0% instalments";
+    case "bogo":
+      return "buy one get one";
+    case "free_delivery":
+      return "free delivery";
+    default:
+      return "special offer";
+  }
+}
+
+/** "Galis" + 20% → "Galis – 20% off" (names alone don't say what the offer is). */
+function composeTitle(name: string, found: Detected): string {
+  const value = valueText(found);
+  return name.toLowerCase().includes(value.split(" ")[0]!.toLowerCase()) ? name : `${name} – ${value}`;
+}
+
 export function extractWithRules({ merchant, text, today }: PageInput, merchants: readonly Merchant[]): ExtractedOffer[] {
   const lines = text.split("\n").map((l) => l.trim()).filter(Boolean);
   if (looksLikeProductList(lines)) return [];
   const offers: ExtractedOffer[] = [];
-  const titles = new Set<string>();
+  const keys = new Set<string>();
+  /** Sections (by heading line index) that already produced an offer from their heading. */
+  const usedSections = new Set<number>();
 
   for (let i = 0; i < lines.length && offers.length < MAX_OFFERS_PER_PAGE; i++) {
     const line = lines[i]!;
-    if (line.length > 400) continue; // long legal paragraphs are not offer headlines
+    if (line.length > 400 || line.startsWith("## ")) continue; // long legal text / headings themselves
     const found = detect(line);
     if (!found) continue;
 
+    // The section this line belongs to: the nearest heading above it.
+    let section = -1;
+    for (let j = i - 1; j >= 0; j--) {
+      if (lines[j]!.startsWith("## ")) {
+        section = j;
+        break;
+      }
+    }
+    // Title: a name right above the line (a named item in a list), else the section heading if it
+    // is close and names something. Once a section produced an offer, its other discount lines
+    // without their own name are details (package prices, terms), not new offers.
     const prev = lines[i - 1];
-    const next = lines[i + 1];
-    const titleLine = prev && prev.length <= 90 && !detect(prev) && !/^(?:home|menu|offers?|promotions?)$/i.test(prev) ? prev : undefined;
-    const context = [titleLine, line, next && next.length <= 300 && !detect(next) ? next : undefined].filter(Boolean) as string[];
-    const block = context.join(" ");
+    let name: string | null = null;
+    if (prev && !detect(prev) && isNameLike(prev)) {
+      name = cleanName(prev);
+    } else if (section >= 0 && i - section <= 12 && !usedSections.has(section)) {
+      const heading = cleanName(lines[section]!);
+      if (heading.length >= 3 && !isGenericHeading(heading) && !detect(heading)) name = heading;
+    }
+    if (!name) continue;
+    if (section >= 0) usedSections.add(section);
 
+    const next = lines[i + 1];
+    const isButton = (l: string) => l.length < 30 && /^(?:read|learn|view|see|find\s+out|click|book|shop|apply|more|details|know)\b/i.test(l);
+    const block = [line, next && next.length <= 300 && !detect(next) && !next.startsWith("## ") && !isButton(next) ? next : undefined]
+      .filter(Boolean)
+      .join(" ");
     const dates = findDates(block, today);
     const startsWord = /\b(?:from|starting|starts|commencing)\b/i.test(block);
     const validFrom = dates.length >= 2 || (dates.length === 1 && startsWord && !/until|till|upto|up to|valid to|ends?|expir/i.test(block)) ? dates[0]! : null;
     const validUntil = dates.length >= 2 ? dates[1]! : dates.length === 1 && !validFrom ? dates[0]! : null;
 
-    const title = shorten(titleLine && isGoodTitle(titleLine) ? titleLine : line, 80);
+    const title = shorten(composeTitle(name, found), 80);
     if (!isGoodTitle(title)) continue;
     const key = `${title.toLowerCase()}|${validUntil ?? ""}`;
-    if (titles.has(key)) continue;
-    titles.add(key);
+    if (keys.has(key)) continue;
+    keys.add(key);
 
-    const cardTypes = [/credit\s+cards?/i.test(block) ? "credit" : null, /debit\s+cards?/i.test(block) ? "debit" : null].filter(Boolean) as ("credit" | "debit")[];
+    const context = `${name} ${block}`;
+    const cardTypes = [/credit\s+(?:&\s*debit\s+)?cards?|credit\s*\/\s*debit/i.test(block) ? "credit" : null, /debit\s+cards?|credit\s*(?:&|and|\/)\s*debit/i.test(block) ? "debit" : null].filter(Boolean) as ("credit" | "debit")[];
     const channel = [
       /online|website|web\s?site|e-?commerce/i.test(block) ? "online" : null,
       /\bapp\b|mobile\s+app/i.test(block) ? "app" : null,
       /in[-\s]?store|outlets?|branches|showrooms?/i.test(block) ? "in_store" : null,
     ].filter(Boolean) as ("online" | "in_store" | "app")[];
-
-    const banks = findMentions(block, merchants, "bank");
-    const shops = merchant.type === "bank" ? findMentions(block, merchants, "shop") : [];
+    const banks = findMentions(context, merchants, "bank");
+    const shops = merchant.type === "bank" ? findMentions(context, merchants, "shop") : [];
     const minSpend = toNumber(MIN_SPEND.exec(block)?.[1]);
-    // Without a date, a card, a partner or a minimum spend, a matched line is usually a banner
-    // fragment ("Up to 60%"), not an offer a shopper can act on.
-    if (dates.length === 0 && banks.length === 0 && cardTypes.length === 0 && shops.length === 0 && minSpend === null) continue;
+    // A shop's own page needs something concrete; on a bank's page the bank's cards are implied.
+    if (merchant.type !== "bank" && dates.length === 0 && banks.length === 0 && cardTypes.length === 0 && shops.length === 0 && minSpend === null) continue;
 
     offers.push({
       title,
-      description: shorten(titleLine ? line : block, 280),
+      description: shorten(block.replace(/\s*(?:\.\.\.|…)\s*$/, "").replace(/\s*(?:\.\.\.|…)\s+/g, ". "), 280),
       kind: found.kind,
       discountPercent: found.percent,
       discountAmountLKR: found.amount,
@@ -230,17 +317,16 @@ export function extractWithRules({ merchant, text, today }: PageInput, merchants
       cardTypes,
       days: findDays(block),
       channel,
-      category: guessCategory(block, merchant),
+      category: guessCategory(context, merchant),
       validFrom,
       validUntil,
       terms: null,
-      // The matched lines themselves: always present on the page, so verification can confirm them.
-      evidence: titleLine && found.kind !== "free_delivery" && found.kind !== "bogo" ? line : block,
+      // The matched line itself: always on the page, so verification can confirm it.
+      evidence: line,
     });
   }
   return offers;
 }
-
 
 /**
  * Rules for a page that describes ONE offer (an offer's own page, linked from a
@@ -263,10 +349,10 @@ export function extractDetailWithRules(
   const line = lines[index]!;
   const found = detect(line)!;
 
-  const headings = lines.filter((l) => l.startsWith("## ")).map((l) => l.slice(3).trim());
-  const titleSource =
-    headings.find(isGoodTitle) ?? lines.slice(0, index).reverse().find((l) => l.length <= 90 && isGoodTitle(l)) ?? line;
-  const title = shorten(titleSource.replace(/^##\s*/, ""), 80);
+  const headings = lines.filter((l) => l.startsWith("## ")).map(cleanName);
+  const name = headings.find((h) => h.length >= 3 && !isGenericHeading(h) && !detect(h)) ?? lines.slice(0, index).reverse().find((l) => isNameLike(l));
+  if (!name) return [];
+  const title = shorten(composeTitle(cleanName(name), found), 80);
   if (!isGoodTitle(title)) return [];
 
   const window = lines.slice(Math.max(0, index - 4), index + 16).join(" ");

@@ -297,7 +297,7 @@ describe("rule-based extraction (free, no AI)", () => {
 
   it("finds percentage, EMI, BOGO and flat offers with their details", () => {
     expect(byKind("percent")).toMatchObject({
-      title: "Weekend Grocery Savings",
+      title: "Weekend Grocery Savings – 15% off",
       discountPercent: 15,
       minSpendLKR: 5000,
       maxDiscountLKR: 2500,
@@ -565,7 +565,7 @@ describe("offer pages linked from a listing", () => {
     );
     expect(result.offers).toHaveLength(1);
     expect(result.offers[0]).toMatchObject({
-      title: "Hotel Galadari Colombo",
+      title: "Hotel Galadari Colombo – 20% off",
       discountPercent: 20,
       bankIds: ["peoples-bank"],
       cardTypes: ["credit"],
@@ -590,7 +590,84 @@ describe("offer pages linked from a listing", () => {
     expect(extractDetailWithRules(input([...NAV, "## Odel Christmas Sale", "Visit any Odel outlet."].join("\n")), merchants, chrome)).toEqual([]);
     const shop = merchants.find((m) => m.id === "keells") as Merchant;
     // A shop's offer page needs some substance (date, card, bank or minimum spend).
-    expect(extractDetailWithRules({ ...input("## Weekend Fresh Deals\nGet 20% off all vegetables"), merchant: shop }, merchants, new Set())).toEqual([]);
-    expect(extractDetailWithRules({ ...input("## Weekend Fresh Deals\nGet 20% off all vegetables until 31/12/2026"), merchant: shop }, merchants, new Set())).toHaveLength(1);
+    expect(extractDetailWithRules({ ...input("## Weekend Vegetable Deal\nGet 20% off all vegetables"), merchant: shop }, merchants, new Set())).toEqual([]);
+    expect(extractDetailWithRules({ ...input("## Weekend Vegetable Deal\nGet 20% off all vegetables until 31/12/2026"), merchant: shop }, merchants, new Set())).toHaveLength(1);
+  });
+});
+
+// ---------------------------------------------------------------------------
+// Regression: layouts seen in the preview against the real sites (2026-12-02)
+// ---------------------------------------------------------------------------
+import { cleanName, isGenericHeading, isNameLike } from "../scripts/refresh/rules";
+
+describe("real page layouts", () => {
+  const seylan = merchants.find((m) => m.id === "seylan") as Merchant;
+  const lolc = merchants.find((m) => m.id === "lolc-finance") as Merchant;
+  const run = (merchant: Merchant, text: string) =>
+    extractWithRules({ merchant, url: "https://x.lk/p", text, today: TODAY }, merchants).map((o) => o.title);
+
+  it("Seylan card listing: heading name + one-line summary + READ MORE", () => {
+    // As it reaches the text converter: headings hold unfilled template attributes.
+    const html = `<h2>Card Promotions</h2><p>: Latest Promotions</p>
+      <h3><a href="/promotions/cards/{{promo.slug}}">GALIS</a></h3><p>20% off for Seylan Credit Cards &amp; 10% Debit Cards...</p><p>READ MORE</p>
+      <h3><a href="/x/{{p.slug}}">SOFTLOGIC BRANDS</a></h3><p>Upto 30% off for Seylan Credit Cards...</p><p>READ MORE</p>
+      <p>&laquo; Previous</p>`;
+    const text = htmlToText(html);
+    expect(text).not.toContain("}}");
+    expect(run(seylan, text)).toEqual(["Galis – 20% off", "Softlogic Brands – 30% off"]);
+    const [galis] = extractWithRules({ merchant: seylan, url: "https://x.lk/p", text, today: TODAY }, merchants);
+    expect(galis).toMatchObject({ description: "20% off for Seylan Credit Cards & 10% Debit Cards", cardTypes: ["credit", "debit"] });
+  });
+
+  it("LOLC-style sections: one offer per heading; prices and fragments are details", () => {
+    const text = [
+      "## Sinharaja Eco Camp",
+      "20% OFF at Sinharaja Eco Camp for University Student Credit Cards",
+      "## Packages are as follows",
+      "LKR 8,000 (includes bed tea) – 20% off",
+      "An advance payment is required to confirm your booking. 20% off applies.",
+      "## Easy Payment Plans",
+      "Singer Mega",
+      "0% interest instalment plans up to 24 months",
+      "Travel Period: Until 31st January 2027",
+      "Finance Credit Cards.",
+      "0% instalments up to 24 months on air tickets",
+    ].join("\n");
+    expect(run(lolc, text)).toEqual(["Sinharaja Eco Camp – 20% off", "Singer Mega – 0% instalments up to 24 months"]);
+  });
+
+  it("interest rates are not offers; room rates still are", () => {
+    expect(run(lolc, "## Fixed Deposit Special\nEarn 12% interest p.a. on fixed deposits with LOLC")).toEqual([]);
+    expect(run(lolc, "## Hotel Riverside\nEnjoy 20% off room rates with LOLC Credit Cards")).toEqual(["Hotel Riverside – 20% off"]);
+  });
+
+  it("name and heading helpers", () => {
+    expect(cleanName('## slug}}">ORIENT HOTEL BANDARAWELA')).toBe("Orient Hotel Bandarawela");
+    expect(cleanName("## DSI OFFER")).toBe("DSI Offer");
+    for (const generic of ["Credit Card Offers දීමනා", "Aloka Offers", "Related Promotions", "Packages are as follows", "Card Promotions"]) {
+      expect(isGenericHeading(generic), generic).toBe(true);
+    }
+    for (const name of ["Singer Mega", "ARPICO FURNITURE", "Hotel Galadari", "Pizza Hut Tuesday Deal"]) expect(isNameLike(name), name).toBe(true);
+    for (const notName of ["LKR 8,000 (includes bed tea)", "An advance payment is required to confirm your booking.", "Travel Period: Until 31st January 2027", "Finance Credit Cards.", "Packages are as follows"]) {
+      expect(isNameLike(notName), notName).toBe(false);
+    }
+  });
+});
+
+describe("duplicates across a site's pages", () => {
+  it("keeps an offer listed on two pages once", async () => {
+    const page = `<div>## Singhe Hospitals</div><div>Special savings: 10% off with DFCC Debit Cards until 24/12/2026</div>${"<p>Terms and conditions apply to all promotions listed on this page.</p>".repeat(4)}`;
+    const dfcc = merchants.find((m) => m.id === "dfcc") as Merchant;
+    const site: Record<string, string> = {
+      "https://www.dfcc.lk": `<a href="/cards/today-promotions">Promotions</a><a href="/personal/today-promotions">Today's promotions</a>`,
+      "https://www.dfcc.lk/cards/today-promotions": page,
+      "https://www.dfcc.lk/personal/today-promotions": page,
+    };
+    const fetchPage = async (url: string) => ({ url: url.replace(/\/$/, ""), contentType: "text/html", body: site[url.replace(/\/$/, "")] ?? "" });
+    const result = await refreshOfficialPages(
+      { merchants: [dfcc], existing: [], state: emptyState(), today: TODAY, log: () => {} },
+      { ai: null, fetchPage, sources: { maxPagesPerSource: 3, disabled: [], maxDetailPages: 0 } },
+    );
+    expect(result.offers.map((o) => o.title)).toEqual(["Singhe Hospitals – 10% off"]);
   });
 });
