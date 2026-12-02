@@ -1,0 +1,12 @@
+[
+  {
+    "merchant": "keells",
+    "slug": "fixture-weekend-veg",
+    "headline": "Sample (fixture): 10% off vegetables on weekends",
+    "summary": "Example record produced by the fixture adapter to show how refresh adapters map source data into the app's schema.",
+    "percent": 10,
+    "weekend": true,
+    "starts": "2026-12-01",
+    "ends": "2027-01-31"
+  }
+]

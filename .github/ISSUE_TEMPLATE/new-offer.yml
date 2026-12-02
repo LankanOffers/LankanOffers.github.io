@@ -1,0 +1,117 @@
+name: Suggest a new offer
+description: Tell us about a current offer from a Sri Lankan merchant or bank.
+title: "New offer: "
+labels: ["data", "new-offer"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        The fields below match the offer format in `src/data/offers.json`. Only suggest offers
+        published on an **official** merchant or bank page, and never include personal details.
+  - type: input
+    id: merchant
+    attributes:
+      label: Merchant or bank that publishes the offer
+      placeholder: e.g. Keells, Sampath Bank
+    validations:
+      required: true
+  - type: input
+    id: title
+    attributes:
+      label: Title (max 80 characters)
+    validations:
+      required: true
+  - type: textarea
+    id: description
+    attributes:
+      label: Short description (max 280 characters)
+    validations:
+      required: true
+  - type: dropdown
+    id: kind
+    attributes:
+      label: Offer kind
+      options:
+        - percent (percentage off)
+        - flat (fixed LKR off)
+        - emi (0% instalment plan)
+        - bogo (buy X get Y)
+        - cashback
+        - free_delivery
+        - bundle
+        - other
+    validations:
+      required: true
+  - type: input
+    id: value
+    attributes:
+      label: Value
+      description: "Percentage, LKR amount or instalment months, e.g. \"20%\", \"LKR 2,000\", \"24 months\""
+  - type: input
+    id: limits
+    attributes:
+      label: Minimum spend / maximum discount (LKR)
+      placeholder: e.g. min 5,000 / max 2,500
+  - type: input
+    id: banks
+    attributes:
+      label: Participating banks (if it needs a specific card)
+      placeholder: e.g. Sampath Bank, HNB
+  - type: checkboxes
+    id: card_types
+    attributes:
+      label: Card types
+      options:
+        - label: Credit
+        - label: Debit
+  - type: checkboxes
+    id: days
+    attributes:
+      label: Valid days (leave empty if every day)
+      options:
+        - label: Mon
+        - label: Tue
+        - label: Wed
+        - label: Thu
+        - label: Fri
+        - label: Sat
+        - label: Sun
+  - type: checkboxes
+    id: channel
+    attributes:
+      label: Where can it be used?
+      options:
+        - label: Online
+        - label: In-store
+        - label: App
+  - type: input
+    id: category
+    attributes:
+      label: Category
+      placeholder: groceries, electronics, fashion, food, gifts, travel…
+  - type: input
+    id: valid_from
+    attributes:
+      label: Valid from (YYYY-MM-DD)
+  - type: input
+    id: valid_until
+    attributes:
+      label: Valid until (YYYY-MM-DD)
+  - type: input
+    id: source_url
+    attributes:
+      label: Official page (https)
+      placeholder: https://
+    validations:
+      required: true
+  - type: textarea
+    id: terms
+    attributes:
+      label: Key terms
+  - type: checkboxes
+    id: confirm
+    attributes:
+      label: Confirmation
+      options:
+        - label: I checked this offer on the official page linked above.
+          required: true
