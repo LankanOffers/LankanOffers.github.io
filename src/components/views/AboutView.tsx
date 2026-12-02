@@ -45,6 +45,9 @@ export function AboutView() {
         <p>{t("about.disclaimer")}</p>
         <p className="rounded-xl bg-warning-soft p-3 text-sm font-medium text-warning">{t("about.sample")}</p>
       </Block>
+      <Block title={t("about.autoTitle")}>
+        <p>{t("about.auto")}</p>
+      </Block>
       <Block title={t("about.reportTitle")}>
         <p>{t("about.report")}</p>
         <RepoLink path="/issues/new?template=report-offer.yml">{t("about.reportAction")}</RepoLink>

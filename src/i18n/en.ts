@@ -85,6 +85,7 @@ export const en = {
   "badge.cardOffer": "Card offer",
   "badge.expired": "Expired",
   "badge.upcoming": "Upcoming",
+  "badge.auto": "Auto-imported",
 
   "offer.favourite": "Save {title} to favourites",
   "offer.unfavourite": "Remove {title} from favourites",
@@ -206,9 +207,13 @@ export const en = {
   "about.contributeTitle": "Add an offer",
   "about.contribute": "Offers live in a single JSON file. Anyone can suggest a new one through a GitHub issue or a pull request.",
   "about.contributeAction": "Suggest a new offer",
+  "about.autoTitle": "How offers stay up to date",
+  "about.auto": "Every 3 hours the site checks the official websites of the merchants and banks listed here, reads their offer and promotion pages, and rebuilds itself. Offers found this way are marked \"Auto-imported\". Each one is only kept if its wording and discount appear on the official page, but it is still read automatically, so always confirm on the linked page before you buy. Expired offers are hidden automatically.",
   "about.privacyTitle": "Privacy",
   "about.privacy": "No accounts, no trackers. Favourites and your card list are stored only in your browser. We never ask for card numbers, NIC numbers, phone numbers or any personal data.",
   "about.repoMissing": "The project repository link is not configured for this build.",
+
+  "footer.updated": "Last updated {time} (Sri Lanka time)",
 
   "notFound.title": "Page not found",
   "notFound.body": "The page you were looking for doesn't exist or has moved.",

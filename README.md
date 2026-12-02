@@ -30,7 +30,7 @@ no database and no API keys.
 - [Deploy to GitHub Pages](#deploy-to-github-pages)
 - [Custom domain](#custom-domain)
 - [Adding and editing offers](#adding-and-editing-offers)
-- [Keeping data fresh (refresh workflow)](#keeping-data-fresh-refresh-workflow)
+- [Keeping data fresh (autonomous updates)](#keeping-data-fresh-autonomous-updates)
 - [Project structure](#project-structure)
 - [Security and privacy](#security-and-privacy)
 - [Accessibility](#accessibility)
@@ -121,7 +121,7 @@ NEXT_PUBLIC_BASE_PATH=/lanka-offers npm start   # http://localhost:3000/lanka-of
 | `npm run typecheck` | `tsc --noEmit` |
 | `npm run validate` | Validates the offer data and prints a summary |
 | `npm test` | Unit tests (`npm run test:coverage` for coverage) |
-| `npm run refresh` | Runs enabled data-refresh adapters (see below) |
+| `npm run refresh` | Reads official websites and updates the offers (needs `ANTHROPIC_API_KEY`) |
 
 ## Deploy to GitHub Pages
 
@@ -212,30 +212,30 @@ field.
 > `sourceUrl`s) and replace the sample offers with verified ones (`"isSample": false`).
 > Once no sample offers are visible, the sample-data banner disappears on its own.
 
-## Keeping data fresh (refresh workflow)
+## Keeping data fresh (autonomous updates)
 
-GitHub Pages can't fetch websites live, so freshness works in two ways:
+The site **updates itself every 3 hours** with no human step
+(`.github/workflows/update.yml`):
 
-1. **Community updates (main path).** Anyone can report a wrong offer or suggest a new
-   one through the issue forms, or edit `offers.json` in a pull request. CI validates
-   every PR.
-2. **Scheduled refresh (scaffold, off by default).** `.github/workflows/refresh-data.yml`
-   runs daily at 02:30 Sri Lanka time (`0 21 * * *` UTC) or on demand. It runs the
-   adapters in `scripts/refresh/adapters/`, validates the merged data, and **opens a
-   pull request for human review**. It never commits to `main`.
+1. It reads the offer and promotion pages linked from each merchant's and bank's
+   **official website**, and uses Claude to turn them into offers.
+2. Every offer is checked against the page before it is kept: its quoted wording and its
+   discount must actually appear there, or it is dropped. Kept offers show an
+   **"Auto-imported"** badge and link to the page they came from.
+3. The data is validated and the tests run. If anything fails, nothing is published.
+4. Changed data is committed, and the site is rebuilt and redeployed. The rebuild happens
+   every run, so expiry and "May be outdated" labels stay current.
 
-To enable the refresh workflow responsibly:
+Old auto-imported offers are replaced when a page changes and pruned 7 days after they
+end. A merchant's sample offers are removed once real offers exist for it. If a run
+would wipe out most current offers at once (a site outage, for example), it saves
+nothing and the old data stays live.
 
-1. Write an adapter per source, following [`scripts/refresh/README.md`](scripts/refresh/README.md).
-   Check the site's terms and `robots.txt` first. Prefer official RSS/JSON feeds or
-   public promotion pages. Identify the bot with a clear User-Agent, wait at least 2
-   seconds between requests, and **never** log in or bypass paywalls or bot protection.
-   The provided `politeFetch()` helper enforces the technical parts.
-2. Set the repository variable `ENABLE_DATA_REFRESH=true` and allow GitHub Actions to
-   create pull requests (Settings → Actions → General).
-3. Put any API keys in **Actions secrets**. They must never be committed or exposed
-   to the client bundle.
-4. Review every generated PR against the official pages before merging.
+**To turn it on**, add a Claude API key as the Actions secret `ANTHROPIC_API_KEY`.
+Without it, the site still rebuilds every 3 hours but doesn't read any websites. Settings,
+cost guidance and the responsible-use rules (robots.txt, rate limits, no logins or bot
+bypassing) are in [`scripts/refresh/README.md`](scripts/refresh/README.md). Community
+corrections through the issue forms and pull requests still work alongside it.
 
 ## Project structure
 
@@ -244,7 +244,7 @@ To enable the refresh workflow responsibly:
 ├─ .github/
 │  ├─ workflows/deploy.yml        # build + deploy to Pages (base path set automatically)
 │  ├─ workflows/ci.yml            # lint, typecheck, validate, tests, audit, build
-│  ├─ workflows/refresh-data.yml  # scheduled refresh scaffold (off by default)
+│  ├─ workflows/update.yml        # every 3 hours: refresh data, validate, commit, redeploy
 │  └─ ISSUE_TEMPLATE/             # report-offer.yml, new-offer.yml
 ├─ public/                        # .nojekyll, icons, manifest, sw.js, offline.html, theme-init.js
 ├─ scripts/
@@ -252,7 +252,7 @@ To enable the refresh workflow responsibly:
 │  ├─ postbuild.mjs               # per-page CSP hashes, copies data to out/data/
 │  ├─ serve.mjs                   # npm start (static server with base path support)
 │  ├─ generate-icons.mjs          # regenerates PWA icons
-│  └─ refresh/                    # refresh adapters and runner
+│  └─ refresh/                    # autonomous refresh: discovery, Claude extraction, verification
 ├─ src/
 │  ├─ app/                        # routes: /, /merchants/[id], /banks/[id], /favourites, /about, 404
 │  ├─ components/                 # Header, BottomNav, SearchBar, FilterPanel, OfferCard, OfferDetail…
@@ -295,7 +295,7 @@ always include text, and `prefers-reduced-motion` support.
 
 ## Roadmap
 
-- [ ] Real data adapters for official feeds and promotion pages (see `scripts/refresh/`)
+- [ ] Render JavaScript-only promotion pages (headless browser) in the refresh pipeline
 - [ ] Complete, native-reviewed Sinhala and Tamil translations
 - [ ] Price and offer alerts via Web Push (needs a small backend to store subscriptions)
 - [ ] Merchant-submitted offers with a verification step

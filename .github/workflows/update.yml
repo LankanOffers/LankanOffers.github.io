@@ -1,0 +1,117 @@
+# Autonomous update: runs every 3 hours, with no human step.
+#
+#  1. Reads the offer/promotion pages on each merchant's and bank's official website
+#     (needs the ANTHROPIC_API_KEY secret; without it this step is skipped) and
+#     updates src/data/offers.json. Offers are kept only if their wording and discount
+#     are found on the official page. See scripts/refresh/README.md.
+#  2. Validates the data and runs the tests. If anything fails, nothing is published
+#     and the live site stays as it was.
+#  3. Commits changed data to the default branch.
+#  4. Rebuilds and redeploys the site, so "ends today", "expired" and the
+#     "May be outdated" badges are recalculated even when no offer changed.
+#
+# Turn it off by setting the repository variable AUTO_UPDATE=false.
+name: Autonomous update
+
+on:
+  schedule:
+    - cron: "23 */3 * * *" # every 3 hours (minute 23 avoids the top-of-hour rush)
+  workflow_dispatch:
+
+permissions:
+  contents: write
+  pages: write
+  id-token: write
+
+concurrency:
+  group: pages
+  cancel-in-progress: false
+
+jobs:
+  update:
+    if: ${{ vars.AUTO_UPDATE != 'false' }}
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    env:
+      BRANCH: ${{ github.event.repository.default_branch }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: ${{ github.event.repository.default_branch }}
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version-file: .nvmrc
+          cache: npm
+
+      - run: npm ci
+
+      - name: Refresh offers from official websites
+        if: ${{ vars.ENABLE_DATA_REFRESH != 'false' }}
+        # A source that fails must not stop the rebuild; the data is only written if it validates.
+        continue-on-error: true
+        env:
+          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+          REFRESH_MODEL: ${{ vars.REFRESH_MODEL }}
+          REFRESH_MAX_MODEL_CALLS: ${{ vars.REFRESH_MAX_MODEL_CALLS }}
+          REFRESH_CONTACT_URL: ${{ github.server_url }}/${{ github.repository }}
+        run: npm run refresh
+
+      - name: Validate data and run tests
+        run: |
+          npm run validate
+          npm test
+
+      - name: Save changed data
+        run: |
+          git add src/data/offers.json scripts/refresh/state.json
+          if git diff --cached --quiet; then
+            echo "No data changes this run."
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -m "data: automatic offer refresh"
+          for attempt in 1 2 3; do
+            if git pull --rebase origin "$BRANCH" && git push origin "HEAD:$BRANCH"; then exit 0; fi
+            sleep $((attempt * 10))
+          done
+          echo "Could not push the data update." >&2
+          exit 1
+
+      - name: Work out the base path
+        id: base
+        env:
+          REPO: ${{ github.event.repository.name }}
+          OWNER: ${{ github.repository_owner }}
+        run: |
+          repo_lower="$(echo "$REPO" | tr '[:upper:]' '[:lower:]')"
+          owner_lower="$(echo "$OWNER" | tr '[:upper:]' '[:lower:]')"
+          if [ -f public/CNAME ] || [ "$repo_lower" = "${owner_lower}.github.io" ]; then
+            base_path=""
+          else
+            base_path="/$REPO"
+          fi
+          echo "base_path=$base_path" >> "$GITHUB_OUTPUT"
+
+      - name: Build static export
+        run: npm run build
+        env:
+          NEXT_PUBLIC_BASE_PATH: ${{ steps.base.outputs.base_path }}
+          NEXT_PUBLIC_REPO_URL: ${{ github.server_url }}/${{ github.repository }}
+
+      - uses: actions/configure-pages@v5
+
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: out
+
+  deploy:
+    needs: update
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - id: deployment
+        uses: actions/deploy-pages@v4

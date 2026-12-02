@@ -15,6 +15,13 @@ into a shop expecting a discount because of what this site says.
   anything that identifies a person.
 - **When unsure, leave it out.** A missing offer is better than a wrong one.
 
+## Automatically imported offers
+
+Offers with ids starting with `auto-` are written by the 3-hourly update workflow and are
+replaced on each run. To correct one, report it (below) or add the site to `disabled` /
+`extraPages` in `scripts/refresh/sources.json`. Editing the offer by hand won't stick.
+Offers without the `auto-` prefix are never changed by the automation.
+
 ## Report a problem
 
 Use the issue forms:

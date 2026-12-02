@@ -1,0 +1,6 @@
+{
+  "$comment": "Overrides for the official-pages adapter. Every merchant and bank in src/data/merchants.json is checked by default: its homepage is fetched and up to maxPagesPerSource same-site links about offers/promotions are read. Use 'disabled' for sites whose terms forbid automated access, and 'extraPages' to add known official promotion pages (https, same site).",
+  "maxPagesPerSource": 3,
+  "disabled": [],
+  "extraPages": {}
+}

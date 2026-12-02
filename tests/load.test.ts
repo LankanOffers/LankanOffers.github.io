@@ -13,10 +13,10 @@ function issuesFor(rawMerchants: unknown, rawOffers: unknown): string[] {
 }
 
 describe("shipped data", () => {
-  it("is valid and fully sample-flagged", () => {
+  it("is valid, and every automatic import is marked as real data", () => {
     expect(merchants.length).toBeGreaterThan(0);
-    expect(offers.length).toBeGreaterThanOrEqual(90);
-    expect(offers.every((o) => o.isSample)).toBe(true);
+    expect(offers.length).toBeGreaterThan(0);
+    expect(offers.filter((o) => o.id.startsWith("auto-")).every((o) => !o.isSample)).toBe(true);
   });
 });
 

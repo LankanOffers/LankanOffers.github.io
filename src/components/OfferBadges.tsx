@@ -15,6 +15,7 @@ export function OfferBadges({ offer }: { offer: Offer }) {
       {status === "expired" && <Badge tone="danger">{t("badge.expired")}</Badge>}
       {status === "upcoming" && <Badge>{t("badge.upcoming")}</Badge>}
       {offer.isSample && <Badge tone="warning">{t("badge.sample")}</Badge>}
+      {offer.id.startsWith("auto-") && <Badge>{t("badge.auto")}</Badge>}
       {isStale(offer, today) && (
         <Badge tone="warning" icon={<AlertIcon width={12} height={12} />}>
           {t("badge.outdated")}

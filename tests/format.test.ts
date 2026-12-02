@@ -116,3 +116,10 @@ describe("i18n helpers", () => {
     expect(si("nav.home")).not.toBe("Home");
   });
 });
+
+describe("formatColomboDateTime", () => {
+  it("shows Sri Lanka time", async () => {
+    const { formatColomboDateTime } = await import("@/lib/format");
+    expect(formatColomboDateTime("2026-12-02T13:00:00Z")).toBe("2 Dec 2026, 18:30");
+  });
+});
