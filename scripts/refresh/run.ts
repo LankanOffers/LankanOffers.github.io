@@ -12,16 +12,45 @@
  */
 import { appendFile, readFile, writeFile } from "node:fs/promises";
 import { fileURLToPath } from "node:url";
-import type { Merchant, Offer } from "../../src/data/types";
+import type { Merchant, Offer, OfferUrl, SourceStatus } from "../../src/data/types";
+import { readSourceStatus, validateOfferUrls } from "../../src/data/sources";
 import { DataValidationError, validateData } from "../../src/data/validate";
-import { addDays, colomboDate } from "../../src/lib/dates";
+import { addDays, colomboDate, daysBetween } from "../../src/lib/dates";
 import { getAdapters } from "./adapters";
 import { loadState, saveState } from "./state";
-import type { AdapterResult } from "./types";
+import type { AdapterResult, PageReport } from "./types";
 
 const OFFERS = fileURLToPath(new URL("../../src/data/offers.json", import.meta.url));
 const MERCHANTS = fileURLToPath(new URL("../../src/data/merchants.json", import.meta.url));
 const STATE = fileURLToPath(new URL("./state.json", import.meta.url));
+const OFFER_URLS = fileURLToPath(new URL("../../src/data/offer-urls.json", import.meta.url));
+const SOURCE_STATUS = fileURLToPath(new URL("../../src/data/source-status.json", import.meta.url));
+
+/** Status entries for pages that are neither listed nor seen for this long are dropped. */
+export const STATUS_KEEP_DAYS = 14;
+
+/**
+ * Pure: next contents of source-status.json. This run's reports win; earlier entries
+ * are kept for listed URLs, and for other pages until they are STATUS_KEEP_DAYS old
+ * (so a temporary outage doesn't wipe the history).
+ */
+export function buildSourceStatus(
+  previous: Record<string, SourceStatus>,
+  reports: readonly PageReport[],
+  offerUrls: readonly OfferUrl[],
+  today: string,
+): Record<string, SourceStatus> {
+  const next: Record<string, SourceStatus> = {};
+  for (const { url, ...report } of reports) {
+    next[url] = { ...report, checkedOn: today };
+  }
+  const listed = new Set(offerUrls.map((u) => u.url));
+  for (const [url, status] of Object.entries(previous)) {
+    if (next[url]) continue;
+    if (listed.has(url) || daysBetween(status.checkedOn, today) <= STATUS_KEEP_DAYS) next[url] = status;
+  }
+  return Object.fromEntries(Object.entries(next).sort(([a], [b]) => a.localeCompare(b)));
+}
 
 export const PRUNE_AFTER_DAYS = 7;
 
@@ -108,10 +137,13 @@ async function main() {
   const rawMerchants: unknown = JSON.parse(await readFile(MERCHANTS, "utf8"));
   const originalText = await readFile(OFFERS, "utf8");
   const { merchants, offers: existing } = validateData(rawMerchants, JSON.parse(originalText));
+  const offerUrls = validateOfferUrls(JSON.parse(await readFile(OFFER_URLS, "utf8")), merchants);
+  const statusText = await readFile(SOURCE_STATUS, "utf8").catch(() => '{"pages":{}}');
+  const previousStatus = readSourceStatus(JSON.parse(statusText));
   const state = await loadState(STATE);
   const stateBefore = JSON.stringify(state);
   const today = colomboDate(new Date());
-  log(`Autonomous refresh for ${today} (Asia/Colombo)`);
+  log(`Autonomous refresh for ${today} (Asia/Colombo). Listed offer URLs: ${offerUrls.filter((u) => u.enabled).length} enabled of ${offerUrls.length}.`);
 
   const selected = getAdapters().filter((a) => runAll || a.enabled);
   if (selected.length === 0) {
@@ -123,7 +155,7 @@ async function main() {
   for (const adapter of selected) {
     log(`\n## ${adapter.id}: ${adapter.source}`);
     try {
-      results.push(await adapter.fetchOffers({ merchants: merchants as Merchant[], existing, state, today, log }));
+      results.push(await adapter.fetchOffers({ merchants: merchants as Merchant[], existing, state, today, log, offerUrls }));
     } catch (error) {
       failures++;
       log(`✖ ${adapter.id} failed: ${(error as Error).message}`);
@@ -141,10 +173,13 @@ async function main() {
   } else {
     validateData(rawMerchants, outcome.offers); // throws with a readable list if anything is wrong
     const nextText = `${JSON.stringify(outcome.offers, null, 2)}\n`;
+    const status = buildSourceStatus(previousStatus, results.flatMap((r) => r.reports ?? []), offerUrls, today);
+    const nextStatusText = `${JSON.stringify({ pages: status }, null, 2)}\n`;
     if (dryRun) log("Dry run: nothing written.");
     else {
       if (nextText !== originalText) await writeFile(OFFERS, nextText);
       if (JSON.stringify(state) !== stateBefore) await saveState(STATE, state);
+      if (nextStatusText !== statusText) await writeFile(SOURCE_STATUS, nextStatusText);
     }
   }
 

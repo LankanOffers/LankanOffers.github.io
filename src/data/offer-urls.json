@@ -1,0 +1,4 @@
+{
+  "$comment": "Web pages that show offers. The site reads each one every 3 hours and shows the offers it finds (see README → Offer URLs). Each entry: url (https, required), merchantId (optional when the URL is on a merchant's own website), label (optional), enabled (optional, default true), notes (optional). Add entries with: npm run url:add -- <url>",
+  "urls": []
+}

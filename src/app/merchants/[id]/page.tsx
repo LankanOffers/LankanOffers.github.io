@@ -1,7 +1,8 @@
 import type { Metadata } from "next";
 import { notFound } from "next/navigation";
-import { merchants, offers } from "@/data/load";
+import { merchants, offers, offerUrls, sourceStatus } from "@/data/load";
 import { indexMerchants } from "@/lib/filter";
+import { rowsForMerchant } from "@/lib/sources";
 import { offersForMerchant } from "@/lib/offers";
 import { MerchantView } from "@/components/views/MerchantView";
 
@@ -29,5 +30,6 @@ export default async function MerchantPage({ params }: Params) {
   const { id } = await params;
   const merchant = merchantsById.get(id);
   if (!merchant || merchant.type === "bank") notFound();
-  return <MerchantView merchant={merchant} offers={offersForMerchant(offers, merchant.id, merchantsById)} />;
+  const sources = rowsForMerchant(merchant.id, offerUrls, sourceStatus);
+  return <MerchantView merchant={merchant} offers={offersForMerchant(offers, merchant.id, merchantsById)} sources={sources} />;
 }

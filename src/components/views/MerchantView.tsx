@@ -5,9 +5,11 @@ import { useApp } from "../AppProvider";
 import { EmptyState } from "../EmptyState";
 import { ExternalIcon } from "../Icons";
 import { MonogramAvatar } from "../MonogramAvatar";
+import type { SourceRow } from "@/lib/sources";
+import { SourceList } from "../SourceList";
 import { OfferCollection } from "../OfferCollection";
 
-export function MerchantView({ merchant, offers }: { merchant: Merchant; offers: Offer[] }) {
+export function MerchantView({ merchant, offers, sources = [] }: { merchant: Merchant; offers: Offer[]; sources?: SourceRow[] }) {
   const { t } = useApp();
   const isBank = merchant.type === "bank";
   return (
@@ -36,6 +38,14 @@ export function MerchantView({ merchant, offers }: { merchant: Merchant; offers:
         sections={[{ key: merchant.id, offers }]}
         empty={<EmptyState title={t(isBank ? "banks.noOffers" : "merchants.noOffers")} />}
       />
+      {sources.length > 0 && (
+        <section aria-labelledby="pages-heading" className="space-y-3 border-t border-line pt-6">
+          <h2 id="pages-heading" className="text-xl font-bold">
+            {t("sources.pagesWeCheck")}
+          </h2>
+          <SourceList rows={sources} offers={offers} showMerchant={false} />
+        </section>
+      )}
     </div>
   );
 }

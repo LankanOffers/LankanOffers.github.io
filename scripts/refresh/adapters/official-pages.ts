@@ -2,13 +2,14 @@ import { readFile } from "node:fs/promises";
 import { fileURLToPath } from "node:url";
 import { z } from "zod";
 import type { Offer } from "../../../src/data/types";
-import { discoverPromoPages, isSameSite } from "../discover";
+import { normalizeUrl } from "../../../src/data/sources";
+import { discoverPromoPages } from "../discover";
 import { acceptExtracted, createClaudeExtractor, shortHash, type Extractor } from "../extract";
 import { createGitHubModelsExtractor, GitHubModelsError } from "../github-models";
 import { extractLinks, htmlToText } from "../html";
 import { politeFetch, type FetchedPage } from "../http";
 import { extractWithRules } from "../rules";
-import type { AdapterContext, AdapterResult, OfferAdapter } from "../types";
+import type { AdapterContext, AdapterResult, OfferAdapter, PageReport } from "../types";
 
 /**
  * Reads every merchant's and bank's own website: finds their offer/promotion pages
@@ -25,9 +26,10 @@ import type { AdapterContext, AdapterResult, OfferAdapter } from "../types";
  */
 
 const SourcesSchema = z.object({
+  $comment: z.string().optional(),
   maxPagesPerSource: z.number().int().min(1).max(10).default(3),
+  /** Merchants whose homepage is not searched for offer pages (listed URLs are still read). */
   disabled: z.array(z.string()).default([]),
-  extraPages: z.record(z.string(), z.array(z.string())).default({}),
 });
 export type SourcesConfig = z.infer<typeof SourcesSchema>;
 
@@ -97,45 +99,65 @@ export async function refreshOfficialPages(ctx: AdapterContext, options: Officia
   let aiDisabled = ai === null;
   let rejected = 0;
 
+  const reports: PageReport[] = [];
+  const listedByMerchant = new Map<string, string[]>();
+  for (const entry of ctx.offerUrls ?? []) {
+    if (!entry.enabled) continue;
+    listedByMerchant.set(entry.merchantId, [...(listedByMerchant.get(entry.merchantId) ?? []), entry.url]);
+  }
+  const existingCount = (url: string, finalUrl: string) =>
+    ctx.existing.filter((o) => o.id.startsWith("auto-") && (o.sourceUrl === url || o.sourceUrl === finalUrl)).length;
+
   for (const merchant of merchants) {
-    if (sources.disabled.includes(merchant.id)) {
-      log(`- ${merchant.name}: disabled in sources.json`);
-      continue;
-    }
-    let pages: string[];
+    const listed = listedByMerchant.get(merchant.id) ?? [];
+    const pages = new Map<string, "listed" | "discovered">(listed.map((url) => [url, "listed"]));
     let homepageLoaded = true;
-    try {
-      const home = await fetchPage(merchant.website);
-      pages = discoverPromoPages(extractLinks(home.body, home.url), home.url, sources.maxPagesPerSource);
-    } catch (error) {
-      log(`- ${merchant.name}: homepage not readable (${(error as Error).message})`);
-      pages = [];
+    if (sources.disabled.includes(merchant.id)) {
+      log(`- ${merchant.name}: homepage search disabled in sources.json${listed.length ? "; reading listed URLs only" : ""}`);
       homepageLoaded = false;
+    } else {
+      try {
+        const home = await fetchPage(merchant.website);
+        for (const url of discoverPromoPages(extractLinks(home.body, home.url), home.url, sources.maxPagesPerSource)) {
+          const key = normalizeUrl(url);
+          if (!pages.has(key)) pages.set(key, "discovered");
+        }
+      } catch (error) {
+        log(`- ${merchant.name}: homepage not readable (${(error as Error).message})`);
+        homepageLoaded = false;
+      }
     }
-    for (const extra of sources.extraPages[merchant.id] ?? []) {
-      if (extra.startsWith("https://") && isSameSite(extra, merchant.website) && !pages.includes(extra)) pages.push(extra);
-    }
-    if (pages.length === 0) {
-      log(`- ${merchant.name}: no offer pages found`);
+    if (pages.size === 0) {
+      if (homepageLoaded) log(`- ${merchant.name}: no offer pages found`);
       continue;
     }
 
     const seen = new Set<string>();
     let allLoaded = homepageLoaded;
-    for (const pageUrl of pages) {
+    for (const [pageUrl, origin] of pages) {
+      const report = (result: PageReport["result"], extra: Partial<PageReport> = {}) =>
+        reports.push({ url: pageUrl, merchantId: merchant.id, origin, result, offers: 0, ...extra });
       let page: FetchedPage;
       try {
         page = await fetchPage(pageUrl);
       } catch (error) {
         allLoaded = false;
-        log(`- ${merchant.name}: ${pageUrl} not readable (${(error as Error).message})`);
+        const message = (error as Error).message;
+        log(`- ${merchant.name}: ${pageUrl} not readable (${message})`);
+        report(/robots\.txt|answered 40[13]|answered 429|bypass/.test(message) ? "blocked" : "error", { message: message.slice(0, 300) });
         continue;
       }
       seen.add(page.url);
-      if (!/html|text\/plain/i.test(page.contentType)) continue;
+      seen.add(pageUrl);
+      const finalUrl = normalizeUrl(page.url) !== pageUrl ? page.url : undefined;
+      if (!/html|text\/plain/i.test(page.contentType)) {
+        report("no-text", { finalUrl, message: `not a web page (${page.contentType || "unknown type"})` });
+        continue;
+      }
       const text = htmlToText(page.body);
       if (text.length < MIN_TEXT_CHARS) {
         log(`- ${merchant.name}: ${page.url} has almost no text (probably built with JavaScript), skipped`);
+        report("no-text", { finalUrl, message: "The page has almost no text without JavaScript, so offers can't be read from it." });
         continue;
       }
       const hash = shortHash(text);
@@ -145,6 +167,7 @@ export async function refreshOfficialPages(ctx: AdapterContext, options: Officia
       if (previous?.hash === hash && (RANK[previous.extractor ?? "rules"] ?? 0) >= RANK[target]!) {
         confirmed.add(page.url);
         log(`- ${merchant.name}: ${page.url} unchanged`);
+        report("unchanged", { finalUrl, extractor: previous.extractor, offers: existingCount(pageUrl, page.url) });
         continue;
       }
 
@@ -179,6 +202,7 @@ export async function refreshOfficialPages(ctx: AdapterContext, options: Officia
       reprocessed.add(page.url);
       state.pages[page.url] = { merchantId: merchant.id, hash, extractor: used };
       log(`- ${merchant.name}: ${page.url} read with ${used} → ${kept} offer(s) kept of ${extracted.length} found`);
+      report(kept > 0 ? "ok" : "no-offers", { finalUrl, extractor: used, offers: kept });
     }
     if (allLoaded) fullyChecked.set(merchant.id, seen);
   }
@@ -200,6 +224,7 @@ export async function refreshOfficialPages(ctx: AdapterContext, options: Officia
       return seen !== undefined && !seen.has(offer.sourceUrl);
     },
     confirms: (offer) => confirmed.has(offer.sourceUrl),
+    reports,
   };
 }
 

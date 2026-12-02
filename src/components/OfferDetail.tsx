@@ -7,11 +7,13 @@ import { offerBankIds, offerMerchantIds } from "@/lib/filter";
 import { expiryInfo, formatChannels, formatDate, formatDays, formatLKR, validityText } from "@/lib/format";
 import { offerStatus } from "@/lib/dates";
 import { track } from "@/lib/analytics";
+import { shortUrl } from "@/lib/sources";
 import { useShare } from "@/hooks/useShare";
 import { useApp } from "./AppProvider";
 import { Dialog } from "./Dialog";
 import { CloseIcon, ExternalIcon, HeartIcon, ShareIcon } from "./Icons";
 import { MonogramAvatar } from "./MonogramAvatar";
+
 import { OfferBadges } from "./OfferBadges";
 import { ValueBadge } from "./ValueBadge";
 
@@ -110,6 +112,12 @@ function OfferDetailBody({ offer, titleId, onClose }: { offer: Offer; titleId: s
         <Row label={t("offer.channels")}>{formatChannels(offer.channel, t)}</Row>
         <Row label={t("offer.category")}>
           <span className="capitalize">{offer.category}</span>
+        </Row>
+        <Row label={t("offer.sourcePage")}>
+          <a href={offer.sourceUrl} target="_blank" rel="noopener noreferrer" className="break-all text-accent underline-offset-2 hover:underline">
+            {shortUrl(offer.sourceUrl)}
+            <span className="sr-only"> {t("offer.opensNewTab")}</span>
+          </a>
         </Row>
         <Row label={t("offer.lastVerified")}>{formatDate(offer.lastVerified)}</Row>
         {offer.terms && (

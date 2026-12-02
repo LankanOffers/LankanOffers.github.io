@@ -1,4 +1,4 @@
-import type { Merchant, Offer } from "../../src/data/types";
+import type { Merchant, Offer, OfferUrl, SourceStatus } from "../../src/data/types";
 import type { RefreshState } from "./state";
 
 export interface AdapterContext {
@@ -10,7 +10,12 @@ export interface AdapterContext {
   /** ISO date in Asia/Colombo. */
   today: string;
   log: (line: string) => void;
+  /** Pages listed in src/data/offer-urls.json. */
+  offerUrls?: OfferUrl[];
 }
+
+/** What happened to one page in this run (written to src/data/source-status.json). */
+export type PageReport = Omit<SourceStatus, "checkedOn"> & { url: string };
 
 export interface AdapterResult {
   offers: Offer[];
@@ -18,6 +23,8 @@ export interface AdapterResult {
   replaces?: (offer: Offer) => boolean;
   /** Existing offers for which this returns true were re-checked unchanged today (lastVerified is updated). */
   confirms?: (offer: Offer) => boolean;
+  /** Per-page outcomes for the Offer sources page. */
+  reports?: PageReport[];
 }
 
 /**

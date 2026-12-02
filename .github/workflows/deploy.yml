@@ -3,6 +3,10 @@ name: Deploy to GitHub Pages
 on:
   push:
     branches: [main]
+    # Changes to these alone are published by the update workflow, which reads the new pages first.
+    paths-ignore:
+      - src/data/offer-urls.json
+      - scripts/refresh/sources.json
   workflow_dispatch:
 
 permissions:

@@ -12,7 +12,10 @@ export function Footer() {
         <strong className="text-ink">{t("app.name")}</strong>: {t("about.disclaimer")}
       </p>
       <p className="mt-2">{t("footer.updated", { time: formatColomboDateTime(builtAt) })}</p>
-      <p className="mt-1">
+      <p className="mt-1 flex flex-wrap gap-x-5">
+        <Link href="/sources/" className="inline-flex min-h-11 items-center font-semibold text-accent underline-offset-2 hover:underline">
+          {t("nav.sources")}
+        </Link>
         <Link href="/about/" className="inline-flex min-h-11 items-center font-semibold text-accent underline-offset-2 hover:underline">
           {t("about.reportTitle")}
         </Link>

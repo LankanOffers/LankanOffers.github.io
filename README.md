@@ -31,6 +31,7 @@ no database and no API keys.
 - [Custom domain](#custom-domain)
 - [Adding and editing offers](#adding-and-editing-offers)
 - [Keeping data fresh (autonomous updates)](#keeping-data-fresh-autonomous-updates)
+- [Offer URLs](#offer-urls)
 - [Project structure](#project-structure)
 - [Security and privacy](#security-and-privacy)
 - [Accessibility](#accessibility)
@@ -69,7 +70,9 @@ no database and no API keys.
   use). Both are stored only on your device, and the app keeps working when storage
   is blocked.
 - **Merchant and bank pages**: `/merchants/`, `/merchants/<id>/`, `/banks/`, `/banks/<id>/`
-  (bank offers grouped by merchant).
+  (bank offers grouped by merchant), each listing the pages checked for its offers.
+- **Offer sources** (`/sources/`): every page the site reads for offers (listed in
+  `src/data/offer-urls.json` or found automatically), its status, and the offers it gave.
 - **PWA**: installable, with an offline fallback and a small hand-written service
   worker (network-first for pages and data, so new offers show up after a redeploy).
 - **Light, dark and system themes** with no flash on load. **English** UI, with
@@ -121,6 +124,7 @@ NEXT_PUBLIC_BASE_PATH=/lanka-offers npm start   # http://localhost:3000/lanka-of
 | `npm run typecheck` | `tsc --noEmit` |
 | `npm run validate` | Validates the offer data and prints a summary |
 | `npm test` | Unit tests (`npm run test:coverage` for coverage) |
+| `npm run url:add` / `url:check` / `url:list` | Manage and preview the offer pages in `src/data/offer-urls.json` |
 | `npm run refresh` | Reads official websites and updates the offers (free rule-based extraction locally) |
 
 ## Deploy to GitHub Pages
@@ -239,6 +243,35 @@ instead. Settings, the free-tier limits and the responsible-use rules (robots.tx
 limits, no logins or bot bypassing) are in [`scripts/refresh/README.md`](scripts/refresh/README.md). Community
 corrections through the issue forms and pull requests still work alongside it.
 
+## Offer URLs
+
+You can list any web pages that show offers in **`src/data/offer-urls.json`**. The site reads
+them every 3 hours and shows the offers it finds, and the **Offer sources** page (`/sources/`)
+shows each page's status, when it was last checked and which offers came from it.
+
+```json
+{
+  "urls": [
+    { "url": "https://www.example-bank.lk/card-offers", "label": "Card offers" },
+    { "url": "https://deals.example.lk/keells", "merchantId": "keells", "label": "Weekly deals" },
+    { "url": "https://www.example.lk/old-page", "enabled": false, "notes": "Paused: page moved" }
+  ]
+}
+```
+
+- `merchantId` can be left out when the URL is on a merchant's own website (it's matched by
+  domain). Otherwise, name the merchant or bank from `merchants.json`.
+- The file is validated during the build and by `npm run validate`: https only, no
+  duplicates, known merchants.
+- Helpers: `npm run url:check -- <url>` previews the offers a page would give (writes
+  nothing), `npm run url:add -- <url> [--merchant <id>] [--label "..."]` adds it safely, and
+  `npm run url:list` shows every page with its last result.
+- When the file changes on `main`, the update workflow runs straight away, so new pages
+  appear within minutes.
+
+Offers from these pages get the same checks as everything else: they're only kept if their
+wording and discount are found on the page.
+
 ## Project structure
 
 ```
@@ -256,9 +289,9 @@ corrections through the issue forms and pull requests still work alongside it.
 │  ├─ generate-icons.mjs          # regenerates PWA icons
 │  └─ refresh/                    # autonomous refresh: discovery, Claude extraction, verification
 ├─ src/
-│  ├─ app/                        # routes: /, /merchants/[id], /banks/[id], /favourites, /about, 404
+│  ├─ app/                        # routes: /, /merchants/[id], /banks/[id], /sources, /favourites, /about, 404
 │  ├─ components/                 # Header, BottomNav, SearchBar, FilterPanel, OfferCard, OfferDetail…
-│  ├─ data/                       # merchants.json, offers.json, types.ts, validate.ts, load.ts
+│  ├─ data/                       # merchants.json, offers.json, offer-urls.json, source-status.json, validation
 │  ├─ hooks/                      # storage-backed state, Colombo "today"
 │  ├─ i18n/                       # en.ts, si.ts, ta.ts, index.ts
 │  └─ lib/                        # filter, sort, dates (Asia/Colombo), format, url-state, storage…

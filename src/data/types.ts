@@ -85,3 +85,34 @@ export const OFFER_KINDS: readonly OfferKind[] = [
 export const WEEKDAYS: readonly Weekday[] = ["mon", "tue", "wed", "thu", "fri", "sat", "sun"];
 
 export const CHANNELS: readonly Channel[] = ["online", "in_store", "app"];
+
+/** A web page listed in src/data/offer-urls.json that the refresh pipeline reads for offers. */
+export interface OfferUrl {
+  /** Normalised https URL (no #fragment, no trailing slash). */
+  url: string;
+  /** Merchant or bank the offers belong to (given, or inferred from the URL's site). */
+  merchantId: string;
+  /** Short name shown on the Offer sources page, e.g. "Card offers". */
+  label?: string;
+  /** false = keep the entry but don't read it. */
+  enabled: boolean;
+  notes?: string;
+}
+
+export type SourceResult = "ok" | "unchanged" | "no-offers" | "no-text" | "blocked" | "error";
+
+/** Outcome of the last check of a page, written by the refresh pipeline to src/data/source-status.json. */
+export interface SourceStatus {
+  merchantId: string;
+  /** listed = from offer-urls.json; discovered = found from the merchant's homepage links */
+  origin: "listed" | "discovered";
+  /** ISO date (Asia/Colombo) of the last check. */
+  checkedOn: string;
+  result: SourceResult;
+  /** Offers kept from this page at the last extraction. */
+  offers: number;
+  extractor?: string;
+  /** Final URL after redirects, when different. */
+  finalUrl?: string;
+  message?: string;
+}

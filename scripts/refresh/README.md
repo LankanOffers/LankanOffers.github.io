@@ -25,16 +25,22 @@ scripts/refresh/
 ├─ html.ts                    # HTML → text, links
 ├─ http.ts                    # politeFetch(): User-Agent, robots.txt, ≥ 2 s between requests
 ├─ state.ts / state.json      # page content hashes (unchanged pages are not re-read)
-└─ sources.json               # per-site overrides: disable a site, add known pages
+└─ sources.json               # homepage search settings (pages per site, disabled sites)
+
+src/data/offer-urls.json      # the pages you list for reading (npm run url:add)
+src/data/source-status.json   # written each run: outcome per page (shown on /sources/)
 ```
 
 ## How the official-pages adapter works
 
 For every merchant and bank in `src/data/merchants.json`:
 
-1. Fetch the homepage (the `website` field) and pick up to 3 **same-site links** whose
-   URL or text mentions offers, promotions, deals, discounts or card offers. No URLs are
-   guessed; only links the site publishes are followed.
+1. Collect the pages to read:
+   - every enabled URL listed for it in **`src/data/offer-urls.json`** (any https site),
+   - plus up to 3 **same-site links** from its homepage whose URL or text mentions offers,
+     promotions, deals, discounts or card offers. No URLs are guessed; only links the site
+     publishes are followed. Merchants listed in `disabled` in `sources.json` skip this
+     homepage search, but their listed URLs are still read.
 2. Fetch each page and convert it to text. If the text hasn't changed since the last run
    (hash stored in `state.json`), skip it and mark its offers as re-checked today.
 3. Read the offers from changed pages using the best extractor available (below).
@@ -102,6 +108,20 @@ The optional `ANTHROPIC_API_KEY` **secret** switches to the paid Claude API (rou
 US$0.05–0.15 per changed page with the default model). Set a spend limit in the Claude
 Console if you use it.
 
+## Page status
+
+Every run records what happened to each page in `src/data/source-status.json`, and the
+site shows it on the **Offer sources** page (`/sources/`) and on merchant and bank pages:
+
+| Status | Meaning |
+| --- | --- |
+| Working | Offers were read from the page this run |
+| Working, no changes | The page text hasn't changed; its offers were re-confirmed |
+| No offers found | The page was read but no offer passed verification |
+| Can't be read | Not a web page, or almost no text without JavaScript |
+| Blocked by the site | robots.txt disallows it, or the site refused (401/403/429) |
+| Error | Network or server error; tried again next run |
+
 ## Responsible use
 
 - **Check each site's terms of use.** `robots.txt` is checked automatically, but terms
@@ -110,7 +130,7 @@ Console if you use it.
   repository), wait at least 2 seconds per host, send no cookies, and stop on
   401/403/429. The bot never logs in or tries to get around bot protection.
 - Pages built entirely with JavaScript have almost no text in their HTML and are skipped.
-  Add another known official page in `extraPages`, or ask the merchant for a feed.
+  List another page that shows the same offers in `src/data/offer-urls.json`, or ask the merchant for a feed.
 - Only facts are stored: no logos, images or copied marketing text.
 
 ## Running it yourself

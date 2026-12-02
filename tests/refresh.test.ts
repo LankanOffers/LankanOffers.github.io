@@ -178,7 +178,7 @@ describe("refreshOfficialPages (fake website + fake extractor)", () => {
   const run = (state = emptyState()) =>
     refreshOfficialPages(
       { merchants: [keells], existing: [], state, today: TODAY, log: () => {} },
-      { fetchPage, ai: { name: "claude", extract: extractor, budget: 10 }, sources: { maxPagesPerSource: 3, disabled: [], extraPages: {} } },
+      { fetchPage, ai: { name: "claude", extract: extractor, budget: 10 }, sources: { maxPagesPerSource: 3, disabled: [] } },
     );
 
   it("extracts verified offers, rejects the invented one, and skips unchanged pages next time", async () => {
@@ -205,7 +205,7 @@ describe("refreshOfficialPages (fake website + fake extractor)", () => {
   it("respects disabled sources", async () => {
     const result = await refreshOfficialPages(
       { merchants: [keells], existing: [], state: emptyState(), today: TODAY, log: () => {} },
-      { fetchPage, ai: { name: "claude", extract: extractor, budget: 10 }, sources: { maxPagesPerSource: 3, disabled: ["keells"], extraPages: {} } },
+      { fetchPage, ai: { name: "claude", extract: extractor, budget: 10 }, sources: { maxPagesPerSource: 3, disabled: ["keells"] } },
     );
     expect(result.offers).toEqual([]);
   });
@@ -360,7 +360,7 @@ describe("GitHub Models extractor", () => {
     const state = emptyState();
     const result = await refreshOfficialPages(
       { merchants: [sampath], existing: [], state, today: TODAY, log: (l) => lines.push(l) },
-      { ai, fetchPage, sources: { maxPagesPerSource: 3, disabled: [], extraPages: {} } },
+      { ai, fetchPage, sources: { maxPagesPerSource: 3, disabled: [] } },
     );
     expect(result.offers.length).toBeGreaterThanOrEqual(4);
     expect(lines.some((l) => l.includes("github-models failed") && l.includes("429"))).toBe(true);
@@ -371,7 +371,7 @@ describe("GitHub Models extractor", () => {
     const working = { name: "github-models" as const, extract: async () => (aiCalls++, []), budget: 5 };
     await refreshOfficialPages(
       { merchants: [sampath], existing: [], state, today: TODAY, log: () => {} },
-      { ai: working, fetchPage, sources: { maxPagesPerSource: 3, disabled: [], extraPages: {} } },
+      { ai: working, fetchPage, sources: { maxPagesPerSource: 3, disabled: [] } },
     );
     expect(aiCalls).toBe(1);
     expect(state.pages["https://www.sampath.lk/card-offers"]?.extractor).toBe("github-models");
