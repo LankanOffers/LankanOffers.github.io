@@ -693,3 +693,13 @@ describe("preview feedback (second real run)", () => {
     expect(cleanName("## TRIO LODGE,HABARANA")).toBe("Trio Lodge, Habarana");
   });
 });
+
+describe("offer pages: the bank's own name is not the offer name", () => {
+  it("skips a heading that is just the publishing bank", () => {
+    const dfcc = merchants.find((m) => m.id === "dfcc") as Merchant;
+    const input = { merchant: dfcc, url: "https://x.lk/p", text: "## DFCC\n0% instalments with DFCC Credit Cards", today: TODAY };
+    expect(extractDetailWithRules(input, merchants, new Set())).toEqual([]);
+    const named = { ...input, text: "## DFCC\n## Pinnacle Showroom\n0% instalments up to 12 months with DFCC Credit Cards" };
+    expect(extractDetailWithRules(named, merchants, new Set()).map((o) => o.title)).toEqual(["Pinnacle Showroom – 0% instalments up to 12 months"]);
+  });
+});

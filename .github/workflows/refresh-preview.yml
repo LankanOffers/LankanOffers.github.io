@@ -72,6 +72,12 @@ jobs:
       - name: Check the result is valid
         run: npm run validate
 
+      - name: Print the data files (for copying a reviewed result into the pull request)
+        run: |
+          for f in src/data/offers.json src/data/source-status.json scripts/refresh/state.json; do
+            echo "<<<FILE $f"; cat "$f"; echo ">>>FILE"
+          done
+
       - uses: actions/upload-artifact@v4
         if: always()
         with:

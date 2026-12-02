@@ -359,8 +359,11 @@ export function extractDetailWithRules(
   const line = lines[index]!;
   const found = detect(line)!;
 
+  const isPublisher = (n: string) => findMentions(n, [merchant], merchant.type === "bank" ? "bank" : "shop").length > 0 && n.split(" ").length <= 2;
   const headings = lines.filter((l) => l.startsWith("## ")).map(cleanName);
-  const name = headings.find((h) => h.length >= 3 && !isGenericHeading(h) && !detect(h)) ?? lines.slice(0, index).reverse().find((l) => isNameLike(l));
+  const name =
+    headings.find((h) => h.length >= 3 && !isGenericHeading(h) && !detect(h) && !isPublisher(h)) ??
+    lines.slice(0, index).reverse().find((l) => isNameLike(l) && !isPublisher(cleanName(l)));
   if (!name) return [];
   const title = shorten(composeTitle(cleanName(name), found), 80);
   if (!isGoodTitle(title)) return [];
