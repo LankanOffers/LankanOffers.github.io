@@ -519,3 +519,78 @@ describe("GitHub Models: answers that are not JSON", () => {
     expect(lines.some((l) => l.includes("switched off for the rest of this run"))).toBe(true);
   });
 });
+
+// ---------------------------------------------------------------------------
+// Following listing pages to each offer's own page (how most bank sites work)
+// ---------------------------------------------------------------------------
+import { discoverOfferDetailLinks } from "../scripts/refresh/discover";
+import { extractDetailWithRules } from "../scripts/refresh/rules";
+import { rowsFromDiscovered, offersFromRow } from "@/lib/sources";
+
+describe("offer pages linked from a listing", () => {
+  const peoples = merchants.find((m) => m.id === "peoples-bank") as Merchant;
+  const NAV = ["## Loans", "Apply for Personal Loan", "Exchange Rates", "Contact Us", "## Downloads & Notices", "Careers"];
+  const page = (...content: string[]) => `<div>${[...NAV, ...content, ...NAV].join("</div><div>")}</div>`;
+  const site: Record<string, string> = {
+    "https://www.peoplesbank.lk": `<a href="/special-offers/">Special Offers</a>`,
+    "https://www.peoplesbank.lk/special-offers": `${page("## Special Offers", "Hotel Galadari", "Odel", "Read more")}
+      <a href="/promotion/hotel-galadari-20-off/">Hotel Galadari</a><a href="/promotion/odel-christmas-sale/">Odel</a>
+      <a href="/promotion-category/travel/">Travel</a><a href="/loans/personal-loan/">Personal loan</a><a href="/about">About</a>`,
+    "https://www.peoplesbank.lk/promotion/hotel-galadari-20-off": page(
+      "## Hotel Galadari Colombo",
+      "Enjoy 20% off on room rates and dining with People's Bank Credit Cards.",
+      "Offer valid from 01st December 2026 to 31st March 2027",
+      "Terms and conditions apply.",
+    ),
+    "https://www.peoplesbank.lk/promotion/odel-christmas-sale": page("## Odel Christmas Sale", "Visit any Odel outlet this season."),
+  };
+  const fetchPage = async (url: string) => {
+    const key = url.replace(/\/$/, "");
+    if (!(key in site)) throw new Error(`${url} answered 404`);
+    return { url: key, contentType: "text/html", body: site[key]! };
+  };
+
+  it("finds offer detail links but not categories or unrelated pages", () => {
+    const links = extractLinks(site["https://www.peoplesbank.lk/special-offers"]!, "https://www.peoplesbank.lk/special-offers/");
+    expect(discoverOfferDetailLinks(links, "https://www.peoplesbank.lk/special-offers", 10)).toEqual([
+      "https://www.peoplesbank.lk/promotion/hotel-galadari-20-off",
+      "https://www.peoplesbank.lk/promotion/odel-christmas-sale",
+    ]);
+  });
+
+  it("reads one offer per offer page, titled by the page's own heading", async () => {
+    const result = await refreshOfficialPages(
+      { merchants: [peoples], existing: [], state: emptyState(), today: TODAY, log: () => {} },
+      { ai: null, fetchPage, sources: { maxPagesPerSource: 3, disabled: [] } },
+    );
+    expect(result.offers).toHaveLength(1);
+    expect(result.offers[0]).toMatchObject({
+      title: "Hotel Galadari Colombo",
+      discountPercent: 20,
+      bankIds: ["peoples-bank"],
+      cardTypes: ["credit"],
+      validFrom: "2026-12-01",
+      validUntil: "2027-03-31",
+      sourceUrl: "https://www.peoplesbank.lk/promotion/hotel-galadari-20-off",
+    });
+    const reports = Object.fromEntries((result.reports ?? []).map((r) => [r.url, r]));
+    expect(reports["https://www.peoplesbank.lk/promotion/hotel-galadari-20-off"]).toMatchObject({ result: "ok", via: "https://www.peoplesbank.lk/special-offers" });
+    expect(reports["https://www.peoplesbank.lk/promotion/odel-christmas-sale"]).toMatchObject({ result: "no-offers" });
+
+    // The Offer sources page counts offer pages under their listing page.
+    const status = Object.fromEntries((result.reports ?? []).map(({ url, ...r }) => [url, { ...r, checkedOn: TODAY }]));
+    const rows = rowsFromDiscovered(status);
+    expect(rows.map((r) => r.url)).toEqual(["https://www.peoplesbank.lk/special-offers"]);
+    expect(offersFromRow(rows[0]!, result.offers, TODAY)).toHaveLength(1);
+  });
+
+  it("ignores navigation shared with the listing and needs a discount", () => {
+    const chrome = new Set(NAV);
+    const input = (body: string) => ({ merchant: peoples, url: "https://x.lk/p", text: body, today: TODAY });
+    expect(extractDetailWithRules(input([...NAV, "## Odel Christmas Sale", "Visit any Odel outlet."].join("\n")), merchants, chrome)).toEqual([]);
+    const shop = merchants.find((m) => m.id === "keells") as Merchant;
+    // A shop's offer page needs some substance (date, card, bank or minimum spend).
+    expect(extractDetailWithRules({ ...input("## Weekend Fresh Deals\nGet 20% off all vegetables"), merchant: shop }, merchants, new Set())).toEqual([]);
+    expect(extractDetailWithRules({ ...input("## Weekend Fresh Deals\nGet 20% off all vegetables until 31/12/2026"), merchant: shop }, merchants, new Set())).toHaveLength(1);
+  });
+});

@@ -3,12 +3,12 @@ import { fileURLToPath } from "node:url";
 import { z } from "zod";
 import type { Offer } from "../../../src/data/types";
 import { normalizeUrl } from "../../../src/data/sources";
-import { discoverPromoPages, isSameSite } from "../discover";
+import { discoverOfferDetailLinks, discoverPromoPages, isSameSite } from "../discover";
 import { acceptExtracted, createClaudeExtractor, shortHash, type Extractor } from "../extract";
 import { createGitHubModelsExtractor, GitHubModelsError } from "../github-models";
 import { extractLinks, htmlToText } from "../html";
 import { politeFetch, type FetchedPage } from "../http";
-import { extractWithRules, RULES_ID } from "../rules";
+import { extractDetailWithRules, extractWithRules, RULES_ID } from "../rules";
 import type { AdapterContext, AdapterResult, OfferAdapter, PageReport } from "../types";
 
 /**
@@ -30,6 +30,8 @@ const SourcesSchema = z.object({
   maxPagesPerSource: z.number().int().min(1).max(10).default(3),
   /** Merchants whose homepage is not searched for offer pages (listed URLs are still read). */
   disabled: z.array(z.string()).default([]),
+  /** Individual offer pages followed from listing pages, per merchant per run. */
+  maxDetailPages: z.number().int().min(0).max(60).default(25),
 });
 export type SourcesConfig = z.infer<typeof SourcesSchema>;
 
@@ -84,12 +86,13 @@ export interface OfficialPagesOptions {
   /** Pass null to force rules only; leave undefined to choose from the environment. */
   ai?: AiExtractor | null;
   fetchPage?: (url: string) => Promise<FetchedPage>;
-  sources?: SourcesConfig;
+  /** Settings; missing fields get their defaults. */
+  sources?: z.input<typeof SourcesSchema>;
 }
 
 export async function refreshOfficialPages(ctx: AdapterContext, options: OfficialPagesOptions = {}): Promise<AdapterResult> {
   const { merchants, state, today, log } = ctx;
-  const sources = options.sources ?? (await loadSources());
+  const sources = options.sources ? SourcesSchema.parse(options.sources) : await loadSources();
   const fetchPage = options.fetchPage ?? ((url: string) => politeFetch(url));
   const ai = options.ai === undefined ? chooseAiExtractor(process.env, log) : options.ai;
   log(`Extraction: ${ai ? `${ai.name} (up to ${ai.budget} pages this run), then built-in rules` : "built-in rules (free, no AI)"}`);
@@ -141,9 +144,20 @@ export async function refreshOfficialPages(ctx: AdapterContext, options: Officia
 
     const seen = new Set<string>();
     let allLoaded = homepageLoaded;
-    for (const [pageUrl, origin] of pages) {
+    interface QueuedPage {
+      url: string;
+      origin: "listed" | "discovered";
+      /** For an offer's own page: the listing page it was linked from, and that page's lines (site chrome). */
+      via?: string;
+      chrome?: ReadonlySet<string>;
+    }
+    const queue: QueuedPage[] = [...pages].map(([url, origin]) => ({ url, origin }));
+    const queued = new Set(queue.map((q) => q.url));
+    let detailCount = 0;
+    for (let qi = 0; qi < queue.length; qi++) {
+      const { url: pageUrl, origin, via, chrome } = queue[qi]!;
       const report = (result: PageReport["result"], extra: Partial<PageReport> = {}) =>
-        reports.push({ url: pageUrl, merchantId: merchant.id, origin, result, offers: 0, ...extra });
+        reports.push({ url: pageUrl, merchantId: merchant.id, origin, result, offers: 0, ...(via && { via }), ...extra });
       let page: FetchedPage;
       try {
         page = await fetchPage(pageUrl);
@@ -172,6 +186,17 @@ export async function refreshOfficialPages(ctx: AdapterContext, options: Officia
           .filter((l) => isSameSite(l.url, merchant.website))
           .map((l) => `${l.url} | ${l.text}`);
         log(`<<<PAGE ${page.url}\n${text.slice(-40_000)}\n<<<LINKS\n${[...new Set(links)].join("\n")}\n>>>PAGE`);
+      }
+      // Listing pages: queue the individual offer pages they link to.
+      if (!via && sources.maxDetailPages > 0) {
+        const lines = new Set(text.split("\n").map((l) => l.trim()).filter(Boolean));
+        for (const detail of discoverOfferDetailLinks(extractLinks(page.body, page.url), page.url, sources.maxDetailPages)) {
+          const key = normalizeUrl(detail);
+          if (queued.has(key) || detailCount >= sources.maxDetailPages) continue;
+          queued.add(key);
+          detailCount++;
+          queue.push({ url: key, origin: "discovered", via: pageUrl, chrome: lines });
+        }
       }
       const hash = shortHash(text);
       const canUseAi = !aiDisabled && ai !== null && aiCalls < ai.budget;
@@ -205,7 +230,7 @@ export async function refreshOfficialPages(ctx: AdapterContext, options: Officia
           }
         }
       }
-      extracted ??= extractWithRules(input, merchants);
+      extracted ??= chrome ? extractDetailWithRules(input, merchants, chrome) : extractWithRules(input, merchants);
 
       let kept = 0;
       for (const raw of extracted) {

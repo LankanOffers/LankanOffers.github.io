@@ -117,6 +117,7 @@ const statusSchema = z.object({
   extractor: z.string().optional(),
   finalUrl: z.string().refine(isHttpsUrl).optional(),
   message: z.string().max(300).optional(),
+  via: z.string().refine(isHttpsUrl).optional(),
 });
 
 /** Status is machine-written; invalid entries are dropped rather than failing the build. */

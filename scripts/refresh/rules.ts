@@ -241,3 +241,73 @@ export function extractWithRules({ merchant, text, today }: PageInput, merchants
   return offers;
 }
 
+
+/**
+ * Rules for a page that describes ONE offer (an offer's own page, linked from a
+ * listing). `chrome` holds lines also found on the listing page (navigation, footer),
+ * which are ignored. Returns at most one offer.
+ */
+export function extractDetailWithRules(
+  { merchant, text, today }: PageInput,
+  merchants: readonly Merchant[],
+  chrome: ReadonlySet<string>,
+): ExtractedOffer[] {
+  const lines = text
+    .split("\n")
+    .map((l) => l.trim())
+    .filter((l) => l && !chrome.has(l));
+  if (lines.length === 0 || looksLikeProductList(lines)) return [];
+
+  const index = lines.findIndex((l) => l.length <= 400 && detect(l) !== null);
+  if (index === -1) return [];
+  const line = lines[index]!;
+  const found = detect(line)!;
+
+  const headings = lines.filter((l) => l.startsWith("## ")).map((l) => l.slice(3).trim());
+  const titleSource =
+    headings.find(isGoodTitle) ?? lines.slice(0, index).reverse().find((l) => l.length <= 90 && isGoodTitle(l)) ?? line;
+  const title = shorten(titleSource.replace(/^##\s*/, ""), 80);
+  if (!isGoodTitle(title)) return [];
+
+  const window = lines.slice(Math.max(0, index - 4), index + 16).join(" ");
+  const context = `${title} ${window}`;
+  const dates = findDates(window, today);
+  const startsWord = /\b(?:from|starting|starts|commencing)\b/i.test(window);
+  const validFrom = dates.length >= 2 || (dates.length === 1 && startsWord && !/until|till|upto|up to|valid to|ends?|expir/i.test(window)) ? dates[0]! : null;
+  const validUntil = dates.length >= 2 ? dates[1]! : dates.length === 1 && !validFrom ? dates[0]! : null;
+
+  const banks = findMentions(context, merchants, "bank");
+  const shops = merchant.type === "bank" ? findMentions(context, merchants, "shop") : [];
+  const cardTypes = [/credit\s+cards?/i.test(window) ? "credit" : null, /debit\s+cards?/i.test(window) ? "debit" : null].filter(Boolean) as ("credit" | "debit")[];
+  const channel = [
+    /online|website|web\s?site|e-?commerce/i.test(window) ? "online" : null,
+    /\bapp\b|mobile\s+app/i.test(window) ? "app" : null,
+    /in[-\s]?store|outlets?|branches|showrooms?/i.test(window) ? "in_store" : null,
+  ].filter(Boolean) as ("online" | "in_store" | "app")[];
+  const minSpend = toNumber(MIN_SPEND.exec(window)?.[1]);
+  // On a bank's own offer page, its cards are implied.
+  if (merchant.type !== "bank" && dates.length === 0 && banks.length === 0 && cardTypes.length === 0 && minSpend === null) return [];
+
+  return [
+    {
+      title,
+      description: shorten(line, 280),
+      kind: found.kind,
+      discountPercent: found.percent,
+      discountAmountLKR: found.amount,
+      emiMonths: found.months,
+      minSpendLKR: minSpend,
+      maxDiscountLKR: toNumber(CAP.exec(window)?.[1]),
+      banks: banks.map((id) => merchants.find((m) => m.id === id)!.name),
+      merchants: shops.map((id) => merchants.find((m) => m.id === id)!.name),
+      cardTypes,
+      days: findDays(window),
+      channel,
+      category: guessCategory(context, merchant),
+      validFrom,
+      validUntil,
+      terms: null,
+      evidence: line,
+    },
+  ];
+}
