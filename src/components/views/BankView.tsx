@@ -7,9 +7,11 @@ import { useApp } from "../AppProvider";
 import { EmptyState } from "../EmptyState";
 import { ExternalIcon } from "../Icons";
 import { MonogramAvatar } from "../MonogramAvatar";
+import type { SourceRow } from "@/lib/sources";
+import { SourceList } from "../SourceList";
 import { OfferCollection, type CollectionSection } from "../OfferCollection";
 
-export function BankView({ bank, offers }: { bank: Merchant; offers: Offer[] }) {
+export function BankView({ bank, offers, sources = [] }: { bank: Merchant; offers: Offer[]; sources?: SourceRow[] }) {
   const { t, merchantsById } = useApp();
   const sections = useMemo<CollectionSection[]>(
     () =>
@@ -42,6 +44,14 @@ export function BankView({ bank, offers }: { bank: Merchant; offers: Offer[] }) 
         </a>
       </header>
       <OfferCollection sections={sections} empty={<EmptyState title={t("banks.noOffers")} />} />
+      {sources.length > 0 && (
+        <section aria-labelledby="pages-heading" className="space-y-3 border-t border-line pt-6">
+          <h2 id="pages-heading" className="text-xl font-bold">
+            {t("sources.pagesWeCheck")}
+          </h2>
+          <SourceList rows={sources} offers={offers} showMerchant={false} />
+        </section>
+      )}
     </div>
   );
 }

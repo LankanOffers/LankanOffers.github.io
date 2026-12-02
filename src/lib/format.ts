@@ -68,6 +68,21 @@ const dateFormatter = new Intl.DateTimeFormat("en-GB", {
   timeZone: "UTC",
 });
 
+const dateTimeFormatter = new Intl.DateTimeFormat("en-GB", {
+  day: "numeric",
+  month: "short",
+  year: "numeric",
+  hour: "2-digit",
+  minute: "2-digit",
+  hour12: false,
+  timeZone: TIME_ZONE,
+});
+
+/** ISO timestamp → "2 Dec 2026, 18:30" in Asia/Colombo. */
+export function formatColomboDateTime(iso: string): string {
+  return dateTimeFormatter.format(new Date(iso));
+}
+
 /** "2026-12-31" → "31 Dec 2026". */
 export function formatDate(iso: string): string {
   const [y, m, d] = iso.split("-").map(Number) as [number, number, number];

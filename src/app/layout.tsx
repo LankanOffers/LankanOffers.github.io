@@ -46,7 +46,8 @@ export const viewport: Viewport = {
 
 export default function RootLayout({ children }: { children: ReactNode }) {
   // Build-time "today" in Asia/Colombo; the client switches to the real date after hydrating.
-  const buildToday = colomboDate(new Date());
+  const now = new Date();
+  const buildToday = colomboDate(now);
   return (
     <html lang="en" className={`${inter.variable} ${sinhala.variable} ${tamil.variable}`} suppressHydrationWarning>
       <head>
@@ -55,7 +56,7 @@ export default function RootLayout({ children }: { children: ReactNode }) {
         <script src={withBasePath("/theme-init.js")} />
       </head>
       <body className="min-h-dvh font-sans">
-        <AppProvider merchants={merchants} buildToday={buildToday}>
+        <AppProvider merchants={merchants} buildToday={buildToday} builtAt={now.toISOString()}>
           <Header />
           <StorageNotice />
           <main id="main" tabIndex={-1} className="mx-auto max-w-[90rem] px-4 pb-12 focus:outline-none sm:px-6">

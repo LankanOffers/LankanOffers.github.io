@@ -2,7 +2,7 @@ import { readFile } from "node:fs/promises";
 import { fileURLToPath } from "node:url";
 import type { Offer } from "../../../src/data/types";
 import { colomboDate } from "../../../src/lib/dates";
-import type { OfferAdapter } from "../types";
+import type { AdapterResult, OfferAdapter } from "../types";
 
 /**
  * Example adapter. Reads a local fixture instead of a website, so it is safe to
@@ -28,10 +28,10 @@ export const exampleFixtureAdapter: OfferAdapter = {
   source: "scripts/refresh/fixtures/example-offers.json (local file, no network)",
   // Leave disabled: enabling it would add fixture offers to the real data.
   enabled: false,
-  async fetchOffers(): Promise<Offer[]> {
+  async fetchOffers(): Promise<AdapterResult> {
     const records = JSON.parse(await readFile(FIXTURE, "utf8")) as FixtureRecord[];
     const today = colomboDate(new Date());
-    return records.map((r) => ({
+    const offers: Offer[] = records.map((r) => ({
       id: `${r.merchant}-${r.slug}`,
       merchantId: r.merchant,
       title: r.headline.slice(0, 80),
@@ -50,5 +50,6 @@ export const exampleFixtureAdapter: OfferAdapter = {
       terms: "Fixture data for testing the refresh pipeline. Not a real offer.",
       isSample: true,
     }));
+    return { offers };
   },
 };

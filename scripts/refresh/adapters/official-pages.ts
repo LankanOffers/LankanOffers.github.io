@@ -1,0 +1,238 @@
+import { readFile } from "node:fs/promises";
+import { fileURLToPath } from "node:url";
+import { z } from "zod";
+import type { Offer } from "../../../src/data/types";
+import { normalizeUrl } from "../../../src/data/sources";
+import { discoverPromoPages } from "../discover";
+import { acceptExtracted, createClaudeExtractor, shortHash, type Extractor } from "../extract";
+import { createGitHubModelsExtractor, GitHubModelsError } from "../github-models";
+import { extractLinks, htmlToText } from "../html";
+import { politeFetch, type FetchedPage } from "../http";
+import { extractWithRules } from "../rules";
+import type { AdapterContext, AdapterResult, OfferAdapter, PageReport } from "../types";
+
+/**
+ * Reads every merchant's and bank's own website: finds their offer/promotion pages
+ * from links on the homepage, skips pages whose text hasn't changed since the last
+ * run, and extracts offers from the ones that did. Each extracted offer is verified
+ * against the page text before it is kept.
+ *
+ * Extraction, best available first (all but the first are free):
+ *  1. Claude API, when ANTHROPIC_API_KEY is set,
+ *  2. GitHub Models, when running in GitHub Actions (uses the workflow's GITHUB_TOKEN),
+ *  3. built-in rules (no AI, no key, no limits): always available, and used whenever
+ *     an AI call fails or this run's AI budget is spent. Pages read by rules are
+ *     re-read with AI on a later run.
+ */
+
+const SourcesSchema = z.object({
+  $comment: z.string().optional(),
+  maxPagesPerSource: z.number().int().min(1).max(10).default(3),
+  /** Merchants whose homepage is not searched for offer pages (listed URLs are still read). */
+  disabled: z.array(z.string()).default([]),
+});
+export type SourcesConfig = z.infer<typeof SourcesSchema>;
+
+const SOURCES_FILE = fileURLToPath(new URL("../sources.json", import.meta.url));
+
+export async function loadSources(path = SOURCES_FILE): Promise<SourcesConfig> {
+  return SourcesSchema.parse(JSON.parse(await readFile(path, "utf8")));
+}
+
+/** Pages with less text than this are probably rendered by JavaScript; nothing to read. */
+const MIN_TEXT_CHARS = 200;
+
+export type ExtractorName = "claude" | "github-models" | "rules";
+
+export interface AiExtractor {
+  name: Exclude<ExtractorName, "rules">;
+  extract: Extractor;
+  /** Most pages this extractor may read in one run. */
+  budget: number;
+}
+
+const RANK: Record<string, number> = { rules: 0, "github-models": 1, claude: 1 };
+
+/** Picks the AI extractor from the environment (REFRESH_EXTRACTOR=auto|claude|github-models|rules). */
+export function chooseAiExtractor(env: Record<string, string | undefined> = process.env, log: (line: string) => void = () => {}): AiExtractor | null {
+  const wanted = (env.REFRESH_EXTRACTOR || "auto").toLowerCase();
+  const maxCalls = Number(env.REFRESH_MAX_MODEL_CALLS) || 0;
+  const useClaude = wanted === "claude" || (wanted === "auto" && Boolean(env.ANTHROPIC_API_KEY));
+  if (useClaude && env.ANTHROPIC_API_KEY) {
+    return { name: "claude", extract: createClaudeExtractor({ model: env.REFRESH_MODEL }), budget: maxCalls || 40 };
+  }
+  const useGitHub = wanted === "github-models" || (wanted === "auto" && env.GITHUB_ACTIONS === "true");
+  if (useGitHub && env.GITHUB_TOKEN) {
+    return {
+      name: "github-models",
+      extract: createGitHubModelsExtractor({ token: env.GITHUB_TOKEN, model: env.GITHUB_MODELS_MODEL, log }),
+      // The free tier allows a limited number of requests per day; 8 runs × 12 stays well inside it.
+      budget: maxCalls || 12,
+    };
+  }
+  if (wanted !== "rules" && wanted !== "auto") log(`Extractor "${wanted}" is not available here; using the built-in rules.`);
+  return null;
+}
+
+export interface OfficialPagesOptions {
+  /** Pass null to force rules only; leave undefined to choose from the environment. */
+  ai?: AiExtractor | null;
+  fetchPage?: (url: string) => Promise<FetchedPage>;
+  sources?: SourcesConfig;
+}
+
+export async function refreshOfficialPages(ctx: AdapterContext, options: OfficialPagesOptions = {}): Promise<AdapterResult> {
+  const { merchants, state, today, log } = ctx;
+  const sources = options.sources ?? (await loadSources());
+  const fetchPage = options.fetchPage ?? ((url: string) => politeFetch(url));
+  const ai = options.ai === undefined ? chooseAiExtractor(process.env, log) : options.ai;
+  log(`Extraction: ${ai ? `${ai.name} (up to ${ai.budget} pages this run), then built-in rules` : "built-in rules (free, no AI)"}`);
+
+  const offers: Offer[] = [];
+  /** Pages re-extracted this run: their old auto offers are replaced. */
+  const reprocessed = new Set<string>();
+  /** Pages re-read unchanged: their auto offers are confirmed for today. */
+  const confirmed = new Set<string>();
+  /** Merchants whose homepage and every promo page loaded: auto offers from pages no longer linked are dropped. */
+  const fullyChecked = new Map<string, Set<string>>();
+  let aiCalls = 0;
+  let aiDisabled = ai === null;
+  let rejected = 0;
+
+  const reports: PageReport[] = [];
+  const listedByMerchant = new Map<string, string[]>();
+  for (const entry of ctx.offerUrls ?? []) {
+    if (!entry.enabled) continue;
+    listedByMerchant.set(entry.merchantId, [...(listedByMerchant.get(entry.merchantId) ?? []), entry.url]);
+  }
+  const existingCount = (url: string, finalUrl: string) =>
+    ctx.existing.filter((o) => o.id.startsWith("auto-") && (o.sourceUrl === url || o.sourceUrl === finalUrl)).length;
+
+  for (const merchant of merchants) {
+    const listed = listedByMerchant.get(merchant.id) ?? [];
+    const pages = new Map<string, "listed" | "discovered">(listed.map((url) => [url, "listed"]));
+    let homepageLoaded = true;
+    if (sources.disabled.includes(merchant.id)) {
+      log(`- ${merchant.name}: homepage search disabled in sources.json${listed.length ? "; reading listed URLs only" : ""}`);
+      homepageLoaded = false;
+    } else {
+      try {
+        const home = await fetchPage(merchant.website);
+        for (const url of discoverPromoPages(extractLinks(home.body, home.url), home.url, sources.maxPagesPerSource)) {
+          const key = normalizeUrl(url);
+          if (!pages.has(key)) pages.set(key, "discovered");
+        }
+      } catch (error) {
+        log(`- ${merchant.name}: homepage not readable (${(error as Error).message})`);
+        homepageLoaded = false;
+      }
+    }
+    if (pages.size === 0) {
+      if (homepageLoaded) log(`- ${merchant.name}: no offer pages found`);
+      continue;
+    }
+
+    const seen = new Set<string>();
+    let allLoaded = homepageLoaded;
+    for (const [pageUrl, origin] of pages) {
+      const report = (result: PageReport["result"], extra: Partial<PageReport> = {}) =>
+        reports.push({ url: pageUrl, merchantId: merchant.id, origin, result, offers: 0, ...extra });
+      let page: FetchedPage;
+      try {
+        page = await fetchPage(pageUrl);
+      } catch (error) {
+        allLoaded = false;
+        const message = (error as Error).message;
+        log(`- ${merchant.name}: ${pageUrl} not readable (${message})`);
+        report(/robots\.txt|answered 40[13]|answered 429|bypass/.test(message) ? "blocked" : "error", { message: message.slice(0, 300) });
+        continue;
+      }
+      seen.add(page.url);
+      seen.add(pageUrl);
+      const finalUrl = normalizeUrl(page.url) !== pageUrl ? page.url : undefined;
+      if (!/html|text\/plain/i.test(page.contentType)) {
+        report("no-text", { finalUrl, message: `not a web page (${page.contentType || "unknown type"})` });
+        continue;
+      }
+      const text = htmlToText(page.body);
+      if (text.length < MIN_TEXT_CHARS) {
+        log(`- ${merchant.name}: ${page.url} has almost no text (probably built with JavaScript), skipped`);
+        report("no-text", { finalUrl, message: "The page has almost no text without JavaScript, so offers can't be read from it." });
+        continue;
+      }
+      const hash = shortHash(text);
+      const canUseAi = !aiDisabled && ai !== null && aiCalls < ai.budget;
+      const target: ExtractorName = canUseAi ? ai!.name : "rules";
+      const previous = state.pages[page.url];
+      if (previous?.hash === hash && (RANK[previous.extractor ?? "rules"] ?? 0) >= RANK[target]!) {
+        confirmed.add(page.url);
+        log(`- ${merchant.name}: ${page.url} unchanged`);
+        report("unchanged", { finalUrl, extractor: previous.extractor, offers: existingCount(pageUrl, page.url) });
+        continue;
+      }
+
+      const input = { merchant, url: page.url, text, today };
+      let used: ExtractorName = "rules";
+      let extracted;
+      if (canUseAi) {
+        aiCalls++;
+        try {
+          extracted = await ai!.extract(input);
+          used = ai!.name;
+        } catch (error) {
+          const status = error instanceof GitHubModelsError ? error.status : undefined;
+          log(`    ${ai!.name} failed for ${page.url} (${(error as Error).message}); using built-in rules`);
+          // Quota, permission or configuration problems won't fix themselves within this run.
+          if (status === undefined || [401, 403, 404, 413, 429].includes(status)) aiDisabled = true;
+        }
+      }
+      extracted ??= extractWithRules(input, merchants);
+
+      let kept = 0;
+      for (const raw of extracted) {
+        const { offer, reason } = acceptExtracted(raw, { merchant, merchants, pageUrl: page.url, pageText: text, today });
+        if (offer) {
+          offers.push(offer);
+          kept++;
+        } else {
+          rejected++;
+          log(`    rejected "${raw.title.slice(0, 60)}": ${reason}`);
+        }
+      }
+      reprocessed.add(page.url);
+      state.pages[page.url] = { merchantId: merchant.id, hash, extractor: used };
+      log(`- ${merchant.name}: ${page.url} read with ${used} → ${kept} offer(s) kept of ${extracted.length} found`);
+      report(kept > 0 ? "ok" : "no-offers", { finalUrl, extractor: used, offers: kept });
+    }
+    if (allLoaded) fullyChecked.set(merchant.id, seen);
+  }
+
+  // Forget hashes of pages no longer linked, so they are re-read if they come back.
+  for (const [url, entry] of Object.entries(state.pages)) {
+    const seen = fullyChecked.get(entry.merchantId);
+    if (seen && !seen.has(url)) delete state.pages[url];
+  }
+
+  log(`AI calls: ${aiCalls}. Offers kept: ${offers.length}. Rejected by verification: ${rejected}.`);
+
+  return {
+    offers: [...new Map(offers.map((o) => [o.id, o])).values()],
+    replaces: (offer) => {
+      if (!offer.id.startsWith("auto-")) return false;
+      if (reprocessed.has(offer.sourceUrl)) return true;
+      const seen = fullyChecked.get(offer.merchantId);
+      return seen !== undefined && !seen.has(offer.sourceUrl);
+    },
+    confirms: (offer) => confirmed.has(offer.sourceUrl),
+    reports,
+  };
+}
+
+export function createOfficialPagesAdapter(options: OfficialPagesOptions = {}): OfferAdapter {
+  return {
+    id: "official-pages",
+    source: "promotion pages linked from each merchant's and bank's official website",
+    enabled: true,
+    fetchOffers: (ctx) => refreshOfficialPages(ctx, options),
+  };
+}

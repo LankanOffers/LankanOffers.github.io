@@ -1,0 +1,37 @@
+name: Suggest an offer page
+description: A web page that lists current offers, for Lanka Offers to read automatically.
+title: "Offer page: "
+labels: ["data", "offer-page"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Pages listed in `src/data/offer-urls.json` are read every 3 hours and their offers are shown on the site.
+        Official merchant or bank pages work best. Please **don't** include personal details or pages behind a login.
+  - type: input
+    id: url
+    attributes:
+      label: Page URL (https)
+      placeholder: https://www.example.lk/promotions
+    validations:
+      required: true
+  - type: input
+    id: merchant
+    attributes:
+      label: Merchant or bank
+      description: Whose offers does the page show?
+      placeholder: e.g. Sampath Bank, Keells
+    validations:
+      required: true
+  - type: input
+    id: label
+    attributes:
+      label: Short label
+      placeholder: e.g. Card offers, Weekly deals
+  - type: checkboxes
+    id: confirm
+    attributes:
+      label: Checks
+      options:
+        - label: The page is public (no login needed) and lists current offers.
+          required: true

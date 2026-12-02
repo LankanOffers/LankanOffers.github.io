@@ -9,6 +9,7 @@
 import { readFile } from "node:fs/promises";
 import { fileURLToPath } from "node:url";
 import { DataValidationError, validateData } from "../src/data/validate";
+import { readSourceStatus, validateOfferUrls } from "../src/data/sources";
 import { colomboDate, isStale, offerStatus } from "../src/lib/dates";
 import type { MerchantType } from "../src/data/types";
 
@@ -27,6 +28,8 @@ async function main() {
     readJson("../src/data/offers.json"),
   ]);
   const { merchants, offers } = validateData(rawMerchants, rawOffers);
+  const offerUrls = validateOfferUrls(await readJson("../src/data/offer-urls.json"), merchants);
+  const pageStatus = readSourceStatus(await readJson("../src/data/source-status.json"));
   const today = colomboDate(new Date());
   const byId = new Map(merchants.map((m) => [m.id, m]));
 
@@ -55,6 +58,8 @@ async function main() {
   console.log(`Expired:  ${status.expired}`);
   console.log(`Stale (not expired, last verified > 14 days ago): ${stale.length}`);
   console.log(`Sample offers: ${samples}${samples > 0 ? " (the UI shows the sample-data banner)" : ""}`);
+  const checked = offerUrls.filter((u) => pageStatus[u.url]).length;
+  console.log(`Offer URLs: ${offerUrls.length} listed (${offerUrls.filter((u) => !u.enabled).length} paused, ${checked} checked so far)`);
 }
 
 main().catch((error: unknown) => {

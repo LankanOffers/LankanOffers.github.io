@@ -15,6 +15,39 @@ into a shop expecting a discount because of what this site says.
   anything that identifies a person.
 - **When unsure, leave it out.** A missing offer is better than a wrong one.
 
+## Automatically imported offers
+
+Offers with ids starting with `auto-` are written by the 3-hourly update workflow and are
+replaced on each run. To correct one, report it (below), or change the pages that are read
+(`src/data/offer-urls.json`, or `disabled` in `scripts/refresh/sources.json`). Editing the
+offer by hand won't stick.
+Offers without the `auto-` prefix are never changed by the automation.
+
+## Add a page that lists offers
+
+Pages listed in `src/data/offer-urls.json` are read every 3 hours, and their offers appear
+on the site with an "Auto-imported" badge. The **Offer sources** page shows how each one is
+doing.
+
+```bash
+npm run url:check -- https://www.example.lk/promotions   # preview the offers it would find (writes nothing)
+npm run url:add -- https://www.example.lk/promotions --label "Promotions"
+npm run url:list                                         # every listed page with its last result
+```
+
+`url:add` works out the merchant from the URL when the page is on a merchant's own website.
+For any other site, pass `--merchant <id>`. Then commit `src/data/offer-urls.json` and open a
+pull request. Once it's merged, the page is read straight away. You can also suggest a page
+with the **Suggest an offer page** issue form.
+
+| Field | Required | Notes |
+| --- | --- | --- |
+| `url` | yes | https only. Must be unique (compared without `#fragment` or trailing slash) |
+| `merchantId` | when not inferable | An id from `merchants.json`. Needed for pages that aren't on the merchant's own site |
+| `label` | no | Short name shown on the site, e.g. "Card offers" |
+| `enabled` | no | `false` keeps the entry but stops reading it (shown as "Paused") |
+| `notes` | no | Shown under the entry on the Offer sources page |
+
 ## Report a problem
 
 Use the issue forms:

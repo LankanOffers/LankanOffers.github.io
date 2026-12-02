@@ -4,11 +4,14 @@
  *  - checks robots.txt before fetching and refuses disallowed paths,
  *  - waits at least 2 seconds between requests to the same host,
  *  - never sends cookies or credentials, and never tries to get around
- *    logins, paywalls, CAPTCHAs or bot protection (a 401/403/429 is a stop sign).
+ *    logins, paywalls, CAPTCHAs or bot protection (a 401/403/429 is a stop sign),
+ *  - times out after 20 seconds and reads at most 3 MB.
  */
 const MIN_DELAY_MS = 2_000;
-const contact = process.env.REFRESH_CONTACT_URL ?? "https://github.com";
-export const USER_AGENT = `LankaOffersBot/0.1 (+${contact})`;
+const TIMEOUT_MS = 20_000;
+const MAX_BYTES = 3_000_000;
+const contact = process.env.REFRESH_CONTACT_URL || "https://github.com";
+export const USER_AGENT = `LankaOffersBot/0.2 (+${contact})`;
 
 const lastRequestAt = new Map<string, number>();
 const robotsCache = new Map<string, string[]>();
@@ -48,34 +51,53 @@ export function parseDisallows(robotsTxt: string, agent = "lankaoffersbot"): str
   return disallows;
 }
 
+async function timedFetch(url: URL | string, accept: string): Promise<Response> {
+  return fetch(url, {
+    headers: { "User-Agent": USER_AGENT, Accept: accept, "Accept-Language": "en-LK,en;q=0.9" },
+    credentials: "omit",
+    redirect: "follow",
+    signal: AbortSignal.timeout(TIMEOUT_MS),
+  });
+}
+
 async function isAllowed(url: URL): Promise<boolean> {
   let rules = robotsCache.get(url.origin);
   if (!rules) {
     await rateLimit(url.host);
-    const res = await fetch(new URL("/robots.txt", url.origin), {
-      headers: { "User-Agent": USER_AGENT },
-      credentials: "omit",
-      redirect: "follow",
-    });
-    rules = res.ok ? parseDisallows(await res.text()) : [];
+    try {
+      const res = await timedFetch(new URL("/robots.txt", url.origin), "text/plain");
+      // A 401/403 on robots.txt itself means "keep out" (RFC 9309); a 404 means no rules.
+      if (res.status === 401 || res.status === 403) rules = ["/"];
+      else rules = res.ok ? parseDisallows(await res.text()) : [];
+    } catch {
+      rules = [];
+    }
     robotsCache.set(url.origin, rules);
   }
   return !rules.some((prefix) => url.pathname.startsWith(prefix));
 }
 
-export async function politeFetch(input: string, accept = "text/html,application/json"): Promise<string> {
+export interface FetchedPage {
+  /** Final URL after redirects. */
+  url: string;
+  contentType: string;
+  body: string;
+}
+
+export async function politeFetch(input: string, accept = "text/html,application/xhtml+xml,application/json"): Promise<FetchedPage> {
   const url = new URL(input);
   if (url.protocol !== "https:") throw new Error(`Refusing non-https URL: ${input}`);
   if (!(await isAllowed(url))) throw new Error(`robots.txt disallows ${url.pathname} on ${url.host}`);
   await rateLimit(url.host);
-  const res = await fetch(url, {
-    headers: { "User-Agent": USER_AGENT, Accept: accept },
-    credentials: "omit",
-    redirect: "follow",
-  });
+  const res = await timedFetch(url, accept);
   if ([401, 403, 429].includes(res.status)) {
     throw new Error(`${url.host} answered ${res.status}. Stopping: do not try to bypass access controls.`);
   }
   if (!res.ok) throw new Error(`${url.href} answered ${res.status}`);
-  return res.text();
+  const finalUrl = new URL(res.url || url.href);
+  if (finalUrl.protocol !== "https:") throw new Error(`${url.href} redirected to non-https ${finalUrl.href}`);
+  const length = Number(res.headers.get("content-length") ?? 0);
+  if (length > MAX_BYTES) throw new Error(`${url.href} is too large (${length} bytes)`);
+  const body = await res.text();
+  return { url: finalUrl.href, contentType: res.headers.get("content-type") ?? "", body: body.slice(0, MAX_BYTES) };
 }

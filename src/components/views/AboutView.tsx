@@ -1,5 +1,6 @@
 "use client";
 
+import Link from "next/link";
 import type { ReactNode } from "react";
 import { useApp } from "../AppProvider";
 import { ExternalIcon } from "../Icons";
@@ -44,6 +45,12 @@ export function AboutView() {
       <Block title={t("about.disclaimerTitle")}>
         <p>{t("about.disclaimer")}</p>
         <p className="rounded-xl bg-warning-soft p-3 text-sm font-medium text-warning">{t("about.sample")}</p>
+      </Block>
+      <Block title={t("about.autoTitle")}>
+        <p>{t("about.auto")}</p>
+        <Link href="/sources/" className="inline-flex min-h-11 items-center font-semibold text-accent underline-offset-2 hover:underline">
+          {t("nav.sources")}
+        </Link>
       </Block>
       <Block title={t("about.reportTitle")}>
         <p>{t("about.report")}</p>

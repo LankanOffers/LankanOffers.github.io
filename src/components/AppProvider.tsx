@@ -13,6 +13,8 @@ interface AppContextValue {
   setLocale: (locale: Locale) => void;
   t: Translate;
   today: string;
+  /** When this copy of the site was built (ISO timestamp). */
+  builtAt: string;
   merchants: readonly Merchant[];
   merchantsById: ReadonlyMap<string, Merchant>;
   favourites: string[];
@@ -28,10 +30,12 @@ const AppContext = createContext<AppContextValue | null>(null);
 export function AppProvider({
   merchants,
   buildToday,
+  builtAt,
   children,
 }: {
   merchants: Merchant[];
   buildToday: string;
+  builtAt: string;
   children: ReactNode;
 }) {
   const today = useToday(buildToday);
@@ -72,6 +76,7 @@ export function AppProvider({
       setLocale,
       t,
       today,
+      builtAt,
       merchants,
       merchantsById,
       favourites,
@@ -80,7 +85,7 @@ export function AppProvider({
       setMyCards: setMyCardsRaw,
       storagePersistent,
     }),
-    [locale, setLocale, t, today, merchants, merchantsById, favourites, toggleFavourite, myCards, setMyCardsRaw, storagePersistent],
+    [locale, setLocale, t, today, builtAt, merchants, merchantsById, favourites, toggleFavourite, myCards, setMyCardsRaw, storagePersistent],
   );
 
   return <AppContext.Provider value={value}>{children}</AppContext.Provider>;
