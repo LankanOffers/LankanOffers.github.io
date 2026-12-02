@@ -63,9 +63,12 @@ export function extractLinks(html: string, baseUrl: string): PageLink[] {
   const anchor = /<a\b[^>]*?\bhref\s*=\s*(?:"([^"]*)"|'([^']*)'|([^\s>]+))[^>]*>([\s\S]*?)<\/a>/gi;
   for (const match of html.matchAll(anchor)) {
     const href = decodeEntities((match[1] ?? match[2] ?? match[3] ?? "").trim());
-    if (!href || href.startsWith("#") || /^(?:javascript|mailto|tel):/i.test(href)) continue;
+    if (!href || href.startsWith("#") || /^(?:javascript|mailto|tel):/i.test(href) || /\{\{|\}\}/.test(href)) continue;
     try {
-      const url = new URL(href, baseUrl);
+      let url = new URL(href, baseUrl);
+      // Some sites write absolute URLs as relative ones ("/https://site/x"); use the embedded URL.
+      const embedded = /^\/+(https?:\/\/.+)$/i.exec(url.pathname + url.search);
+      if (embedded) url = new URL(embedded[1]!.replace(/^(https?:)\/+/i, "$1//"));
       if (url.protocol !== "https:" && url.protocol !== "http:") continue;
       url.hash = "";
       links.push({ url: url.href, text: htmlToText(match[4] ?? "").replace(/\s+/g, " ").slice(0, 120) });

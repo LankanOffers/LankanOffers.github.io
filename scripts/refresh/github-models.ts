@@ -36,31 +36,44 @@ export function createGitHubModelsExtractor(options: { token: string; model?: st
     if (page.text.length > GITHUB_MODELS_MAX_CHARS) {
       options.log?.(`    note: ${page.url} has ${page.text.length} characters of text; GitHub Models read the first ${GITHUB_MODELS_MAX_CHARS}.`);
     }
-    const res = await doFetch(GITHUB_MODELS_ENDPOINT, {
-      method: "POST",
-      headers: {
-        Authorization: `Bearer ${options.token}`,
-        Accept: "application/vnd.github+json",
-        "Content-Type": "application/json",
-        "X-GitHub-Api-Version": "2022-11-28",
-      },
-      body: JSON.stringify({
-        model,
-        temperature: 0,
-        max_tokens: 3000,
-        response_format: { type: "json_object" },
-        messages: [
-          { role: "system", content: SYSTEM_PROMPT + JSON_INSTRUCTIONS },
-          { role: "user", content: buildUserMessage(page, pageText) },
-        ],
-      }),
-      signal: AbortSignal.timeout(90_000),
+    const body = JSON.stringify({
+      model,
+      temperature: 0,
+      max_tokens: 3000,
+      response_format: { type: "json_object" },
+      messages: [
+        { role: "system", content: SYSTEM_PROMPT + JSON_INSTRUCTIONS },
+        { role: "user", content: buildUserMessage(page, pageText) },
+      ],
     });
+    const post = (url: string) =>
+      doFetch(url, {
+        method: "POST",
+        headers: {
+          Authorization: `Bearer ${options.token}`,
+          Accept: "application/vnd.github+json",
+          "Content-Type": "application/json",
+          "X-GitHub-Api-Version": "2022-11-28",
+        },
+        body,
+        // A redirect followed automatically would turn the POST into a GET; re-POST instead.
+        redirect: "manual",
+        signal: AbortSignal.timeout(90_000),
+      });
+    let res = await post(GITHUB_MODELS_ENDPOINT);
+    const location = res.headers.get("location");
+    if (res.status >= 300 && res.status < 400 && location) res = await post(new URL(location, GITHUB_MODELS_ENDPOINT).href);
+    const raw = await res.text().catch(() => "");
     if (!res.ok) {
-      const detail = (await res.text().catch(() => "")).slice(0, 200);
-      throw new GitHubModelsError(`GitHub Models answered ${res.status}${detail ? `: ${detail}` : ""}`, res.status);
+      throw new GitHubModelsError(`GitHub Models answered ${res.status}${raw ? `: ${raw.slice(0, 200)}` : ""}`, res.status);
     }
-    const data = (await res.json()) as { choices?: { message?: { content?: string }; finish_reason?: string }[] };
+    let data: { choices?: { message?: { content?: string }; finish_reason?: string }[] };
+    try {
+      data = JSON.parse(raw) as typeof data;
+    } catch {
+      const type = res.headers.get("content-type") ?? "unknown type";
+      throw new GitHubModelsError(`GitHub Models answered ${res.status} with a non-JSON body (${type}): ${JSON.stringify(raw.slice(0, 80))}`, 502);
+    }
     const choice = data.choices?.[0];
     if (!choice?.message?.content) throw new GitHubModelsError("GitHub Models returned no content", 502);
     if (choice.finish_reason === "length") throw new GitHubModelsError("GitHub Models answer was cut off", 502);

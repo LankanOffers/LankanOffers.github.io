@@ -8,7 +8,7 @@ import { acceptExtracted, createClaudeExtractor, shortHash, type Extractor } fro
 import { createGitHubModelsExtractor, GitHubModelsError } from "../github-models";
 import { extractLinks, htmlToText } from "../html";
 import { politeFetch, type FetchedPage } from "../http";
-import { extractWithRules } from "../rules";
+import { extractWithRules, RULES_ID } from "../rules";
 import type { AdapterContext, AdapterResult, OfferAdapter, PageReport } from "../types";
 
 /**
@@ -42,7 +42,7 @@ export async function loadSources(path = SOURCES_FILE): Promise<SourcesConfig> {
 /** Pages with less text than this are probably rendered by JavaScript; nothing to read. */
 const MIN_TEXT_CHARS = 200;
 
-export type ExtractorName = "claude" | "github-models" | "rules";
+export type ExtractorName = "claude" | "github-models" | typeof RULES_ID;
 
 export interface AiExtractor {
   name: Exclude<ExtractorName, "rules">;
@@ -52,6 +52,12 @@ export interface AiExtractor {
 }
 
 const RANK: Record<string, number> = { rules: 0, "github-models": 1, claude: 1 };
+const rankOf = (name: string | undefined) => RANK[(name ?? "rules").split("@")[0]!] ?? 0;
+/** Pages read with an older version of the rules are read again. */
+const isOutdated = (name: string | undefined) => (name ?? "rules").startsWith("rules") && name !== RULES_ID;
+/** Errors that mean AI won't work for the rest of this run (quota, permission, configuration). */
+const FATAL_AI_STATUS = [401, 403, 404, 413, 429];
+const MAX_AI_FAILURES = 3;
 
 /** Picks the AI extractor from the environment (REFRESH_EXTRACTOR=auto|claude|github-models|rules). */
 export function chooseAiExtractor(env: Record<string, string | undefined> = process.env, log: (line: string) => void = () => {}): AiExtractor | null {
@@ -97,6 +103,7 @@ export async function refreshOfficialPages(ctx: AdapterContext, options: Officia
   const fullyChecked = new Map<string, Set<string>>();
   let aiCalls = 0;
   let aiDisabled = ai === null;
+  let aiFailures = 0;
   let rejected = 0;
 
   const reports: PageReport[] = [];
@@ -162,9 +169,9 @@ export async function refreshOfficialPages(ctx: AdapterContext, options: Officia
       }
       const hash = shortHash(text);
       const canUseAi = !aiDisabled && ai !== null && aiCalls < ai.budget;
-      const target: ExtractorName = canUseAi ? ai!.name : "rules";
+      const target: ExtractorName = canUseAi ? ai!.name : RULES_ID;
       const previous = state.pages[page.url];
-      if (previous?.hash === hash && (RANK[previous.extractor ?? "rules"] ?? 0) >= RANK[target]!) {
+      if (previous?.hash === hash && !isOutdated(previous.extractor) && rankOf(previous.extractor) >= rankOf(target)) {
         confirmed.add(page.url);
         log(`- ${merchant.name}: ${page.url} unchanged`);
         report("unchanged", { finalUrl, extractor: previous.extractor, offers: existingCount(pageUrl, page.url) });
@@ -172,18 +179,24 @@ export async function refreshOfficialPages(ctx: AdapterContext, options: Officia
       }
 
       const input = { merchant, url: page.url, text, today };
-      let used: ExtractorName = "rules";
+      let used: ExtractorName = RULES_ID;
       let extracted;
       if (canUseAi) {
         aiCalls++;
         try {
           extracted = await ai!.extract(input);
           used = ai!.name;
+          aiFailures = 0;
         } catch (error) {
           const status = error instanceof GitHubModelsError ? error.status : undefined;
+          aiFailures++;
           log(`    ${ai!.name} failed for ${page.url} (${(error as Error).message}); using built-in rules`);
-          // Quota, permission or configuration problems won't fix themselves within this run.
-          if (status === undefined || [401, 403, 404, 413, 429].includes(status)) aiDisabled = true;
+          // Quota, permission or configuration problems won't fix themselves within this run;
+          // other errors (a bad answer for one page) only stop AI after repeated failures.
+          if ((status !== undefined && FATAL_AI_STATUS.includes(status)) || aiFailures >= MAX_AI_FAILURES) {
+            aiDisabled = true;
+            log(`    ${ai!.name} switched off for the rest of this run`);
+          }
         }
       }
       extracted ??= extractWithRules(input, merchants);

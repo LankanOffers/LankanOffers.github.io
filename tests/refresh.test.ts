@@ -364,7 +364,7 @@ describe("GitHub Models extractor", () => {
     );
     expect(result.offers.length).toBeGreaterThanOrEqual(4);
     expect(lines.some((l) => l.includes("github-models failed") && l.includes("429"))).toBe(true);
-    expect(state.pages["https://www.sampath.lk/card-offers"]?.extractor).toBe("rules");
+    expect(state.pages["https://www.sampath.lk/card-offers"]?.extractor).toBe("rules@2");
 
     // Next run with a working AI: the page is upgraded even though its text is unchanged.
     let aiCalls = 0;
@@ -394,5 +394,127 @@ describe("confirming unchanged pages", () => {
     const other = makeOffer({ id: "auto-keells-y", isSample: false, lastVerified: "2026-11-01", sourceUrl: "https://a.lk/q" });
     const { offers } = applyResults([old, other], [{ offers: [], confirms: (o) => o.sourceUrl === "https://a.lk/p" }], TODAY);
     expect(offers.map((o) => o.lastVerified)).toEqual([TODAY, "2026-11-01"]);
+  });
+});
+
+// ---------------------------------------------------------------------------
+// Regression: junk produced by the first live run (2026-12-02)
+// ---------------------------------------------------------------------------
+import { isGoodTitle, looksLikeProductList, RULES_ID } from "../scripts/refresh/rules";
+
+describe("rules reject what the first live run wrongly imported", () => {
+  const singer = merchants.find((m) => m.id === "singer") as Merchant;
+  const seylan = merchants.find((m) => m.id === "seylan") as Merchant;
+  const lolc = merchants.find((m) => m.id === "lolc-finance") as Merchant;
+  const run = (merchant: Merchant, text: string) => extractWithRules({ merchant, url: "https://x.lk/p", text, today: TODAY }, merchants);
+
+  it("skips product catalogues whose % labels are computed from prices", () => {
+    const catalogue = Array.from({ length: 12 }, (_, i) =>
+      [`Samsung 55" Smart TV Model ${i}`, `Rs 289,999`, `Rs 299,999`, `3.33% off`].join("\n"),
+    ).join("\n");
+    expect(looksLikeProductList(catalogue.split("\n"))).toBe(true);
+    expect(run(singer, catalogue)).toEqual([]);
+  });
+
+  it("skips banner fragments, buttons and computed percentages", () => {
+    const page = `Card Promotions
+Discount Range
+Up to 80%
+Up to 60%
+View Deals
+Get 40% off
+only.
+Applicable on purchases made using LOLC Credit Cards.
+Rs 19,999
+Save 16% off now
+${"Lorem ipsum text about our services. ".repeat(10)}`;
+    expect(run(seylan, page)).toEqual([]);
+    expect(run(lolc, page)).toEqual([]);
+  });
+
+  it("isGoodTitle", () => {
+    for (const bad of ["Rs 289,999", "Discount Range", "Up to 60%", "View Deals", "only.", "36 months Solar Terms and Conditions", "applicable on purchases"]) {
+      expect(isGoodTitle(bad), bad).toBe(false);
+    }
+    for (const good of ["Weekend Grocery Savings", "Fuel Cashback", "Pizza Hut Tuesday Deal", "Christmas Gift Voucher Savings"]) {
+      expect(isGoodTitle(good), good).toBe(true);
+    }
+  });
+
+  it("pages read with older rules are read again", async () => {
+    const state = emptyState();
+    const text = BANK_PAGE;
+    const fetchPage = async (url: string) => ({
+      url: url.replace(/\/$/, ""),
+      contentType: "text/html",
+      body: url.includes("card-offers") ? `<div>${text.replace(/\n/g, "</div><div>")}</div>` : `<a href="/card-offers">Card Offers</a>`,
+    });
+    const ctx = { merchants: [sampath], existing: [], state, today: TODAY, log: () => {} };
+    const options = { ai: null, fetchPage, sources: { maxPagesPerSource: 3, disabled: [] } };
+    await refreshOfficialPages(ctx, options);
+    const url = "https://www.sampath.lk/card-offers";
+    expect(state.pages[url]?.extractor).toBe(RULES_ID);
+    state.pages[url] = { ...state.pages[url]!, extractor: "rules" }; // as written by the first live run
+    const again = await refreshOfficialPages(ctx, options);
+    expect(again.reports?.[0]?.result).toBe("ok");
+    expect(state.pages[url]?.extractor).toBe(RULES_ID);
+  });
+});
+
+describe("discovery and links: problems seen on live sites", () => {
+  it("ignores unfilled template links and product pages", () => {
+    const links = extractLinks(
+      `<a href="https://cargillsonline.com/ProductDetails/{{removeExp(cat.NAME)}}/{{x}}">Offer</a>
+       <a href="/products?offers=1">Offers</a><a href="/promotions">Promotions</a>`,
+      "https://cargillsonline.com/",
+    );
+    expect(links.map((l) => l.url)).toEqual(["https://cargillsonline.com/products?offers=1", "https://cargillsonline.com/promotions"]);
+    expect(discoverPromoPages(links, "https://cargillsonline.com", 3)).toEqual(["https://cargillsonline.com/promotions"]);
+  });
+
+  it("repairs absolute URLs written as relative links", () => {
+    const links = extractLinks(`<a href="/https://www.seylan.lk/promotions/cards">Card promotions</a>`, "https://www.seylan.lk/");
+    expect(links[0]?.url).toBe("https://www.seylan.lk/promotions/cards");
+  });
+});
+
+describe("GitHub Models: answers that are not JSON", () => {
+  const page = { merchant: keells, url: "https://www.keellssuper.com/promotions", text: PAGE_TEXT, today: TODAY };
+
+  it("reports the status and body instead of a JSON parse error", async () => {
+    const plain = (async () => new Response("OK\n", { status: 200, headers: { "content-type": "text/plain" } })) as unknown as typeof fetch;
+    await expect(createGitHubModelsExtractor({ token: "t", fetchImpl: plain })(page)).rejects.toThrow(/non-JSON body \(text\/plain\): "OK\\n"/);
+  });
+
+  it("re-POSTs to a redirect target instead of turning the request into a GET", async () => {
+    const calls: { url: string; method?: string }[] = [];
+    const redirecting = (async (url: string, init: RequestInit) => {
+      calls.push({ url, method: init.method });
+      if (calls.length === 1) return new Response(null, { status: 307, headers: { location: "https://models.example/inference/chat/completions" } });
+      return new Response(JSON.stringify({ choices: [{ finish_reason: "stop", message: { content: '{"offers":[]}' } }] }), { status: 200 });
+    }) as unknown as typeof fetch;
+    await expect(createGitHubModelsExtractor({ token: "t", fetchImpl: redirecting })(page)).resolves.toEqual([]);
+    expect(calls).toEqual([
+      { url: GITHUB_MODELS_ENDPOINT, method: "POST" },
+      { url: "https://models.example/inference/chat/completions", method: "POST" },
+    ]);
+  });
+
+  it("keeps using AI after one bad answer, and stops after repeated failures", async () => {
+    let calls = 0;
+    const flaky = { name: "github-models" as const, extract: async () => { calls++; throw new Error("bad answer"); }, budget: 10 };
+    const pages = ["a", "b", "c", "d", "e"].map((p) => `https://www.sampath.lk/offers-${p}`);
+    const fetchPage = async (url: string) => ({
+      url,
+      contentType: "text/html",
+      body: url === "https://www.sampath.lk" ? pages.map((p) => `<a href="${p}">Card offers ${p}</a>`).join("") : `<p>${BANK_PAGE.replace(/\n/g, "</p><p>")} ${url}</p>`,
+    });
+    const lines: string[] = [];
+    await refreshOfficialPages(
+      { merchants: [sampath], existing: [], state: emptyState(), today: TODAY, log: (l) => lines.push(l) },
+      { ai: flaky, fetchPage, sources: { maxPagesPerSource: 5, disabled: [] } },
+    );
+    expect(calls).toBe(3);
+    expect(lines.some((l) => l.includes("switched off for the rest of this run"))).toBe(true);
   });
 });

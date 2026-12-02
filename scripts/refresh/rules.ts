@@ -28,7 +28,7 @@ const FREE_DELIVERY = /free\s+(?:home\s+)?(?:delivery|shipping)/i;
 const BOGO = /buy\s+(\d|one|two|three)\s+(?:and\s+)?get\s+(\d|one|two)(?:\s+free)?/i;
 const CASHBACK = /cash\s?back/i;
 
-const MIN_SPEND = /(?:min(?:imum)?\.?\s+(?:spend|bill|transaction|purchase|order)(?:\s+(?:value|amount|of))?|spend(?:ing)?\s+(?:over|above|more than))[^\d]{0,15}(?:LKR|Rs\.?)?\s?(\d{1,3}(?:,\d{3})+|\d{3,})/i;
+const MIN_SPEND = /(?:min(?:imum)?\.?\s+(?:spend|bill|transaction|purchase|order)(?:\s+(?:value|amount|of))?|spend(?:ing)?\s+(?:over|above|more than)|(?:above|over|exceeding|more than)(?=\s*(?:LKR|Rs)))[^\d]{0,15}(?:LKR|Rs\.?)?\s?(\d{1,3}(?:,\d{3})+|\d{3,})/i;
 const CAP = /(?:max(?:imum)?|capped\s+at|up\s?to\s+a\s+max(?:imum)?\s+of)\s+(?:discount|savings?|cash\s?back)?\s*(?:of\s+)?(?:LKR|Rs\.?)\s?(\d{1,3}(?:,\d{3})+|\d{3,})/i;
 
 function toNumber(value: string | undefined): number | null {
@@ -124,7 +124,12 @@ function detect(line: string): Detected | null {
   const pct = PERCENT_OFF.exec(line) ?? UP_TO_PERCENT.exec(line);
   if (pct) {
     const value = Number(pct[1]);
-    if (value > 0 && value <= 100) return { kind: CASHBACK.test(line) ? "cashback" : "percent", percent: value, amount: null, months: null };
+    // 3.33% or 4.35% are worked out from prices (catalogue labels), not advertised promotions.
+    const advertised = /^\d+(?:\.5)?$/.test(pct[1]!);
+    const strongWording = PERCENT_OFF.test(line) || CASHBACK.test(line) || /cards?\b/i.test(line);
+    if (value > 0 && value <= 100 && advertised && strongWording) {
+      return { kind: CASHBACK.test(line) ? "cashback" : "percent", percent: value, amount: null, months: null };
+    }
   }
   const amount = AMOUNT_OFF.exec(line);
   if (amount) return { kind: CASHBACK.test(line) ? "cashback" : "flat", percent: null, amount: toNumber(amount[1]), months: null };
@@ -139,8 +144,38 @@ function detect(line: string): Detected | null {
 
 const MAX_OFFERS_PER_PAGE = 25;
 
+/**
+ * Bump when the rules change, so pages read with older rules are read again
+ * (otherwise unchanged pages keep the offers the old rules produced).
+ */
+export const RULES_ID = "rules@2";
+
+const PRICE = /(?:Rs\.?|LKR|US\$|USD)\s?\d[\d,]*(?:\.\d+)?/gi;
+
+/** Product catalogues show many prices; their "% off" labels are price tags, not promotions. */
+export function looksLikeProductList(lines: readonly string[]): boolean {
+  const priceLines = lines.filter((l) => (l.match(PRICE) ?? []).length > 0 && l.length < 60).length;
+  return priceLines >= 8 && priceLines / Math.max(lines.length, 1) > 0.12;
+}
+
+const GENERIC_TITLE = /^(?:view|see|read|learn|shop|click|discover|explore|find|more|details|terms|conditions|t&cs?|only|offers?|promotions?|deals?|discount(?:s| range)?|sale|up\s?to\b|valid|applicable|available|enjoy|get|save|from|starting)\b/i;
+
+/** A title a person would recognise as an offer name, not a price, button or sentence fragment. */
+export function isGoodTitle(title: string): boolean {
+  const t = title.trim();
+  if (t.length < 10 || t.length > 90) return false;
+  if (t.split(/\s+/).length < 2) return false;
+  if ((t.match(/\p{L}/gu) ?? []).length < 8) return false;
+  if (/^[\p{Ll}]/u.test(t)) return false; // starts mid-sentence
+  if (GENERIC_TITLE.test(t)) return false;
+  if (/terms\s*(?:and|&)\s*conditions/i.test(t)) return false;
+  const withoutPrices = t.replace(PRICE, "").replace(/[\d%.,\s-]/g, "");
+  return withoutPrices.length >= 8;
+}
+
 export function extractWithRules({ merchant, text, today }: PageInput, merchants: readonly Merchant[]): ExtractedOffer[] {
   const lines = text.split("\n").map((l) => l.trim()).filter(Boolean);
+  if (looksLikeProductList(lines)) return [];
   const offers: ExtractedOffer[] = [];
   const titles = new Set<string>();
 
@@ -161,7 +196,8 @@ export function extractWithRules({ merchant, text, today }: PageInput, merchants
     const validFrom = dates.length >= 2 || (dates.length === 1 && startsWord && !/until|till|upto|up to|valid to|ends?|expir/i.test(block)) ? dates[0]! : null;
     const validUntil = dates.length >= 2 ? dates[1]! : dates.length === 1 && !validFrom ? dates[0]! : null;
 
-    const title = shorten(titleLine ?? line, 80);
+    const title = shorten(titleLine && isGoodTitle(titleLine) ? titleLine : line, 80);
+    if (!isGoodTitle(title)) continue;
     const key = `${title.toLowerCase()}|${validUntil ?? ""}`;
     if (titles.has(key)) continue;
     titles.add(key);
@@ -173,6 +209,13 @@ export function extractWithRules({ merchant, text, today }: PageInput, merchants
       /in[-\s]?store|outlets?|branches|showrooms?/i.test(block) ? "in_store" : null,
     ].filter(Boolean) as ("online" | "in_store" | "app")[];
 
+    const banks = findMentions(block, merchants, "bank");
+    const shops = merchant.type === "bank" ? findMentions(block, merchants, "shop") : [];
+    const minSpend = toNumber(MIN_SPEND.exec(block)?.[1]);
+    // Without a date, a card, a partner or a minimum spend, a matched line is usually a banner
+    // fragment ("Up to 60%"), not an offer a shopper can act on.
+    if (dates.length === 0 && banks.length === 0 && cardTypes.length === 0 && shops.length === 0 && minSpend === null) continue;
+
     offers.push({
       title,
       description: shorten(titleLine ? line : block, 280),
@@ -180,10 +223,10 @@ export function extractWithRules({ merchant, text, today }: PageInput, merchants
       discountPercent: found.percent,
       discountAmountLKR: found.amount,
       emiMonths: found.months,
-      minSpendLKR: toNumber(MIN_SPEND.exec(block)?.[1]),
+      minSpendLKR: minSpend,
       maxDiscountLKR: toNumber(CAP.exec(block)?.[1]),
-      banks: findMentions(block, merchants, "bank").map((id) => merchants.find((m) => m.id === id)!.name),
-      merchants: merchant.type === "bank" ? findMentions(block, merchants, "shop").map((id) => merchants.find((m) => m.id === id)!.name) : [],
+      banks: banks.map((id) => merchants.find((m) => m.id === id)!.name),
+      merchants: shops.map((id) => merchants.find((m) => m.id === id)!.name),
       cardTypes,
       days: findDays(block),
       channel,

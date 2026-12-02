@@ -23,7 +23,7 @@ on:
     branches: [main]
     paths:
       - src/data/offer-urls.json
-      - scripts/refresh/sources.json
+      - scripts/refresh/** # a change to how pages are read takes effect straight away
   workflow_dispatch:
 
 permissions:

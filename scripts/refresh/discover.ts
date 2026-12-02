@@ -15,6 +15,8 @@ const POSITIVE: [RegExp, number][] = [
 ];
 
 const NEGATIVE = /login|log-in|sign[-_ ]?(in|up)|register|account|cart|checkout|basket|wishlist|careers?|jobs|vacanc|investor|annual[-_ ]report|privacy|cookie|terms|faq|contact/i;
+/** Product catalogues and unfilled page templates ({{…}}) are never offer pages. */
+const NOT_OFFER_PAGE = /\/(?:products?|product-?details|productdetails|items?|category|categories|cart|search)(?:\/|$)|\{\{|\}\}|%7B%7B/i;
 const NON_PAGE_FILE = /\.(?:pdf|jpe?g|png|gif|webp|zip|docx?|xlsx?)$/i;
 
 function siteKey(hostname: string): string {
@@ -33,7 +35,7 @@ export function isSameSite(url: string, homepage: string): boolean {
 
 export function scoreLink(link: PageLink): number {
   const pathname = new URL(link.url).pathname;
-  if (NON_PAGE_FILE.test(pathname)) return 0;
+  if (NON_PAGE_FILE.test(pathname) || NOT_OFFER_PAGE.test(pathname)) return 0;
   let decoded = pathname;
   try {
     decoded = decodeURIComponent(pathname);
