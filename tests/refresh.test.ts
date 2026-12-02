@@ -366,7 +366,7 @@ describe("GitHub Models extractor", () => {
     // Only Sampath is in this run's merchant list, so the Singer instalment offer has no named partner.
     expect(result.offers.length).toBeGreaterThanOrEqual(3);
     expect(lines.some((l) => l.includes("github-models failed") && l.includes("429"))).toBe(true);
-    expect(state.pages["https://www.sampath.lk/card-offers"]?.extractor).toBe("rules@2");
+    expect(state.pages["https://www.sampath.lk/card-offers"]?.extractor).toBe(RULES_ID);
 
     // Next run with a working AI: the page is upgraded even though its text is unchanged.
     let aiCalls = 0;
@@ -645,7 +645,7 @@ describe("real page layouts", () => {
   it("name and heading helpers", () => {
     expect(cleanName('## slug}}">ORIENT HOTEL BANDARAWELA')).toBe("Orient Hotel Bandarawela");
     expect(cleanName("## DSI OFFER")).toBe("DSI Offer");
-    for (const generic of ["Credit Card Offers දීමනා", "Aloka Offers", "Related Promotions", "Packages are as follows", "Card Promotions"]) {
+    for (const generic of ["Credit Card Offers දීමනා", "Aloka Offers", "Related Promotions", "Packages are as follows", "Card Promotions", "Share your feedback", "Subscribe to our newsletter"]) {
       expect(isGenericHeading(generic), generic).toBe(true);
     }
     for (const name of ["Singer Mega", "ARPICO FURNITURE", "Hotel Galadari", "Pizza Hut Tuesday Deal"]) expect(isNameLike(name), name).toBe(true);

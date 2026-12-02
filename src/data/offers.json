@@ -1,1 +1,1443 @@
-[]
+[
+  {
+    "id": "auto-peoples-bank-14c9453834",
+    "merchantId": "peoples-bank",
+    "title": "SriLankan Airlines – 20% off",
+    "description": "Discount: 20% off on return tickets to Colombo and all SriLankan Airlines direct destinations Travel Period: 01st Feb 2027 – 15th Nov 2027",
+    "kind": "percent",
+    "discountPercent": 20,
+    "bankIds": [
+      "peoples-bank"
+    ],
+    "merchantIds": [],
+    "channel": [
+      "in_store"
+    ],
+    "category": "travel",
+    "validFrom": "2027-02-01",
+    "validUntil": "2027-11-15",
+    "sourceUrl": "https://www.peoplesbank.lk/promotion-category/travel/",
+    "lastVerified": "2026-12-03",
+    "terms": "Imported automatically from the official page. Check it before you buy.",
+    "isSample": false
+  },
+  {
+    "id": "auto-seylan-8b05ad832f",
+    "merchantId": "seylan",
+    "title": "Galis – 20% off",
+    "description": "20% off for Seylan Credit Cards & 10% Debit Cards",
+    "kind": "percent",
+    "discountPercent": 20,
+    "bankIds": [
+      "seylan"
+    ],
+    "merchantIds": [],
+    "cardTypes": [
+      "credit",
+      "debit"
+    ],
+    "channel": [
+      "in_store"
+    ],
+    "category": "other",
+    "validFrom": null,
+    "validUntil": null,
+    "sourceUrl": "https://www.seylan.lk/promotions/cards",
+    "lastVerified": "2026-12-03",
+    "terms": "Imported automatically from the official page. Check it before you buy.",
+    "isSample": false
+  },
+  {
+    "id": "auto-seylan-c95ece5478",
+    "merchantId": "seylan",
+    "title": "Prasad Textiles – 10% off",
+    "description": "Enjoy 10% off with your Seylan Credit & 10% off for Debit Cards",
+    "kind": "percent",
+    "discountPercent": 10,
+    "bankIds": [
+      "seylan"
+    ],
+    "merchantIds": [],
+    "cardTypes": [
+      "debit"
+    ],
+    "channel": [
+      "in_store"
+    ],
+    "category": "other",
+    "validFrom": null,
+    "validUntil": null,
+    "sourceUrl": "https://www.seylan.lk/promotions/cards",
+    "lastVerified": "2026-12-03",
+    "terms": "Imported automatically from the official page. Check it before you buy.",
+    "isSample": false
+  },
+  {
+    "id": "auto-seylan-d3f69de9b3",
+    "merchantId": "seylan",
+    "title": "Softlogic Brands – 30% off",
+    "description": "Upto 30% off for Seylan Credit Cards",
+    "kind": "percent",
+    "discountPercent": 30,
+    "bankIds": [
+      "seylan"
+    ],
+    "merchantIds": [
+      "softlogic"
+    ],
+    "cardTypes": [
+      "credit"
+    ],
+    "channel": [
+      "in_store"
+    ],
+    "category": "other",
+    "validFrom": null,
+    "validUntil": null,
+    "sourceUrl": "https://www.seylan.lk/promotions/cards",
+    "lastVerified": "2026-12-03",
+    "terms": "Imported automatically from the official page. Check it before you buy.",
+    "isSample": false
+  },
+  {
+    "id": "auto-seylan-7d90d557de",
+    "merchantId": "seylan",
+    "title": "Piyarathna Tex – 20% off",
+    "description": "Enjoy 20% off with Seylan Credit & 10% off with Debit Cards",
+    "kind": "percent",
+    "discountPercent": 20,
+    "bankIds": [
+      "seylan"
+    ],
+    "merchantIds": [],
+    "cardTypes": [
+      "debit"
+    ],
+    "channel": [
+      "in_store"
+    ],
+    "category": "other",
+    "validFrom": null,
+    "validUntil": null,
+    "sourceUrl": "https://www.seylan.lk/promotions/cards",
+    "lastVerified": "2026-12-03",
+    "terms": "Imported automatically from the official page. Check it before you buy.",
+    "isSample": false
+  },
+  {
+    "id": "auto-seylan-66ad96c06f",
+    "merchantId": "seylan",
+    "title": "Jetwing Collection – Premier Cards Offer – 40% off",
+    "description": "Enjoy up to 40% Off with your Seylan Premier Credit Card. Address:",
+    "kind": "percent",
+    "discountPercent": 40,
+    "bankIds": [
+      "seylan"
+    ],
+    "merchantIds": [],
+    "cardTypes": [
+      "credit"
+    ],
+    "channel": [
+      "in_store"
+    ],
+    "category": "other",
+    "validFrom": null,
+    "validUntil": null,
+    "sourceUrl": "https://www.seylan.lk/jetwing-collection-Premier-offer-1",
+    "lastVerified": "2026-12-03",
+    "terms": "Imported automatically from the official page. Check it before you buy.",
+    "isSample": false
+  },
+  {
+    "id": "auto-seylan-c4d474b389",
+    "merchantId": "seylan",
+    "title": "Joes Resorts – 20% off",
+    "description": "20% Off with your Seylan Cards",
+    "kind": "percent",
+    "discountPercent": 20,
+    "bankIds": [
+      "seylan"
+    ],
+    "merchantIds": [],
+    "channel": [
+      "in_store"
+    ],
+    "category": "travel",
+    "validFrom": null,
+    "validUntil": null,
+    "sourceUrl": "https://www.seylan.lk/jetwing-collection-Premier-offer-1",
+    "lastVerified": "2026-12-03",
+    "terms": "Imported automatically from the official page. Check it before you buy.",
+    "isSample": false
+  },
+  {
+    "id": "auto-seylan-fc90dd1b43",
+    "merchantId": "seylan",
+    "title": "Trio Lodge, Habarana – 35% off",
+    "description": "35% Off on Room Rate with your Seylan Cards",
+    "kind": "percent",
+    "discountPercent": 35,
+    "bankIds": [
+      "seylan"
+    ],
+    "merchantIds": [],
+    "channel": [
+      "in_store"
+    ],
+    "category": "other",
+    "validFrom": null,
+    "validUntil": null,
+    "sourceUrl": "https://www.seylan.lk/jetwing-collection-Premier-offer-1",
+    "lastVerified": "2026-12-03",
+    "terms": "Imported automatically from the official page. Check it before you buy.",
+    "isSample": false
+  },
+  {
+    "id": "auto-seylan-5870b7b8bd",
+    "merchantId": "seylan",
+    "title": "Centauria Resorts – 20% off",
+    "description": "UP TO 20% OFF WITH YOUR SEYLAN CARDS",
+    "kind": "percent",
+    "discountPercent": 20,
+    "bankIds": [
+      "seylan"
+    ],
+    "merchantIds": [],
+    "channel": [
+      "in_store"
+    ],
+    "category": "travel",
+    "validFrom": null,
+    "validUntil": null,
+    "sourceUrl": "https://www.seylan.lk/jetwing-collection-Premier-offer-1",
+    "lastVerified": "2026-12-03",
+    "terms": "Imported automatically from the official page. Check it before you buy.",
+    "isSample": false
+  },
+  {
+    "id": "auto-seylan-72727d7f77",
+    "merchantId": "seylan",
+    "title": "Orient Hotel Bandarawela – 25% off",
+    "description": "Up to 25% off on Room Rates with your Seylan Cards",
+    "kind": "percent",
+    "discountPercent": 25,
+    "bankIds": [
+      "seylan"
+    ],
+    "merchantIds": [],
+    "channel": [
+      "in_store"
+    ],
+    "category": "travel",
+    "validFrom": null,
+    "validUntil": null,
+    "sourceUrl": "https://www.seylan.lk/jetwing-collection-Premier-offer-1",
+    "lastVerified": "2026-12-03",
+    "terms": "Imported automatically from the official page. Check it before you buy.",
+    "isSample": false
+  },
+  {
+    "id": "auto-seylan-a908e95684",
+    "merchantId": "seylan",
+    "title": "Wattura Resort – 35% off",
+    "description": "35% off on room rates with your Seylan Credit/Debit Cards",
+    "kind": "percent",
+    "discountPercent": 35,
+    "bankIds": [
+      "seylan"
+    ],
+    "merchantIds": [],
+    "cardTypes": [
+      "credit",
+      "debit"
+    ],
+    "channel": [
+      "in_store"
+    ],
+    "category": "travel",
+    "validFrom": null,
+    "validUntil": null,
+    "sourceUrl": "https://www.seylan.lk/jetwing-collection-Premier-offer-1",
+    "lastVerified": "2026-12-03",
+    "terms": "Imported automatically from the official page. Check it before you buy.",
+    "isSample": false
+  },
+  {
+    "id": "auto-seylan-f799b791a3",
+    "merchantId": "seylan",
+    "title": "Amaara Hotels – 40% off",
+    "description": "Up to 40% off or Seylan Credit & Debit Cards",
+    "kind": "percent",
+    "discountPercent": 40,
+    "bankIds": [
+      "seylan"
+    ],
+    "merchantIds": [],
+    "cardTypes": [
+      "credit",
+      "debit"
+    ],
+    "channel": [
+      "in_store"
+    ],
+    "category": "travel",
+    "validFrom": null,
+    "validUntil": null,
+    "sourceUrl": "https://www.seylan.lk/jetwing-collection-Premier-offer-1",
+    "lastVerified": "2026-12-03",
+    "terms": "Imported automatically from the official page. Check it before you buy.",
+    "isSample": false
+  },
+  {
+    "id": "auto-seylan-de2dba1a3c",
+    "merchantId": "seylan",
+    "title": "Spar Visa Infinite Offer – 30% off",
+    "description": "Enjoy 30% off on Total Bill with your Seylan Infinite Credit Card...",
+    "kind": "percent",
+    "discountPercent": 30,
+    "bankIds": [
+      "seylan"
+    ],
+    "merchantIds": [],
+    "cardTypes": [
+      "credit"
+    ],
+    "days": [
+      "sat"
+    ],
+    "channel": [
+      "in_store"
+    ],
+    "category": "groceries",
+    "validFrom": null,
+    "validUntil": null,
+    "sourceUrl": "https://www.seylan.lk/promotions/cards/supermarket",
+    "lastVerified": "2026-12-03",
+    "terms": "Imported automatically from the official page. Check it before you buy.",
+    "isSample": false
+  },
+  {
+    "id": "auto-seylan-6b4212fcaf",
+    "merchantId": "seylan",
+    "title": "Cinnamon Grand Banquet Offer – 0% instalments",
+    "description": "10% discount on our Wedding Menu +36-Month, 0% Installment Plans for Seylan Credit Cards...",
+    "kind": "other",
+    "bankIds": [
+      "seylan"
+    ],
+    "merchantIds": [],
+    "cardTypes": [
+      "credit",
+      "debit"
+    ],
+    "channel": [
+      "in_store"
+    ],
+    "category": "other",
+    "validFrom": null,
+    "validUntil": null,
+    "sourceUrl": "https://www.seylan.lk/promotions/cards/banquets-events",
+    "lastVerified": "2026-12-03",
+    "terms": "Imported automatically from the official page. Check it before you buy.",
+    "isSample": false
+  },
+  {
+    "id": "auto-seylan-2cff8c26ac",
+    "merchantId": "seylan",
+    "title": "Cinnamon Hotels & Resorts – 15% off",
+    "description": "15% Off for Seylan Credit Cards on Double and Triple occupancy on Full Board Basis for all Cinnamon Sri Lanka Resorts...",
+    "kind": "percent",
+    "discountPercent": 15,
+    "bankIds": [
+      "seylan"
+    ],
+    "merchantIds": [],
+    "cardTypes": [
+      "credit"
+    ],
+    "channel": [
+      "in_store"
+    ],
+    "category": "travel",
+    "validFrom": null,
+    "validUntil": null,
+    "sourceUrl": "https://www.seylan.lk/promotions/cards/cracker-deals",
+    "lastVerified": "2026-12-03",
+    "terms": "Imported automatically from the official page. Check it before you buy.",
+    "isSample": false
+  },
+  {
+    "id": "auto-seylan-6e3df532c9",
+    "merchantId": "seylan",
+    "title": "TEA Avenue – 25% off",
+    "description": "Up to 25% off for Seylan Credit & Debit Cards...",
+    "kind": "percent",
+    "discountPercent": 25,
+    "bankIds": [
+      "seylan"
+    ],
+    "merchantIds": [],
+    "cardTypes": [
+      "credit",
+      "debit"
+    ],
+    "channel": [
+      "in_store"
+    ],
+    "category": "food",
+    "validFrom": null,
+    "validUntil": null,
+    "sourceUrl": "https://www.seylan.lk/promotions/cards/dining",
+    "lastVerified": "2026-12-03",
+    "terms": "Imported automatically from the official page. Check it before you buy.",
+    "isSample": false
+  },
+  {
+    "id": "auto-seylan-25186bae3d",
+    "merchantId": "seylan",
+    "title": "Singer Solar – 0% instalments",
+    "description": "Special Offers + 0% INSTALLMENT PLANS WITH YOUR SEYLAN CREDIT CARDS...",
+    "kind": "other",
+    "bankIds": [
+      "seylan"
+    ],
+    "merchantIds": [
+      "singer"
+    ],
+    "cardTypes": [
+      "credit"
+    ],
+    "channel": [
+      "in_store"
+    ],
+    "category": "other",
+    "validFrom": null,
+    "validUntil": null,
+    "sourceUrl": "https://www.seylan.lk/promotions/cards/solar",
+    "lastVerified": "2026-12-03",
+    "terms": "Imported automatically from the official page. Check it before you buy.",
+    "isSample": false
+  },
+  {
+    "id": "auto-seylan-e82eee8a74",
+    "merchantId": "seylan",
+    "title": "Asiri Hospitals – 0% instalments up to 12 months",
+    "description": "Upto 12 Months, 0% instalment plans with your Seylan Credit Card...",
+    "kind": "emi",
+    "emiMonths": 12,
+    "bankIds": [
+      "seylan"
+    ],
+    "merchantIds": [],
+    "cardTypes": [
+      "credit"
+    ],
+    "channel": [
+      "in_store"
+    ],
+    "category": "health",
+    "validFrom": null,
+    "validUntil": null,
+    "sourceUrl": "https://www.seylan.lk/promotions/cards/health",
+    "lastVerified": "2026-12-03",
+    "terms": "Imported automatically from the official page. Check it before you buy.",
+    "isSample": false
+  },
+  {
+    "id": "auto-seylan-24d43b4e89",
+    "merchantId": "seylan",
+    "title": "Cool Planet – 25% off",
+    "description": "25% off on Total Bill for Credit Cards, 10% off on Total Bill for Debit Cards...",
+    "kind": "percent",
+    "discountPercent": 25,
+    "bankIds": [
+      "seylan"
+    ],
+    "merchantIds": [],
+    "cardTypes": [
+      "credit",
+      "debit"
+    ],
+    "channel": [
+      "in_store"
+    ],
+    "category": "other",
+    "validFrom": null,
+    "validUntil": null,
+    "sourceUrl": "https://www.seylan.lk/promotions/cards/style",
+    "lastVerified": "2026-12-03",
+    "terms": "Imported automatically from the official page. Check it before you buy.",
+    "isSample": false
+  },
+  {
+    "id": "auto-seylan-0febffa86c",
+    "merchantId": "seylan",
+    "title": "Softlogic & Softlogic MAX – 25% off",
+    "description": "Up to 25% OFF on Consumer Electronics and Furniture...",
+    "kind": "percent",
+    "discountPercent": 25,
+    "bankIds": [
+      "seylan"
+    ],
+    "merchantIds": [
+      "softlogic"
+    ],
+    "cardTypes": [
+      "credit"
+    ],
+    "channel": [
+      "in_store"
+    ],
+    "category": "electronics",
+    "validFrom": null,
+    "validUntil": null,
+    "sourceUrl": "https://www.seylan.lk/promotions/cards/electronics",
+    "lastVerified": "2026-12-03",
+    "terms": "Imported automatically from the official page. Check it before you buy.",
+    "isSample": false
+  },
+  {
+    "id": "auto-seylan-b7bdbc33a2",
+    "merchantId": "seylan",
+    "title": "Lead EYE Campus Private Limited – 0% instalments up to 36 months",
+    "description": "Special Offers + 0% Instalment plans up to 36 Months with your Seylan Credit Cards....",
+    "kind": "emi",
+    "emiMonths": 36,
+    "bankIds": [
+      "seylan"
+    ],
+    "merchantIds": [],
+    "cardTypes": [
+      "credit"
+    ],
+    "channel": [
+      "in_store"
+    ],
+    "category": "other",
+    "validFrom": null,
+    "validUntil": null,
+    "sourceUrl": "https://www.seylan.lk/promotions/cards/education",
+    "lastVerified": "2026-12-03",
+    "terms": "Imported automatically from the official page. Check it before you buy.",
+    "isSample": false
+  },
+  {
+    "id": "auto-seylan-4edf09784b",
+    "merchantId": "seylan",
+    "title": "St. Anthony’s Homemart – 20% off",
+    "description": "Up to 20% OFF on over 500 selected SKUs across Homeware and Hardware product ranges...",
+    "kind": "percent",
+    "discountPercent": 20,
+    "bankIds": [
+      "seylan"
+    ],
+    "merchantIds": [],
+    "cardTypes": [
+      "credit"
+    ],
+    "channel": [
+      "in_store"
+    ],
+    "category": "other",
+    "validFrom": null,
+    "validUntil": null,
+    "sourceUrl": "https://www.seylan.lk/promotions/cards/lifestyle",
+    "lastVerified": "2026-12-03",
+    "terms": "Imported automatically from the official page. Check it before you buy.",
+    "isSample": false
+  },
+  {
+    "id": "auto-seylan-323d1b14dd",
+    "merchantId": "seylan",
+    "title": "Browns Hotels & Resorts – 15% off",
+    "description": "15% off on Bed & Breakfast, Half Board and Full Board Basis with your Seylan Credit Cards...",
+    "kind": "percent",
+    "discountPercent": 15,
+    "bankIds": [
+      "seylan"
+    ],
+    "merchantIds": [],
+    "cardTypes": [
+      "credit",
+      "debit"
+    ],
+    "channel": [
+      "in_store"
+    ],
+    "category": "travel",
+    "validFrom": null,
+    "validUntil": null,
+    "sourceUrl": "https://www.seylan.lk/promotions/cards/local-travel",
+    "lastVerified": "2026-12-03",
+    "terms": "Imported automatically from the official page. Check it before you buy.",
+    "isSample": false
+  },
+  {
+    "id": "auto-seylan-f77f31f900",
+    "merchantId": "seylan",
+    "title": "Swarnamahal Jewellers – 0% instalments",
+    "description": "30% off from Labour Charge for 22K Yellow Gold Jewelleries. Excluding promotional items, orders and reserves + 0% Installment PLans...",
+    "kind": "other",
+    "bankIds": [
+      "seylan"
+    ],
+    "merchantIds": [],
+    "cardTypes": [
+      "credit"
+    ],
+    "channel": [
+      "online",
+      "in_store"
+    ],
+    "category": "fashion",
+    "validFrom": null,
+    "validUntil": null,
+    "sourceUrl": "https://www.seylan.lk/promotions/cards/jewelry",
+    "lastVerified": "2026-12-03",
+    "terms": "Imported automatically from the official page. Check it before you buy.",
+    "isSample": false
+  },
+  {
+    "id": "auto-seylan-7778917de5",
+    "merchantId": "seylan",
+    "title": "Bavarian Automobiles Engineering (Pvt) Ltd – 0% instalments",
+    "description": "30% off on Lubricant services (BMW,Land Rovers,Porsche,Mini,Jaguar) with 0% Instalment Plans with your Seylan Credit Cards...",
+    "kind": "other",
+    "bankIds": [
+      "seylan"
+    ],
+    "merchantIds": [],
+    "cardTypes": [
+      "credit"
+    ],
+    "channel": [
+      "in_store"
+    ],
+    "category": "electronics",
+    "validFrom": null,
+    "validUntil": null,
+    "sourceUrl": "https://www.seylan.lk/promotions/cards/auto",
+    "lastVerified": "2026-12-03",
+    "terms": "Imported automatically from the official page. Check it before you buy.",
+    "isSample": false
+  },
+  {
+    "id": "auto-seylan-d8a6e5706d",
+    "merchantId": "seylan",
+    "title": "Waxed Colombo – 15% off",
+    "description": "15% discount for Seylan Credit & Debit Cards...",
+    "kind": "percent",
+    "discountPercent": 15,
+    "bankIds": [
+      "seylan"
+    ],
+    "merchantIds": [],
+    "cardTypes": [
+      "credit",
+      "debit"
+    ],
+    "channel": [
+      "in_store"
+    ],
+    "category": "other",
+    "validFrom": null,
+    "validUntil": null,
+    "sourceUrl": "https://www.seylan.lk/promotions/cards/salon-spa",
+    "lastVerified": "2026-12-03",
+    "terms": "Imported automatically from the official page. Check it before you buy.",
+    "isSample": false
+  },
+  {
+    "id": "auto-seylan-a368734ad1",
+    "merchantId": "seylan",
+    "title": "Acorn Travels – 0% instalments",
+    "description": "Special Discounts + 0% Instalment Plans with your Seylan Cards....",
+    "kind": "other",
+    "bankIds": [
+      "seylan"
+    ],
+    "merchantIds": [],
+    "cardTypes": [
+      "credit"
+    ],
+    "channel": [
+      "in_store"
+    ],
+    "category": "travel",
+    "validFrom": null,
+    "validUntil": null,
+    "sourceUrl": "https://www.seylan.lk/promotions/cards/overseas-travel",
+    "lastVerified": "2026-12-03",
+    "terms": "Imported automatically from the official page. Check it before you buy.",
+    "isSample": false
+  },
+  {
+    "id": "auto-seylan-c78c8917e3",
+    "merchantId": "seylan",
+    "title": "Citrus Hotels – 0% instalments",
+    "description": "10% off on banquet events booked during the period with 0% Installment Plans...",
+    "kind": "other",
+    "bankIds": [
+      "seylan"
+    ],
+    "merchantIds": [],
+    "cardTypes": [
+      "credit"
+    ],
+    "channel": [
+      "in_store"
+    ],
+    "category": "travel",
+    "validFrom": null,
+    "validUntil": null,
+    "sourceUrl": "https://www.seylan.lk/promotions/cards/pay-plans",
+    "lastVerified": "2026-12-03",
+    "terms": "Imported automatically from the official page. Check it before you buy.",
+    "isSample": false
+  },
+  {
+    "id": "auto-seylan-b9bdbd3dbe",
+    "merchantId": "seylan",
+    "title": "Vision Care Optical Services – 10% off",
+    "description": "Up to 10% off for Harasara Debit Card...",
+    "kind": "percent",
+    "discountPercent": 10,
+    "bankIds": [
+      "seylan"
+    ],
+    "merchantIds": [],
+    "cardTypes": [
+      "debit"
+    ],
+    "channel": [
+      "in_store"
+    ],
+    "category": "other",
+    "validFrom": null,
+    "validUntil": null,
+    "sourceUrl": "https://www.seylan.lk/promotions/cards/harasara",
+    "lastVerified": "2026-12-03",
+    "terms": "Imported automatically from the official page. Check it before you buy.",
+    "isSample": false
+  },
+  {
+    "id": "auto-seylan-1968db3161",
+    "merchantId": "seylan",
+    "title": "The Core 2.0 – 10% off",
+    "description": "10% off on Memberships for Seylan Credit Cards...",
+    "kind": "percent",
+    "discountPercent": 10,
+    "bankIds": [
+      "seylan"
+    ],
+    "merchantIds": [],
+    "cardTypes": [
+      "credit",
+      "debit"
+    ],
+    "channel": [
+      "in_store"
+    ],
+    "category": "travel",
+    "validFrom": null,
+    "validUntil": null,
+    "sourceUrl": "https://www.seylan.lk/promotions/cards/wellness",
+    "lastVerified": "2026-12-03",
+    "terms": "Imported automatically from the official page. Check it before you buy.",
+    "isSample": false
+  },
+  {
+    "id": "auto-seylan-a477e2af5b",
+    "merchantId": "seylan",
+    "title": "The Kids Warehouse – 20% off",
+    "description": "Up to 20% off on total bill for Credit Cards, 10% off on total bill for Debit Cards...",
+    "kind": "percent",
+    "discountPercent": 20,
+    "bankIds": [
+      "seylan"
+    ],
+    "merchantIds": [],
+    "cardTypes": [
+      "credit",
+      "debit"
+    ],
+    "channel": [
+      "in_store"
+    ],
+    "category": "other",
+    "validFrom": null,
+    "validUntil": null,
+    "sourceUrl": "https://www.seylan.lk/promotions/cards/kiddies",
+    "lastVerified": "2026-12-03",
+    "terms": "Imported automatically from the official page. Check it before you buy.",
+    "isSample": false
+  },
+  {
+    "id": "auto-seylan-ffd8ab9b14",
+    "merchantId": "seylan",
+    "title": "Helanka Shoes – 15% off",
+    "description": "Upto 15% off on your Seylan Credit & Debit Cards...",
+    "kind": "percent",
+    "discountPercent": 15,
+    "bankIds": [
+      "seylan"
+    ],
+    "merchantIds": [],
+    "cardTypes": [
+      "credit",
+      "debit"
+    ],
+    "channel": [
+      "in_store"
+    ],
+    "category": "fashion",
+    "validFrom": null,
+    "validUntil": null,
+    "sourceUrl": "https://www.seylan.lk/promotions/cards/shoes-accessories",
+    "lastVerified": "2026-12-03",
+    "terms": "Imported automatically from the official page. Check it before you buy.",
+    "isSample": false
+  },
+  {
+    "id": "auto-seylan-ed9988ae54",
+    "merchantId": "seylan",
+    "title": "Hilton Colombo - High TEA Offer – 10% off",
+    "description": "10% OFF FOR SEYLAN VISA SIGNATURE & WORLD MASTERCARD CARDS...",
+    "kind": "percent",
+    "discountPercent": 10,
+    "bankIds": [
+      "seylan"
+    ],
+    "merchantIds": [],
+    "cardTypes": [
+      "credit"
+    ],
+    "channel": [
+      "in_store"
+    ],
+    "category": "groceries",
+    "validFrom": null,
+    "validUntil": null,
+    "sourceUrl": "https://www.seylan.lk/promotions/cards/special-promotions",
+    "lastVerified": "2026-12-03",
+    "terms": "Imported automatically from the official page. Check it before you buy.",
+    "isSample": false
+  },
+  {
+    "id": "auto-seylan-6f5b6c9b2a",
+    "merchantId": "seylan",
+    "title": "DSI Offer – 25% off",
+    "description": "Upto 25% off on total bill for Credit Card & 10% off for Debit Cards",
+    "kind": "percent",
+    "discountPercent": 25,
+    "bankIds": [
+      "seylan"
+    ],
+    "merchantIds": [],
+    "cardTypes": [
+      "credit",
+      "debit"
+    ],
+    "channel": [
+      "in_store"
+    ],
+    "category": "fashion",
+    "validFrom": "2026-12-26",
+    "validUntil": "2026-12-27",
+    "sourceUrl": "https://www.seylan.lk/promotions/cards/shoes-accessories/dsi-premier",
+    "lastVerified": "2026-12-03",
+    "terms": "Imported automatically from the official page. Check it before you buy.",
+    "isSample": false
+  },
+  {
+    "id": "auto-seylan-de8dc48f8c",
+    "merchantId": "seylan",
+    "title": "Prasad Fashion Square – 20% off",
+    "description": "Enjoy 20% off with your Seylan Credit & 10% off with Debit Cards",
+    "kind": "percent",
+    "discountPercent": 20,
+    "minSpendLKR": 6000,
+    "bankIds": [
+      "seylan"
+    ],
+    "merchantIds": [],
+    "cardTypes": [
+      "credit",
+      "debit"
+    ],
+    "channel": [
+      "in_store"
+    ],
+    "category": "fashion",
+    "validFrom": "2026-12-24",
+    "validUntil": "2026-12-25",
+    "sourceUrl": "https://www.seylan.lk/promotions/cards/style/prasad-fashion-square",
+    "lastVerified": "2026-12-03",
+    "terms": "Imported automatically from the official page. Check it before you buy.",
+    "isSample": false
+  },
+  {
+    "id": "auto-dfcc-d88fdb9dcf",
+    "merchantId": "dfcc",
+    "title": "Pinnacle – 0% instalments",
+    "description": "0% Easy Payment Plans",
+    "kind": "other",
+    "bankIds": [
+      "dfcc"
+    ],
+    "merchantIds": [],
+    "channel": [
+      "online"
+    ],
+    "category": "groceries",
+    "validFrom": null,
+    "validUntil": null,
+    "sourceUrl": "https://www.dfcc.lk/cards/card-offers/credit-card-offers",
+    "lastVerified": "2026-12-03",
+    "terms": "Imported automatically from the official page. Check it before you buy.",
+    "isSample": false
+  },
+  {
+    "id": "auto-lolc-finance-71208d3b91",
+    "merchantId": "lolc-finance",
+    "title": "CrazyJets.com – 0% instalments up to 24 months",
+    "description": "0% EMI Up to 24 months Handling fee applies",
+    "kind": "emi",
+    "emiMonths": 24,
+    "bankIds": [
+      "lolc-finance"
+    ],
+    "merchantIds": [],
+    "channel": [
+      "in_store"
+    ],
+    "category": "other",
+    "validFrom": null,
+    "validUntil": null,
+    "sourceUrl": "https://www.lolcfinance.com/credit-card-offers",
+    "lastVerified": "2026-12-03",
+    "terms": "Imported automatically from the official page. Check it before you buy.",
+    "isSample": false
+  },
+  {
+    "id": "auto-lolc-finance-99098c45ea",
+    "merchantId": "lolc-finance",
+    "title": "Singer – 0% instalments up to 24 months",
+    "description": "0% EMI Up to 24 months Handling fee applies",
+    "kind": "emi",
+    "emiMonths": 24,
+    "bankIds": [
+      "lolc-finance"
+    ],
+    "merchantIds": [
+      "singer"
+    ],
+    "channel": [
+      "in_store"
+    ],
+    "category": "other",
+    "validFrom": null,
+    "validUntil": null,
+    "sourceUrl": "https://www.lolcfinance.com/credit-card-offers",
+    "lastVerified": "2026-12-03",
+    "terms": "Imported automatically from the official page. Check it before you buy.",
+    "isSample": false
+  },
+  {
+    "id": "auto-lolc-finance-b8c9815f3a",
+    "merchantId": "lolc-finance",
+    "title": "Singer Mega – 0% instalments up to 24 months",
+    "description": "0% EMI Up to 24 months Handling fee applies",
+    "kind": "emi",
+    "emiMonths": 24,
+    "bankIds": [
+      "lolc-finance"
+    ],
+    "merchantIds": [
+      "singer"
+    ],
+    "channel": [
+      "in_store"
+    ],
+    "category": "other",
+    "validFrom": null,
+    "validUntil": null,
+    "sourceUrl": "https://www.lolcfinance.com/credit-card-offers",
+    "lastVerified": "2026-12-03",
+    "terms": "Imported automatically from the official page. Check it before you buy.",
+    "isSample": false
+  },
+  {
+    "id": "auto-lolc-finance-38f7b73b68",
+    "merchantId": "lolc-finance",
+    "title": "Singer Homes – 0% instalments up to 24 months",
+    "description": "0% EMI Up to 24 months Handling fee applies",
+    "kind": "emi",
+    "emiMonths": 24,
+    "bankIds": [
+      "lolc-finance"
+    ],
+    "merchantIds": [
+      "singer"
+    ],
+    "channel": [
+      "in_store"
+    ],
+    "category": "other",
+    "validFrom": null,
+    "validUntil": null,
+    "sourceUrl": "https://www.lolcfinance.com/credit-card-offers",
+    "lastVerified": "2026-12-03",
+    "terms": "Imported automatically from the official page. Check it before you buy.",
+    "isSample": false
+  },
+  {
+    "id": "auto-lolc-finance-1e1987feb7",
+    "merchantId": "lolc-finance",
+    "title": "Singer.lk – 0% instalments up to 24 months",
+    "description": "0% EMI Up to 24 months Handling fee applies",
+    "kind": "emi",
+    "emiMonths": 24,
+    "bankIds": [
+      "lolc-finance"
+    ],
+    "merchantIds": [
+      "singer"
+    ],
+    "channel": [
+      "in_store"
+    ],
+    "category": "other",
+    "validFrom": null,
+    "validUntil": null,
+    "sourceUrl": "https://www.lolcfinance.com/credit-card-offers",
+    "lastVerified": "2026-12-03",
+    "terms": "Imported automatically from the official page. Check it before you buy.",
+    "isSample": false
+  },
+  {
+    "id": "auto-lolc-finance-a953bf16dc",
+    "merchantId": "lolc-finance",
+    "title": "Arpico – 0% instalments up to 24 months",
+    "description": "0% EMI Up to 24 months Handling fee applies",
+    "kind": "emi",
+    "emiMonths": 24,
+    "bankIds": [
+      "lolc-finance"
+    ],
+    "merchantIds": [
+      "arpico"
+    ],
+    "channel": [
+      "in_store"
+    ],
+    "category": "groceries",
+    "validFrom": null,
+    "validUntil": null,
+    "sourceUrl": "https://www.lolcfinance.com/credit-card-offers",
+    "lastVerified": "2026-12-03",
+    "terms": "Imported automatically from the official page. Check it before you buy.",
+    "isSample": false
+  },
+  {
+    "id": "auto-lolc-finance-a07febe6ee",
+    "merchantId": "lolc-finance",
+    "title": "Supun Super Centre (Pvt) Ltd – 0% instalments up to 24 months",
+    "description": "0% EMI Up to 24 months Handling fee applies",
+    "kind": "emi",
+    "emiMonths": 24,
+    "bankIds": [
+      "lolc-finance"
+    ],
+    "merchantIds": [],
+    "channel": [
+      "in_store"
+    ],
+    "category": "other",
+    "validFrom": null,
+    "validUntil": null,
+    "sourceUrl": "https://www.lolcfinance.com/credit-card-offers",
+    "lastVerified": "2026-12-03",
+    "terms": "Imported automatically from the official page. Check it before you buy.",
+    "isSample": false
+  },
+  {
+    "id": "auto-lolc-finance-9313dbed07",
+    "merchantId": "lolc-finance",
+    "title": "Anything at Supun – 0% instalments up to 24 months",
+    "description": "0% EMI Up to 24 months Handling fee applies",
+    "kind": "emi",
+    "emiMonths": 24,
+    "bankIds": [
+      "lolc-finance"
+    ],
+    "merchantIds": [],
+    "channel": [
+      "in_store"
+    ],
+    "category": "other",
+    "validFrom": null,
+    "validUntil": null,
+    "sourceUrl": "https://www.lolcfinance.com/credit-card-offers",
+    "lastVerified": "2026-12-03",
+    "terms": "Imported automatically from the official page. Check it before you buy.",
+    "isSample": false
+  },
+  {
+    "id": "auto-lolc-finance-b1497f61c2",
+    "merchantId": "lolc-finance",
+    "title": "Toyota Lanka – 0% instalments up to 30 months",
+    "description": "0% EMI Up to 30 months Handling fee applies",
+    "kind": "emi",
+    "emiMonths": 30,
+    "bankIds": [
+      "lolc-finance"
+    ],
+    "merchantIds": [],
+    "channel": [
+      "in_store"
+    ],
+    "category": "other",
+    "validFrom": null,
+    "validUntil": null,
+    "sourceUrl": "https://www.lolcfinance.com/credit-card-offers",
+    "lastVerified": "2026-12-03",
+    "terms": "Imported automatically from the official page. Check it before you buy.",
+    "isSample": false
+  },
+  {
+    "id": "auto-lolc-finance-5723438820",
+    "merchantId": "lolc-finance",
+    "title": "Ceylix Electronics – 0% instalments up to 24 months",
+    "description": "0% EMI Up to 24 months Handling fee applies",
+    "kind": "emi",
+    "emiMonths": 24,
+    "bankIds": [
+      "lolc-finance"
+    ],
+    "merchantIds": [],
+    "channel": [
+      "in_store"
+    ],
+    "category": "electronics",
+    "validFrom": null,
+    "validUntil": null,
+    "sourceUrl": "https://www.lolcfinance.com/credit-card-offers",
+    "lastVerified": "2026-12-03",
+    "terms": "Imported automatically from the official page. Check it before you buy.",
+    "isSample": false
+  },
+  {
+    "id": "auto-lolc-finance-12e736a27c",
+    "merchantId": "lolc-finance",
+    "title": "Jetwing Journeys – 0% instalments up to 24 months",
+    "description": "0% EMI Up to 24 months Handling fee applies",
+    "kind": "emi",
+    "emiMonths": 24,
+    "bankIds": [
+      "lolc-finance"
+    ],
+    "merchantIds": [],
+    "channel": [
+      "in_store"
+    ],
+    "category": "other",
+    "validFrom": null,
+    "validUntil": null,
+    "sourceUrl": "https://www.lolcfinance.com/credit-card-offers",
+    "lastVerified": "2026-12-03",
+    "terms": "Imported automatically from the official page. Check it before you buy.",
+    "isSample": false
+  },
+  {
+    "id": "auto-lolc-finance-662a45b5c6",
+    "merchantId": "lolc-finance",
+    "title": "Premadasa & Co., (Jewellers) Pvt Limited – 0% instalments up to 24 months",
+    "description": "0% EMI Up to 24 months Handling fee applies",
+    "kind": "emi",
+    "emiMonths": 24,
+    "bankIds": [
+      "lolc-finance"
+    ],
+    "merchantIds": [],
+    "channel": [
+      "in_store"
+    ],
+    "category": "other",
+    "validFrom": null,
+    "validUntil": null,
+    "sourceUrl": "https://www.lolcfinance.com/credit-card-offers",
+    "lastVerified": "2026-12-03",
+    "terms": "Imported automatically from the official page. Check it before you buy.",
+    "isSample": false
+  },
+  {
+    "id": "auto-lolc-finance-9dcae7f1ef",
+    "merchantId": "lolc-finance",
+    "title": "Siddhalepa Ayurveda Hospital – 0% instalments up to 24 months",
+    "description": "0% EMI Up to 24 months Handling fee applies",
+    "kind": "emi",
+    "emiMonths": 24,
+    "bankIds": [
+      "lolc-finance"
+    ],
+    "merchantIds": [],
+    "channel": [
+      "in_store"
+    ],
+    "category": "health",
+    "validFrom": null,
+    "validUntil": null,
+    "sourceUrl": "https://www.lolcfinance.com/credit-card-offers",
+    "lastVerified": "2026-12-03",
+    "terms": "Imported automatically from the official page. Check it before you buy.",
+    "isSample": false
+  },
+  {
+    "id": "auto-lolc-finance-b919535090",
+    "merchantId": "lolc-finance",
+    "title": "Raja Jewellers – 0% instalments up to 24 months",
+    "description": "0% EMI Up to 24 months Handling fee applies",
+    "kind": "emi",
+    "emiMonths": 24,
+    "bankIds": [
+      "lolc-finance"
+    ],
+    "merchantIds": [],
+    "channel": [
+      "in_store"
+    ],
+    "category": "other",
+    "validFrom": null,
+    "validUntil": null,
+    "sourceUrl": "https://www.lolcfinance.com/credit-card-offers",
+    "lastVerified": "2026-12-03",
+    "terms": "Imported automatically from the official page. Check it before you buy.",
+    "isSample": false
+  },
+  {
+    "id": "auto-lolc-finance-b786cdd21e",
+    "merchantId": "lolc-finance",
+    "title": "Ceylon Furniture – 0% instalments up to 24 months",
+    "description": "0% EMI Up to 24 months Handling fee applies",
+    "kind": "emi",
+    "emiMonths": 24,
+    "bankIds": [
+      "lolc-finance"
+    ],
+    "merchantIds": [],
+    "channel": [
+      "in_store"
+    ],
+    "category": "other",
+    "validFrom": null,
+    "validUntil": null,
+    "sourceUrl": "https://www.lolcfinance.com/credit-card-offers",
+    "lastVerified": "2026-12-03",
+    "terms": "Imported automatically from the official page. Check it before you buy.",
+    "isSample": false
+  },
+  {
+    "id": "auto-lolc-finance-54862e8eca",
+    "merchantId": "lolc-finance",
+    "title": "Toyotsu Lanka – 0% instalments up to 24 months",
+    "description": "0% EMI Up to 24 months Handling fee applies",
+    "kind": "emi",
+    "emiMonths": 24,
+    "bankIds": [
+      "lolc-finance"
+    ],
+    "merchantIds": [],
+    "channel": [
+      "in_store"
+    ],
+    "category": "other",
+    "validFrom": null,
+    "validUntil": null,
+    "sourceUrl": "https://www.lolcfinance.com/credit-card-offers",
+    "lastVerified": "2026-12-03",
+    "terms": "Imported automatically from the official page. Check it before you buy.",
+    "isSample": false
+  },
+  {
+    "id": "auto-lolc-finance-7e58891208",
+    "merchantId": "lolc-finance",
+    "title": "Keells – 0% instalments up to 24 months",
+    "description": "0% EMI Up to 24 months Handling fee applies",
+    "kind": "emi",
+    "emiMonths": 24,
+    "bankIds": [
+      "lolc-finance"
+    ],
+    "merchantIds": [
+      "keells"
+    ],
+    "channel": [
+      "in_store"
+    ],
+    "category": "groceries",
+    "validFrom": null,
+    "validUntil": null,
+    "sourceUrl": "https://www.lolcfinance.com/credit-card-offers",
+    "lastVerified": "2026-12-03",
+    "terms": "Imported automatically from the official page. Check it before you buy.",
+    "isSample": false
+  },
+  {
+    "id": "auto-lolc-finance-1495451196",
+    "merchantId": "lolc-finance",
+    "title": "Wimaladharma & Sons – 0% instalments up to 24 months",
+    "description": "0% EMI Up to 24 months Handling fee applies",
+    "kind": "emi",
+    "emiMonths": 24,
+    "bankIds": [
+      "lolc-finance"
+    ],
+    "merchantIds": [],
+    "channel": [
+      "in_store"
+    ],
+    "category": "other",
+    "validFrom": null,
+    "validUntil": null,
+    "sourceUrl": "https://www.lolcfinance.com/credit-card-offers",
+    "lastVerified": "2026-12-03",
+    "terms": "Imported automatically from the official page. Check it before you buy.",
+    "isSample": false
+  },
+  {
+    "id": "auto-lolc-finance-b08f5c3799",
+    "merchantId": "lolc-finance",
+    "title": "Arpico Furniture – 0% instalments up to 24 months",
+    "description": "0% EMI Up to 24 months Handling fee applies",
+    "kind": "emi",
+    "emiMonths": 24,
+    "bankIds": [
+      "lolc-finance"
+    ],
+    "merchantIds": [
+      "arpico"
+    ],
+    "channel": [
+      "in_store"
+    ],
+    "category": "groceries",
+    "validFrom": null,
+    "validUntil": null,
+    "sourceUrl": "https://www.lolcfinance.com/credit-card-offers",
+    "lastVerified": "2026-12-03",
+    "terms": "Imported automatically from the official page. Check it before you buy.",
+    "isSample": false
+  },
+  {
+    "id": "auto-lolc-finance-93c05f68eb",
+    "merchantId": "lolc-finance",
+    "title": "Swarnamahal – 0% instalments up to 24 months",
+    "description": "0% EMI Up to 24 months Handling fee applies",
+    "kind": "emi",
+    "emiMonths": 24,
+    "bankIds": [
+      "lolc-finance"
+    ],
+    "merchantIds": [],
+    "channel": [
+      "in_store"
+    ],
+    "category": "other",
+    "validFrom": null,
+    "validUntil": null,
+    "sourceUrl": "https://www.lolcfinance.com/credit-card-offers",
+    "lastVerified": "2026-12-03",
+    "terms": "Imported automatically from the official page. Check it before you buy.",
+    "isSample": false
+  },
+  {
+    "id": "auto-lolc-finance-c25f7f6a1e",
+    "merchantId": "lolc-finance",
+    "title": "Uncommon – 0% instalments up to 30 months",
+    "description": "0% EMI Up to 30 months Handling fee applies",
+    "kind": "emi",
+    "emiMonths": 30,
+    "bankIds": [
+      "lolc-finance"
+    ],
+    "merchantIds": [],
+    "channel": [
+      "in_store"
+    ],
+    "category": "other",
+    "validFrom": null,
+    "validUntil": null,
+    "sourceUrl": "https://www.lolcfinance.com/credit-card-offers",
+    "lastVerified": "2026-12-03",
+    "terms": "Imported automatically from the official page. Check it before you buy.",
+    "isSample": false
+  },
+  {
+    "id": "auto-lolc-finance-bdb926b98f",
+    "merchantId": "lolc-finance",
+    "title": "Home & Co – 0% instalments up to 30 months",
+    "description": "0% EMI Up to 30 months Handling fee applies",
+    "kind": "emi",
+    "emiMonths": 30,
+    "bankIds": [
+      "lolc-finance"
+    ],
+    "merchantIds": [],
+    "channel": [
+      "in_store"
+    ],
+    "category": "other",
+    "validFrom": null,
+    "validUntil": null,
+    "sourceUrl": "https://www.lolcfinance.com/credit-card-offers",
+    "lastVerified": "2026-12-03",
+    "terms": "Imported automatically from the official page. Check it before you buy.",
+    "isSample": false
+  },
+  {
+    "id": "auto-lolc-finance-78c95c714a",
+    "merchantId": "lolc-finance",
+    "title": "FOB Degree – 0% instalments up to 24 months",
+    "description": "0% EMI Up to 24 months Handling fee applies",
+    "kind": "emi",
+    "emiMonths": 24,
+    "bankIds": [
+      "lolc-finance"
+    ],
+    "merchantIds": [],
+    "channel": [
+      "in_store"
+    ],
+    "category": "other",
+    "validFrom": null,
+    "validUntil": null,
+    "sourceUrl": "https://www.lolcfinance.com/credit-card-offers",
+    "lastVerified": "2026-12-03",
+    "terms": "Imported automatically from the official page. Check it before you buy.",
+    "isSample": false
+  },
+  {
+    "id": "auto-lolc-finance-9078d68ed6",
+    "merchantId": "lolc-finance",
+    "title": "Metropolitan – 0% instalments up to 30 months",
+    "description": "0% EMI Up to 30 months Handling fee applies",
+    "kind": "emi",
+    "emiMonths": 30,
+    "bankIds": [
+      "lolc-finance"
+    ],
+    "merchantIds": [],
+    "channel": [
+      "in_store"
+    ],
+    "category": "other",
+    "validFrom": null,
+    "validUntil": null,
+    "sourceUrl": "https://www.lolcfinance.com/credit-card-offers",
+    "lastVerified": "2026-12-03",
+    "terms": "Imported automatically from the official page. Check it before you buy.",
+    "isSample": false
+  }
+]

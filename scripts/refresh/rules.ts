@@ -188,7 +188,7 @@ const MAX_OFFERS_PER_PAGE = 25;
  * Bump when the rules change, so pages read with older rules are read again
  * (otherwise unchanged pages keep the offers the old rules produced).
  */
-export const RULES_ID = "rules@2";
+export const RULES_ID = "rules@3";
 
 const PRICE = /(?:Rs\.?|LKR|US\$|USD)\s?\d[\d,]*(?:\.\d+)?/gi;
 
@@ -246,7 +246,9 @@ export function isGenericHeading(name: string): boolean {
     GENERIC_TITLE.test(name) ||
     /\b(?:offers|promotions|deals|discounts|privileges|plans|schemes|facilities|benefits|features)\W*(?:\p{Script=Sinhala}+|\p{Script=Tamil}+)?\W*$/iu.test(name) ||
     /^(?:related|latest|other|more|featured|special|all|our|today'?s?|current|new)\b/i.test(name) ||
-    /^(?:packages?|terms|conditions|how to|note|important|eligibility|details?)\b/i.test(name)
+    /^(?:packages?|terms|conditions|how to|note|important|eligibility|details?)\b/i.test(name) ||
+    // Page widgets: feedback forms, newsletters, social links, downloads, sign-in.
+    /\b(?:feedback|subscribe|newsletter|follow\s+us|share\s+(?:this|your)|download|log\s?in|sign\s+(?:in|up)|get\s+in\s+touch|quick\s+links)\b/i.test(name)
   );
 }
 
