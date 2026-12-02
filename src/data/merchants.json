@@ -1,0 +1,256 @@
+[
+  {
+    "id": "daraz",
+    "name": "Daraz",
+    "type": "retail",
+    "website": "https://www.daraz.lk",
+    "categories": [
+      "electronics",
+      "fashion",
+      "home"
+    ]
+  },
+  {
+    "id": "singer",
+    "name": "Singer",
+    "type": "retail",
+    "website": "https://www.singersl.com",
+    "categories": [
+      "electronics",
+      "appliances"
+    ]
+  },
+  {
+    "id": "abans",
+    "name": "Abans / BuyAbans",
+    "type": "retail",
+    "website": "https://buyabans.com",
+    "categories": [
+      "electronics",
+      "appliances"
+    ]
+  },
+  {
+    "id": "softlogic",
+    "name": "Softlogic",
+    "type": "retail",
+    "website": "https://www.softlogic.lk",
+    "categories": [
+      "electronics",
+      "appliances"
+    ]
+  },
+  {
+    "id": "odel",
+    "name": "ODEL",
+    "type": "retail",
+    "website": "https://www.odel.lk",
+    "categories": [
+      "fashion",
+      "home"
+    ]
+  },
+  {
+    "id": "kapruka",
+    "name": "Kapruka",
+    "type": "retail",
+    "website": "https://www.kapruka.com",
+    "categories": [
+      "gifts",
+      "groceries",
+      "flowers"
+    ]
+  },
+  {
+    "id": "mydeal",
+    "name": "MyDeal",
+    "type": "retail",
+    "website": "https://www.mydeal.lk",
+    "categories": [
+      "electronics",
+      "home"
+    ]
+  },
+  {
+    "id": "lassana",
+    "name": "Lassana.com",
+    "type": "retail",
+    "website": "https://www.lassana.com",
+    "categories": [
+      "gifts",
+      "flowers"
+    ]
+  },
+  {
+    "id": "keells",
+    "name": "Keells",
+    "type": "supermarket",
+    "website": "https://www.keellssuper.com",
+    "categories": [
+      "groceries"
+    ]
+  },
+  {
+    "id": "cargills-food-city",
+    "name": "Cargills Food City",
+    "type": "supermarket",
+    "website": "https://www.cargillsonline.com",
+    "categories": [
+      "groceries"
+    ]
+  },
+  {
+    "id": "glomark",
+    "name": "Softlogic GLOMARK",
+    "type": "supermarket",
+    "website": "https://glomark.lk",
+    "categories": [
+      "groceries"
+    ]
+  },
+  {
+    "id": "arpico",
+    "name": "Arpico Supercentre",
+    "type": "supermarket",
+    "website": "https://www.arpicosupercentre.com",
+    "categories": [
+      "groceries",
+      "home"
+    ]
+  },
+  {
+    "id": "laugfs-supermarket",
+    "name": "LAUGFS Supermarket",
+    "type": "supermarket",
+    "website": "https://www.laugfs.lk",
+    "categories": [
+      "groceries"
+    ]
+  },
+  {
+    "id": "pickme-food",
+    "name": "PickMe Food",
+    "type": "food",
+    "website": "https://pickme.lk",
+    "categories": [
+      "food"
+    ]
+  },
+  {
+    "id": "uber-eats",
+    "name": "Uber Eats",
+    "type": "food",
+    "website": "https://www.ubereats.com",
+    "categories": [
+      "food"
+    ]
+  },
+  {
+    "id": "pizza-hut",
+    "name": "Pizza Hut",
+    "type": "food",
+    "website": "https://www.pizzahut.lk",
+    "categories": [
+      "food"
+    ]
+  },
+  {
+    "id": "kfc",
+    "name": "KFC",
+    "type": "food",
+    "website": "https://www.kfc.lk",
+    "categories": [
+      "food"
+    ]
+  },
+  {
+    "id": "sampath",
+    "name": "Sampath Bank",
+    "type": "bank",
+    "website": "https://www.sampath.lk",
+    "categories": [
+      "cards"
+    ]
+  },
+  {
+    "id": "combank",
+    "name": "Commercial Bank",
+    "type": "bank",
+    "website": "https://www.combank.lk",
+    "categories": [
+      "cards"
+    ]
+  },
+  {
+    "id": "hnb",
+    "name": "HNB",
+    "type": "bank",
+    "website": "https://www.hnb.lk",
+    "categories": [
+      "cards"
+    ]
+  },
+  {
+    "id": "boc",
+    "name": "Bank of Ceylon",
+    "type": "bank",
+    "website": "https://www.boc.lk",
+    "categories": [
+      "cards"
+    ]
+  },
+  {
+    "id": "ntb",
+    "name": "Nations Trust Bank",
+    "type": "bank",
+    "website": "https://www.nationstrust.com",
+    "categories": [
+      "cards"
+    ]
+  },
+  {
+    "id": "peoples-bank",
+    "name": "People's Bank",
+    "type": "bank",
+    "website": "https://www.peoplesbank.lk",
+    "categories": [
+      "cards"
+    ]
+  },
+  {
+    "id": "seylan",
+    "name": "Seylan Bank",
+    "type": "bank",
+    "website": "https://www.seylan.lk",
+    "categories": [
+      "cards"
+    ]
+  },
+  {
+    "id": "dfcc",
+    "name": "DFCC Bank",
+    "type": "bank",
+    "website": "https://www.dfcc.lk",
+    "categories": [
+      "cards"
+    ]
+  },
+  {
+    "id": "cargills-bank",
+    "name": "Cargills Bank",
+    "type": "bank",
+    "website": "https://www.cargillsbank.com",
+    "categories": [
+      "cards"
+    ]
+  },
+  {
+    "id": "lolc-finance",
+    "name": "LOLC Finance",
+    "type": "bank",
+    "website": "https://www.lolcfinance.com",
+    "categories": [
+      "cards"
+    ]
+  }
+]

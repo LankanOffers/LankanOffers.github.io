@@ -1,1 +1,310 @@
-# LankanOffers.github.io
+# Lanka Offers
+
+> Current deals, discounts and bank card promotions from Sri Lankan retailers,
+> supermarkets, food delivery apps and banks, in one place.
+
+[![CI](https://img.shields.io/badge/CI-GitHub%20Actions-2088FF?logo=githubactions&logoColor=white)](.github/workflows/ci.yml)
+[![Hosted on GitHub Pages](https://img.shields.io/badge/hosted%20on-GitHub%20Pages-222?logo=github)](https://pages.github.com/)
+[![License: MIT](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
+
+Lanka Offers is a fast, installable web app (PWA) for finding and comparing offers:
+percentage and flat discounts, 0% instalment (EMI) plans, cashback, free delivery,
+weekend grocery deals and festival sales (Avurudu, Vesak, Christmas, 11.11, Black Friday).
+It is a fully static Next.js site, so it runs free on GitHub Pages with no backend,
+no database and no API keys.
+
+> [!WARNING]
+> **Sample data.** The offers in this repository are *sample data* (`"isSample": true`)
+> that show how the app works. They are **not real promotions**. The app shows a
+> banner whenever sample offers are visible: *"Sample data: verify every offer on the
+> merchant's or bank's official page before you buy."* Lanka Offers isn't affiliated
+> with any merchant or bank. Names are used only to identify offers, and official logos
+> are deliberately not used.
+
+## Contents
+
+- [Screenshots](#screenshots)
+- [Features](#features)
+- [Tech stack](#tech-stack)
+- [Local setup](#local-setup)
+- [Deploy to GitHub Pages](#deploy-to-github-pages)
+- [Custom domain](#custom-domain)
+- [Adding and editing offers](#adding-and-editing-offers)
+- [Keeping data fresh (refresh workflow)](#keeping-data-fresh-refresh-workflow)
+- [Project structure](#project-structure)
+- [Security and privacy](#security-and-privacy)
+- [Accessibility](#accessibility)
+- [Roadmap](#roadmap)
+- [Contributing](#contributing)
+- [License](#license)
+
+## Screenshots
+
+| Mobile | Desktop |
+| --- | --- |
+| ![Home page on a phone, with offer search and type filters](docs/screenshots/mobile.png) | ![Home page on desktop with the filter sidebar and an offer grid](docs/screenshots/desktop.png) |
+
+| Offer details | Dark theme |
+| --- | --- |
+| ![Offer detail sheet with validity, terms and a link to the official page](docs/screenshots/mobile-detail.png) | ![Home page in dark theme](docs/screenshots/desktop-dark.png) |
+
+## Features
+
+- **Search** across offer titles, descriptions, merchants, banks and categories
+  (ignores case and accents, debounced as you type).
+- **Filters**: merchant type, merchant, bank/card, category, offer kind (percent off,
+  0% EMI, cashback, free delivery…), channel (online, in-store, app), *valid today*
+  (checks the weekday and dates in Asia/Colombo time), *ending soon* (≤ 7 days) and
+  *show expired*.
+- **Sort**: ending soonest (default), highest % off, newest verified, A–Z.
+- **Shareable views**: every filter, search and sort is kept in the URL, so a filtered
+  view can be sent over WhatsApp and opens exactly the same. `?offer=<id>` opens a
+  specific offer.
+- **Offer cards** with a value badge ("25% OFF", "LKR 2,000 OFF", "0% EMI · 24 mo"),
+  participating banks, valid days, an expiry line and badges (*Sample*, *May be
+  outdated*, *Featured*, *Card offer*), plus a detail sheet with the full terms.
+- **Honest data**: expired offers are hidden by default; offers verified more than 14
+  days ago are marked *May be outdated*; every offer links to its official page.
+- **Favourites** and **My cards** (tick the banks you hold to hide offers you can't
+  use). Both are stored only on your device, and the app keeps working when storage
+  is blocked.
+- **Merchant and bank pages**: `/merchants/`, `/merchants/<id>/`, `/banks/`, `/banks/<id>/`
+  (bank offers grouped by merchant).
+- **PWA**: installable, with an offline fallback and a small hand-written service
+  worker (network-first for pages and data, so new offers show up after a redeploy).
+- **Light, dark and system themes** with no flash on load. **English** UI, with
+  Sinhala and Tamil files ready for translation (Noto Sans Sinhala/Tamil load only
+  when those languages are active).
+
+## Tech stack
+
+| | |
+| --- | --- |
+| Framework | Next.js 15 (App Router, static export) + React 19 |
+| Language | TypeScript (strict) |
+| Styling | Tailwind CSS v4 |
+| Data validation | Zod (at build time and in `npm run validate`) |
+| Tests | Vitest (+ V8 coverage) |
+| Hosting | GitHub Pages via GitHub Actions |
+
+## Local setup
+
+Requires **Node.js 20+**.
+
+```bash
+git clone https://github.com/<owner>/<repo>.git
+cd <repo>
+npm install
+npm run dev          # http://localhost:3000 (development, hot reload)
+```
+
+Build and preview the static site exactly as GitHub Pages will serve it:
+
+```bash
+npm run build        # static export to ./out (+ CSP hashes, see below)
+npx serve out        # or: npm start  (built-in server, supports a base path)
+```
+
+To test a project-site sub-path such as `/lanka-offers`:
+
+```bash
+NEXT_PUBLIC_BASE_PATH=/lanka-offers npm run build
+NEXT_PUBLIC_BASE_PATH=/lanka-offers npm start   # http://localhost:3000/lanka-offers/
+```
+
+| Script | What it does |
+| --- | --- |
+| `npm run dev` | Development server |
+| `npm run build` | Static export to `./out`, then `scripts/postbuild.mjs` adds the CSP |
+| `npm start` | Serves `./out` (respects `NEXT_PUBLIC_BASE_PATH`, `PORT`) |
+| `npm run lint` | ESLint |
+| `npm run typecheck` | `tsc --noEmit` |
+| `npm run validate` | Validates the offer data and prints a summary |
+| `npm test` | Unit tests (`npm run test:coverage` for coverage) |
+| `npm run refresh` | Runs enabled data-refresh adapters (see below) |
+
+## Deploy to GitHub Pages
+
+1. **Create a repository** on GitHub and **push** this code to its `main` branch.
+2. Go to **Settings → Pages** and set **Source** to **GitHub Actions**.
+3. Push to `main` (or run the *Deploy to GitHub Pages* workflow from the **Actions**
+   tab). The workflow runs `npm ci`, validates the data, builds the static export and
+   deploys `./out`.
+4. Your site is live at `https://<owner>.github.io/<repo>/` (the deploy job shows the URL).
+
+**The base path is set automatically.** The deploy workflow sets
+`NEXT_PUBLIC_BASE_PATH` from the repository name, so the repo name is never
+hard-coded:
+
+| Repository | Served from | Base path |
+| --- | --- | --- |
+| `<owner>/<anything>` (project site) | `https://<owner>.github.io/<anything>/` | `/<anything>` |
+| `<owner>/<owner>.github.io` (user/organisation site) | `https://<owner>.github.io/` | `""` |
+| Any repo with `public/CNAME` (custom domain) | `https://your-domain/` | `""` |
+
+The workflow also sets `NEXT_PUBLIC_REPO_URL`, which the About page uses for the
+"Report an offer" and "Suggest a new offer" links.
+
+## Custom domain
+
+1. Create `public/CNAME` containing only your domain, e.g. `offers.example.lk`.
+2. Point DNS at GitHub Pages: a `CNAME` record to `<owner>.github.io` for a
+   subdomain, or GitHub's `A`/`AAAA` records for an apex domain.
+3. In **Settings → Pages**, enter the domain and enable **Enforce HTTPS**.
+4. The base path must be `""` for a custom domain. The deploy workflow does this
+   automatically when `public/CNAME` exists. For manual builds, use
+   `NEXT_PUBLIC_BASE_PATH=""`.
+
+## Adding and editing offers
+
+All data lives in two hand-editable JSON files:
+
+- `src/data/merchants.json`: merchants and banks
+- `src/data/offers.json`: offers
+
+A complete offer looks like this:
+
+```json
+{
+  "id": "keells-sampath-weekend-2026-12",
+  "merchantId": "keells",
+  "title": "15% off weekend groceries with Sampath credit cards",
+  "description": "Save on your weekend grocery bill at Keells when you pay with a Sampath Bank credit card.",
+  "kind": "percent",
+  "discountPercent": 15,
+  "minSpendLKR": 5000,
+  "maxDiscountLKR": 2500,
+  "bankIds": ["sampath"],
+  "merchantIds": [],
+  "cardTypes": ["credit"],
+  "days": ["sat", "sun"],
+  "channel": ["in_store", "online"],
+  "category": "groceries",
+  "validFrom": "2026-12-01",
+  "validUntil": "2027-01-31",
+  "sourceUrl": "https://www.keellssuper.com",
+  "lastVerified": "2026-12-02",
+  "terms": "Copy the key conditions from the official page in your own words.",
+  "isSample": false,
+  "featured": false
+}
+```
+
+And a merchant:
+
+```json
+{
+  "id": "keells",
+  "name": "Keells",
+  "type": "supermarket",
+  "website": "https://www.keellssuper.com",
+  "categories": ["groceries"]
+}
+```
+
+Then run `npm run validate`. The same checks run during `npm run build`, and **the build
+fails** with a clear message if an id is duplicated, a `merchantId`, `bankIds` or
+`merchantIds` reference is unknown, a URL is not https, a date is invalid or
+`validUntil` is before `validFrom`. See [CONTRIBUTING.md](CONTRIBUTING.md) for every
+field.
+
+> Before going live with real data, check every seed URL (merchant websites and
+> `sourceUrl`s) and replace the sample offers with verified ones (`"isSample": false`).
+> Once no sample offers are visible, the sample-data banner disappears on its own.
+
+## Keeping data fresh (refresh workflow)
+
+GitHub Pages can't fetch websites live, so freshness works in two ways:
+
+1. **Community updates (main path).** Anyone can report a wrong offer or suggest a new
+   one through the issue forms, or edit `offers.json` in a pull request. CI validates
+   every PR.
+2. **Scheduled refresh (scaffold, off by default).** `.github/workflows/refresh-data.yml`
+   runs daily at 02:30 Sri Lanka time (`0 21 * * *` UTC) or on demand. It runs the
+   adapters in `scripts/refresh/adapters/`, validates the merged data, and **opens a
+   pull request for human review**. It never commits to `main`.
+
+To enable the refresh workflow responsibly:
+
+1. Write an adapter per source, following [`scripts/refresh/README.md`](scripts/refresh/README.md).
+   Check the site's terms and `robots.txt` first. Prefer official RSS/JSON feeds or
+   public promotion pages. Identify the bot with a clear User-Agent, wait at least 2
+   seconds between requests, and **never** log in or bypass paywalls or bot protection.
+   The provided `politeFetch()` helper enforces the technical parts.
+2. Set the repository variable `ENABLE_DATA_REFRESH=true` and allow GitHub Actions to
+   create pull requests (Settings → Actions → General).
+3. Put any API keys in **Actions secrets**. They must never be committed or exposed
+   to the client bundle.
+4. Review every generated PR against the official pages before merging.
+
+## Project structure
+
+```
+.
+├─ .github/
+│  ├─ workflows/deploy.yml        # build + deploy to Pages (base path set automatically)
+│  ├─ workflows/ci.yml            # lint, typecheck, validate, tests, audit, build
+│  ├─ workflows/refresh-data.yml  # scheduled refresh scaffold (off by default)
+│  └─ ISSUE_TEMPLATE/             # report-offer.yml, new-offer.yml
+├─ public/                        # .nojekyll, icons, manifest, sw.js, offline.html, theme-init.js
+├─ scripts/
+│  ├─ validate-data.ts            # npm run validate
+│  ├─ postbuild.mjs               # per-page CSP hashes, copies data to out/data/
+│  ├─ serve.mjs                   # npm start (static server with base path support)
+│  ├─ generate-icons.mjs          # regenerates PWA icons
+│  └─ refresh/                    # refresh adapters and runner
+├─ src/
+│  ├─ app/                        # routes: /, /merchants/[id], /banks/[id], /favourites, /about, 404
+│  ├─ components/                 # Header, BottomNav, SearchBar, FilterPanel, OfferCard, OfferDetail…
+│  ├─ data/                       # merchants.json, offers.json, types.ts, validate.ts, load.ts
+│  ├─ hooks/                      # storage-backed state, Colombo "today"
+│  ├─ i18n/                       # en.ts, si.ts, ta.ts, index.ts
+│  └─ lib/                        # filter, sort, dates (Asia/Colombo), format, url-state, storage…
+├─ tests/                         # Vitest unit tests
+├─ CONTRIBUTING.md
+└─ LICENSE (MIT)
+```
+
+## Security and privacy
+
+- **No trackers or analytics.** `src/lib/analytics.ts` is a documented no-op hook. Any
+  future analytics must be privacy-friendly and opt-in.
+- **Content-Security-Policy** as a `<meta http-equiv>` tag (GitHub Pages can't set
+  headers): `default-src 'self'; img-src 'self' data:; style-src 'self' 'unsafe-inline';
+  script-src 'self'; connect-src 'self'; base-uri 'self'; form-action 'none'`.
+  Next.js puts small inline scripts in each page, so `scripts/postbuild.mjs` adds their
+  exact SHA-256 hashes to that page's `script-src` instead of allowing `'unsafe-inline'`.
+  The build fails if a page contains inline event handlers or `javascript:` URLs.
+  (The dev server does not apply the CSP.)
+- `referrer: strict-origin-when-cross-origin`. All external links use
+  `rel="noopener noreferrer"`.
+- Every URL in the data is validated as https and rendered only as an `href`. There is
+  no `dangerouslySetInnerHTML` anywhere (ESLint enforces `react/no-danger`).
+- The app never asks for, stores or sends card numbers, NIC numbers, phone numbers or
+  any personal data. Favourites and "My cards" (bank names only) stay in `localStorage`.
+- CI runs `npm audit --omit=dev --audit-level=high`. `package.json` pins Next.js's
+  bundled PostCSS to a patched version through `overrides`.
+
+## Accessibility
+
+Built to WCAG 2.1 AA: semantic landmarks with one `<h1>` per page, a skip link,
+keyboard-operable controls with a visible focus ring, 44×44 px touch targets, text
+contrast of at least 4.5:1 in both themes, native `<dialog>` modals (focus kept inside,
+Esc closes, focus returns), an `aria-live` region announcing result counts, badges that
+always include text, and `prefers-reduced-motion` support.
+
+## Roadmap
+
+- [ ] Real data adapters for official feeds and promotion pages (see `scripts/refresh/`)
+- [ ] Complete, native-reviewed Sinhala and Tamil translations
+- [ ] Price and offer alerts via Web Push (needs a small backend to store subscriptions)
+- [ ] Merchant-submitted offers with a verification step
+- [ ] Per-offer pages for better search-engine indexing
+
+## Contributing
+
+Corrections and new offers are very welcome. See [CONTRIBUTING.md](CONTRIBUTING.md).
+
+## License
+
+[MIT](LICENSE)

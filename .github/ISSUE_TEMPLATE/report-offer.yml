@@ -1,0 +1,44 @@
+name: Report a wrong or expired offer
+description: An offer on the site is wrong, expired or links to the wrong page.
+title: "Wrong offer: "
+labels: ["data", "report"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for helping keep Lanka Offers accurate. Please **don't** include card numbers,
+        NIC numbers, phone numbers or any other personal details.
+  - type: input
+    id: offer
+    attributes:
+      label: Offer link or id
+      description: Use "Share" on the offer to copy its link, or paste the id (e.g. keells-sampath-weekend-2026).
+    validations:
+      required: true
+  - type: dropdown
+    id: problem
+    attributes:
+      label: What's wrong?
+      options:
+        - The offer has ended / expired
+        - Discount amount or percentage is wrong
+        - Dates or valid days are wrong
+        - Eligible banks or cards are wrong
+        - The official link is broken or wrong
+        - Other
+    validations:
+      required: true
+  - type: input
+    id: source
+    attributes:
+      label: Official page that shows the correct information
+      placeholder: https://
+    validations:
+      required: false
+  - type: textarea
+    id: details
+    attributes:
+      label: Details
+      description: What should it say instead?
+    validations:
+      required: false

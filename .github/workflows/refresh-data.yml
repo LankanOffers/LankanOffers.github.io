@@ -1,0 +1,65 @@
+# Scheduled data refresh: DISABLED BY DEFAULT.
+#
+# To enable it, add a real adapter (see scripts/refresh/README.md) and set the
+# repository variable ENABLE_DATA_REFRESH=true (Settings → Secrets and variables
+# → Actions → Variables). Also allow "GitHub Actions to create and approve pull
+# requests" under Settings → Actions → General.
+#
+# The workflow never commits to main: it opens a pull request for human review.
+# API keys for any scraping/feeds service belong in Actions *secrets* only.
+name: Refresh offer data
+
+on:
+  schedule:
+    - cron: "0 21 * * *" # 02:30 Asia/Colombo (UTC+05:30)
+  workflow_dispatch:
+
+permissions:
+  contents: write
+  pull-requests: write
+
+concurrency:
+  group: refresh-data
+  cancel-in-progress: true
+
+jobs:
+  refresh:
+    if: ${{ vars.ENABLE_DATA_REFRESH == 'true' }}
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version-file: .nvmrc
+          cache: npm
+
+      - run: npm ci
+
+      - name: Run enabled adapters
+        run: npm run refresh
+        env:
+          REFRESH_CONTACT_URL: ${{ vars.REFRESH_CONTACT_URL || format('{0}/{1}', github.server_url, github.repository) }}
+          # Example: an API key for a feed provider, stored as an Actions secret.
+          # EXAMPLE_FEED_API_KEY: ${{ secrets.EXAMPLE_FEED_API_KEY }}
+
+      - name: Validate merged data
+        run: npm run validate
+
+      - name: Open a pull request for review
+        uses: peter-evans/create-pull-request@v7
+        with:
+          branch: data/scheduled-refresh
+          delete-branch: true
+          commit-message: "data: scheduled offer refresh"
+          title: "Data: scheduled offer refresh"
+          body: |
+            Automated refresh from the enabled adapters in `scripts/refresh/`.
+
+            Before merging, check each changed offer against its `sourceUrl`:
+            - [ ] Discounts, dates and eligible cards match the official page
+            - [ ] `isSample` is `false` only for real, checked offers
+            - [ ] Nothing was taken from pages behind a login or bot protection
+          labels: data
+          add-paths: src/data/offers.json
