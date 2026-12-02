@@ -1,0 +1,62 @@
+# Runs the full offer refresh against the real websites for a pull request that
+# changes how pages are read, and prints every offer it would publish. Nothing is
+# committed or deployed: it's a preview for reviewing extraction changes.
+name: Refresh preview
+
+on:
+  pull_request:
+    paths:
+      - scripts/refresh/**
+      - src/data/**
+      - .github/workflows/refresh-preview.yml
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  models: read
+
+concurrency:
+  group: refresh-preview-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  preview:
+    # Fork PRs get no GitHub Models access; skip them.
+    if: ${{ github.event_name != 'pull_request' || github.event.pull_request.head.repo.full_name == github.repository }}
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version-file: .nvmrc
+          cache: npm
+
+      - run: npm ci
+
+      - name: Refresh from the real websites (not committed)
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          REFRESH_EXTRACTOR: ${{ vars.REFRESH_EXTRACTOR }}
+          GITHUB_MODELS_MODEL: ${{ vars.GITHUB_MODELS_MODEL }}
+          REFRESH_MAX_MODEL_CALLS: ${{ vars.REFRESH_MAX_MODEL_CALLS }}
+          REFRESH_CONTACT_URL: ${{ github.server_url }}/${{ github.repository }}
+        run: npm run refresh
+
+      - name: Report what would be published
+        if: always()
+        run: npm run refresh:report
+
+      - name: Check the result is valid
+        run: npm run validate
+
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: refresh-preview
+          path: |
+            src/data/offers.json
+            src/data/source-status.json
+            scripts/refresh/state.json
+          retention-days: 7

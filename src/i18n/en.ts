@@ -201,7 +201,7 @@ export const en = {
   "about.what": "Lanka Offers collects deals, discounts and bank card promotions from Sri Lankan retailers, supermarkets, food delivery apps and banks so you can compare them in one place.",
   "about.disclaimerTitle": "Data disclaimer",
   "about.disclaimer": "Offers can change or end without notice. Every listing links to the official page. Check it before you buy. Lanka Offers is independent and not affiliated with any merchant or bank listed here. Names are used only to identify the offer.",
-  "about.sample": "The offers shipped with this version are sample data. They show how the app works and are not real promotions.",
+  "about.sample": "Some offers shown are sample data that show how the app works. They are marked \"Sample\" and are not real promotions.",
   "about.reportTitle": "Report a wrong or expired offer",
   "about.report": "Spotted a mistake? Open a report on GitHub and include the offer link.",
   "about.reportAction": "Report an offer",

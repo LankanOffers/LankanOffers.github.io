@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import { offers } from "@/data/load";
 import { AboutView } from "@/components/views/AboutView";
 
 export const metadata: Metadata = {
@@ -7,5 +8,5 @@ export const metadata: Metadata = {
 };
 
 export default function AboutPage() {
-  return <AboutView />;
+  return <AboutView hasSampleOffers={offers.some((o) => o.isSample)} />;
 }
