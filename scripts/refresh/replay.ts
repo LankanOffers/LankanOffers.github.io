@@ -15,7 +15,11 @@ import { extractDetailWithRules, extractWithRules } from "./rules";
 async function main() {
   const log = await readFile(process.argv[2]!, "utf8");
   const merchants = validateData(JSON.parse(await readFile(fileURLToPath(new URL("../../src/data/merchants.json", import.meta.url)), "utf8")), []).merchants;
-  const status = readSourceStatus(JSON.parse(await readFile(fileURLToPath(new URL("../../src/data/source-status.json", import.meta.url)), "utf8")));
+  // Prefer the status printed by the same preview run (it maps offer pages to their listing pages).
+  const printed = /<<<FILE src\/data\/source-status\.json\n([\s\S]*?)\n>>>FILE/.exec(log)?.[1];
+  const status = readSourceStatus(
+    JSON.parse(printed ?? (await readFile(fileURLToPath(new URL("../../src/data/source-status.json", import.meta.url)), "utf8"))),
+  );
   const today = process.env.TODAY ?? colomboDate(new Date());
   const pages = new Map<string, string>();
   for (const m of log.matchAll(/<<<PAGE (\S+)\n([\s\S]*?)\n<<<LINKS\n/g)) if (!pages.has(m[1]!)) pages.set(m[1]!, m[2]!);

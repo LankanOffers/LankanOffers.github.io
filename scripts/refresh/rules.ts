@@ -234,7 +234,7 @@ export function isNotAName(name: string): boolean {
   return (
     CATEGORY_NAME.test(name.trim()) ||
     /,\s*sri\s+lanka\.?$/i.test(name) ||
-    /\b(?:cash\s+advances?|balance\s+transfers?|loans?|leasing|fixed\s+deposits?|accounts?|annual\s+fees?|joining\s+fees?|card\s+fees?|remittances?)\b/i.test(name) ||
+    /\b(?:cash\s+advances?|balance\s+transfers?|loans?|leasing|fixed\s+deposits?|accounts?|payments?|annual\s+fees?|joining\s+fees?|card\s+fees?|remittances?)\b/i.test(name) ||
     /\b(?:reservations?|inquir(?:y|ies)|enquir(?:y|ies)|hotline|call\s+us|contact|tel|phone|whatsapp)\b/i.test(name) ||
     (name.match(/\d/g) ?? []).length >= 5
   );

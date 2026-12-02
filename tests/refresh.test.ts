@@ -765,5 +765,6 @@ describe("lists of days", () => {
     expect(isNotAName("Participating outlets")).toBe(true);
     expect(isNotAName("Cash Advances")).toBe(true);
     expect(isNotAName("Balance Transfer")).toBe(true);
+    expect(isNotAName("Utility Payments")).toBe(true);
   });
 });
