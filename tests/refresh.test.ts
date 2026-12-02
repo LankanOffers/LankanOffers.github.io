@@ -178,7 +178,7 @@ describe("refreshOfficialPages (fake website + fake extractor)", () => {
   const run = (state = emptyState()) =>
     refreshOfficialPages(
       { merchants: [keells], existing: [], state, today: TODAY, log: () => {} },
-      { fetchPage, extractor, sources: { maxPagesPerSource: 3, disabled: [], extraPages: {} } },
+      { fetchPage, ai: { name: "claude", extract: extractor, budget: 10 }, sources: { maxPagesPerSource: 3, disabled: [], extraPages: {} } },
     );
 
   it("extracts verified offers, rejects the invented one, and skips unchanged pages next time", async () => {
@@ -194,6 +194,7 @@ describe("refreshOfficialPages (fake website + fake extractor)", () => {
     expect(first.replaces?.(old)).toBe(true);
     expect(second.replaces?.(old)).toBe(false);
     expect(first.replaces?.(makeOffer({ id: "manual" }))).toBe(false);
+    expect(second.confirms?.(old)).toBe(true);
   });
 
   it("drops auto offers from pages that are no longer linked", async () => {
@@ -204,7 +205,7 @@ describe("refreshOfficialPages (fake website + fake extractor)", () => {
   it("respects disabled sources", async () => {
     const result = await refreshOfficialPages(
       { merchants: [keells], existing: [], state: emptyState(), today: TODAY, log: () => {} },
-      { fetchPage, extractor, sources: { maxPagesPerSource: 3, disabled: ["keells"], extraPages: {} } },
+      { fetchPage, ai: { name: "claude", extract: extractor, budget: 10 }, sources: { maxPagesPerSource: 3, disabled: ["keells"], extraPages: {} } },
     );
     expect(result.offers).toEqual([]);
   });
@@ -249,5 +250,149 @@ describe("example fixture adapter", () => {
     expect(offers.length).toBeGreaterThan(0);
     expect(() => validateData(merchantsJson, offers)).not.toThrow();
     expect(exampleFixtureAdapter.enabled).toBe(false);
+  });
+});
+
+// ---------------------------------------------------------------------------
+// Free extraction: built-in rules and GitHub Models
+// ---------------------------------------------------------------------------
+import { chooseAiExtractor } from "../scripts/refresh/adapters/official-pages";
+import { parseModelJson } from "../scripts/refresh/extract";
+import { createGitHubModelsExtractor, GITHUB_MODELS_ENDPOINT } from "../scripts/refresh/github-models";
+import { extractWithRules, findDates } from "../scripts/refresh/rules";
+
+const BANK_PAGE = `Card Promotions
+Weekend Grocery Savings
+Enjoy 15% off at Keells Super with Sampath Bank Credit Cards every Saturday and Sunday. Minimum spend Rs. 5,000. Maximum discount Rs. 2,500.
+Valid till 31/01/2027
+Electronics Instalment Plans
+0% interest instalment plans up to 24 months at Singer showrooms with Sampath Credit Cards
+Offer valid from 01st December 2026 to 28th February 2027
+Pizza Hut Tuesday Deal
+Buy 1 Get 1 free on large pizzas with Sampath Debit Cards on Tuesdays
+Christmas Gift Voucher Savings
+Get LKR 1,000 off gift vouchers above LKR 10,000 online
+Old Offer
+20% off with Sampath cards, valid until 30/11/2026
+Contact us`;
+
+describe("findDates", () => {
+  it("reads Sri Lankan date styles day-first", () => {
+    expect(findDates("Valid till 31/01/2027", TODAY)).toEqual(["2027-01-31"]);
+    expect(findDates("from 01st December 2026 to 28th February 2027", TODAY)).toEqual(["2026-12-01", "2027-02-28"]);
+    expect(findDates("ends December 24, 2026 and 5.1.27", TODAY)).toEqual(["2026-12-24", "2027-01-05"]);
+    expect(findDates("until 15 January", TODAY)).toEqual(["2027-01-15"]);
+    expect(findDates("until 20 December", TODAY)).toEqual(["2026-12-20"]);
+    expect(findDates("31/02/2027 is not a date", TODAY)).toEqual([]);
+  });
+});
+
+describe("rule-based extraction (free, no AI)", () => {
+  const input = { merchant: sampath, url: "https://www.sampath.lk/card-offers", text: BANK_PAGE, today: TODAY };
+  const raw = extractWithRules(input, merchants);
+  const accepted = raw.map((r) => acceptExtracted(r, { merchant: sampath, merchants, pageUrl: input.url, pageText: BANK_PAGE, today: TODAY }));
+  const offers = accepted.flatMap((a) => (a.offer ? [a.offer] : []));
+  const byKind = (kind: string) => offers.find((o) => o.kind === kind);
+
+  it("finds percentage, EMI, BOGO and flat offers with their details", () => {
+    expect(byKind("percent")).toMatchObject({
+      title: "Weekend Grocery Savings",
+      discountPercent: 15,
+      minSpendLKR: 5000,
+      maxDiscountLKR: 2500,
+      merchantIds: ["keells"],
+      bankIds: ["sampath"],
+      cardTypes: ["credit"],
+      days: ["sat", "sun"],
+      category: "groceries",
+      validUntil: "2027-01-31",
+    });
+    expect(byKind("emi")).toMatchObject({ emiMonths: 24, merchantIds: ["singer"], validFrom: "2026-12-01", validUntil: "2027-02-28" });
+    expect(byKind("bogo")).toMatchObject({ merchantIds: ["pizza-hut"], days: ["tue"], cardTypes: ["debit"] });
+    expect(byKind("flat")).toMatchObject({ discountAmountLKR: 1000, channel: ["online"] });
+  });
+
+  it("drops expired offers and passes the same verification as AI output", () => {
+    expect(offers.some((o) => o.title === "Old Offer")).toBe(false);
+    expect(accepted.find((a) => !a.offer)?.reason).toBe("already expired");
+    expect(() => validateData(merchantsJson, offers)).not.toThrow();
+  });
+
+  it("ignores prices that aren't discounts", () => {
+    expect(extractWithRules({ ...input, text: "Christmas Hampers\nHampers from Rs. 4,990\nDelivery islandwide" }, merchants)).toEqual([]);
+  });
+});
+
+describe("parseModelJson", () => {
+  it("accepts fenced JSON, fills defaults and drops unknown enum values", () => {
+    const parsed = parseModelJson('```json\n{"offers":[{"title":"T","kind":"mega","days":["sat","someday"],"channel":["online"],"evidence":"x"}]}\n```');
+    expect(parsed[0]).toMatchObject({ title: "T", kind: "other", days: ["sat"], channel: ["online"], banks: [], validUntil: null });
+    expect(parseModelJson('[{"title":"A"}]')).toHaveLength(1);
+    expect(() => parseModelJson('{"nope":1}')).toThrow("no offers list");
+  });
+});
+
+describe("GitHub Models extractor", () => {
+  const page = { merchant: keells, url: "https://www.keellssuper.com/promotions", text: PAGE_TEXT, today: TODAY };
+
+  it("calls the GitHub Models endpoint with the workflow token and parses the answer", async () => {
+    let request: { url: string; init: RequestInit } | undefined;
+    const fakeFetch = (async (url: string, init: RequestInit) => {
+      request = { url, init };
+      return new Response(JSON.stringify({ choices: [{ finish_reason: "stop", message: { content: JSON.stringify({ offers: [extracted()] }) } }] }), { status: 200 });
+    }) as unknown as typeof fetch;
+    const result = await createGitHubModelsExtractor({ token: "ghs_test", fetchImpl: fakeFetch })(page);
+    expect(result).toHaveLength(1);
+    expect(request?.url).toBe(GITHUB_MODELS_ENDPOINT);
+    expect((request?.init.headers as Record<string, string>).Authorization).toBe("Bearer ghs_test");
+    expect(JSON.parse(String(request?.init.body)).model).toBe("openai/gpt-4.1-mini");
+  });
+
+  it("falls back to the built-in rules when the free quota is used up", async () => {
+    const limited = (async () => new Response("rate limit", { status: 429 })) as unknown as typeof fetch;
+    const ai = { name: "github-models" as const, extract: createGitHubModelsExtractor({ token: "t", fetchImpl: limited }), budget: 5 };
+    const site: Record<string, string> = {
+      "https://www.sampath.lk": `<a href="/card-offers">Card Offers</a>`,
+      "https://www.sampath.lk/card-offers": `<div>${BANK_PAGE.replace(/\n/g, "</div><div>")}</div>`,
+    };
+    const fetchPage = async (url: string) => ({ url: url.replace(/\/$/, ""), contentType: "text/html", body: site[url.replace(/\/$/, "")] ?? "" });
+    const lines: string[] = [];
+    const state = emptyState();
+    const result = await refreshOfficialPages(
+      { merchants: [sampath], existing: [], state, today: TODAY, log: (l) => lines.push(l) },
+      { ai, fetchPage, sources: { maxPagesPerSource: 3, disabled: [], extraPages: {} } },
+    );
+    expect(result.offers.length).toBeGreaterThanOrEqual(4);
+    expect(lines.some((l) => l.includes("github-models failed") && l.includes("429"))).toBe(true);
+    expect(state.pages["https://www.sampath.lk/card-offers"]?.extractor).toBe("rules");
+
+    // Next run with a working AI: the page is upgraded even though its text is unchanged.
+    let aiCalls = 0;
+    const working = { name: "github-models" as const, extract: async () => (aiCalls++, []), budget: 5 };
+    await refreshOfficialPages(
+      { merchants: [sampath], existing: [], state, today: TODAY, log: () => {} },
+      { ai: working, fetchPage, sources: { maxPagesPerSource: 3, disabled: [], extraPages: {} } },
+    );
+    expect(aiCalls).toBe(1);
+    expect(state.pages["https://www.sampath.lk/card-offers"]?.extractor).toBe("github-models");
+  });
+});
+
+describe("chooseAiExtractor", () => {
+  it("prefers Claude with a key, GitHub Models inside Actions, otherwise rules", () => {
+    expect(chooseAiExtractor({ ANTHROPIC_API_KEY: "k" })?.name).toBe("claude");
+    expect(chooseAiExtractor({ GITHUB_ACTIONS: "true", GITHUB_TOKEN: "t" })).toMatchObject({ name: "github-models", budget: 12 });
+    expect(chooseAiExtractor({ GITHUB_ACTIONS: "true", GITHUB_TOKEN: "t", REFRESH_EXTRACTOR: "rules" })).toBeNull();
+    expect(chooseAiExtractor({ GITHUB_ACTIONS: "true", GITHUB_TOKEN: "t", REFRESH_MAX_MODEL_CALLS: "5" })?.budget).toBe(5);
+    expect(chooseAiExtractor({})).toBeNull();
+  });
+});
+
+describe("confirming unchanged pages", () => {
+  it("updates lastVerified on auto offers from pages re-read unchanged", () => {
+    const old = makeOffer({ id: "auto-keells-x", isSample: false, lastVerified: "2026-11-01", sourceUrl: "https://a.lk/p" });
+    const other = makeOffer({ id: "auto-keells-y", isSample: false, lastVerified: "2026-11-01", sourceUrl: "https://a.lk/q" });
+    const { offers } = applyResults([old, other], [{ offers: [], confirms: (o) => o.sourceUrl === "https://a.lk/p" }], TODAY);
+    expect(offers.map((o) => o.lastVerified)).toEqual([TODAY, "2026-11-01"]);
   });
 });

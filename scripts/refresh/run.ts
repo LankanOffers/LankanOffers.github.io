@@ -2,7 +2,8 @@
  * npm run refresh [-- --all] [-- --dry-run]
  *
  * The autonomous update step (run every 3 hours by .github/workflows/update.yml):
- *  1. runs the enabled adapters (official-pages needs ANTHROPIC_API_KEY),
+ *  1. runs the enabled adapters (official-pages: free rule-based extraction, or AI
+ *     through GitHub Models / the Claude API when available),
  *  2. replaces their earlier auto-imported offers and adds the new ones,
  *  3. removes a merchant's SAMPLE offers once real offers exist for it,
  *  4. prunes auto-imported offers that ended more than 7 days ago,
@@ -57,6 +58,9 @@ export function applyResults(existing: readonly Offer[], results: readonly Adapt
   let added = 0;
   let updated = 0;
   for (const result of results) {
+    if (result.confirms) {
+      current = current.map((o) => (isAuto(o) && o.lastVerified < today && result.confirms!(o) ? { ...o, lastVerified: today } : o));
+    }
     const incomingIds = new Set(result.offers.map((o) => o.id));
     const before = current.length;
     if (result.replaces) current = current.filter((o) => incomingIds.has(o.id) || !result.replaces!(o));
@@ -111,7 +115,7 @@ async function main() {
 
   const selected = getAdapters().filter((a) => runAll || a.enabled);
   if (selected.length === 0) {
-    log("No enabled adapters. The official-pages adapter needs the ANTHROPIC_API_KEY secret (see scripts/refresh/README.md).");
+    log("No enabled adapters (see scripts/refresh/adapters/index.ts).");
   }
 
   const results: AdapterResult[] = [];

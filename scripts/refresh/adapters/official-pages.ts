@@ -1,18 +1,27 @@
 import { readFile } from "node:fs/promises";
 import { fileURLToPath } from "node:url";
 import { z } from "zod";
-import type { Merchant, Offer } from "../../../src/data/types";
+import type { Offer } from "../../../src/data/types";
 import { discoverPromoPages, isSameSite } from "../discover";
 import { acceptExtracted, createClaudeExtractor, shortHash, type Extractor } from "../extract";
+import { createGitHubModelsExtractor, GitHubModelsError } from "../github-models";
 import { extractLinks, htmlToText } from "../html";
 import { politeFetch, type FetchedPage } from "../http";
+import { extractWithRules } from "../rules";
 import type { AdapterContext, AdapterResult, OfferAdapter } from "../types";
 
 /**
  * Reads every merchant's and bank's own website: finds their offer/promotion pages
  * from links on the homepage, skips pages whose text hasn't changed since the last
- * run, and asks Claude to extract offers from the ones that did. Each extracted
- * offer is verified against the page text before it is kept.
+ * run, and extracts offers from the ones that did. Each extracted offer is verified
+ * against the page text before it is kept.
+ *
+ * Extraction, best available first (all but the first are free):
+ *  1. Claude API, when ANTHROPIC_API_KEY is set,
+ *  2. GitHub Models, when running in GitHub Actions (uses the workflow's GITHUB_TOKEN),
+ *  3. built-in rules (no AI, no key, no limits): always available, and used whenever
+ *     an AI call fails or this run's AI budget is spent. Pages read by rules are
+ *     re-read with AI on a later run.
  */
 
 const SourcesSchema = z.object({
@@ -31,26 +40,61 @@ export async function loadSources(path = SOURCES_FILE): Promise<SourcesConfig> {
 /** Pages with less text than this are probably rendered by JavaScript; nothing to read. */
 const MIN_TEXT_CHARS = 200;
 
-export interface OfficialPagesOptions {
-  extractor?: Extractor;
-  fetchPage?: (url: string) => Promise<FetchedPage>;
-  sources?: SourcesConfig;
-  maxModelCalls?: number;
+export type ExtractorName = "claude" | "github-models" | "rules";
+
+export interface AiExtractor {
+  name: Exclude<ExtractorName, "rules">;
+  extract: Extractor;
+  /** Most pages this extractor may read in one run. */
+  budget: number;
 }
 
-export async function refreshOfficialPages(ctx: AdapterContext, options: OfficialPagesOptions): Promise<AdapterResult> {
+const RANK: Record<string, number> = { rules: 0, "github-models": 1, claude: 1 };
+
+/** Picks the AI extractor from the environment (REFRESH_EXTRACTOR=auto|claude|github-models|rules). */
+export function chooseAiExtractor(env: Record<string, string | undefined> = process.env, log: (line: string) => void = () => {}): AiExtractor | null {
+  const wanted = (env.REFRESH_EXTRACTOR || "auto").toLowerCase();
+  const maxCalls = Number(env.REFRESH_MAX_MODEL_CALLS) || 0;
+  const useClaude = wanted === "claude" || (wanted === "auto" && Boolean(env.ANTHROPIC_API_KEY));
+  if (useClaude && env.ANTHROPIC_API_KEY) {
+    return { name: "claude", extract: createClaudeExtractor({ model: env.REFRESH_MODEL }), budget: maxCalls || 40 };
+  }
+  const useGitHub = wanted === "github-models" || (wanted === "auto" && env.GITHUB_ACTIONS === "true");
+  if (useGitHub && env.GITHUB_TOKEN) {
+    return {
+      name: "github-models",
+      extract: createGitHubModelsExtractor({ token: env.GITHUB_TOKEN, model: env.GITHUB_MODELS_MODEL, log }),
+      // The free tier allows a limited number of requests per day; 8 runs × 12 stays well inside it.
+      budget: maxCalls || 12,
+    };
+  }
+  if (wanted !== "rules" && wanted !== "auto") log(`Extractor "${wanted}" is not available here; using the built-in rules.`);
+  return null;
+}
+
+export interface OfficialPagesOptions {
+  /** Pass null to force rules only; leave undefined to choose from the environment. */
+  ai?: AiExtractor | null;
+  fetchPage?: (url: string) => Promise<FetchedPage>;
+  sources?: SourcesConfig;
+}
+
+export async function refreshOfficialPages(ctx: AdapterContext, options: OfficialPagesOptions = {}): Promise<AdapterResult> {
   const { merchants, state, today, log } = ctx;
   const sources = options.sources ?? (await loadSources());
   const fetchPage = options.fetchPage ?? ((url: string) => politeFetch(url));
-  const extractor = options.extractor ?? createClaudeExtractor({ model: process.env.REFRESH_MODEL });
-  const maxModelCalls = options.maxModelCalls ?? 40;
+  const ai = options.ai === undefined ? chooseAiExtractor(process.env, log) : options.ai;
+  log(`Extraction: ${ai ? `${ai.name} (up to ${ai.budget} pages this run), then built-in rules` : "built-in rules (free, no AI)"}`);
 
   const offers: Offer[] = [];
   /** Pages re-extracted this run: their old auto offers are replaced. */
   const reprocessed = new Set<string>();
+  /** Pages re-read unchanged: their auto offers are confirmed for today. */
+  const confirmed = new Set<string>();
   /** Merchants whose homepage and every promo page loaded: auto offers from pages no longer linked are dropped. */
   const fullyChecked = new Map<string, Set<string>>();
-  let modelCalls = 0;
+  let aiCalls = 0;
+  let aiDisabled = ai === null;
   let rejected = 0;
 
   for (const merchant of merchants) {
@@ -95,36 +139,46 @@ export async function refreshOfficialPages(ctx: AdapterContext, options: Officia
         continue;
       }
       const hash = shortHash(text);
-      if (state.pages[page.url]?.hash === hash) {
+      const canUseAi = !aiDisabled && ai !== null && aiCalls < ai.budget;
+      const target: ExtractorName = canUseAi ? ai!.name : "rules";
+      const previous = state.pages[page.url];
+      if (previous?.hash === hash && (RANK[previous.extractor ?? "rules"] ?? 0) >= RANK[target]!) {
+        confirmed.add(page.url);
         log(`- ${merchant.name}: ${page.url} unchanged`);
         continue;
       }
-      if (modelCalls >= maxModelCalls) {
-        allLoaded = false;
-        log(`- ${merchant.name}: ${page.url} changed, but this run's limit of ${maxModelCalls} model calls was reached; will retry next run`);
-        continue;
-      }
-      modelCalls++;
-      try {
-        const extracted = await extractor({ merchant, url: page.url, text, today });
-        let kept = 0;
-        for (const raw of extracted) {
-          const { offer, reason } = acceptExtracted(raw, { merchant, merchants, pageUrl: page.url, pageText: text, today });
-          if (offer) {
-            offers.push(offer);
-            kept++;
-          } else {
-            rejected++;
-            log(`    rejected "${raw.title.slice(0, 60)}": ${reason}`);
-          }
+
+      const input = { merchant, url: page.url, text, today };
+      let used: ExtractorName = "rules";
+      let extracted;
+      if (canUseAi) {
+        aiCalls++;
+        try {
+          extracted = await ai!.extract(input);
+          used = ai!.name;
+        } catch (error) {
+          const status = error instanceof GitHubModelsError ? error.status : undefined;
+          log(`    ${ai!.name} failed for ${page.url} (${(error as Error).message}); using built-in rules`);
+          // Quota, permission or configuration problems won't fix themselves within this run.
+          if (status === undefined || [401, 403, 404, 413, 429].includes(status)) aiDisabled = true;
         }
-        reprocessed.add(page.url);
-        state.pages[page.url] = { merchantId: merchant.id, hash };
-        log(`- ${merchant.name}: ${page.url} changed → ${kept} offer(s) kept of ${extracted.length} found`);
-      } catch (error) {
-        allLoaded = false;
-        log(`- ${merchant.name}: extraction failed for ${page.url} (${(error as Error).message})`);
       }
+      extracted ??= extractWithRules(input, merchants);
+
+      let kept = 0;
+      for (const raw of extracted) {
+        const { offer, reason } = acceptExtracted(raw, { merchant, merchants, pageUrl: page.url, pageText: text, today });
+        if (offer) {
+          offers.push(offer);
+          kept++;
+        } else {
+          rejected++;
+          log(`    rejected "${raw.title.slice(0, 60)}": ${reason}`);
+        }
+      }
+      reprocessed.add(page.url);
+      state.pages[page.url] = { merchantId: merchant.id, hash, extractor: used };
+      log(`- ${merchant.name}: ${page.url} read with ${used} → ${kept} offer(s) kept of ${extracted.length} found`);
     }
     if (allLoaded) fullyChecked.set(merchant.id, seen);
   }
@@ -135,31 +189,25 @@ export async function refreshOfficialPages(ctx: AdapterContext, options: Officia
     if (seen && !seen.has(url)) delete state.pages[url];
   }
 
-  log(`Model calls: ${modelCalls}. Offers kept: ${offers.length}. Rejected by verification: ${rejected}.`);
+  log(`AI calls: ${aiCalls}. Offers kept: ${offers.length}. Rejected by verification: ${rejected}.`);
 
   return {
-    offers: dedupe(offers),
+    offers: [...new Map(offers.map((o) => [o.id, o])).values()],
     replaces: (offer) => {
       if (!offer.id.startsWith("auto-")) return false;
       if (reprocessed.has(offer.sourceUrl)) return true;
       const seen = fullyChecked.get(offer.merchantId);
       return seen !== undefined && !seen.has(offer.sourceUrl);
     },
+    confirms: (offer) => confirmed.has(offer.sourceUrl),
   };
-}
-
-function dedupe(offers: Offer[]): Offer[] {
-  return [...new Map(offers.map((o) => [o.id, o])).values()];
 }
 
 export function createOfficialPagesAdapter(options: OfficialPagesOptions = {}): OfferAdapter {
   return {
     id: "official-pages",
     source: "promotion pages linked from each merchant's and bank's official website",
-    // Runs only when a Claude API key is configured (GitHub Actions secret ANTHROPIC_API_KEY).
-    enabled: Boolean(process.env.ANTHROPIC_API_KEY) || options.extractor !== undefined,
+    enabled: true,
     fetchOffers: (ctx) => refreshOfficialPages(ctx, options),
   };
 }
-
-export type { Merchant };

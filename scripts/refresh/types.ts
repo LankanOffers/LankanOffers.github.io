@@ -16,6 +16,8 @@ export interface AdapterResult {
   offers: Offer[];
   /** Existing offers for which this returns true are removed before the new offers are added. */
   replaces?: (offer: Offer) => boolean;
+  /** Existing offers for which this returns true were re-checked unchanged today (lastVerified is updated). */
+  confirms?: (offer: Offer) => boolean;
 }
 
 /**

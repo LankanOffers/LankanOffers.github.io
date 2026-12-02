@@ -121,7 +121,7 @@ NEXT_PUBLIC_BASE_PATH=/lanka-offers npm start   # http://localhost:3000/lanka-of
 | `npm run typecheck` | `tsc --noEmit` |
 | `npm run validate` | Validates the offer data and prints a summary |
 | `npm test` | Unit tests (`npm run test:coverage` for coverage) |
-| `npm run refresh` | Reads official websites and updates the offers (needs `ANTHROPIC_API_KEY`) |
+| `npm run refresh` | Reads official websites and updates the offers (free rule-based extraction locally) |
 
 ## Deploy to GitHub Pages
 
@@ -218,7 +218,9 @@ The site **updates itself every 3 hours** with no human step
 (`.github/workflows/update.yml`):
 
 1. It reads the offer and promotion pages linked from each merchant's and bank's
-   **official website**, and uses Claude to turn them into offers.
+   **official website** and turns them into offers. This is **free**: it uses GitHub Models
+   with the workflow's own token (no API key), and falls back to built-in rules that
+   need no AI at all.
 2. Every offer is checked against the page before it is kept: its quoted wording and its
    discount must actually appear there, or it is dropped. Kept offers show an
    **"Auto-imported"** badge and link to the page they came from.
@@ -231,10 +233,10 @@ end. A merchant's sample offers are removed once real offers exist for it. If a 
 would wipe out most current offers at once (a site outage, for example), it saves
 nothing and the old data stays live.
 
-**To turn it on**, add a Claude API key as the Actions secret `ANTHROPIC_API_KEY`.
-Without it, the site still rebuilds every 3 hours but doesn't read any websites. Settings,
-cost guidance and the responsible-use rules (robots.txt, rate limits, no logins or bot
-bypassing) are in [`scripts/refresh/README.md`](scripts/refresh/README.md). Community
+**No setup or key is needed**: once the workflow is on the default branch it runs on
+its own. Optionally, a paid Claude API key (`ANTHROPIC_API_KEY` secret) can be used
+instead. Settings, the free-tier limits and the responsible-use rules (robots.txt, rate
+limits, no logins or bot bypassing) are in [`scripts/refresh/README.md`](scripts/refresh/README.md). Community
 corrections through the issue forms and pull requests still work alongside it.
 
 ## Project structure

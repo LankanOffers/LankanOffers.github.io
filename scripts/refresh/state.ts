@@ -7,7 +7,7 @@ import { readFile, writeFile } from "node:fs/promises";
  */
 export interface RefreshState {
   version: 1;
-  pages: Record<string, { merchantId: string; hash: string }>;
+  pages: Record<string, { merchantId: string; hash: string; extractor?: string }>;
 }
 
 export function emptyState(): RefreshState {
