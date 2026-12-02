@@ -65,3 +65,45 @@ export function discoverPromoPages(links: PageLink[], homepage: string, max: num
     .slice(0, max)
     .map(([url]) => url);
 }
+
+/**
+ * Links from an offer listing page to individual offer pages (one offer per page),
+ * e.g. /promotion/hotel-x-20-off/ or /card-offers/abc. Many banks list offers as
+ * cards that link to a detail page, so the details are only on that page.
+ */
+const DETAIL_HINT = /promo|promotion|offer|deal|discount|privilege|cashback|instal|sale|campaign/i;
+const LISTING_ONLY = /(?:^|\/)(?:category|categories|promotion-category|tag|tags|page|archive|search|filter)(?:\/|$)/i;
+
+export function discoverOfferDetailLinks(links: PageLink[], listingUrl: string, max: number): string[] {
+  const listing = new URL(listingUrl);
+  const listingPath = listing.pathname.replace(/\/+$/, "");
+  const found: string[] = [];
+  const seen = new Set<string>();
+  for (const link of links) {
+    if (!isSameSite(link.url, listingUrl)) continue;
+    let url: URL;
+    try {
+      url = new URL(link.url);
+    } catch {
+      continue;
+    }
+    url.hash = "";
+    const path = url.pathname.replace(/\/+$/, "");
+    if (!path || path === listingPath || path === "") continue;
+    if (NON_PAGE_FILE.test(path) || NOT_OFFER_PAGE.test(path) || LISTING_ONLY.test(path) || NEGATIVE.test(path)) continue;
+    const segments = path.split("/").filter(Boolean);
+    const last = segments.at(-1) ?? "";
+    // An offer detail page usually has a descriptive slug (several words) under an offer-ish path,
+    // or is listed under the listing page's own path.
+    const underListing = listingPath.length > 1 && path.startsWith(`${listingPath}/`);
+    const offerish = DETAIL_HINT.test(path) || DETAIL_HINT.test(link.text);
+    const descriptiveSlug = /[a-z0-9]+[-_][a-z0-9]+/i.test(last) || /^\d+$/.test(last);
+    if (!(underListing || (offerish && descriptiveSlug && segments.length >= 2))) continue;
+    const key = `${url.origin}${path}`;
+    if (seen.has(key)) continue;
+    seen.add(key);
+    found.push(`${url.origin}${path}${url.search}`);
+    if (found.length >= max) break;
+  }
+  return found;
+}
