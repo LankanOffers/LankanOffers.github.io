@@ -184,16 +184,15 @@ export function cleanName(raw: string): string {
     .replace(/\s+/g, " ")
     .trim();
   return text
-    .split(" ")
-    .map((w) => (w.length > 3 && w === w.toUpperCase() && /\p{Lu}/u.test(w) ? w.charAt(0) + w.slice(1).toLowerCase() : w))
-    .join(" ");
+    .replace(/,(?=\S)/g, ", ")
+    .replace(/\p{Lu}{4,}/gu, (w) => w.charAt(0) + w.slice(1).toLowerCase());
 }
 
 /** Headings that describe a page or section, not one offer ("Credit Card Offers", "Related Promotions"). */
 export function isGenericHeading(name: string): boolean {
   return (
     GENERIC_TITLE.test(name) ||
-    /\b(?:offers|promotions|deals|discounts|privileges)\W*(?:\p{Script=Sinhala}+|\p{Script=Tamil}+)?\W*$/iu.test(name) ||
+    /\b(?:offers|promotions|deals|discounts|privileges|plans|schemes|facilities|benefits|features)\W*(?:\p{Script=Sinhala}+|\p{Script=Tamil}+)?\W*$/iu.test(name) ||
     /^(?:related|latest|other|more|featured|special|all|our|today'?s?|current|new)\b/i.test(name) ||
     /^(?:packages?|terms|conditions|how to|note|important|eligibility|details?)\b/i.test(name)
   );
@@ -265,11 +264,17 @@ export function extractWithRules({ merchant, text, today }: PageInput, merchants
     // without their own name are details (package prices, terms), not new offers.
     const prev = lines[i - 1];
     let name: string | null = null;
-    if (prev && !detect(prev) && isNameLike(prev)) {
+    const isPublisher = (n: string) => findMentions(n, [merchant], merchant.type === "bank" ? "bank" : "shop").length > 0 && n.split(" ").length <= 2;
+    if (prev && !detect(prev) && isNameLike(prev) && !isPublisher(cleanName(prev))) {
       name = cleanName(prev);
     } else if (section >= 0 && i - section <= 12 && !usedSections.has(section)) {
       const heading = cleanName(lines[section]!);
-      if (heading.length >= 3 && !isGenericHeading(heading) && !detect(heading)) name = heading;
+      if (heading.length >= 3 && !isGenericHeading(heading) && !detect(heading) && !isPublisher(heading)) name = heading;
+    }
+    if (!name && merchant.type === "bank") {
+      // "0% instalments at Singer showrooms…": the one shop named in the line is the offer's subject.
+      const inLine = findMentions(line, merchants, "shop");
+      if (inLine.length === 1) name = merchants.find((m) => m.id === inLine[0])!.name;
     }
     if (!name) continue;
     if (section >= 0) usedSections.add(section);
@@ -298,7 +303,12 @@ export function extractWithRules({ merchant, text, today }: PageInput, merchants
       /in[-\s]?store|outlets?|branches|showrooms?/i.test(block) ? "in_store" : null,
     ].filter(Boolean) as ("online" | "in_store" | "app")[];
     const banks = findMentions(context, merchants, "bank");
-    const shops = merchant.type === "bank" ? findMentions(context, merchants, "shop") : [];
+    // Where the offer applies: only shops named in the offer's own name (text around it often lists other brands).
+    let shops = merchant.type === "bank" ? findMentions(name, merchants, "shop") : [];
+    if (merchant.type === "bank" && shops.length === 0) {
+      const inLine = findMentions(line, merchants, "shop");
+      if (inLine.length === 1) shops = inLine; // one clearly named partner; several = a list of brands
+    }
     const minSpend = toNumber(MIN_SPEND.exec(block)?.[1]);
     // A shop's own page needs something concrete; on a bank's page the bank's cards are implied.
     if (merchant.type !== "bank" && dates.length === 0 && banks.length === 0 && cardTypes.length === 0 && shops.length === 0 && minSpend === null) continue;
@@ -363,7 +373,7 @@ export function extractDetailWithRules(
   const validUntil = dates.length >= 2 ? dates[1]! : dates.length === 1 && !validFrom ? dates[0]! : null;
 
   const banks = findMentions(context, merchants, "bank");
-  const shops = merchant.type === "bank" ? findMentions(context, merchants, "shop") : [];
+  const shops = merchant.type === "bank" ? findMentions(title, merchants, "shop") : [];
   const cardTypes = [/credit\s+cards?/i.test(window) ? "credit" : null, /debit\s+cards?/i.test(window) ? "debit" : null].filter(Boolean) as ("credit" | "debit")[];
   const channel = [
     /online|website|web\s?site|e-?commerce/i.test(window) ? "online" : null,

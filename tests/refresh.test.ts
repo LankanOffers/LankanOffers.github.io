@@ -363,7 +363,8 @@ describe("GitHub Models extractor", () => {
       { merchants: [sampath], existing: [], state, today: TODAY, log: (l) => lines.push(l) },
       { ai, fetchPage, sources: { maxPagesPerSource: 3, disabled: [] } },
     );
-    expect(result.offers.length).toBeGreaterThanOrEqual(4);
+    // Only Sampath is in this run's merchant list, so the Singer instalment offer has no named partner.
+    expect(result.offers.length).toBeGreaterThanOrEqual(3);
     expect(lines.some((l) => l.includes("github-models failed") && l.includes("429"))).toBe(true);
     expect(state.pages["https://www.sampath.lk/card-offers"]?.extractor).toBe("rules@2");
 
@@ -669,5 +670,26 @@ describe("duplicates across a site's pages", () => {
       { ai: null, fetchPage, sources: { maxPagesPerSource: 3, disabled: [], maxDetailPages: 0 } },
     );
     expect(result.offers.map((o) => o.title)).toEqual(["Singhe Hospitals – 10% off"]);
+  });
+});
+
+describe("preview feedback (second real run)", () => {
+  const seylan = merchants.find((m) => m.id === "seylan") as Merchant;
+  const dfcc = merchants.find((m) => m.id === "dfcc") as Merchant;
+  const run = (merchant: Merchant, text: string) => extractWithRules({ merchant, url: "https://x.lk/p", text, today: TODAY }, merchants);
+
+  it("links partners only from the offer's own name", () => {
+    const [hilton] = run(seylan, "## Hilton Colombo - High TEA Offer\n10% off on high tea with Seylan Credit Cards. Also try Pizza Hut and Keells deals.");
+    expect(hilton?.merchants).toEqual([]);
+    const [softlogic] = run(seylan, "## Softlogic Brands\nUpto 30% off for Seylan Credit Cards at Singer and Abans too");
+    expect(softlogic?.merchants).toEqual(["Softlogic"]);
+  });
+
+  it("doesn't use the publishing bank's own name as the offer name", () => {
+    expect(run(dfcc, "## Easy Payment Plans\nDFCC\n0% instalments with DFCC Credit Cards").map((o) => o.title)).toEqual([]);
+  });
+
+  it("tidies names", () => {
+    expect(cleanName("## TRIO LODGE,HABARANA")).toBe("Trio Lodge, Habarana");
   });
 });
