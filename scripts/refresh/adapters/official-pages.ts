@@ -3,7 +3,7 @@ import { fileURLToPath } from "node:url";
 import { z } from "zod";
 import type { Offer } from "../../../src/data/types";
 import { normalizeUrl } from "../../../src/data/sources";
-import { discoverPromoPages } from "../discover";
+import { discoverPromoPages, isSameSite } from "../discover";
 import { acceptExtracted, createClaudeExtractor, shortHash, type Extractor } from "../extract";
 import { createGitHubModelsExtractor, GitHubModelsError } from "../github-models";
 import { extractLinks, htmlToText } from "../html";
@@ -168,7 +168,10 @@ export async function refreshOfficialPages(ctx: AdapterContext, options: Officia
         continue;
       }
       if (process.env.REFRESH_DUMP_TEXT === "1") {
-        log(`<<<PAGE ${page.url}\n${text.slice(0, 12_000)}\n>>>PAGE`);
+        const links = extractLinks(page.body, page.url)
+          .filter((l) => isSameSite(l.url, merchant.website))
+          .map((l) => `${l.url} | ${l.text}`);
+        log(`<<<PAGE ${page.url}\n${text.slice(-40_000)}\n<<<LINKS\n${[...new Set(links)].join("\n")}\n>>>PAGE`);
       }
       const hash = shortHash(text);
       const canUseAi = !aiDisabled && ai !== null && aiCalls < ai.budget;
