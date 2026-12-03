@@ -56,7 +56,7 @@ jobs:
           if [ "${{ github.event_name }}" != "schedule" ]; then echo "run=true" >> "$GITHUB_OUTPUT"; exit 0; fi
           # The newest run whose "update" job actually ran and succeeded (skipped runs don't count).
           last=""
-          for id in $(gh api "repos/${{ github.repository }}/actions/workflows/update.yml/runs?status=success&per_page=30" --jq '.workflow_runs[].id' || true); do
+          for id in $(gh api "repos/${{ github.repository }}/actions/workflows/update.yml/runs?per_page=30" --jq '.workflow_runs[].id' || true); do
             started="$(gh api "repos/${{ github.repository }}/actions/runs/$id/jobs" \
               --jq '[.jobs[] | select(.name == "update" and .conclusion == "success") | .started_at][0] // ""' || true)"
             if [ -n "$started" ]; then last="$started"; break; fi
@@ -168,3 +168,25 @@ jobs:
     steps:
       - id: deployment
         uses: actions/deploy-pages@v4
+
+  # Backup clock. GitHub's scheduler has skipped every slot for this repository, so each update
+  # also books the next one: wait, then start this workflow again. Only one wait is ever pending
+  # (a newer one replaces it), and runs that skipped because they weren't due don't touch it.
+  # Waiting costs nothing on a public repository. Set CHAIN_UPDATES=false to turn it off.
+  next:
+    needs: [due, update, deploy]
+    if: ${{ always() && needs.due.outputs.run == 'true' && vars.CHAIN_UPDATES != 'false' }}
+    runs-on: ubuntu-latest
+    timeout-minutes: 240
+    permissions:
+      actions: write
+    concurrency:
+      group: update-chain
+      cancel-in-progress: true
+    steps:
+      - name: Wait until the next update is due
+        run: sleep $(( ${{ vars.REFRESH_EVERY_MINUTES || '165' }} * 60 - 600 ))
+      - name: Start the next update
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: gh api -X POST "repos/${{ github.repository }}/actions/workflows/update.yml/dispatches" -f ref="${{ github.event.repository.default_branch }}"

@@ -99,6 +99,7 @@ Optional repository **variables** (Settings → Secrets and variables → Action
 | --- | --- | --- |
 | `AUTO_UPDATE` | on | `false` stops the scheduled workflow completely |
 | `REFRESH_EVERY_MINUTES` | 165 | Least time between two scheduled updates (the workflow is woken twice an hour) |
+| `CHAIN_UPDATES` | on | `false` stops each update from starting the next one itself (backup for GitHub's scheduler) |
 | `ENABLE_DATA_REFRESH` | on | `false` keeps rebuilding but stops reading websites |
 | `REFRESH_EXTRACTOR` | `auto` | `rules` (no AI at all), `github-models`, or `claude` |
 | `GITHUB_MODELS_MODEL` | `openai/gpt-4.1-mini` | Any chat model from the GitHub Models catalog |
