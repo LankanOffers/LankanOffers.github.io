@@ -6,7 +6,7 @@
       "result": "unchanged",
       "offers": 0,
       "extractor": "rules@6",
-      "checkedOn": "2026-12-03"
+      "checkedOn": "2026-12-04"
     },
     "https://amante.lk/collections/sale-1": {
       "merchantId": "amante",
@@ -14,7 +14,7 @@
       "result": "unchanged",
       "offers": 0,
       "extractor": "rules@6",
-      "checkedOn": "2026-12-03"
+      "checkedOn": "2026-12-04"
     },
     "https://barista.lk/999-deal": {
       "merchantId": "barista",
@@ -22,7 +22,7 @@
       "result": "no-text",
       "offers": 0,
       "message": "The page has almost no text without JavaScript, so offers can't be read from it.",
-      "checkedOn": "2026-12-03"
+      "checkedOn": "2026-12-04"
     },
     "https://buyabans.com/bundle-offers-new": {
       "merchantId": "abans",
@@ -38,7 +38,7 @@
       "result": "unchanged",
       "offers": 0,
       "extractor": "rules@6",
-      "checkedOn": "2026-12-03"
+      "checkedOn": "2026-12-04"
     },
     "https://buyabans.com/todays-offer/air-conditioners-limited-time-offer": {
       "merchantId": "abans",
@@ -47,7 +47,7 @@
       "offers": 0,
       "via": "https://buyabans.com/todays-offer/jvc-audio-flash-sale",
       "extractor": "rules@6",
-      "checkedOn": "2026-12-03"
+      "checkedOn": "2026-12-04"
     },
     "https://buyabans.com/todays-offer/jolly-holly-christmas-sale": {
       "merchantId": "abans",
@@ -55,7 +55,7 @@
       "result": "unchanged",
       "offers": 0,
       "extractor": "rules@6",
-      "checkedOn": "2026-12-03"
+      "checkedOn": "2026-12-04"
     },
     "https://buyabans.com/todays-offer/jvc-audio-flash-sale": {
       "merchantId": "abans",
@@ -63,7 +63,7 @@
       "result": "no-offers",
       "offers": 0,
       "extractor": "rules@6",
-      "checkedOn": "2026-12-03"
+      "checkedOn": "2026-12-04"
     },
     "https://buyabans.com/todays-offer/pre-order": {
       "merchantId": "abans",
@@ -72,7 +72,7 @@
       "offers": 0,
       "via": "https://buyabans.com/todays-offer/jvc-audio-flash-sale",
       "extractor": "rules@6",
-      "checkedOn": "2026-12-03"
+      "checkedOn": "2026-12-04"
     },
     "https://buyabans.com/todays-offer/price-rush": {
       "merchantId": "abans",
@@ -81,7 +81,7 @@
       "offers": 0,
       "via": "https://buyabans.com/todays-offer/jvc-audio-flash-sale",
       "extractor": "rules@6",
-      "checkedOn": "2026-12-03"
+      "checkedOn": "2026-12-04"
     },
     "https://cargillsonline.com/Offers": {
       "merchantId": "cargills-food-city",
@@ -113,7 +113,7 @@
       "result": "unchanged",
       "offers": 0,
       "extractor": "rules@6",
-      "checkedOn": "2026-12-03"
+      "checkedOn": "2026-12-04"
     },
     "https://coolplanet.lk/collections/pongal-offer": {
       "merchantId": "cool-planet",
@@ -121,7 +121,7 @@
       "result": "unchanged",
       "offers": 0,
       "extractor": "rules@6",
-      "checkedOn": "2026-12-03"
+      "checkedOn": "2026-12-04"
     },
     "https://coolplanet.lk/collections/sale": {
       "merchantId": "cool-planet",
@@ -129,7 +129,7 @@
       "result": "unchanged",
       "offers": 0,
       "extractor": "rules@6",
-      "checkedOn": "2026-12-03"
+      "checkedOn": "2026-12-04"
     },
     "https://dialog.lk/club-vision/partner-offers": {
       "merchantId": "dialog",
@@ -138,7 +138,7 @@
       "offers": 0,
       "via": "https://dialog.lk/offers-services",
       "extractor": "rules@6",
-      "checkedOn": "2026-12-03"
+      "checkedOn": "2026-12-04"
     },
     "https://dialog.lk/dialog-star-rewards": {
       "merchantId": "dialog",
@@ -146,7 +146,7 @@
       "result": "unchanged",
       "offers": 0,
       "extractor": "rules@6",
-      "checkedOn": "2026-12-03"
+      "checkedOn": "2026-12-04"
     },
     "https://dialog.lk/get-exclusive-offers-when-you-order-online": {
       "merchantId": "dialog",
@@ -154,7 +154,7 @@
       "result": "unchanged",
       "offers": 0,
       "extractor": "rules@6",
-      "checkedOn": "2026-12-03"
+      "checkedOn": "2026-12-04"
     },
     "https://dialog.lk/offers-services": {
       "merchantId": "dialog",
@@ -162,7 +162,7 @@
       "result": "unchanged",
       "offers": 0,
       "extractor": "rules@6",
-      "checkedOn": "2026-12-03"
+      "checkedOn": "2026-12-04"
     },
     "https://fashionbug.lk/collections/for-men-sale": {
       "merchantId": "fashion-bug",
@@ -197,7 +197,7 @@
       "result": "unchanged",
       "offers": 0,
       "extractor": "rules@6",
-      "checkedOn": "2026-12-03"
+      "checkedOn": "2026-12-04"
     },
     "https://fashionbug.lk/collections/sale-kids": {
       "merchantId": "fashion-bug",
@@ -213,7 +213,7 @@
       "result": "unchanged",
       "offers": 0,
       "extractor": "rules@6",
-      "checkedOn": "2026-12-03"
+      "checkedOn": "2026-12-04"
     },
     "https://glomark.lk/deal-page": {
       "merchantId": "glomark",
@@ -221,7 +221,7 @@
       "result": "unchanged",
       "offers": 0,
       "extractor": "rules@6",
-      "checkedOn": "2026-12-03"
+      "checkedOn": "2026-12-04"
     },
     "https://glomark.lk/special-deals": {
       "merchantId": "glomark",
@@ -229,7 +229,7 @@
       "result": "unchanged",
       "offers": 0,
       "extractor": "rules@6",
-      "checkedOn": "2026-12-03"
+      "checkedOn": "2026-12-04"
     },
     "https://hameedia.com/collections/adidas-clearance-sale": {
       "merchantId": "hameedia",
@@ -237,7 +237,7 @@
       "result": "no-offers",
       "offers": 0,
       "extractor": "rules@6",
-      "checkedOn": "2026-12-03"
+      "checkedOn": "2026-12-04"
     },
     "https://hameedia.com/collections/nestle-staff-special-offer": {
       "merchantId": "hameedia",
@@ -254,7 +254,7 @@
       "result": "no-offers",
       "offers": 0,
       "extractor": "rules@6",
-      "checkedOn": "2026-12-03"
+      "checkedOn": "2026-12-04"
     },
     "https://kellyfelder.com/collections/sale": {
       "merchantId": "kelly-felder",
@@ -262,7 +262,7 @@
       "result": "unchanged",
       "offers": 0,
       "extractor": "rules@6",
-      "checkedOn": "2026-12-03"
+      "checkedOn": "2026-12-04"
     },
     "https://myarpico.com/index.php": {
       "merchantId": "arpico",
@@ -270,7 +270,7 @@
       "result": "unchanged",
       "offers": 0,
       "extractor": "rules@6",
-      "checkedOn": "2026-12-03"
+      "checkedOn": "2026-12-04"
     },
     "https://pages.daraz.lk/wow/gcp/daraz/channel/lk/nuj22/app-installation?scm=1003.4.icms-zebra-100024412-2878660.OTHER_6041601824_2528272": {
       "merchantId": "daraz",
@@ -279,7 +279,7 @@
       "offers": 0,
       "via": "https://pages.daraz.lk/wow/gcp/route/daraz/lk/upr/router",
       "extractor": "rules@6",
-      "checkedOn": "2026-12-03"
+      "checkedOn": "2026-12-04"
     },
     "https://pages.daraz.lk/wow/gcp/route/daraz/lk/upr/router": {
       "merchantId": "daraz",
@@ -287,7 +287,7 @@
       "result": "no-offers",
       "offers": 0,
       "extractor": "rules@6",
-      "checkedOn": "2026-12-03"
+      "checkedOn": "2026-12-04"
     },
     "https://spar2u.lk/collections/exclusive-deals": {
       "merchantId": "spar",
@@ -295,15 +295,15 @@
       "result": "unchanged",
       "offers": 0,
       "extractor": "rules@6",
-      "checkedOn": "2026-12-03"
+      "checkedOn": "2026-12-04"
     },
     "https://spar2u.lk/collections/offers-promotions": {
       "merchantId": "spar",
       "origin": "discovered",
-      "result": "unchanged",
+      "result": "no-offers",
       "offers": 0,
       "extractor": "rules@6",
-      "checkedOn": "2026-12-03"
+      "checkedOn": "2026-12-04"
     },
     "https://spar2u.lk/collections/weekly-freshline-promotion": {
       "merchantId": "spar",
@@ -311,7 +311,7 @@
       "result": "unchanged",
       "offers": 0,
       "extractor": "rules@6",
-      "checkedOn": "2026-12-03"
+      "checkedOn": "2026-12-04"
     },
     "https://www.airtel.lk/airtel-airpay-first-telco-to-offer-direct-carrier-billing-for-google-play-store-in-sri-lanka-since-2017": {
       "merchantId": "airtel",
@@ -319,7 +319,7 @@
       "result": "unchanged",
       "offers": 0,
       "extractor": "rules@6",
-      "checkedOn": "2026-12-03"
+      "checkedOn": "2026-12-04"
     },
     "https://www.airtel.lk/airtel-offers-latest-data-package-for-users-studying-and-working-from-home": {
       "merchantId": "airtel",
@@ -327,7 +327,7 @@
       "result": "unchanged",
       "offers": 0,
       "extractor": "rules@6",
-      "checkedOn": "2026-12-03"
+      "checkedOn": "2026-12-04"
     },
     "https://www.airtel.lk/airtel-partners-gmoa-to-offer-exclusive-telco-solutions-for-public-health-officials": {
       "merchantId": "airtel",
@@ -335,7 +335,7 @@
       "result": "unchanged",
       "offers": 0,
       "extractor": "rules@6",
-      "checkedOn": "2026-12-03"
+      "checkedOn": "2026-12-04"
     },
     "https://www.amanabank.lk/personal/services/visa-debit-card/offers": {
       "merchantId": "amana-bank",
@@ -343,16 +343,16 @@
       "result": "unchanged",
       "offers": 112,
       "extractor": "rules@6",
-      "checkedOn": "2026-12-03"
+      "checkedOn": "2026-12-04"
     },
     "https://www.amanabank.lk/personal/services/visa-debit-card/offers/clothing-and-retail.html": {
       "merchantId": "amana-bank",
       "origin": "discovered",
-      "result": "unchanged",
+      "result": "error",
       "offers": 0,
       "via": "https://www.amanabank.lk/personal/services/visa-debit-card/offers",
-      "extractor": "rules@6",
-      "checkedOn": "2026-12-03"
+      "message": "terminated",
+      "checkedOn": "2026-12-04"
     },
     "https://www.amanabank.lk/personal/services/visa-debit-card/offers/dining.html": {
       "merchantId": "amana-bank",
@@ -361,7 +361,7 @@
       "offers": 0,
       "via": "https://www.amanabank.lk/personal/services/visa-debit-card/offers",
       "extractor": "rules@6",
-      "checkedOn": "2026-12-03"
+      "checkedOn": "2026-12-04"
     },
     "https://www.amanabank.lk/personal/services/visa-debit-card/offers/healthcare-and-wellness.html": {
       "merchantId": "amana-bank",
@@ -370,7 +370,7 @@
       "offers": 0,
       "via": "https://www.amanabank.lk/personal/services/visa-debit-card/offers",
       "extractor": "rules@6",
-      "checkedOn": "2026-12-03"
+      "checkedOn": "2026-12-04"
     },
     "https://www.amanabank.lk/personal/services/visa-debit-card/offers/leisure-and-hospitality.html": {
       "merchantId": "amana-bank",
@@ -379,7 +379,7 @@
       "offers": 0,
       "via": "https://www.amanabank.lk/personal/services/visa-debit-card/offers",
       "extractor": "rules@6",
-      "checkedOn": "2026-12-03"
+      "checkedOn": "2026-12-04"
     },
     "https://www.amanabank.lk/personal/services/visa-debit-card/offers/lifestyle-and-others.html": {
       "merchantId": "amana-bank",
@@ -388,7 +388,7 @@
       "offers": 0,
       "via": "https://www.amanabank.lk/personal/services/visa-debit-card/offers",
       "extractor": "rules@6",
-      "checkedOn": "2026-12-03"
+      "checkedOn": "2026-12-04"
     },
     "https://www.amanabank.lk/personal/services/visa-debit-card/offers/listing-revamp-offers.html": {
       "merchantId": "amana-bank",
@@ -397,7 +397,7 @@
       "offers": 112,
       "finalUrl": "https://www.amanabank.lk/personal/services/visa-debit-card/offers/",
       "extractor": "rules@6",
-      "checkedOn": "2026-12-03"
+      "checkedOn": "2026-12-04"
     },
     "https://www.amanabank.lk/personal/services/visa-debit-card/offers/supermarket.html": {
       "merchantId": "amana-bank",
@@ -406,7 +406,7 @@
       "offers": 0,
       "via": "https://www.amanabank.lk/personal/services/visa-debit-card/offers",
       "extractor": "rules@6",
-      "checkedOn": "2026-12-03"
+      "checkedOn": "2026-12-04"
     },
     "https://www.amanabank.lk/personal/services/visa-debit-card/offers/visa.html": {
       "merchantId": "amana-bank",
@@ -415,7 +415,7 @@
       "offers": 0,
       "via": "https://www.amanabank.lk/personal/services/visa-debit-card/offers",
       "extractor": "rules@6",
-      "checkedOn": "2026-12-03"
+      "checkedOn": "2026-12-04"
     },
     "https://www.amanabank.lk/promotions": {
       "merchantId": "amana-bank",
@@ -423,7 +423,7 @@
       "result": "unchanged",
       "offers": 0,
       "extractor": "rules@6",
-      "checkedOn": "2026-12-03"
+      "checkedOn": "2026-12-04"
     },
     "https://www.boc.lk/offers": {
       "merchantId": "boc",
@@ -554,7 +554,7 @@
       "result": "unchanged",
       "offers": 0,
       "extractor": "rules@6",
-      "checkedOn": "2026-12-03"
+      "checkedOn": "2026-12-04"
     },
     "https://www.cargillsbank.com/product_type/card-offers": {
       "merchantId": "cargills-bank",
@@ -562,7 +562,7 @@
       "result": "unchanged",
       "offers": 0,
       "extractor": "rules@6",
-      "checkedOn": "2026-12-03"
+      "checkedOn": "2026-12-04"
     },
     "https://www.cargillsbank.com/products/cargills-bank-cards-promotion": {
       "merchantId": "cargills-bank",
@@ -587,7 +587,7 @@
       "result": "unchanged",
       "offers": 0,
       "extractor": "rules@6",
-      "checkedOn": "2026-12-03"
+      "checkedOn": "2026-12-04"
     },
     "https://www.cargillsbank.com/si/christmas-offers-2026": {
       "merchantId": "cargills-bank",
@@ -596,7 +596,7 @@
       "offers": 0,
       "via": "https://www.cargillsbank.com/christmas-offers-2026",
       "message": "https://www.cargillsbank.com/si/christmas-offers-2026 answered 404",
-      "checkedOn": "2026-12-03"
+      "checkedOn": "2026-12-04"
     },
     "https://www.cargillsbank.com/si/product_type/card-offers": {
       "merchantId": "cargills-bank",
@@ -605,7 +605,7 @@
       "offers": 0,
       "via": "https://www.cargillsbank.com/product_type/card-offers",
       "extractor": "rules@6",
-      "checkedOn": "2026-12-03"
+      "checkedOn": "2026-12-04"
     },
     "https://www.cargillsbank.com/ta/christmas-offers-2026": {
       "merchantId": "cargills-bank",
@@ -614,7 +614,7 @@
       "offers": 0,
       "via": "https://www.cargillsbank.com/christmas-offers-2026",
       "message": "https://www.cargillsbank.com/ta/christmas-offers-2026 answered 404",
-      "checkedOn": "2026-12-03"
+      "checkedOn": "2026-12-04"
     },
     "https://www.cargillsbank.com/ta/product_type/card-offers": {
       "merchantId": "cargills-bank",
@@ -623,7 +623,7 @@
       "offers": 0,
       "via": "https://www.cargillsbank.com/product_type/card-offers",
       "extractor": "rules@6",
-      "checkedOn": "2026-12-03"
+      "checkedOn": "2026-12-04"
     },
     "https://www.dfcc.lk/cards/card-offers": {
       "merchantId": "dfcc",
@@ -631,7 +631,7 @@
       "result": "unchanged",
       "offers": 0,
       "extractor": "rules@6",
-      "checkedOn": "2026-12-03"
+      "checkedOn": "2026-12-04"
     },
     "https://www.dfcc.lk/cards/card-offers/credit-card-offers": {
       "merchantId": "dfcc",
@@ -640,7 +640,7 @@
       "offers": 1,
       "via": "https://www.dfcc.lk/cards/card-offers",
       "extractor": "rules@6",
-      "checkedOn": "2026-12-03"
+      "checkedOn": "2026-12-04"
     },
     "https://www.dfcc.lk/cards/card-offers/debit-card-offers": {
       "merchantId": "dfcc",
@@ -649,7 +649,7 @@
       "offers": 0,
       "via": "https://www.dfcc.lk/cards/card-offers",
       "extractor": "rules@6",
-      "checkedOn": "2026-12-03"
+      "checkedOn": "2026-12-04"
     },
     "https://www.dfcc.lk/cards/debit-card-offers": {
       "merchantId": "dfcc",
@@ -658,7 +658,7 @@
       "offers": 0,
       "via": "https://www.dfcc.lk/personal/dfcc-promotions",
       "extractor": "rules@6",
-      "checkedOn": "2026-12-03"
+      "checkedOn": "2026-12-04"
     },
     "https://www.dfcc.lk/cards/dfcc-card-offers/today-promotions": {
       "merchantId": "dfcc",
@@ -667,7 +667,7 @@
       "offers": 0,
       "via": "https://www.dfcc.lk/cards/card-offers",
       "extractor": "rules@6",
-      "checkedOn": "2026-12-03"
+      "checkedOn": "2026-12-04"
     },
     "https://www.dfcc.lk/personal/credit-card-offers": {
       "merchantId": "dfcc",
@@ -676,7 +676,7 @@
       "offers": 1,
       "via": "https://www.dfcc.lk/personal/dfcc-promotions",
       "extractor": "rules@6",
-      "checkedOn": "2026-12-03"
+      "checkedOn": "2026-12-04"
     },
     "https://www.dfcc.lk/personal/dfcc-aloka-offers": {
       "merchantId": "dfcc",
@@ -685,7 +685,7 @@
       "offers": 1,
       "via": "https://www.dfcc.lk/personal/dfcc-promotions",
       "extractor": "rules@6",
-      "checkedOn": "2026-12-03"
+      "checkedOn": "2026-12-04"
     },
     "https://www.dfcc.lk/personal/dfcc-garusaru-offers": {
       "merchantId": "dfcc",
@@ -694,7 +694,7 @@
       "offers": 0,
       "via": "https://www.dfcc.lk/personal/dfcc-promotions",
       "extractor": "rules@6",
-      "checkedOn": "2026-12-03"
+      "checkedOn": "2026-12-04"
     },
     "https://www.dfcc.lk/personal/dfcc-junior-offers/dfcc-junior-october-campaign": {
       "merchantId": "dfcc",
@@ -703,7 +703,7 @@
       "offers": 0,
       "via": "https://www.dfcc.lk/personal/dfcc-promotions",
       "extractor": "rules@6",
-      "checkedOn": "2026-12-03"
+      "checkedOn": "2026-12-04"
     },
     "https://www.dfcc.lk/personal/dfcc-one-offers": {
       "merchantId": "dfcc",
@@ -712,7 +712,7 @@
       "offers": 0,
       "via": "https://www.dfcc.lk/personal/dfcc-promotions",
       "extractor": "rules@6",
-      "checkedOn": "2026-12-03"
+      "checkedOn": "2026-12-04"
     },
     "https://www.dfcc.lk/personal/dfcc-promotions": {
       "merchantId": "dfcc",
@@ -720,7 +720,7 @@
       "result": "unchanged",
       "offers": 0,
       "extractor": "rules@6",
-      "checkedOn": "2026-12-03"
+      "checkedOn": "2026-12-04"
     },
     "https://www.dfcc.lk/personal/dfcc-teen-offers": {
       "merchantId": "dfcc",
@@ -729,7 +729,7 @@
       "offers": 0,
       "via": "https://www.dfcc.lk/personal/dfcc-promotions",
       "extractor": "rules@6",
-      "checkedOn": "2026-12-03"
+      "checkedOn": "2026-12-04"
     },
     "https://www.dfcc.lk/personal/today-promotions": {
       "merchantId": "dfcc",
@@ -738,7 +738,7 @@
       "offers": 0,
       "via": "https://www.dfcc.lk/personal/dfcc-promotions",
       "extractor": "rules@6",
-      "checkedOn": "2026-12-03"
+      "checkedOn": "2026-12-04"
     },
     "https://www.dfcc.lk/properties-for-sale": {
       "merchantId": "dfcc",
@@ -746,7 +746,7 @@
       "result": "unchanged",
       "offers": 0,
       "extractor": "rules@6",
-      "checkedOn": "2026-12-03"
+      "checkedOn": "2026-12-04"
     },
     "https://www.elephanthouse.lk/corporate/ccs-sri-lanka/employee-rewards.html": {
       "merchantId": "elephant-house",
@@ -754,7 +754,7 @@
       "result": "unchanged",
       "offers": 0,
       "extractor": "rules@6",
-      "checkedOn": "2026-12-03"
+      "checkedOn": "2026-12-04"
     },
     "https://www.hdfc.lk/about/newsroom/news-and-events/a-step-towards-promoting-urban-agriculture-by-hdfc-bank-2": {
       "merchantId": "hdfc-bank",
@@ -763,7 +763,7 @@
       "offers": 0,
       "via": "https://www.hdfc.lk/about/newsroom/news-and-events/hayleys-mobility-partners-with-hdfc-bank-to-offer-flexible-vehicle-financing",
       "extractor": "rules@6",
-      "checkedOn": "2026-12-03"
+      "checkedOn": "2026-12-04"
     },
     "https://www.hdfc.lk/about/newsroom/news-and-events/hayleys-mobility-partners-with-hdfc-bank-to-offer-flexible-vehicle-financing": {
       "merchantId": "hdfc-bank",
@@ -771,7 +771,7 @@
       "result": "unchanged",
       "offers": 0,
       "extractor": "rules@6",
-      "checkedOn": "2026-12-03"
+      "checkedOn": "2026-12-04"
     },
     "https://www.hdfc.lk/promotions": {
       "merchantId": "hdfc-bank",
@@ -779,7 +779,7 @@
       "result": "unchanged",
       "offers": 0,
       "extractor": "rules@6",
-      "checkedOn": "2026-12-03"
+      "checkedOn": "2026-12-04"
     },
     "https://www.hdfc.lk/promotions/hdfc-go-green": {
       "merchantId": "hdfc-bank",
@@ -788,7 +788,7 @@
       "offers": 0,
       "via": "https://www.hdfc.lk/promotions",
       "extractor": "rules@6",
-      "checkedOn": "2026-12-03"
+      "checkedOn": "2026-12-04"
     },
     "https://www.hdfc.lk/promotions/hdfc-gold-advance": {
       "merchantId": "hdfc-bank",
@@ -797,7 +797,7 @@
       "offers": 0,
       "via": "https://www.hdfc.lk/promotions",
       "extractor": "rules@6",
-      "checkedOn": "2026-12-03"
+      "checkedOn": "2026-12-04"
     },
     "https://www.hdfc.lk/sales": {
       "merchantId": "hdfc-bank",
@@ -805,7 +805,7 @@
       "result": "unchanged",
       "offers": 0,
       "extractor": "rules@6",
-      "checkedOn": "2026-12-03"
+      "checkedOn": "2026-12-04"
     },
     "https://www.hdfc.lk/sales/sale-of-prime-property-bmc-land-colombo-10": {
       "merchantId": "hdfc-bank",
@@ -814,7 +814,7 @@
       "offers": 0,
       "via": "https://www.hdfc.lk/sales",
       "extractor": "rules@6",
-      "checkedOn": "2026-12-03"
+      "checkedOn": "2026-12-04"
     },
     "https://www.hdfc.lk/sales/sale-of-x-trail-jeep": {
       "merchantId": "hdfc-bank",
@@ -823,7 +823,7 @@
       "offers": 0,
       "via": "https://www.hdfc.lk/sales",
       "extractor": "rules@6",
-      "checkedOn": "2026-12-03"
+      "checkedOn": "2026-12-04"
     },
     "https://www.hdfc.lk/si/about/newsroom/news-and-events/hayleys-mobility-partners-with-hdfc-bank-to-offer-flexible-vehicle-financing": {
       "merchantId": "hdfc-bank",
@@ -832,7 +832,7 @@
       "offers": 0,
       "via": "https://www.hdfc.lk/about/newsroom/news-and-events/hayleys-mobility-partners-with-hdfc-bank-to-offer-flexible-vehicle-financing",
       "extractor": "rules@6",
-      "checkedOn": "2026-12-03"
+      "checkedOn": "2026-12-04"
     },
     "https://www.hdfc.lk/ta/about/newsroom/news-and-events/hayleys-mobility-partners-with-hdfc-bank-to-offer-flexible-vehicle-financing": {
       "merchantId": "hdfc-bank",
@@ -841,7 +841,7 @@
       "offers": 0,
       "via": "https://www.hdfc.lk/about/newsroom/news-and-events/hayleys-mobility-partners-with-hdfc-bank-to-offer-flexible-vehicle-financing",
       "extractor": "rules@6",
-      "checkedOn": "2026-12-03"
+      "checkedOn": "2026-12-04"
     },
     "https://www.hnb.lk/card-promotion": {
       "merchantId": "hnb",
@@ -849,7 +849,7 @@
       "result": "unchanged",
       "offers": 114,
       "extractor": "rules@6",
-      "checkedOn": "2026-12-03"
+      "checkedOn": "2026-12-04"
     },
     "https://www.hnb.lk/personal/cards/value-added-services/easy-cash-installment-plan": {
       "merchantId": "hnb",
@@ -858,7 +858,7 @@
       "offers": 0,
       "via": "https://www.hnb.lk/card-promotion",
       "extractor": "rules@6",
-      "checkedOn": "2026-12-03"
+      "checkedOn": "2026-12-04"
     },
     "https://www.hnb.lk/si/card-promotion": {
       "merchantId": "hnb",
@@ -866,7 +866,7 @@
       "result": "no-text",
       "offers": 0,
       "message": "The page has almost no text without JavaScript, so offers can't be read from it.",
-      "checkedOn": "2026-12-03"
+      "checkedOn": "2026-12-04"
     },
     "https://www.hnb.lk/ta/card-promotion": {
       "merchantId": "hnb",
@@ -874,7 +874,7 @@
       "result": "no-text",
       "offers": 0,
       "message": "The page has almost no text without JavaScript, so offers can't be read from it.",
-      "checkedOn": "2026-12-03"
+      "checkedOn": "2026-12-04"
     },
     "https://www.hnb.lk/wholesale-banking/custodian-services": {
       "merchantId": "hnb",
@@ -883,7 +883,7 @@
       "offers": 0,
       "via": "https://www.hnb.lk/card-promotion",
       "extractor": "rules@6",
-      "checkedOn": "2026-12-03"
+      "checkedOn": "2026-12-04"
     },
     "https://www.hnb.lk/wholesale-banking/emerging-corporates": {
       "merchantId": "hnb",
@@ -892,7 +892,7 @@
       "offers": 0,
       "via": "https://www.hnb.lk/card-promotion",
       "extractor": "rules@6",
-      "checkedOn": "2026-12-03"
+      "checkedOn": "2026-12-04"
     },
     "https://www.hnb.lk/wholesale-banking/invest-in-sriLanka": {
       "merchantId": "hnb",
@@ -901,7 +901,7 @@
       "offers": 0,
       "via": "https://www.hnb.lk/card-promotion",
       "extractor": "rules@6",
-      "checkedOn": "2026-12-03"
+      "checkedOn": "2026-12-04"
     },
     "https://www.hnb.lk/wholesale-banking/islamic-banking": {
       "merchantId": "hnb",
@@ -910,7 +910,7 @@
       "offers": 0,
       "via": "https://www.hnb.lk/card-promotion",
       "extractor": "rules@6",
-      "checkedOn": "2026-12-03"
+      "checkedOn": "2026-12-04"
     },
     "https://www.hnb.lk/wholesale-banking/project-finance": {
       "merchantId": "hnb",
@@ -919,7 +919,7 @@
       "offers": 0,
       "via": "https://www.hnb.lk/card-promotion",
       "extractor": "rules@6",
-      "checkedOn": "2026-12-03"
+      "checkedOn": "2026-12-04"
     },
     "https://www.hnb.lk/wholesale-banking/trade-services": {
       "merchantId": "hnb",
@@ -928,7 +928,7 @@
       "offers": 0,
       "via": "https://www.hnb.lk/card-promotion",
       "extractor": "rules@6",
-      "checkedOn": "2026-12-03"
+      "checkedOn": "2026-12-04"
     },
     "https://www.hnb.lk/wholesale-banking/transaction-banking": {
       "merchantId": "hnb",
@@ -937,7 +937,7 @@
       "offers": 0,
       "via": "https://www.hnb.lk/card-promotion",
       "extractor": "rules@6",
-      "checkedOn": "2026-12-03"
+      "checkedOn": "2026-12-04"
     },
     "https://www.kapruka.com/online/christmas": {
       "merchantId": "kapruka",
@@ -945,7 +945,7 @@
       "result": "no-offers",
       "offers": 0,
       "extractor": "rules@6",
-      "checkedOn": "2026-12-03"
+      "checkedOn": "2026-12-04"
     },
     "https://www.kapruka.com/online/promotions": {
       "merchantId": "kapruka",
@@ -953,7 +953,7 @@
       "result": "no-offers",
       "offers": 0,
       "extractor": "rules@6",
-      "checkedOn": "2026-12-03"
+      "checkedOn": "2026-12-04"
     },
     "https://www.kapruka.com/online/promotions/price/action_figures_and_playsets": {
       "merchantId": "kapruka",
@@ -962,7 +962,7 @@
       "offers": 0,
       "via": "https://www.kapruka.com/online/promotions",
       "extractor": "rules@6",
-      "checkedOn": "2026-12-03"
+      "checkedOn": "2026-12-04"
     },
     "https://www.kapruka.com/online/promotions/price/audio_and_home_entertainment": {
       "merchantId": "kapruka",
@@ -971,16 +971,16 @@
       "offers": 0,
       "via": "https://www.kapruka.com/online/promotions",
       "extractor": "rules@6",
-      "checkedOn": "2026-12-03"
+      "checkedOn": "2026-12-04"
     },
     "https://www.kapruka.com/online/promotions/price/bags": {
       "merchantId": "kapruka",
       "origin": "discovered",
-      "result": "unchanged",
+      "result": "blocked",
       "offers": 0,
       "via": "https://www.kapruka.com/online/promotions",
-      "extractor": "rules@6",
-      "checkedOn": "2026-12-03"
+      "message": "www.kapruka.com answered 429. Stopping: do not try to bypass access controls.",
+      "checkedOn": "2026-12-04"
     },
     "https://www.kapruka.com/online/promotions/price/bath_and_skincare": {
       "merchantId": "kapruka",
@@ -989,7 +989,7 @@
       "offers": 0,
       "via": "https://www.kapruka.com/online/promotions",
       "message": "www.kapruka.com answered 429. Stopping: do not try to bypass access controls.",
-      "checkedOn": "2026-12-03"
+      "checkedOn": "2026-12-04"
     },
     "https://www.kapruka.com/online/promotions/price/bedding_and_nursery": {
       "merchantId": "kapruka",
@@ -998,16 +998,16 @@
       "offers": 0,
       "via": "https://www.kapruka.com/online/promotions",
       "message": "www.kapruka.com answered 429. Stopping: do not try to bypass access controls.",
-      "checkedOn": "2026-12-03"
+      "checkedOn": "2026-12-04"
     },
     "https://www.kapruka.com/online/promotions/price/bedroom": {
       "merchantId": "kapruka",
       "origin": "discovered",
-      "result": "blocked",
+      "result": "no-offers",
       "offers": 0,
       "via": "https://www.kapruka.com/online/promotions",
-      "message": "www.kapruka.com answered 429. Stopping: do not try to bypass access controls.",
-      "checkedOn": "2026-12-03"
+      "extractor": "rules@6",
+      "checkedOn": "2026-12-04"
     },
     "https://www.kapruka.com/online/promotions/price/building_blocks_and_lego_sets": {
       "merchantId": "kapruka",
@@ -1016,7 +1016,7 @@
       "offers": 0,
       "via": "https://www.kapruka.com/online/promotions",
       "extractor": "rules@6",
-      "checkedOn": "2026-12-03"
+      "checkedOn": "2026-12-04"
     },
     "https://www.kapruka.com/online/promotions/price/children%60s_book": {
       "merchantId": "kapruka",
@@ -1025,16 +1025,16 @@
       "offers": 0,
       "via": "https://www.kapruka.com/online/promotions",
       "message": "www.kapruka.com answered 429. Stopping: do not try to bypass access controls.",
-      "checkedOn": "2026-12-03"
+      "checkedOn": "2026-12-04"
     },
     "https://www.kapruka.com/online/promotions/price/education_and_textbooks": {
       "merchantId": "kapruka",
       "origin": "discovered",
-      "result": "blocked",
+      "result": "unchanged",
       "offers": 0,
       "via": "https://www.kapruka.com/online/promotions",
-      "message": "www.kapruka.com answered 429. Stopping: do not try to bypass access controls.",
-      "checkedOn": "2026-12-03"
+      "extractor": "rules@6",
+      "checkedOn": "2026-12-04"
     },
     "https://www.kapruka.com/online/promotions/price/fitness-and-_personal_care": {
       "merchantId": "kapruka",
@@ -1043,16 +1043,16 @@
       "offers": 0,
       "via": "https://www.kapruka.com/online/promotions",
       "message": "www.kapruka.com answered 429. Stopping: do not try to bypass access controls.",
-      "checkedOn": "2026-12-03"
+      "checkedOn": "2026-12-04"
     },
     "https://www.kapruka.com/online/promotions/price/gift_sets": {
       "merchantId": "kapruka",
       "origin": "discovered",
-      "result": "blocked",
+      "result": "unchanged",
       "offers": 0,
       "via": "https://www.kapruka.com/online/promotions",
-      "message": "www.kapruka.com answered 429. Stopping: do not try to bypass access controls.",
-      "checkedOn": "2026-12-03"
+      "extractor": "rules@6",
+      "checkedOn": "2026-12-04"
     },
     "https://www.kapruka.com/online/promotions/price/hair_care": {
       "merchantId": "kapruka",
@@ -1061,7 +1061,7 @@
       "offers": 0,
       "via": "https://www.kapruka.com/online/promotions",
       "extractor": "rules@6",
-      "checkedOn": "2026-12-03"
+      "checkedOn": "2026-12-04"
     },
     "https://www.kapruka.com/online/promotions/price/home_appliances": {
       "merchantId": "kapruka",
@@ -1070,7 +1070,7 @@
       "offers": 0,
       "via": "https://www.kapruka.com/online/promotions",
       "extractor": "rules@6",
-      "checkedOn": "2026-12-03"
+      "checkedOn": "2026-12-04"
     },
     "https://www.kapruka.com/online/promotions/price/home_decor": {
       "merchantId": "kapruka",
@@ -1079,16 +1079,16 @@
       "offers": 0,
       "via": "https://www.kapruka.com/online/promotions",
       "extractor": "rules@6",
-      "checkedOn": "2026-12-03"
+      "checkedOn": "2026-12-04"
     },
     "https://www.kapruka.com/online/promotions/price/hot_wheels_and_toy_vehicles": {
       "merchantId": "kapruka",
       "origin": "discovered",
-      "result": "blocked",
+      "result": "unchanged",
       "offers": 0,
       "via": "https://www.kapruka.com/online/promotions",
-      "message": "www.kapruka.com answered 429. Stopping: do not try to bypass access controls.",
-      "checkedOn": "2026-12-03"
+      "extractor": "rules@6",
+      "checkedOn": "2026-12-04"
     },
     "https://www.kapruka.com/online/promotions/price/kitchen_and_dining": {
       "merchantId": "kapruka",
@@ -1097,7 +1097,7 @@
       "offers": 0,
       "via": "https://www.kapruka.com/online/promotions",
       "extractor": "rules@6",
-      "checkedOn": "2026-12-03"
+      "checkedOn": "2026-12-04"
     },
     "https://www.kapruka.com/online/promotions/price/kitchen_appliances": {
       "merchantId": "kapruka",
@@ -1106,16 +1106,16 @@
       "offers": 0,
       "via": "https://www.kapruka.com/online/promotions",
       "extractor": "rules@6",
-      "checkedOn": "2026-12-03"
+      "checkedOn": "2026-12-04"
     },
     "https://www.kapruka.com/online/promotions/price/lighting": {
       "merchantId": "kapruka",
       "origin": "discovered",
-      "result": "blocked",
+      "result": "no-offers",
       "offers": 0,
       "via": "https://www.kapruka.com/online/promotions",
-      "message": "www.kapruka.com answered 429. Stopping: do not try to bypass access controls.",
-      "checkedOn": "2026-12-03"
+      "extractor": "rules@6",
+      "checkedOn": "2026-12-04"
     },
     "https://www.kapruka.com/online/promotions/price/medical_care_and_aid": {
       "merchantId": "kapruka",
@@ -1124,7 +1124,7 @@
       "offers": 0,
       "via": "https://www.kapruka.com/online/promotions",
       "extractor": "rules@6",
-      "checkedOn": "2026-12-03"
+      "checkedOn": "2026-12-04"
     },
     "https://www.kapruka.com/online/promotions/price/other": {
       "merchantId": "kapruka",
@@ -1133,7 +1133,7 @@
       "offers": 0,
       "via": "https://www.kapruka.com/online/promotions",
       "message": "www.kapruka.com answered 429. Stopping: do not try to bypass access controls.",
-      "checkedOn": "2026-12-03"
+      "checkedOn": "2026-12-04"
     },
     "https://www.kapruka.com/online/promotions/price/special_offers": {
       "merchantId": "kapruka",
@@ -1142,7 +1142,7 @@
       "offers": 0,
       "via": "https://www.kapruka.com/online/promotions",
       "extractor": "rules@6",
-      "checkedOn": "2026-12-03"
+      "checkedOn": "2026-12-04"
     },
     "https://www.kapruka.com/online/promotions/price/stationary": {
       "merchantId": "kapruka",
@@ -1151,25 +1151,25 @@
       "offers": 0,
       "via": "https://www.kapruka.com/online/promotions",
       "extractor": "rules@6",
-      "checkedOn": "2026-12-03"
+      "checkedOn": "2026-12-04"
     },
     "https://www.kapruka.com/online/promotions/price/surgical_accessories": {
       "merchantId": "kapruka",
       "origin": "discovered",
-      "result": "unchanged",
+      "result": "no-offers",
       "offers": 0,
       "via": "https://www.kapruka.com/online/promotions",
       "extractor": "rules@6",
-      "checkedOn": "2026-12-03"
+      "checkedOn": "2026-12-04"
     },
     "https://www.kapruka.com/online/promotions/price/tools_-and-_diy_-and-_outdoor": {
       "merchantId": "kapruka",
       "origin": "discovered",
-      "result": "unchanged",
+      "result": "blocked",
       "offers": 0,
       "via": "https://www.kapruka.com/online/promotions",
-      "extractor": "rules@6",
-      "checkedOn": "2026-12-03"
+      "message": "www.kapruka.com answered 429. Stopping: do not try to bypass access controls.",
+      "checkedOn": "2026-12-04"
     },
     "https://www.kapruka.com/online/promotions/price/wearable_technology": {
       "merchantId": "kapruka",
@@ -1178,7 +1178,7 @@
       "offers": 0,
       "via": "https://www.kapruka.com/online/promotions",
       "extractor": "rules@6",
-      "checkedOn": "2026-12-03"
+      "checkedOn": "2026-12-04"
     },
     "https://www.kfc.lk/menu/promo": {
       "merchantId": "kfc",
@@ -1187,7 +1187,7 @@
       "offers": 0,
       "finalUrl": "https://www.kfc.lk/menu/mains/hot-and-crispy-chicken",
       "extractor": "rules@6",
-      "checkedOn": "2026-12-03"
+      "checkedOn": "2026-12-04"
     },
     "https://www.kfc.lk/menu/promotions": {
       "merchantId": "kfc",
@@ -1196,7 +1196,7 @@
       "offers": 0,
       "finalUrl": "https://www.kfc.lk/menu/promotions/promtn--others",
       "extractor": "rules@6",
-      "checkedOn": "2026-12-03"
+      "checkedOn": "2026-12-04"
     },
     "https://www.lolcfinance.com/cdn-cgi/l/email-protection": {
       "merchantId": "lolc-finance",
@@ -1205,7 +1205,7 @@
       "offers": 0,
       "via": "https://www.lolcfinance.com/credit-card-offers",
       "message": "https://www.lolcfinance.com/cdn-cgi/l/email-protection answered 404",
-      "checkedOn": "2026-12-03"
+      "checkedOn": "2026-12-04"
     },
     "https://www.lolcfinance.com/credit-card-offers": {
       "merchantId": "lolc-finance",
@@ -1213,7 +1213,7 @@
       "result": "unchanged",
       "offers": 79,
       "extractor": "rules@6",
-      "checkedOn": "2026-12-03"
+      "checkedOn": "2026-12-04"
     },
     "https://www.lolcfinance.com/credit-card-offers/eid-offers": {
       "merchantId": "lolc-finance",
@@ -1222,7 +1222,7 @@
       "offers": 0,
       "via": "https://www.lolcfinance.com/credit-card-offers",
       "message": "https://www.lolcfinance.com/credit-card-offers/eid-offers answered 404",
-      "checkedOn": "2026-12-03"
+      "checkedOn": "2026-12-04"
     },
     "https://www.lolcfinance.com/credit-card-offers/womens-month-offers": {
       "merchantId": "lolc-finance",
@@ -1231,7 +1231,7 @@
       "offers": 0,
       "via": "https://www.lolcfinance.com/credit-card-offers",
       "message": "https://www.lolcfinance.com/credit-card-offers/womens-month-offers answered 404",
-      "checkedOn": "2026-12-03"
+      "checkedOn": "2026-12-04"
     },
     "https://www.lolcfinance.com/rates-and-returns/rates-and-tariffs-savings": {
       "merchantId": "lolc-finance",
@@ -1485,10 +1485,10 @@
     "https://www.ndbbank.com/cards/card-offers": {
       "merchantId": "ndb",
       "origin": "discovered",
-      "result": "unchanged",
+      "result": "no-offers",
       "offers": 0,
       "extractor": "rules@6",
-      "checkedOn": "2026-12-03"
+      "checkedOn": "2026-12-04"
     },
     "https://www.ndbbank.com/cards/card-offers/automobile": {
       "merchantId": "ndb",
@@ -1497,16 +1497,16 @@
       "offers": 0,
       "via": "https://www.ndbbank.com/cards/card-offers",
       "extractor": "rules@6",
-      "checkedOn": "2026-12-03"
+      "checkedOn": "2026-12-04"
     },
     "https://www.ndbbank.com/cards/card-offers/clothing-accessories": {
       "merchantId": "ndb",
       "origin": "discovered",
-      "result": "unchanged",
+      "result": "no-offers",
       "offers": 0,
       "via": "https://www.ndbbank.com/cards/card-offers",
       "extractor": "rules@6",
-      "checkedOn": "2026-12-03"
+      "checkedOn": "2026-12-04"
     },
     "https://www.ndbbank.com/cards/card-offers/education": {
       "merchantId": "ndb",
@@ -1515,7 +1515,7 @@
       "offers": 0,
       "via": "https://www.ndbbank.com/cards/card-offers",
       "extractor": "rules@6",
-      "checkedOn": "2026-12-03"
+      "checkedOn": "2026-12-04"
     },
     "https://www.ndbbank.com/cards/card-offers/hospital-healthcare": {
       "merchantId": "ndb",
@@ -1524,7 +1524,7 @@
       "offers": 0,
       "via": "https://www.ndbbank.com/cards/card-offers",
       "extractor": "rules@6",
-      "checkedOn": "2026-12-03"
+      "checkedOn": "2026-12-04"
     },
     "https://www.ndbbank.com/cards/card-offers/hotels-villas": {
       "merchantId": "ndb",
@@ -1533,7 +1533,7 @@
       "offers": 0,
       "via": "https://www.ndbbank.com/cards/card-offers",
       "extractor": "rules@6",
-      "checkedOn": "2026-12-03"
+      "checkedOn": "2026-12-04"
     },
     "https://www.ndbbank.com/cards/card-offers/jewellery-watches": {
       "merchantId": "ndb",
@@ -1542,7 +1542,7 @@
       "offers": 0,
       "via": "https://www.ndbbank.com/cards/card-offers",
       "extractor": "rules@6",
-      "checkedOn": "2026-12-03"
+      "checkedOn": "2026-12-04"
     },
     "https://www.ndbbank.com/cards/card-offers/marino-mall-card-promotion": {
       "merchantId": "ndb",
@@ -1551,7 +1551,7 @@
       "offers": 0,
       "via": "https://www.ndbbank.com/cards/card-offers",
       "extractor": "rules@6",
-      "checkedOn": "2026-12-03"
+      "checkedOn": "2026-12-04"
     },
     "https://www.ndbbank.com/cards/card-offers/offer-details/10593": {
       "merchantId": "ndb",
@@ -1569,7 +1569,7 @@
       "offers": 1,
       "via": "https://www.ndbbank.com/cards/card-offers",
       "extractor": "rules@6",
-      "checkedOn": "2026-12-03"
+      "checkedOn": "2026-12-04"
     },
     "https://www.ndbbank.com/cards/card-offers/other-offers": {
       "merchantId": "ndb",
@@ -1578,7 +1578,7 @@
       "offers": 0,
       "via": "https://www.ndbbank.com/cards/card-offers",
       "extractor": "rules@6",
-      "checkedOn": "2026-12-03"
+      "checkedOn": "2026-12-04"
     },
     "https://www.ndbbank.com/cards/card-offers/privilege-weekend": {
       "merchantId": "ndb",
@@ -1587,7 +1587,7 @@
       "offers": 0,
       "via": "https://www.ndbbank.com/cards/card-offers",
       "extractor": "rules@6",
-      "checkedOn": "2026-12-03"
+      "checkedOn": "2026-12-04"
     },
     "https://www.ndbbank.com/cards/card-offers/restaurants-pubs": {
       "merchantId": "ndb",
@@ -1596,7 +1596,7 @@
       "offers": 0,
       "via": "https://www.ndbbank.com/cards/card-offers",
       "extractor": "rules@6",
-      "checkedOn": "2026-12-03"
+      "checkedOn": "2026-12-04"
     },
     "https://www.ndbbank.com/cards/card-offers/seasonal-offers-booklet": {
       "merchantId": "ndb",
@@ -1605,7 +1605,7 @@
       "offers": 0,
       "via": "https://www.ndbbank.com/cards/card-offers",
       "extractor": "rules@6",
-      "checkedOn": "2026-12-03"
+      "checkedOn": "2026-12-04"
     },
     "https://www.ndbbank.com/cards/card-offers/solar-housing-construction": {
       "merchantId": "ndb",
@@ -1614,7 +1614,7 @@
       "offers": 0,
       "via": "https://www.ndbbank.com/cards/card-offers",
       "extractor": "rules@6",
-      "checkedOn": "2026-12-03"
+      "checkedOn": "2026-12-04"
     },
     "https://www.ndbbank.com/cards/card-offers/special-ipp-promotions": {
       "merchantId": "ndb",
@@ -1623,7 +1623,7 @@
       "offers": 0,
       "via": "https://www.ndbbank.com/cards/card-offers",
       "extractor": "rules@6",
-      "checkedOn": "2026-12-03"
+      "checkedOn": "2026-12-04"
     },
     "https://www.ndbbank.com/cards/card-offers/supermarkets": {
       "merchantId": "ndb",
@@ -1632,7 +1632,7 @@
       "offers": 0,
       "via": "https://www.ndbbank.com/cards/card-offers",
       "extractor": "rules@6",
-      "checkedOn": "2026-12-03"
+      "checkedOn": "2026-12-04"
     },
     "https://www.ndbbank.com/cards/card-offers/travel-transport": {
       "merchantId": "ndb",
@@ -1641,7 +1641,7 @@
       "offers": 0,
       "via": "https://www.ndbbank.com/cards/card-offers",
       "extractor": "rules@6",
-      "checkedOn": "2026-12-03"
+      "checkedOn": "2026-12-04"
     },
     "https://www.ndbbank.com/cards/card-offers/visa-offers": {
       "merchantId": "ndb",
@@ -1650,7 +1650,7 @@
       "offers": 0,
       "via": "https://www.ndbbank.com/cards/card-offers",
       "extractor": "rules@6",
-      "checkedOn": "2026-12-03"
+      "checkedOn": "2026-12-04"
     },
     "https://www.ndbbank.com/cards/card-offers/wellness-beautycare": {
       "merchantId": "ndb",
@@ -1659,7 +1659,7 @@
       "offers": 0,
       "via": "https://www.ndbbank.com/cards/card-offers",
       "extractor": "rules@6",
-      "checkedOn": "2026-12-03"
+      "checkedOn": "2026-12-04"
     },
     "https://www.ndbbank.com/private-banking": {
       "merchantId": "ndb",
@@ -1667,7 +1667,7 @@
       "result": "unchanged",
       "offers": 0,
       "extractor": "rules@6",
-      "checkedOn": "2026-12-03"
+      "checkedOn": "2026-12-04"
     },
     "https://www.ndbbank.com/properties-for-sale": {
       "merchantId": "ndb",
@@ -1675,25 +1675,25 @@
       "result": "unchanged",
       "offers": 0,
       "extractor": "rules@6",
-      "checkedOn": "2026-12-03"
+      "checkedOn": "2026-12-04"
     },
     "https://www.ndbbank.com/si/cards/card-offers": {
       "merchantId": "ndb",
       "origin": "discovered",
-      "result": "unchanged",
+      "result": "ok",
       "offers": 1,
       "via": "https://www.ndbbank.com/cards/card-offers",
       "extractor": "rules@6",
-      "checkedOn": "2026-12-03"
+      "checkedOn": "2026-12-04"
     },
     "https://www.ndbbank.com/ta/cards/card-offers": {
       "merchantId": "ndb",
       "origin": "discovered",
-      "result": "unchanged",
-      "offers": 0,
+      "result": "ok",
+      "offers": 1,
       "via": "https://www.ndbbank.com/cards/card-offers",
       "extractor": "rules@6",
-      "checkedOn": "2026-12-03"
+      "checkedOn": "2026-12-04"
     },
     "https://www.ndbbank.com/wholesale-banking/chinese-business-desk": {
       "merchantId": "ndb",
@@ -1702,7 +1702,7 @@
       "offers": 0,
       "via": "https://www.ndbbank.com/cards/card-offers",
       "extractor": "rules@6",
-      "checkedOn": "2026-12-03"
+      "checkedOn": "2026-12-04"
     },
     "https://www.ndbbank.com/wholesale-banking/transaction-banking": {
       "merchantId": "ndb",
@@ -1711,7 +1711,7 @@
       "offers": 0,
       "via": "https://www.ndbbank.com/cards/card-offers",
       "extractor": "rules@6",
-      "checkedOn": "2026-12-03"
+      "checkedOn": "2026-12-04"
     },
     "https://www.ndbbank.com/wholesale-banking/transaction-banking/trade-finance-solutions": {
       "merchantId": "ndb",
@@ -1720,7 +1720,7 @@
       "offers": 0,
       "via": "https://www.ndbbank.com/cards/card-offers",
       "extractor": "rules@6",
-      "checkedOn": "2026-12-03"
+      "checkedOn": "2026-12-04"
     },
     "https://www.ndbbank.com/wholesale-banking/wholesale-banking-e-statements": {
       "merchantId": "ndb",
@@ -1729,7 +1729,7 @@
       "offers": 0,
       "via": "https://www.ndbbank.com/cards/card-offers",
       "extractor": "rules@6",
-      "checkedOn": "2026-12-03"
+      "checkedOn": "2026-12-04"
     },
     "https://www.ndbbank.com/wholesale-banking/working-capital-finance": {
       "merchantId": "ndb",
@@ -1738,7 +1738,7 @@
       "offers": 0,
       "via": "https://www.ndbbank.com/cards/card-offers",
       "extractor": "rules@6",
-      "checkedOn": "2026-12-03"
+      "checkedOn": "2026-12-04"
     },
     "https://www.nolimit.lk/collections/offers": {
       "merchantId": "nolimit",
@@ -1746,7 +1746,7 @@
       "result": "no-offers",
       "offers": 0,
       "extractor": "rules@6",
-      "checkedOn": "2026-12-03"
+      "checkedOn": "2026-12-04"
     },
     "https://www.nolimit.lk/promotions": {
       "merchantId": "nolimit",
@@ -1754,7 +1754,7 @@
       "result": "unchanged",
       "offers": 0,
       "extractor": "rules@6",
-      "checkedOn": "2026-12-03"
+      "checkedOn": "2026-12-04"
     },
     "https://www.peoplesbank.lk/promotion-category/travel": {
       "merchantId": "peoples-bank",
@@ -1762,7 +1762,7 @@
       "result": "unchanged",
       "offers": 1,
       "extractor": "rules@6",
-      "checkedOn": "2026-12-03"
+      "checkedOn": "2026-12-04"
     },
     "https://www.peoplesbank.lk/promotion/high-flyer": {
       "merchantId": "peoples-bank",
@@ -1771,7 +1771,7 @@
       "offers": 0,
       "via": "https://www.peoplesbank.lk/promotion-category/travel",
       "extractor": "rules@6",
-      "checkedOn": "2026-12-03"
+      "checkedOn": "2026-12-04"
     },
     "https://www.peoplesbank.lk/promotion/srilankan-airlines-valentines-day-offer": {
       "merchantId": "peoples-bank",
@@ -1780,7 +1780,7 @@
       "offers": 1,
       "via": "https://www.peoplesbank.lk/promotion-category/travel",
       "extractor": "rules@6",
-      "checkedOn": "2026-12-03"
+      "checkedOn": "2026-12-04"
     },
     "https://www.peoplesbank.lk/promotion/srilankan-airlines-valentines-day-offer-2": {
       "merchantId": "peoples-bank",
@@ -1789,7 +1789,7 @@
       "offers": 0,
       "via": "https://www.peoplesbank.lk/promotion-category/travel",
       "extractor": "rules@6",
-      "checkedOn": "2026-12-03"
+      "checkedOn": "2026-12-04"
     },
     "https://www.peoplesbank.lk/promotion/www-crazyjets-com-25-off-credit": {
       "merchantId": "peoples-bank",
@@ -1798,7 +1798,7 @@
       "offers": 0,
       "via": "https://www.peoplesbank.lk/promotion-category/travel",
       "extractor": "rules@6",
-      "checkedOn": "2026-12-03"
+      "checkedOn": "2026-12-04"
     },
     "https://www.peoplesbank.lk/special-offers": {
       "merchantId": "peoples-bank",
@@ -1806,7 +1806,7 @@
       "result": "unchanged",
       "offers": 0,
       "extractor": "rules@6",
-      "checkedOn": "2026-12-03"
+      "checkedOn": "2026-12-04"
     },
     "https://www.peoplesbank.lk/special-offers-debit": {
       "merchantId": "peoples-bank",
@@ -1814,7 +1814,7 @@
       "result": "unchanged",
       "offers": 0,
       "extractor": "rules@6",
-      "checkedOn": "2026-12-03"
+      "checkedOn": "2026-12-04"
     },
     "https://www.sampath.lk/business-banking": {
       "merchantId": "sampath",
@@ -1838,7 +1838,7 @@
       "result": "unchanged",
       "offers": 0,
       "extractor": "rules@6",
-      "checkedOn": "2026-12-03"
+      "checkedOn": "2026-12-04"
     },
     "https://www.sampath.lk/sampath-cards/credit-card-offer": {
       "merchantId": "sampath",
@@ -1846,7 +1846,7 @@
       "result": "unchanged",
       "offers": 0,
       "extractor": "rules@6",
-      "checkedOn": "2026-12-03"
+      "checkedOn": "2026-12-04"
     },
     "https://www.sampath.lk/sampath-cards/credit-card-offer?firstTab=hotels": {
       "merchantId": "sampath",
@@ -1854,7 +1854,7 @@
       "result": "ok",
       "offers": 115,
       "extractor": "rules@6",
-      "checkedOn": "2026-12-03"
+      "checkedOn": "2026-12-04"
     },
     "https://www.sampath.lk/sampath-cards/credit-card-offer/1439": {
       "merchantId": "sampath",
@@ -1863,7 +1863,7 @@
       "offers": 0,
       "via": "https://www.sampath.lk/sampath-cards/credit-card-offer?firstTab=hotels",
       "extractor": "rules@6",
-      "checkedOn": "2026-12-03"
+      "checkedOn": "2026-12-04"
     },
     "https://www.sampath.lk/sampath-cards/credit-card-offer/1766": {
       "merchantId": "sampath",
@@ -1872,7 +1872,7 @@
       "offers": 0,
       "via": "https://www.sampath.lk/sampath-cards/credit-card-offer?firstTab=hotels",
       "extractor": "rules@6",
-      "checkedOn": "2026-12-03"
+      "checkedOn": "2026-12-04"
     },
     "https://www.sampath.lk/sampath-cards/credit-card-offer/1767": {
       "merchantId": "sampath",
@@ -1881,7 +1881,7 @@
       "offers": 0,
       "via": "https://www.sampath.lk/sampath-cards/credit-card-offer?firstTab=hotels",
       "extractor": "rules@6",
-      "checkedOn": "2026-12-03"
+      "checkedOn": "2026-12-04"
     },
     "https://www.sampath.lk/sampath-cards/credit-card-offer/2100": {
       "merchantId": "sampath",
@@ -1890,7 +1890,7 @@
       "offers": 0,
       "via": "https://www.sampath.lk/sampath-cards/credit-card-offer?firstTab=hotels",
       "extractor": "rules@6",
-      "checkedOn": "2026-12-03"
+      "checkedOn": "2026-12-04"
     },
     "https://www.sampath.lk/sampath-cards/credit-card-offer/2107": {
       "merchantId": "sampath",
@@ -1899,7 +1899,7 @@
       "offers": 0,
       "via": "https://www.sampath.lk/sampath-cards/credit-card-offer?firstTab=hotels",
       "extractor": "rules@6",
-      "checkedOn": "2026-12-03"
+      "checkedOn": "2026-12-04"
     },
     "https://www.sampath.lk/sampath-cards/credit-card-offer/2406": {
       "merchantId": "sampath",
@@ -1908,7 +1908,7 @@
       "offers": 0,
       "via": "https://www.sampath.lk/sampath-cards/credit-card-offer?firstTab=hotels",
       "extractor": "rules@6",
-      "checkedOn": "2026-12-03"
+      "checkedOn": "2026-12-04"
     },
     "https://www.sampath.lk/sampath-cards/credit-card-offer/2549": {
       "merchantId": "sampath",
@@ -1917,7 +1917,7 @@
       "offers": 0,
       "via": "https://www.sampath.lk/sampath-cards/credit-card-offer?firstTab=hotels",
       "extractor": "rules@6",
-      "checkedOn": "2026-12-03"
+      "checkedOn": "2026-12-04"
     },
     "https://www.sampath.lk/sampath-cards/credit-card-offer/2737": {
       "merchantId": "sampath",
@@ -1926,7 +1926,7 @@
       "offers": 1,
       "via": "https://www.sampath.lk/sampath-cards/credit-card-offer?firstTab=hotels",
       "extractor": "rules@6",
-      "checkedOn": "2026-12-03"
+      "checkedOn": "2026-12-04"
     },
     "https://www.sampath.lk/sampath-cards/credit-card-offer/2742": {
       "merchantId": "sampath",
@@ -1935,7 +1935,7 @@
       "offers": 1,
       "via": "https://www.sampath.lk/sampath-cards/credit-card-offer?firstTab=hotels",
       "extractor": "rules@6",
-      "checkedOn": "2026-12-03"
+      "checkedOn": "2026-12-04"
     },
     "https://www.sampath.lk/sampath-cards/credit-card-offer/2743": {
       "merchantId": "sampath",
@@ -1944,7 +1944,7 @@
       "offers": 1,
       "via": "https://www.sampath.lk/sampath-cards/credit-card-offer?firstTab=hotels",
       "extractor": "rules@6",
-      "checkedOn": "2026-12-03"
+      "checkedOn": "2026-12-04"
     },
     "https://www.sampath.lk/sampath-cards/credit-card-offer/2751": {
       "merchantId": "sampath",
@@ -1953,7 +1953,7 @@
       "offers": 1,
       "via": "https://www.sampath.lk/sampath-cards/credit-card-offer?firstTab=hotels",
       "extractor": "rules@6",
-      "checkedOn": "2026-12-03"
+      "checkedOn": "2026-12-04"
     },
     "https://www.sampath.lk/sampath-cards/credit-card-offer/2778": {
       "merchantId": "sampath",
@@ -1962,7 +1962,7 @@
       "offers": 0,
       "via": "https://www.sampath.lk/sampath-cards/credit-card-offer?firstTab=hotels",
       "extractor": "rules@6",
-      "checkedOn": "2026-12-03"
+      "checkedOn": "2026-12-04"
     },
     "https://www.sampath.lk/sampath-cards/credit-card-offer/2840": {
       "merchantId": "sampath",
@@ -1971,7 +1971,7 @@
       "offers": 0,
       "via": "https://www.sampath.lk/sampath-cards/credit-card-offer?firstTab=hotels",
       "extractor": "rules@6",
-      "checkedOn": "2026-12-03"
+      "checkedOn": "2026-12-04"
     },
     "https://www.sampath.lk/sampath-cards/credit-card-offer/2969": {
       "merchantId": "sampath",
@@ -1980,7 +1980,7 @@
       "offers": 1,
       "via": "https://www.sampath.lk/sampath-cards/credit-card-offer?firstTab=hotels",
       "extractor": "rules@6",
-      "checkedOn": "2026-12-03"
+      "checkedOn": "2026-12-04"
     },
     "https://www.sampath.lk/sampath-cards/credit-card-offer/3017": {
       "merchantId": "sampath",
@@ -1989,7 +1989,7 @@
       "offers": 1,
       "via": "https://www.sampath.lk/sampath-cards/credit-card-offer?firstTab=hotels",
       "extractor": "rules@6",
-      "checkedOn": "2026-12-03"
+      "checkedOn": "2026-12-04"
     },
     "https://www.sampath.lk/sampath-cards/credit-card-offer/3090": {
       "merchantId": "sampath",
@@ -1998,7 +1998,7 @@
       "offers": 0,
       "via": "https://www.sampath.lk/sampath-cards/credit-card-offer?firstTab=hotels",
       "extractor": "rules@6",
-      "checkedOn": "2026-12-03"
+      "checkedOn": "2026-12-04"
     },
     "https://www.sampath.lk/sampath-cards/credit-card-offer/3093": {
       "merchantId": "sampath",
@@ -2007,7 +2007,7 @@
       "offers": 0,
       "via": "https://www.sampath.lk/sampath-cards/credit-card-offer?firstTab=hotels",
       "extractor": "rules@6",
-      "checkedOn": "2026-12-03"
+      "checkedOn": "2026-12-04"
     },
     "https://www.sampath.lk/sampath-cards/credit-card-offer/3096": {
       "merchantId": "sampath",
@@ -2016,7 +2016,7 @@
       "offers": 0,
       "via": "https://www.sampath.lk/sampath-cards/credit-card-offer?firstTab=hotels",
       "extractor": "rules@6",
-      "checkedOn": "2026-12-03"
+      "checkedOn": "2026-12-04"
     },
     "https://www.sampath.lk/sampath-cards/credit-card-offer/3099": {
       "merchantId": "sampath",
@@ -2025,7 +2025,7 @@
       "offers": 0,
       "via": "https://www.sampath.lk/sampath-cards/credit-card-offer?firstTab=hotels",
       "extractor": "rules@6",
-      "checkedOn": "2026-12-03"
+      "checkedOn": "2026-12-04"
     },
     "https://www.sampath.lk/sampath-cards/credit-card-offer/3147": {
       "merchantId": "sampath",
@@ -2034,7 +2034,7 @@
       "offers": 1,
       "via": "https://www.sampath.lk/sampath-cards/credit-card-offer?firstTab=hotels",
       "extractor": "rules@6",
-      "checkedOn": "2026-12-03"
+      "checkedOn": "2026-12-04"
     },
     "https://www.sampath.lk/sampath-cards/credit-card-offer/3150": {
       "merchantId": "sampath",
@@ -2043,7 +2043,7 @@
       "offers": 0,
       "via": "https://www.sampath.lk/sampath-cards/credit-card-offer?firstTab=hotels",
       "extractor": "rules@6",
-      "checkedOn": "2026-12-03"
+      "checkedOn": "2026-12-04"
     },
     "https://www.sampath.lk/sampath-cards/credit-card-offer/3151": {
       "merchantId": "sampath",
@@ -2052,7 +2052,7 @@
       "offers": 1,
       "via": "https://www.sampath.lk/sampath-cards/credit-card-offer?firstTab=hotels",
       "extractor": "rules@6",
-      "checkedOn": "2026-12-03"
+      "checkedOn": "2026-12-04"
     },
     "https://www.sampath.lk/sampath-cards/credit-card-offer/3152": {
       "merchantId": "sampath",
@@ -2061,7 +2061,7 @@
       "offers": 1,
       "via": "https://www.sampath.lk/sampath-cards/credit-card-offer?firstTab=hotels",
       "extractor": "rules@6",
-      "checkedOn": "2026-12-03"
+      "checkedOn": "2026-12-04"
     },
     "https://www.sampath.lk/sampath-cards/credit-card-offer/3153": {
       "merchantId": "sampath",
@@ -2070,7 +2070,7 @@
       "offers": 1,
       "via": "https://www.sampath.lk/sampath-cards/credit-card-offer?firstTab=hotels",
       "extractor": "rules@6",
-      "checkedOn": "2026-12-03"
+      "checkedOn": "2026-12-04"
     },
     "https://www.sampath.lk/sampath-cards/credit-card-offer/3154": {
       "merchantId": "sampath",
@@ -2079,7 +2079,7 @@
       "offers": 1,
       "via": "https://www.sampath.lk/sampath-cards/credit-card-offer?firstTab=hotels",
       "extractor": "rules@6",
-      "checkedOn": "2026-12-03"
+      "checkedOn": "2026-12-04"
     },
     "https://www.sampath.lk/sampath-cards/credit-card-offer/3155": {
       "merchantId": "sampath",
@@ -2088,7 +2088,7 @@
       "offers": 1,
       "via": "https://www.sampath.lk/sampath-cards/credit-card-offer?firstTab=hotels",
       "extractor": "rules@6",
-      "checkedOn": "2026-12-03"
+      "checkedOn": "2026-12-04"
     },
     "https://www.sampath.lk/sampath-cards/credit-card-offer/3156": {
       "merchantId": "sampath",
@@ -2097,7 +2097,7 @@
       "offers": 1,
       "via": "https://www.sampath.lk/sampath-cards/credit-card-offer?firstTab=hotels",
       "extractor": "rules@6",
-      "checkedOn": "2026-12-03"
+      "checkedOn": "2026-12-04"
     },
     "https://www.sampath.lk/sampath-cards/credit-card-offer/3157": {
       "merchantId": "sampath",
@@ -2106,7 +2106,7 @@
       "offers": 1,
       "via": "https://www.sampath.lk/sampath-cards/credit-card-offer?firstTab=hotels",
       "extractor": "rules@6",
-      "checkedOn": "2026-12-03"
+      "checkedOn": "2026-12-04"
     },
     "https://www.sampath.lk/sampath-cards/credit-card-offer/3159": {
       "merchantId": "sampath",
@@ -2115,7 +2115,7 @@
       "offers": 1,
       "via": "https://www.sampath.lk/sampath-cards/credit-card-offer?firstTab=hotels",
       "extractor": "rules@6",
-      "checkedOn": "2026-12-03"
+      "checkedOn": "2026-12-04"
     },
     "https://www.sampath.lk/sampath-cards/credit-card-offer/3160": {
       "merchantId": "sampath",
@@ -2124,7 +2124,7 @@
       "offers": 1,
       "via": "https://www.sampath.lk/sampath-cards/credit-card-offer?firstTab=hotels",
       "extractor": "rules@6",
-      "checkedOn": "2026-12-03"
+      "checkedOn": "2026-12-04"
     },
     "https://www.sampath.lk/sampath-cards/credit-card-offer/3161": {
       "merchantId": "sampath",
@@ -2133,7 +2133,7 @@
       "offers": 1,
       "via": "https://www.sampath.lk/sampath-cards/credit-card-offer?firstTab=hotels",
       "extractor": "rules@6",
-      "checkedOn": "2026-12-03"
+      "checkedOn": "2026-12-04"
     },
     "https://www.sampath.lk/sampath-cards/credit-card-offer/3162": {
       "merchantId": "sampath",
@@ -2142,7 +2142,7 @@
       "offers": 0,
       "via": "https://www.sampath.lk/sampath-cards/credit-card-offer?firstTab=hotels",
       "extractor": "rules@6",
-      "checkedOn": "2026-12-03"
+      "checkedOn": "2026-12-04"
     },
     "https://www.sampath.lk/sampath-cards/credit-card-offer/3163": {
       "merchantId": "sampath",
@@ -2151,7 +2151,7 @@
       "offers": 1,
       "via": "https://www.sampath.lk/sampath-cards/credit-card-offer?firstTab=hotels",
       "extractor": "rules@6",
-      "checkedOn": "2026-12-03"
+      "checkedOn": "2026-12-04"
     },
     "https://www.sampath.lk/sampath-cards/credit-card-offer/3164": {
       "merchantId": "sampath",
@@ -2160,7 +2160,7 @@
       "offers": 1,
       "via": "https://www.sampath.lk/sampath-cards/credit-card-offer?firstTab=hotels",
       "extractor": "rules@6",
-      "checkedOn": "2026-12-03"
+      "checkedOn": "2026-12-04"
     },
     "https://www.sampath.lk/sampath-cards/credit-card-offer/3165": {
       "merchantId": "sampath",
@@ -2169,7 +2169,7 @@
       "offers": 1,
       "via": "https://www.sampath.lk/sampath-cards/credit-card-offer?firstTab=hotels",
       "extractor": "rules@6",
-      "checkedOn": "2026-12-03"
+      "checkedOn": "2026-12-04"
     },
     "https://www.sampath.lk/sampath-cards/credit-card-offer/3198": {
       "merchantId": "sampath",
@@ -2178,7 +2178,7 @@
       "offers": 1,
       "via": "https://www.sampath.lk/sampath-cards/credit-card-offer?firstTab=hotels",
       "extractor": "rules@6",
-      "checkedOn": "2026-12-03"
+      "checkedOn": "2026-12-04"
     },
     "https://www.sampath.lk/sampath-cards/credit-card-offer/3300": {
       "merchantId": "sampath",
@@ -2187,7 +2187,7 @@
       "offers": 1,
       "via": "https://www.sampath.lk/sampath-cards/credit-card-offer?firstTab=hotels",
       "extractor": "rules@6",
-      "checkedOn": "2026-12-03"
+      "checkedOn": "2026-12-04"
     },
     "https://www.sampath.lk/sampath-cards/credit-card-offer/3301": {
       "merchantId": "sampath",
@@ -2196,7 +2196,7 @@
       "offers": 1,
       "via": "https://www.sampath.lk/sampath-cards/credit-card-offer?firstTab=hotels",
       "extractor": "rules@6",
-      "checkedOn": "2026-12-03"
+      "checkedOn": "2026-12-04"
     },
     "https://www.sampath.lk/sampath-cards/credit-card-offer/3302": {
       "merchantId": "sampath",
@@ -2205,7 +2205,7 @@
       "offers": 0,
       "via": "https://www.sampath.lk/sampath-cards/credit-card-offer?firstTab=hotels",
       "extractor": "rules@6",
-      "checkedOn": "2026-12-03"
+      "checkedOn": "2026-12-04"
     },
     "https://www.sampath.lk/sampath-cards/credit-card-offer/3309": {
       "merchantId": "sampath",
@@ -2214,7 +2214,7 @@
       "offers": 1,
       "via": "https://www.sampath.lk/sampath-cards/credit-card-offer?firstTab=hotels",
       "extractor": "rules@6",
-      "checkedOn": "2026-12-03"
+      "checkedOn": "2026-12-04"
     },
     "https://www.sampath.lk/sampath-cards/credit-card-offer/3311": {
       "merchantId": "sampath",
@@ -2223,7 +2223,7 @@
       "offers": 1,
       "via": "https://www.sampath.lk/sampath-cards/credit-card-offer?firstTab=hotels",
       "extractor": "rules@6",
-      "checkedOn": "2026-12-03"
+      "checkedOn": "2026-12-04"
     },
     "https://www.sampath.lk/sampath-cards/credit-card-offer/3312": {
       "merchantId": "sampath",
@@ -2232,7 +2232,7 @@
       "offers": 1,
       "via": "https://www.sampath.lk/sampath-cards/credit-card-offer?firstTab=hotels",
       "extractor": "rules@6",
-      "checkedOn": "2026-12-03"
+      "checkedOn": "2026-12-04"
     },
     "https://www.sampath.lk/sampath-cards/credit-card-offer/3362": {
       "merchantId": "sampath",
@@ -2241,7 +2241,7 @@
       "offers": 1,
       "via": "https://www.sampath.lk/sampath-cards/credit-card-offer?firstTab=hotels",
       "extractor": "rules@6",
-      "checkedOn": "2026-12-03"
+      "checkedOn": "2026-12-04"
     },
     "https://www.sampath.lk/sampath-cards/credit-card-offer/3385": {
       "merchantId": "sampath",
@@ -2250,7 +2250,7 @@
       "offers": 1,
       "via": "https://www.sampath.lk/sampath-cards/credit-card-offer?firstTab=hotels",
       "extractor": "rules@6",
-      "checkedOn": "2026-12-03"
+      "checkedOn": "2026-12-04"
     },
     "https://www.sampath.lk/sampath-cards/credit-card-offer/3395": {
       "merchantId": "sampath",
@@ -2259,7 +2259,7 @@
       "offers": 1,
       "via": "https://www.sampath.lk/sampath-cards/credit-card-offer?firstTab=hotels",
       "extractor": "rules@6",
-      "checkedOn": "2026-12-03"
+      "checkedOn": "2026-12-04"
     },
     "https://www.sampath.lk/sampath-cards/credit-card-offer/3431": {
       "merchantId": "sampath",
@@ -2268,7 +2268,7 @@
       "offers": 1,
       "via": "https://www.sampath.lk/sampath-cards/credit-card-offer?firstTab=hotels",
       "extractor": "rules@6",
-      "checkedOn": "2026-12-03"
+      "checkedOn": "2026-12-04"
     },
     "https://www.sampath.lk/sampath-cards/credit-card-offer/3449": {
       "merchantId": "sampath",
@@ -2277,7 +2277,7 @@
       "offers": 0,
       "via": "https://www.sampath.lk/sampath-cards/credit-card-offer?firstTab=hotels",
       "extractor": "rules@6",
-      "checkedOn": "2026-12-03"
+      "checkedOn": "2026-12-04"
     },
     "https://www.sampath.lk/sampath-cards/credit-card-offer/3450": {
       "merchantId": "sampath",
@@ -2286,7 +2286,7 @@
       "offers": 1,
       "via": "https://www.sampath.lk/sampath-cards/credit-card-offer?firstTab=hotels",
       "extractor": "rules@6",
-      "checkedOn": "2026-12-03"
+      "checkedOn": "2026-12-04"
     },
     "https://www.sampath.lk/sampath-cards/credit-card-offer/3458": {
       "merchantId": "sampath",
@@ -2295,7 +2295,7 @@
       "offers": 1,
       "via": "https://www.sampath.lk/sampath-cards/credit-card-offer?firstTab=hotels",
       "extractor": "rules@6",
-      "checkedOn": "2026-12-03"
+      "checkedOn": "2026-12-04"
     },
     "https://www.sampath.lk/sampath-cards/credit-card-offer/3464": {
       "merchantId": "sampath",
@@ -2304,7 +2304,7 @@
       "offers": 1,
       "via": "https://www.sampath.lk/sampath-cards/credit-card-offer?firstTab=hotels",
       "extractor": "rules@6",
-      "checkedOn": "2026-12-03"
+      "checkedOn": "2026-12-04"
     },
     "https://www.sampath.lk/sampath-cards/credit-card-offer/3491": {
       "merchantId": "sampath",
@@ -2313,7 +2313,7 @@
       "offers": 1,
       "via": "https://www.sampath.lk/sampath-cards/credit-card-offer?firstTab=hotels",
       "extractor": "rules@6",
-      "checkedOn": "2026-12-03"
+      "checkedOn": "2026-12-04"
     },
     "https://www.sampath.lk/sampath-cards/credit-card-offer/3492": {
       "merchantId": "sampath",
@@ -2322,7 +2322,7 @@
       "offers": 1,
       "via": "https://www.sampath.lk/sampath-cards/credit-card-offer?firstTab=hotels",
       "extractor": "rules@6",
-      "checkedOn": "2026-12-03"
+      "checkedOn": "2026-12-04"
     },
     "https://www.sampath.lk/sampath-cards/credit-card-offer/3512": {
       "merchantId": "sampath",
@@ -2331,7 +2331,7 @@
       "offers": 0,
       "via": "https://www.sampath.lk/sampath-cards/credit-card-offer?firstTab=hotels",
       "extractor": "rules@6",
-      "checkedOn": "2026-12-03"
+      "checkedOn": "2026-12-04"
     },
     "https://www.sampath.lk/sampath-cards/credit-card-offer/3513": {
       "merchantId": "sampath",
@@ -2340,7 +2340,7 @@
       "offers": 1,
       "via": "https://www.sampath.lk/sampath-cards/credit-card-offer?firstTab=hotels",
       "extractor": "rules@6",
-      "checkedOn": "2026-12-03"
+      "checkedOn": "2026-12-04"
     },
     "https://www.sampath.lk/sampath-cards/credit-card-offer/3514": {
       "merchantId": "sampath",
@@ -2349,7 +2349,7 @@
       "offers": 1,
       "via": "https://www.sampath.lk/sampath-cards/credit-card-offer?firstTab=hotels",
       "extractor": "rules@6",
-      "checkedOn": "2026-12-03"
+      "checkedOn": "2026-12-04"
     },
     "https://www.sampath.lk/sampath-cards/credit-card-offer/3515": {
       "merchantId": "sampath",
@@ -2358,7 +2358,7 @@
       "offers": 1,
       "via": "https://www.sampath.lk/sampath-cards/credit-card-offer?firstTab=hotels",
       "extractor": "rules@6",
-      "checkedOn": "2026-12-03"
+      "checkedOn": "2026-12-04"
     },
     "https://www.sampath.lk/sampath-cards/credit-card-offer/3524": {
       "merchantId": "sampath",
@@ -2367,7 +2367,7 @@
       "offers": 1,
       "via": "https://www.sampath.lk/sampath-cards/credit-card-offer?firstTab=hotels",
       "extractor": "rules@6",
-      "checkedOn": "2026-12-03"
+      "checkedOn": "2026-12-04"
     },
     "https://www.sampath.lk/sampath-cards/credit-card-offer/3526": {
       "merchantId": "sampath",
@@ -2376,7 +2376,7 @@
       "offers": 1,
       "via": "https://www.sampath.lk/sampath-cards/credit-card-offer?firstTab=hotels",
       "extractor": "rules@6",
-      "checkedOn": "2026-12-03"
+      "checkedOn": "2026-12-04"
     },
     "https://www.sampath.lk/sampath-cards/credit-card-offer/3527": {
       "merchantId": "sampath",
@@ -2385,7 +2385,7 @@
       "offers": 1,
       "via": "https://www.sampath.lk/sampath-cards/credit-card-offer?firstTab=hotels",
       "extractor": "rules@6",
-      "checkedOn": "2026-12-03"
+      "checkedOn": "2026-12-04"
     },
     "https://www.sampath.lk/sampath-cards/credit-card-offer/3536": {
       "merchantId": "sampath",
@@ -2394,7 +2394,7 @@
       "offers": 1,
       "via": "https://www.sampath.lk/sampath-cards/credit-card-offer?firstTab=hotels",
       "extractor": "rules@6",
-      "checkedOn": "2026-12-03"
+      "checkedOn": "2026-12-04"
     },
     "https://www.sampath.lk/sampath-cards/credit-card-offer/3542": {
       "merchantId": "sampath",
@@ -2403,7 +2403,7 @@
       "offers": 1,
       "via": "https://www.sampath.lk/sampath-cards/credit-card-offer?firstTab=hotels",
       "extractor": "rules@6",
-      "checkedOn": "2026-12-03"
+      "checkedOn": "2026-12-04"
     },
     "https://www.sampath.lk/sampath-cards/credit-card-offer/3543": {
       "merchantId": "sampath",
@@ -2412,7 +2412,7 @@
       "offers": 1,
       "via": "https://www.sampath.lk/sampath-cards/credit-card-offer?firstTab=hotels",
       "extractor": "rules@6",
-      "checkedOn": "2026-12-03"
+      "checkedOn": "2026-12-04"
     },
     "https://www.sampath.lk/sampath-cards/credit-card-offer/3548": {
       "merchantId": "sampath",
@@ -2421,7 +2421,7 @@
       "offers": 1,
       "via": "https://www.sampath.lk/sampath-cards/credit-card-offer?firstTab=hotels",
       "extractor": "rules@6",
-      "checkedOn": "2026-12-03"
+      "checkedOn": "2026-12-04"
     },
     "https://www.sampath.lk/sampath-cards/credit-card-offer/3549": {
       "merchantId": "sampath",
@@ -2430,7 +2430,7 @@
       "offers": 0,
       "via": "https://www.sampath.lk/sampath-cards/credit-card-offer?firstTab=hotels",
       "extractor": "rules@6",
-      "checkedOn": "2026-12-03"
+      "checkedOn": "2026-12-04"
     },
     "https://www.sampath.lk/sampath-cards/credit-card-offer/3550": {
       "merchantId": "sampath",
@@ -2439,7 +2439,7 @@
       "offers": 1,
       "via": "https://www.sampath.lk/sampath-cards/credit-card-offer?firstTab=hotels",
       "extractor": "rules@6",
-      "checkedOn": "2026-12-03"
+      "checkedOn": "2026-12-04"
     },
     "https://www.sampath.lk/sampath-cards/credit-card-offer/3551": {
       "merchantId": "sampath",
@@ -2448,7 +2448,7 @@
       "offers": 1,
       "via": "https://www.sampath.lk/sampath-cards/credit-card-offer?firstTab=hotels",
       "extractor": "rules@6",
-      "checkedOn": "2026-12-03"
+      "checkedOn": "2026-12-04"
     },
     "https://www.sampath.lk/sampath-cards/credit-card-offer/3552": {
       "merchantId": "sampath",
@@ -2457,7 +2457,7 @@
       "offers": 1,
       "via": "https://www.sampath.lk/sampath-cards/credit-card-offer?firstTab=hotels",
       "extractor": "rules@6",
-      "checkedOn": "2026-12-03"
+      "checkedOn": "2026-12-04"
     },
     "https://www.sampath.lk/sampath-cards/credit-card-offer/3553": {
       "merchantId": "sampath",
@@ -2466,7 +2466,7 @@
       "offers": 1,
       "via": "https://www.sampath.lk/sampath-cards/credit-card-offer?firstTab=hotels",
       "extractor": "rules@6",
-      "checkedOn": "2026-12-03"
+      "checkedOn": "2026-12-04"
     },
     "https://www.sampath.lk/sampath-cards/credit-card-offer/3554": {
       "merchantId": "sampath",
@@ -2475,7 +2475,7 @@
       "offers": 1,
       "via": "https://www.sampath.lk/sampath-cards/credit-card-offer?firstTab=hotels",
       "extractor": "rules@6",
-      "checkedOn": "2026-12-03"
+      "checkedOn": "2026-12-04"
     },
     "https://www.sampath.lk/sampath-cards/credit-card-offer/3555": {
       "merchantId": "sampath",
@@ -2484,7 +2484,7 @@
       "offers": 1,
       "via": "https://www.sampath.lk/sampath-cards/credit-card-offer?firstTab=hotels",
       "extractor": "rules@6",
-      "checkedOn": "2026-12-03"
+      "checkedOn": "2026-12-04"
     },
     "https://www.sampath.lk/sampath-cards/credit-card-offer/3556": {
       "merchantId": "sampath",
@@ -2493,7 +2493,7 @@
       "offers": 1,
       "via": "https://www.sampath.lk/sampath-cards/credit-card-offer?firstTab=hotels",
       "extractor": "rules@6",
-      "checkedOn": "2026-12-03"
+      "checkedOn": "2026-12-04"
     },
     "https://www.sampath.lk/sampath-cards/credit-card-offer/3557": {
       "merchantId": "sampath",
@@ -2502,7 +2502,7 @@
       "offers": 1,
       "via": "https://www.sampath.lk/sampath-cards/credit-card-offer?firstTab=hotels",
       "extractor": "rules@6",
-      "checkedOn": "2026-12-03"
+      "checkedOn": "2026-12-04"
     },
     "https://www.sampath.lk/sampath-cards/credit-card-offer/3558": {
       "merchantId": "sampath",
@@ -2511,7 +2511,7 @@
       "offers": 1,
       "via": "https://www.sampath.lk/sampath-cards/credit-card-offer?firstTab=hotels",
       "extractor": "rules@6",
-      "checkedOn": "2026-12-03"
+      "checkedOn": "2026-12-04"
     },
     "https://www.sampath.lk/sampath-cards/credit-card-offer/3559": {
       "merchantId": "sampath",
@@ -2520,7 +2520,7 @@
       "offers": 1,
       "via": "https://www.sampath.lk/sampath-cards/credit-card-offer?firstTab=hotels",
       "extractor": "rules@6",
-      "checkedOn": "2026-12-03"
+      "checkedOn": "2026-12-04"
     },
     "https://www.sampath.lk/sampath-cards/credit-card-offer/3560": {
       "merchantId": "sampath",
@@ -2529,7 +2529,7 @@
       "offers": 1,
       "via": "https://www.sampath.lk/sampath-cards/credit-card-offer?firstTab=hotels",
       "extractor": "rules@6",
-      "checkedOn": "2026-12-03"
+      "checkedOn": "2026-12-04"
     },
     "https://www.sampath.lk/sampath-cards/credit-card-offer/3561": {
       "merchantId": "sampath",
@@ -2538,7 +2538,7 @@
       "offers": 1,
       "via": "https://www.sampath.lk/sampath-cards/credit-card-offer?firstTab=hotels",
       "extractor": "rules@6",
-      "checkedOn": "2026-12-03"
+      "checkedOn": "2026-12-04"
     },
     "https://www.sampath.lk/sampath-cards/credit-card-offer/3562": {
       "merchantId": "sampath",
@@ -2547,7 +2547,7 @@
       "offers": 1,
       "via": "https://www.sampath.lk/sampath-cards/credit-card-offer?firstTab=hotels",
       "extractor": "rules@6",
-      "checkedOn": "2026-12-03"
+      "checkedOn": "2026-12-04"
     },
     "https://www.sampath.lk/sampath-cards/credit-card-offer/3563": {
       "merchantId": "sampath",
@@ -2556,7 +2556,7 @@
       "offers": 1,
       "via": "https://www.sampath.lk/sampath-cards/credit-card-offer?firstTab=hotels",
       "extractor": "rules@6",
-      "checkedOn": "2026-12-03"
+      "checkedOn": "2026-12-04"
     },
     "https://www.sampath.lk/sampath-cards/credit-card-offer/3564": {
       "merchantId": "sampath",
@@ -2565,7 +2565,7 @@
       "offers": 1,
       "via": "https://www.sampath.lk/sampath-cards/credit-card-offer?firstTab=hotels",
       "extractor": "rules@6",
-      "checkedOn": "2026-12-03"
+      "checkedOn": "2026-12-04"
     },
     "https://www.sampath.lk/sampath-cards/credit-card-offer/3565": {
       "merchantId": "sampath",
@@ -2574,7 +2574,7 @@
       "offers": 1,
       "via": "https://www.sampath.lk/sampath-cards/credit-card-offer?firstTab=hotels",
       "extractor": "rules@6",
-      "checkedOn": "2026-12-03"
+      "checkedOn": "2026-12-04"
     },
     "https://www.sampath.lk/sampath-cards/credit-card-offer/3567": {
       "merchantId": "sampath",
@@ -2583,7 +2583,7 @@
       "offers": 1,
       "via": "https://www.sampath.lk/sampath-cards/credit-card-offer?firstTab=hotels",
       "extractor": "rules@6",
-      "checkedOn": "2026-12-03"
+      "checkedOn": "2026-12-04"
     },
     "https://www.sampath.lk/sampath-cards/credit-card-offer/3568": {
       "merchantId": "sampath",
@@ -2592,7 +2592,7 @@
       "offers": 1,
       "via": "https://www.sampath.lk/sampath-cards/credit-card-offer?firstTab=hotels",
       "extractor": "rules@6",
-      "checkedOn": "2026-12-03"
+      "checkedOn": "2026-12-04"
     },
     "https://www.sampath.lk/sampath-cards/credit-card-offer/3569": {
       "merchantId": "sampath",
@@ -2601,7 +2601,7 @@
       "offers": 1,
       "via": "https://www.sampath.lk/sampath-cards/credit-card-offer?firstTab=hotels",
       "extractor": "rules@6",
-      "checkedOn": "2026-12-03"
+      "checkedOn": "2026-12-04"
     },
     "https://www.sampath.lk/sampath-cards/credit-card-offer/3570": {
       "merchantId": "sampath",
@@ -2610,7 +2610,7 @@
       "offers": 1,
       "via": "https://www.sampath.lk/sampath-cards/credit-card-offer?firstTab=hotels",
       "extractor": "rules@6",
-      "checkedOn": "2026-12-03"
+      "checkedOn": "2026-12-04"
     },
     "https://www.sampath.lk/sampath-cards/credit-card-offer/3571": {
       "merchantId": "sampath",
@@ -2619,7 +2619,7 @@
       "offers": 1,
       "via": "https://www.sampath.lk/sampath-cards/credit-card-offer?firstTab=hotels",
       "extractor": "rules@6",
-      "checkedOn": "2026-12-03"
+      "checkedOn": "2026-12-04"
     },
     "https://www.sampath.lk/sampath-cards/credit-card-offer/3572": {
       "merchantId": "sampath",
@@ -2628,7 +2628,7 @@
       "offers": 1,
       "via": "https://www.sampath.lk/sampath-cards/credit-card-offer?firstTab=hotels",
       "extractor": "rules@6",
-      "checkedOn": "2026-12-03"
+      "checkedOn": "2026-12-04"
     },
     "https://www.sampath.lk/sampath-cards/credit-card-offer/3573": {
       "merchantId": "sampath",
@@ -2637,7 +2637,7 @@
       "offers": 1,
       "via": "https://www.sampath.lk/sampath-cards/credit-card-offer?firstTab=hotels",
       "extractor": "rules@6",
-      "checkedOn": "2026-12-03"
+      "checkedOn": "2026-12-04"
     },
     "https://www.sampath.lk/sampath-cards/credit-card-offer/3574": {
       "merchantId": "sampath",
@@ -2646,7 +2646,7 @@
       "offers": 1,
       "via": "https://www.sampath.lk/sampath-cards/credit-card-offer?firstTab=hotels",
       "extractor": "rules@6",
-      "checkedOn": "2026-12-03"
+      "checkedOn": "2026-12-04"
     },
     "https://www.sampath.lk/sampath-cards/credit-card-offer/3575": {
       "merchantId": "sampath",
@@ -2655,7 +2655,7 @@
       "offers": 1,
       "via": "https://www.sampath.lk/sampath-cards/credit-card-offer?firstTab=hotels",
       "extractor": "rules@6",
-      "checkedOn": "2026-12-03"
+      "checkedOn": "2026-12-04"
     },
     "https://www.sampath.lk/sampath-cards/credit-card-offer/3576": {
       "merchantId": "sampath",
@@ -2664,7 +2664,7 @@
       "offers": 1,
       "via": "https://www.sampath.lk/sampath-cards/credit-card-offer?firstTab=hotels",
       "extractor": "rules@6",
-      "checkedOn": "2026-12-03"
+      "checkedOn": "2026-12-04"
     },
     "https://www.sampath.lk/sampath-cards/credit-card-offer/3577": {
       "merchantId": "sampath",
@@ -2673,7 +2673,7 @@
       "offers": 1,
       "via": "https://www.sampath.lk/sampath-cards/credit-card-offer?firstTab=hotels",
       "extractor": "rules@6",
-      "checkedOn": "2026-12-03"
+      "checkedOn": "2026-12-04"
     },
     "https://www.sampath.lk/sampath-cards/credit-card-offer/3578": {
       "merchantId": "sampath",
@@ -2682,7 +2682,7 @@
       "offers": 1,
       "via": "https://www.sampath.lk/sampath-cards/credit-card-offer?firstTab=hotels",
       "extractor": "rules@6",
-      "checkedOn": "2026-12-03"
+      "checkedOn": "2026-12-04"
     },
     "https://www.sampath.lk/sampath-cards/credit-card-offer/3579": {
       "merchantId": "sampath",
@@ -2691,7 +2691,7 @@
       "offers": 1,
       "via": "https://www.sampath.lk/sampath-cards/credit-card-offer?firstTab=hotels",
       "extractor": "rules@6",
-      "checkedOn": "2026-12-03"
+      "checkedOn": "2026-12-04"
     },
     "https://www.sampath.lk/sampath-cards/credit-card-offer/3580": {
       "merchantId": "sampath",
@@ -2700,7 +2700,7 @@
       "offers": 1,
       "via": "https://www.sampath.lk/sampath-cards/credit-card-offer?firstTab=hotels",
       "extractor": "rules@6",
-      "checkedOn": "2026-12-03"
+      "checkedOn": "2026-12-04"
     },
     "https://www.sampath.lk/sampath-cards/credit-card-offer/3581": {
       "merchantId": "sampath",
@@ -2709,7 +2709,7 @@
       "offers": 1,
       "via": "https://www.sampath.lk/sampath-cards/credit-card-offer?firstTab=hotels",
       "extractor": "rules@6",
-      "checkedOn": "2026-12-03"
+      "checkedOn": "2026-12-04"
     },
     "https://www.sampath.lk/sampath-cards/credit-card-offer/3582": {
       "merchantId": "sampath",
@@ -2718,7 +2718,7 @@
       "offers": 1,
       "via": "https://www.sampath.lk/sampath-cards/credit-card-offer?firstTab=hotels",
       "extractor": "rules@6",
-      "checkedOn": "2026-12-03"
+      "checkedOn": "2026-12-04"
     },
     "https://www.sampath.lk/sampath-cards/credit-card-offer/3583": {
       "merchantId": "sampath",
@@ -2727,7 +2727,7 @@
       "offers": 1,
       "via": "https://www.sampath.lk/sampath-cards/credit-card-offer?firstTab=hotels",
       "extractor": "rules@6",
-      "checkedOn": "2026-12-03"
+      "checkedOn": "2026-12-04"
     },
     "https://www.sampath.lk/sampath-cards/credit-card-offer/3584": {
       "merchantId": "sampath",
@@ -2736,7 +2736,7 @@
       "offers": 1,
       "via": "https://www.sampath.lk/sampath-cards/credit-card-offer?firstTab=hotels",
       "extractor": "rules@6",
-      "checkedOn": "2026-12-03"
+      "checkedOn": "2026-12-04"
     },
     "https://www.sampath.lk/sampath-cards/credit-card-offer/3659": {
       "merchantId": "sampath",
@@ -2745,7 +2745,7 @@
       "offers": 0,
       "via": "https://www.sampath.lk/sampath-cards/credit-card-offer?firstTab=hotels",
       "extractor": "rules@6",
-      "checkedOn": "2026-12-03"
+      "checkedOn": "2026-12-04"
     },
     "https://www.sampath.lk/sampath-cards/credit-card-offer/3665": {
       "merchantId": "sampath",
@@ -2754,7 +2754,7 @@
       "offers": 0,
       "via": "https://www.sampath.lk/sampath-cards/credit-card-offer?firstTab=hotels",
       "extractor": "rules@6",
-      "checkedOn": "2026-12-03"
+      "checkedOn": "2026-12-04"
     },
     "https://www.sampath.lk/sampath-cards/credit-card-offer/3668": {
       "merchantId": "sampath",
@@ -2763,7 +2763,7 @@
       "offers": 1,
       "via": "https://www.sampath.lk/sampath-cards/credit-card-offer?firstTab=hotels",
       "extractor": "rules@6",
-      "checkedOn": "2026-12-03"
+      "checkedOn": "2026-12-04"
     },
     "https://www.sampath.lk/sampath-cards/credit-card-offer/3671": {
       "merchantId": "sampath",
@@ -2772,7 +2772,7 @@
       "offers": 0,
       "via": "https://www.sampath.lk/sampath-cards/credit-card-offer?firstTab=hotels",
       "extractor": "rules@6",
-      "checkedOn": "2026-12-03"
+      "checkedOn": "2026-12-04"
     },
     "https://www.sampath.lk/sampath-cards/credit-card-offer/3677": {
       "merchantId": "sampath",
@@ -2781,7 +2781,7 @@
       "offers": 1,
       "via": "https://www.sampath.lk/sampath-cards/credit-card-offer?firstTab=hotels",
       "extractor": "rules@6",
-      "checkedOn": "2026-12-03"
+      "checkedOn": "2026-12-04"
     },
     "https://www.sampath.lk/sampath-cards/credit-card-offer/3680": {
       "merchantId": "sampath",
@@ -2790,7 +2790,7 @@
       "offers": 1,
       "via": "https://www.sampath.lk/sampath-cards/credit-card-offer?firstTab=hotels",
       "extractor": "rules@6",
-      "checkedOn": "2026-12-03"
+      "checkedOn": "2026-12-04"
     },
     "https://www.sampath.lk/sampath-cards/credit-card-offer/3683": {
       "merchantId": "sampath",
@@ -2799,7 +2799,7 @@
       "offers": 1,
       "via": "https://www.sampath.lk/sampath-cards/credit-card-offer?firstTab=hotels",
       "extractor": "rules@6",
-      "checkedOn": "2026-12-03"
+      "checkedOn": "2026-12-04"
     },
     "https://www.sampath.lk/sampath-cards/credit-card-offer/3686": {
       "merchantId": "sampath",
@@ -2808,7 +2808,7 @@
       "offers": 1,
       "via": "https://www.sampath.lk/sampath-cards/credit-card-offer?firstTab=hotels",
       "extractor": "rules@6",
-      "checkedOn": "2026-12-03"
+      "checkedOn": "2026-12-04"
     },
     "https://www.sampath.lk/sampath-cards/credit-card-offer/3692": {
       "merchantId": "sampath",
@@ -2817,7 +2817,7 @@
       "offers": 1,
       "via": "https://www.sampath.lk/sampath-cards/credit-card-offer?firstTab=hotels",
       "extractor": "rules@6",
-      "checkedOn": "2026-12-03"
+      "checkedOn": "2026-12-04"
     },
     "https://www.sampath.lk/sampath-cards/credit-card-offer/3695": {
       "merchantId": "sampath",
@@ -2826,7 +2826,7 @@
       "offers": 1,
       "via": "https://www.sampath.lk/sampath-cards/credit-card-offer?firstTab=hotels",
       "extractor": "rules@6",
-      "checkedOn": "2026-12-03"
+      "checkedOn": "2026-12-04"
     },
     "https://www.sampath.lk/sampath-cards/credit-card-offer/3701": {
       "merchantId": "sampath",
@@ -2835,7 +2835,7 @@
       "offers": 1,
       "via": "https://www.sampath.lk/sampath-cards/credit-card-offer?firstTab=hotels",
       "extractor": "rules@6",
-      "checkedOn": "2026-12-03"
+      "checkedOn": "2026-12-04"
     },
     "https://www.sampath.lk/sampath-cards/credit-card-offer/3702": {
       "merchantId": "sampath",
@@ -2844,7 +2844,7 @@
       "offers": 0,
       "via": "https://www.sampath.lk/sampath-cards/credit-card-offer?firstTab=hotels",
       "extractor": "rules@6",
-      "checkedOn": "2026-12-03"
+      "checkedOn": "2026-12-04"
     },
     "https://www.sampath.lk/sampath-cards/credit-card-offer/3703": {
       "merchantId": "sampath",
@@ -2853,7 +2853,7 @@
       "offers": 0,
       "via": "https://www.sampath.lk/sampath-cards/credit-card-offer?firstTab=hotels",
       "extractor": "rules@6",
-      "checkedOn": "2026-12-03"
+      "checkedOn": "2026-12-04"
     },
     "https://www.sampath.lk/sampath-cards/credit-card-offer/3704": {
       "merchantId": "sampath",
@@ -2862,7 +2862,7 @@
       "offers": 1,
       "via": "https://www.sampath.lk/sampath-cards/credit-card-offer?firstTab=hotels",
       "extractor": "rules@6",
-      "checkedOn": "2026-12-03"
+      "checkedOn": "2026-12-04"
     },
     "https://www.sampath.lk/sampath-cards/credit-card-offer/3705": {
       "merchantId": "sampath",
@@ -2871,7 +2871,7 @@
       "offers": 1,
       "via": "https://www.sampath.lk/sampath-cards/credit-card-offer?firstTab=hotels",
       "extractor": "rules@6",
-      "checkedOn": "2026-12-03"
+      "checkedOn": "2026-12-04"
     },
     "https://www.sampath.lk/sampath-cards/credit-card-offer/3706": {
       "merchantId": "sampath",
@@ -2880,7 +2880,7 @@
       "offers": 1,
       "via": "https://www.sampath.lk/sampath-cards/credit-card-offer?firstTab=hotels",
       "extractor": "rules@6",
-      "checkedOn": "2026-12-03"
+      "checkedOn": "2026-12-04"
     },
     "https://www.sampath.lk/sampath-cards/credit-card-offer/3720": {
       "merchantId": "sampath",
@@ -2889,7 +2889,7 @@
       "offers": 1,
       "via": "https://www.sampath.lk/sampath-cards/credit-card-offer?firstTab=hotels",
       "extractor": "rules@6",
-      "checkedOn": "2026-12-03"
+      "checkedOn": "2026-12-04"
     },
     "https://www.sampath.lk/sampath-cards/credit-card-offer/3721": {
       "merchantId": "sampath",
@@ -2898,7 +2898,7 @@
       "offers": 1,
       "via": "https://www.sampath.lk/sampath-cards/credit-card-offer?firstTab=hotels",
       "extractor": "rules@6",
-      "checkedOn": "2026-12-03"
+      "checkedOn": "2026-12-04"
     },
     "https://www.sampath.lk/sampath-cards/credit-card-offer/3728": {
       "merchantId": "sampath",
@@ -2907,7 +2907,7 @@
       "offers": 0,
       "via": "https://www.sampath.lk/sampath-cards/credit-card-offer?firstTab=hotels",
       "extractor": "rules@6",
-      "checkedOn": "2026-12-03"
+      "checkedOn": "2026-12-04"
     },
     "https://www.sampath.lk/sampath-cards/credit-card-offer/3731": {
       "merchantId": "sampath",
@@ -2916,7 +2916,7 @@
       "offers": 0,
       "via": "https://www.sampath.lk/sampath-cards/credit-card-offer?firstTab=hotels",
       "extractor": "rules@6",
-      "checkedOn": "2026-12-03"
+      "checkedOn": "2026-12-04"
     },
     "https://www.sampath.lk/sampath-cards/credit-card-offer/3737": {
       "merchantId": "sampath",
@@ -2925,7 +2925,7 @@
       "offers": 1,
       "via": "https://www.sampath.lk/sampath-cards/credit-card-offer?firstTab=hotels",
       "extractor": "rules@6",
-      "checkedOn": "2026-12-03"
+      "checkedOn": "2026-12-04"
     },
     "https://www.sampath.lk/sampath-cards/credit-card-offer/3740": {
       "merchantId": "sampath",
@@ -2934,7 +2934,7 @@
       "offers": 1,
       "via": "https://www.sampath.lk/sampath-cards/credit-card-offer?firstTab=hotels",
       "extractor": "rules@6",
-      "checkedOn": "2026-12-03"
+      "checkedOn": "2026-12-04"
     },
     "https://www.sampath.lk/sampath-cards/credit-card-offer/3743": {
       "merchantId": "sampath",
@@ -2943,7 +2943,7 @@
       "offers": 1,
       "via": "https://www.sampath.lk/sampath-cards/credit-card-offer?firstTab=hotels",
       "extractor": "rules@6",
-      "checkedOn": "2026-12-03"
+      "checkedOn": "2026-12-04"
     },
     "https://www.sampath.lk/sampath-cards/credit-card-offer/3746": {
       "merchantId": "sampath",
@@ -2952,7 +2952,7 @@
       "offers": 1,
       "via": "https://www.sampath.lk/sampath-cards/credit-card-offer?firstTab=hotels",
       "extractor": "rules@6",
-      "checkedOn": "2026-12-03"
+      "checkedOn": "2026-12-04"
     },
     "https://www.sampath.lk/sampath-cards/credit-card-offer/3749": {
       "merchantId": "sampath",
@@ -2970,7 +2970,7 @@
       "offers": 0,
       "via": "https://www.sampath.lk/sampath-cards/credit-card-offer?firstTab=hotels",
       "extractor": "rules@6",
-      "checkedOn": "2026-12-03"
+      "checkedOn": "2026-12-04"
     },
     "https://www.sampath.lk/sampath-cards/credit-card-offer/3755": {
       "merchantId": "sampath",
@@ -2979,7 +2979,7 @@
       "offers": 0,
       "via": "https://www.sampath.lk/sampath-cards/credit-card-offer?firstTab=hotels",
       "extractor": "rules@6",
-      "checkedOn": "2026-12-03"
+      "checkedOn": "2026-12-04"
     },
     "https://www.sampath.lk/sampath-cards/credit-card-offer/3790": {
       "merchantId": "sampath",
@@ -2988,7 +2988,7 @@
       "offers": 0,
       "via": "https://www.sampath.lk/sampath-cards/credit-card-offer?firstTab=hotels",
       "extractor": "rules@6",
-      "checkedOn": "2026-12-03"
+      "checkedOn": "2026-12-04"
     },
     "https://www.sampath.lk/sampath-cards/credit-card-offer/3791": {
       "merchantId": "sampath",
@@ -2997,7 +2997,7 @@
       "offers": 1,
       "via": "https://www.sampath.lk/sampath-cards/credit-card-offer?firstTab=hotels",
       "extractor": "rules@6",
-      "checkedOn": "2026-12-03"
+      "checkedOn": "2026-12-04"
     },
     "https://www.sampath.lk/sampath-cards/credit-card-offer/3792": {
       "merchantId": "sampath",
@@ -3006,7 +3006,7 @@
       "offers": 1,
       "via": "https://www.sampath.lk/sampath-cards/credit-card-offer?firstTab=hotels",
       "extractor": "rules@6",
-      "checkedOn": "2026-12-03"
+      "checkedOn": "2026-12-04"
     },
     "https://www.sampath.lk/sampath-cards/credit-card-offer/3793": {
       "merchantId": "sampath",
@@ -3015,7 +3015,7 @@
       "offers": 1,
       "via": "https://www.sampath.lk/sampath-cards/credit-card-offer?firstTab=hotels",
       "extractor": "rules@6",
-      "checkedOn": "2026-12-03"
+      "checkedOn": "2026-12-04"
     },
     "https://www.sampath.lk/sampath-cards/credit-card-offer/3814": {
       "merchantId": "sampath",
@@ -3024,7 +3024,7 @@
       "offers": 1,
       "via": "https://www.sampath.lk/sampath-cards/credit-card-offer?firstTab=hotels",
       "extractor": "rules@6",
-      "checkedOn": "2026-12-03"
+      "checkedOn": "2026-12-04"
     },
     "https://www.sampath.lk/sampath-cards/credit-card-offer/3817": {
       "merchantId": "sampath",
@@ -3033,7 +3033,7 @@
       "offers": 1,
       "via": "https://www.sampath.lk/sampath-cards/credit-card-offer?firstTab=hotels",
       "extractor": "rules@6",
-      "checkedOn": "2026-12-03"
+      "checkedOn": "2026-12-04"
     },
     "https://www.sampath.lk/sampath-cards/credit-card-offer/3820": {
       "merchantId": "sampath",
@@ -3042,7 +3042,7 @@
       "offers": 1,
       "via": "https://www.sampath.lk/sampath-cards/credit-card-offer?firstTab=hotels",
       "extractor": "rules@6",
-      "checkedOn": "2026-12-03"
+      "checkedOn": "2026-12-04"
     },
     "https://www.sampath.lk/sampath-cards/credit-card-offer/3821": {
       "merchantId": "sampath",
@@ -3051,7 +3051,7 @@
       "offers": 1,
       "via": "https://www.sampath.lk/sampath-cards/credit-card-offer?firstTab=hotels",
       "extractor": "rules@6",
-      "checkedOn": "2026-12-03"
+      "checkedOn": "2026-12-04"
     },
     "https://www.sampath.lk/sampath-cards/credit-card-offer/3822": {
       "merchantId": "sampath",
@@ -3060,7 +3060,7 @@
       "offers": 1,
       "via": "https://www.sampath.lk/sampath-cards/credit-card-offer?firstTab=hotels",
       "extractor": "rules@6",
-      "checkedOn": "2026-12-03"
+      "checkedOn": "2026-12-04"
     },
     "https://www.sampath.lk/sampath-cards/credit-card-offer/3829": {
       "merchantId": "sampath",
@@ -3069,7 +3069,7 @@
       "offers": 1,
       "via": "https://www.sampath.lk/sampath-cards/credit-card-offer?firstTab=hotels",
       "extractor": "rules@6",
-      "checkedOn": "2026-12-03"
+      "checkedOn": "2026-12-04"
     },
     "https://www.sampath.lk/sampath-cards/credit-card-offer/3832": {
       "merchantId": "sampath",
@@ -3078,7 +3078,7 @@
       "offers": 0,
       "via": "https://www.sampath.lk/sampath-cards/credit-card-offer?firstTab=hotels",
       "extractor": "rules@6",
-      "checkedOn": "2026-12-03"
+      "checkedOn": "2026-12-04"
     },
     "https://www.sampath.lk/sampath-cards/credit-card-offer/3835": {
       "merchantId": "sampath",
@@ -3087,7 +3087,7 @@
       "offers": 1,
       "via": "https://www.sampath.lk/sampath-cards/credit-card-offer?firstTab=hotels",
       "extractor": "rules@6",
-      "checkedOn": "2026-12-03"
+      "checkedOn": "2026-12-04"
     },
     "https://www.sampath.lk/sampath-cards/credit-card-offer/3838": {
       "merchantId": "sampath",
@@ -3096,7 +3096,7 @@
       "offers": 0,
       "via": "https://www.sampath.lk/sampath-cards/credit-card-offer?firstTab=hotels",
       "extractor": "rules@6",
-      "checkedOn": "2026-12-03"
+      "checkedOn": "2026-12-04"
     },
     "https://www.sampath.lk/sampath-cards/credit-card-offer/3839": {
       "merchantId": "sampath",
@@ -3105,7 +3105,7 @@
       "offers": 1,
       "via": "https://www.sampath.lk/sampath-cards/credit-card-offer?firstTab=hotels",
       "extractor": "rules@6",
-      "checkedOn": "2026-12-03"
+      "checkedOn": "2026-12-04"
     },
     "https://www.sampath.lk/sampath-cards/credit-card-offer/3844": {
       "merchantId": "sampath",
@@ -3114,7 +3114,7 @@
       "offers": 0,
       "via": "https://www.sampath.lk/sampath-cards/credit-card-offer?firstTab=hotels",
       "extractor": "rules@6",
-      "checkedOn": "2026-12-03"
+      "checkedOn": "2026-12-04"
     },
     "https://www.sampath.lk/sampath-cards/credit-card-offer/3845": {
       "merchantId": "sampath",
@@ -3123,7 +3123,7 @@
       "offers": 1,
       "via": "https://www.sampath.lk/sampath-cards/credit-card-offer?firstTab=hotels",
       "extractor": "rules@6",
-      "checkedOn": "2026-12-03"
+      "checkedOn": "2026-12-04"
     },
     "https://www.sampath.lk/sampath-cards/credit-card-offer/3846": {
       "merchantId": "sampath",
@@ -3132,7 +3132,7 @@
       "offers": 1,
       "via": "https://www.sampath.lk/sampath-cards/credit-card-offer?firstTab=hotels",
       "extractor": "rules@6",
-      "checkedOn": "2026-12-03"
+      "checkedOn": "2026-12-04"
     },
     "https://www.sampath.lk/sampath-cards/credit-card-offer/3853": {
       "merchantId": "sampath",
@@ -3141,7 +3141,7 @@
       "offers": 1,
       "via": "https://www.sampath.lk/sampath-cards/credit-card-offer?firstTab=hotels",
       "extractor": "rules@6",
-      "checkedOn": "2026-12-03"
+      "checkedOn": "2026-12-04"
     },
     "https://www.sampath.lk/sampath-cards/credit-card-offer/3856": {
       "merchantId": "sampath",
@@ -3150,7 +3150,7 @@
       "offers": 1,
       "via": "https://www.sampath.lk/sampath-cards/credit-card-offer?firstTab=hotels",
       "extractor": "rules@6",
-      "checkedOn": "2026-12-03"
+      "checkedOn": "2026-12-04"
     },
     "https://www.sc.com/bd/credit-cards/platinum-visa-mastercard": {
       "merchantId": "standard-chartered",
@@ -3159,7 +3159,7 @@
       "offers": 0,
       "via": "https://www.sc.com/bd/promotions/credit-card-offer",
       "extractor": "rules@6",
-      "checkedOn": "2026-12-03"
+      "checkedOn": "2026-12-04"
     },
     "https://www.sc.com/bd/credit-cards/visa-robi-elite": {
       "merchantId": "standard-chartered",
@@ -3168,7 +3168,7 @@
       "offers": 0,
       "via": "https://www.sc.com/bd/promotions/credit-card-offer",
       "message": "https://www.sc.com/bd/credit-cards/visa-robi-elite answered 404",
-      "checkedOn": "2026-12-03"
+      "checkedOn": "2026-12-04"
     },
     "https://www.sc.com/bd/credit-cards/visa-signature": {
       "merchantId": "standard-chartered",
@@ -3177,7 +3177,7 @@
       "offers": 0,
       "via": "https://www.sc.com/bd/promotions/credit-card-offer",
       "extractor": "rules@6",
-      "checkedOn": "2026-12-03"
+      "checkedOn": "2026-12-04"
     },
     "https://www.sc.com/bd/promotions/citizen-charter": {
       "merchantId": "standard-chartered",
@@ -3186,7 +3186,7 @@
       "offers": 0,
       "via": "https://www.sc.com/bd/promotions/credit-card-offer",
       "extractor": "rules@6",
-      "checkedOn": "2026-12-03"
+      "checkedOn": "2026-12-04"
     },
     "https://www.sc.com/bd/promotions/credit-card-offer": {
       "merchantId": "standard-chartered",
@@ -3194,7 +3194,7 @@
       "result": "unchanged",
       "offers": 0,
       "extractor": "rules@6",
-      "checkedOn": "2026-12-03"
+      "checkedOn": "2026-12-04"
     },
     "https://www.sc.com/bd/promotions/discount-offer": {
       "merchantId": "standard-chartered",
@@ -3202,7 +3202,7 @@
       "result": "unchanged",
       "offers": 0,
       "extractor": "rules@6",
-      "checkedOn": "2026-12-03"
+      "checkedOn": "2026-12-04"
     },
     "https://www.sc.com/bd/promotions/instabuy-and-discount-offer": {
       "merchantId": "standard-chartered",
@@ -3210,7 +3210,7 @@
       "result": "unchanged",
       "offers": 0,
       "extractor": "rules@6",
-      "checkedOn": "2026-12-03"
+      "checkedOn": "2026-12-04"
     },
     "https://www.sc.com/bd/promotions/instabuy-and-discount-offer/beauty-care": {
       "merchantId": "standard-chartered",
@@ -3219,7 +3219,7 @@
       "offers": 1,
       "via": "https://www.sc.com/bd/promotions/instabuy-and-discount-offer",
       "extractor": "rules@6",
-      "checkedOn": "2026-12-03"
+      "checkedOn": "2026-12-04"
     },
     "https://www.sc.com/bd/promotions/instabuy-offer": {
       "merchantId": "standard-chartered",
@@ -3228,7 +3228,7 @@
       "offers": 0,
       "via": "https://www.sc.com/bd/promotions/credit-card-offer",
       "extractor": "rules@6",
-      "checkedOn": "2026-12-03"
+      "checkedOn": "2026-12-04"
     },
     "https://www.sc.com/bd/promotions/national-integrity-strategy": {
       "merchantId": "standard-chartered",
@@ -3237,7 +3237,7 @@
       "offers": 0,
       "via": "https://www.sc.com/bd/promotions/credit-card-offer",
       "extractor": "rules@6",
-      "checkedOn": "2026-12-03"
+      "checkedOn": "2026-12-04"
     },
     "https://www.sc.com/bd/promotions/right-to-information": {
       "merchantId": "standard-chartered",
@@ -3246,7 +3246,7 @@
       "offers": 0,
       "via": "https://www.sc.com/bd/promotions/credit-card-offer",
       "extractor": "rules@6",
-      "checkedOn": "2026-12-03"
+      "checkedOn": "2026-12-04"
     },
     "https://www.sc.com/hk/promotions/credit-cards/new-reward-redemption": {
       "merchantId": "standard-chartered",
@@ -3255,7 +3255,7 @@
       "offers": 1,
       "via": "https://www.sc.com/bd/promotions/credit-card-offer",
       "extractor": "rules@6",
-      "checkedOn": "2026-12-03"
+      "checkedOn": "2026-12-04"
     },
     "https://www.seylan.lk/https://www.seylan.lk/promotions/cards": {
       "merchantId": "seylan",
@@ -3271,7 +3271,7 @@
       "result": "unchanged",
       "offers": 7,
       "extractor": "rules@6",
-      "checkedOn": "2026-12-03"
+      "checkedOn": "2026-12-04"
     },
     "https://www.seylan.lk/other-promotions": {
       "merchantId": "seylan",
@@ -3279,7 +3279,7 @@
       "result": "unchanged",
       "offers": 0,
       "extractor": "rules@6",
-      "checkedOn": "2026-12-03"
+      "checkedOn": "2026-12-04"
     },
     "https://www.seylan.lk/promotions/cards": {
       "merchantId": "seylan",
@@ -3287,7 +3287,7 @@
       "result": "unchanged",
       "offers": 5,
       "extractor": "rules@6",
-      "checkedOn": "2026-12-03"
+      "checkedOn": "2026-12-04"
     },
     "https://www.seylan.lk/promotions/cards/auto": {
       "merchantId": "seylan",
@@ -3296,7 +3296,7 @@
       "offers": 1,
       "via": "https://www.seylan.lk/promotions/cards",
       "extractor": "rules@6",
-      "checkedOn": "2026-12-03"
+      "checkedOn": "2026-12-04"
     },
     "https://www.seylan.lk/promotions/cards/banquets-events": {
       "merchantId": "seylan",
@@ -3305,7 +3305,7 @@
       "offers": 1,
       "via": "https://www.seylan.lk/promotions/cards",
       "extractor": "rules@6",
-      "checkedOn": "2026-12-03"
+      "checkedOn": "2026-12-04"
     },
     "https://www.seylan.lk/promotions/cards/cracker-deals": {
       "merchantId": "seylan",
@@ -3314,7 +3314,7 @@
       "offers": 1,
       "via": "https://www.seylan.lk/promotions/cards",
       "extractor": "rules@6",
-      "checkedOn": "2026-12-03"
+      "checkedOn": "2026-12-04"
     },
     "https://www.seylan.lk/promotions/cards/dining": {
       "merchantId": "seylan",
@@ -3323,7 +3323,7 @@
       "offers": 1,
       "via": "https://www.seylan.lk/promotions/cards",
       "extractor": "rules@6",
-      "checkedOn": "2026-12-03"
+      "checkedOn": "2026-12-04"
     },
     "https://www.seylan.lk/promotions/cards/education": {
       "merchantId": "seylan",
@@ -3332,7 +3332,7 @@
       "offers": 1,
       "via": "https://www.seylan.lk/promotions/cards",
       "extractor": "rules@6",
-      "checkedOn": "2026-12-03"
+      "checkedOn": "2026-12-04"
     },
     "https://www.seylan.lk/promotions/cards/electronics": {
       "merchantId": "seylan",
@@ -3341,7 +3341,7 @@
       "offers": 1,
       "via": "https://www.seylan.lk/promotions/cards",
       "extractor": "rules@6",
-      "checkedOn": "2026-12-03"
+      "checkedOn": "2026-12-04"
     },
     "https://www.seylan.lk/promotions/cards/harasara": {
       "merchantId": "seylan",
@@ -3350,7 +3350,7 @@
       "offers": 1,
       "via": "https://www.seylan.lk/promotions/cards",
       "extractor": "rules@6",
-      "checkedOn": "2026-12-03"
+      "checkedOn": "2026-12-04"
     },
     "https://www.seylan.lk/promotions/cards/health": {
       "merchantId": "seylan",
@@ -3359,7 +3359,7 @@
       "offers": 1,
       "via": "https://www.seylan.lk/promotions/cards",
       "extractor": "rules@6",
-      "checkedOn": "2026-12-03"
+      "checkedOn": "2026-12-04"
     },
     "https://www.seylan.lk/promotions/cards/jewelry": {
       "merchantId": "seylan",
@@ -3368,7 +3368,7 @@
       "offers": 1,
       "via": "https://www.seylan.lk/promotions/cards",
       "extractor": "rules@6",
-      "checkedOn": "2026-12-03"
+      "checkedOn": "2026-12-04"
     },
     "https://www.seylan.lk/promotions/cards/kiddies": {
       "merchantId": "seylan",
@@ -3377,7 +3377,7 @@
       "offers": 1,
       "via": "https://www.seylan.lk/promotions/cards",
       "extractor": "rules@6",
-      "checkedOn": "2026-12-03"
+      "checkedOn": "2026-12-04"
     },
     "https://www.seylan.lk/promotions/cards/lifestyle": {
       "merchantId": "seylan",
@@ -3386,7 +3386,7 @@
       "offers": 1,
       "via": "https://www.seylan.lk/promotions/cards",
       "extractor": "rules@6",
-      "checkedOn": "2026-12-03"
+      "checkedOn": "2026-12-04"
     },
     "https://www.seylan.lk/promotions/cards/local-travel": {
       "merchantId": "seylan",
@@ -3395,7 +3395,7 @@
       "offers": 1,
       "via": "https://www.seylan.lk/promotions/cards",
       "extractor": "rules@6",
-      "checkedOn": "2026-12-03"
+      "checkedOn": "2026-12-04"
     },
     "https://www.seylan.lk/promotions/cards/online-deals": {
       "merchantId": "seylan",
@@ -3404,7 +3404,7 @@
       "offers": 0,
       "via": "https://www.seylan.lk/promotions/cards",
       "extractor": "rules@6",
-      "checkedOn": "2026-12-03"
+      "checkedOn": "2026-12-04"
     },
     "https://www.seylan.lk/promotions/cards/overseas-travel": {
       "merchantId": "seylan",
@@ -3413,7 +3413,7 @@
       "offers": 1,
       "via": "https://www.seylan.lk/promotions/cards",
       "extractor": "rules@6",
-      "checkedOn": "2026-12-03"
+      "checkedOn": "2026-12-04"
     },
     "https://www.seylan.lk/promotions/cards/pay-plans": {
       "merchantId": "seylan",
@@ -3422,7 +3422,7 @@
       "offers": 1,
       "via": "https://www.seylan.lk/promotions/cards",
       "extractor": "rules@6",
-      "checkedOn": "2026-12-03"
+      "checkedOn": "2026-12-04"
     },
     "https://www.seylan.lk/promotions/cards/salon-spa": {
       "merchantId": "seylan",
@@ -3431,7 +3431,7 @@
       "offers": 1,
       "via": "https://www.seylan.lk/promotions/cards",
       "extractor": "rules@6",
-      "checkedOn": "2026-12-03"
+      "checkedOn": "2026-12-04"
     },
     "https://www.seylan.lk/promotions/cards/shoes-accessories": {
       "merchantId": "seylan",
@@ -3440,7 +3440,7 @@
       "offers": 0,
       "via": "https://www.seylan.lk/promotions/cards",
       "extractor": "rules@6",
-      "checkedOn": "2026-12-03"
+      "checkedOn": "2026-12-04"
     },
     "https://www.seylan.lk/promotions/cards/shoes-accessories/dsi-premier": {
       "merchantId": "seylan",
@@ -3449,7 +3449,7 @@
       "offers": 1,
       "via": "https://www.seylan.lk/promotions/cards",
       "extractor": "rules@6",
-      "checkedOn": "2026-12-03"
+      "checkedOn": "2026-12-04"
     },
     "https://www.seylan.lk/promotions/cards/solar": {
       "merchantId": "seylan",
@@ -3458,7 +3458,7 @@
       "offers": 1,
       "via": "https://www.seylan.lk/promotions/cards",
       "extractor": "rules@6",
-      "checkedOn": "2026-12-03"
+      "checkedOn": "2026-12-04"
     },
     "https://www.seylan.lk/promotions/cards/special-promotions": {
       "merchantId": "seylan",
@@ -3467,7 +3467,7 @@
       "offers": 1,
       "via": "https://www.seylan.lk/promotions/cards",
       "extractor": "rules@6",
-      "checkedOn": "2026-12-03"
+      "checkedOn": "2026-12-04"
     },
     "https://www.seylan.lk/promotions/cards/style": {
       "merchantId": "seylan",
@@ -3476,7 +3476,7 @@
       "offers": 0,
       "via": "https://www.seylan.lk/promotions/cards",
       "extractor": "rules@6",
-      "checkedOn": "2026-12-03"
+      "checkedOn": "2026-12-04"
     },
     "https://www.seylan.lk/promotions/cards/style/prasad-fashion-square": {
       "merchantId": "seylan",
@@ -3494,7 +3494,7 @@
       "offers": 1,
       "via": "https://www.seylan.lk/promotions/cards",
       "extractor": "rules@6",
-      "checkedOn": "2026-12-03"
+      "checkedOn": "2026-12-04"
     },
     "https://www.seylan.lk/promotions/cards/supermarket": {
       "merchantId": "seylan",
@@ -3503,7 +3503,7 @@
       "offers": 1,
       "via": "https://www.seylan.lk/promotions/cards",
       "extractor": "rules@6",
-      "checkedOn": "2026-12-03"
+      "checkedOn": "2026-12-04"
     },
     "https://www.seylan.lk/promotions/cards/wellness": {
       "merchantId": "seylan",
@@ -3512,7 +3512,7 @@
       "offers": 1,
       "via": "https://www.seylan.lk/promotions/cards",
       "extractor": "rules@6",
-      "checkedOn": "2026-12-03"
+      "checkedOn": "2026-12-04"
     },
     "https://www.seylan.lk/property-for-sale/acquired-properties-for-sale": {
       "merchantId": "seylan",
@@ -3521,25 +3521,25 @@
       "offers": 0,
       "via": "https://www.seylan.lk/promotions/cards",
       "extractor": "rules@6",
-      "checkedOn": "2026-12-03"
+      "checkedOn": "2026-12-04"
     },
     "https://www.singersl.com/hot-deals": {
       "merchantId": "singer",
       "origin": "discovered",
-      "result": "unchanged",
+      "result": "no-offers",
       "offers": 0,
       "finalUrl": "https://www.singersl.com/products?availability=-%401&brands=-&category=-&lastChange=availability&offers=-%402091&page=1&search=&order_by=popular",
       "extractor": "rules@6",
-      "checkedOn": "2026-12-03"
+      "checkedOn": "2026-12-04"
     },
     "https://www.singersl.com/offers": {
       "merchantId": "singer",
       "origin": "discovered",
-      "result": "unchanged",
+      "result": "no-offers",
       "offers": 0,
       "finalUrl": "https://www.singersl.com/products?availability=-%401&offers=-%402090%402091%402097%402119&order_by=popular",
       "extractor": "rules@6",
-      "checkedOn": "2026-12-03"
+      "checkedOn": "2026-12-04"
     },
     "https://www.singersl.com/products/gifts": {
       "merchantId": "singer",
@@ -3560,10 +3560,10 @@
     "https://www.sltmobitel.lk/personal/mobitel-rewards": {
       "merchantId": "slt-mobitel",
       "origin": "discovered",
+      "checkedOn": "2026-12-03",
       "result": "unchanged",
       "offers": 0,
-      "extractor": "rules@6",
-      "checkedOn": "2026-12-03"
+      "extractor": "rules@6"
     },
     "https://www.ubereats.com/promo": {
       "merchantId": "uber-eats",
@@ -3571,7 +3571,7 @@
       "result": "unchanged",
       "offers": 0,
       "extractor": "rules@6",
-      "checkedOn": "2026-12-03"
+      "checkedOn": "2026-12-04"
     },
     "https://www.unionb.com/credit-cards-offers": {
       "merchantId": "union-bank",
@@ -3579,7 +3579,7 @@
       "result": "unchanged",
       "offers": 3,
       "extractor": "rules@6",
-      "checkedOn": "2026-12-03"
+      "checkedOn": "2026-12-04"
     },
     "https://www.unionb.com/debit-card-offers": {
       "merchantId": "union-bank",
@@ -3587,7 +3587,7 @@
       "result": "unchanged",
       "offers": 0,
       "extractor": "rules@6",
-      "checkedOn": "2026-12-03"
+      "checkedOn": "2026-12-04"
     },
     "https://www.unionb.com/offer-category/e-commerce": {
       "merchantId": "union-bank",
@@ -3596,16 +3596,16 @@
       "offers": 0,
       "via": "https://www.unionb.com/credit-cards-offers",
       "extractor": "rules@6",
-      "checkedOn": "2026-12-03"
+      "checkedOn": "2026-12-04"
     },
     "https://www.unionb.com/offer-category/health-wellness": {
       "merchantId": "union-bank",
       "origin": "discovered",
-      "result": "unchanged",
+      "result": "error",
       "offers": 0,
       "via": "https://www.unionb.com/credit-cards-offers",
-      "extractor": "rules@6",
-      "checkedOn": "2026-12-03"
+      "message": "fetch failed",
+      "checkedOn": "2026-12-04"
     },
     "https://www.unionb.com/offer-category/household-electronics": {
       "merchantId": "union-bank",
@@ -3614,7 +3614,7 @@
       "offers": 0,
       "via": "https://www.unionb.com/credit-cards-offers",
       "extractor": "rules@6",
-      "checkedOn": "2026-12-03"
+      "checkedOn": "2026-12-04"
     },
     "https://www.unionb.com/offer-category/instalment-plans": {
       "merchantId": "union-bank",
@@ -3623,7 +3623,7 @@
       "offers": 1,
       "via": "https://www.unionb.com/credit-cards-offers",
       "extractor": "rules@6",
-      "checkedOn": "2026-12-03"
+      "checkedOn": "2026-12-04"
     },
     "https://www.unionb.com/offer-category/jewellery-watches": {
       "merchantId": "union-bank",
@@ -3632,7 +3632,7 @@
       "offers": 0,
       "via": "https://www.unionb.com/credit-cards-offers",
       "extractor": "rules@6",
-      "checkedOn": "2026-12-03"
+      "checkedOn": "2026-12-04"
     },
     "https://www.unionb.com/offer-category/solar-offers": {
       "merchantId": "union-bank",
@@ -3641,7 +3641,7 @@
       "offers": 0,
       "via": "https://www.unionb.com/credit-cards-offers",
       "extractor": "rules@6",
-      "checkedOn": "2026-12-03"
+      "checkedOn": "2026-12-04"
     },
     "https://www.unionb.com/offer-category/ub-supper-offer": {
       "merchantId": "union-bank",
@@ -3650,7 +3650,7 @@
       "offers": 0,
       "via": "https://www.unionb.com/credit-cards-offers",
       "extractor": "rules@6",
-      "checkedOn": "2026-12-03"
+      "checkedOn": "2026-12-04"
     },
     "https://www.unionb.com/offer-category/union-bank-elite-circle-offers": {
       "merchantId": "union-bank",
@@ -3659,7 +3659,7 @@
       "offers": 0,
       "via": "https://www.unionb.com/credit-cards-offers",
       "extractor": "rules@6",
-      "checkedOn": "2026-12-03"
+      "checkedOn": "2026-12-04"
     },
     "https://www.unionb.com/offer-category/visa-offers": {
       "merchantId": "union-bank",
@@ -3668,16 +3668,16 @@
       "offers": 0,
       "via": "https://www.unionb.com/credit-cards-offers",
       "extractor": "rules@6",
-      "checkedOn": "2026-12-03"
+      "checkedOn": "2026-12-04"
     },
     "https://www.unionb.com/offer/0-autocare-accessories": {
       "merchantId": "union-bank",
       "origin": "discovered",
-      "result": "unchanged",
+      "result": "error",
       "offers": 0,
       "via": "https://www.unionb.com/credit-cards-offers",
-      "extractor": "rules@6",
-      "checkedOn": "2026-12-03"
+      "message": "fetch failed",
+      "checkedOn": "2026-12-04"
     },
     "https://www.unionb.com/offer/0-gadgets-home-appliances": {
       "merchantId": "union-bank",
@@ -3695,7 +3695,7 @@
       "offers": 0,
       "via": "https://www.unionb.com/credit-cards-offers",
       "extractor": "rules@6",
-      "checkedOn": "2026-12-03"
+      "checkedOn": "2026-12-04"
     },
     "https://www.unionb.com/offer/32176": {
       "merchantId": "union-bank",
@@ -3704,7 +3704,7 @@
       "offers": 0,
       "via": "https://www.unionb.com/credit-cards-offers",
       "extractor": "rules@6",
-      "checkedOn": "2026-12-03"
+      "checkedOn": "2026-12-04"
     },
     "https://www.unionb.com/offer/cargills-mondays": {
       "merchantId": "union-bank",
@@ -3713,16 +3713,16 @@
       "offers": 0,
       "via": "https://www.unionb.com/credit-cards-offers",
       "extractor": "rules@6",
-      "checkedOn": "2026-12-03"
+      "checkedOn": "2026-12-04"
     },
     "https://www.unionb.com/offer/keells-fridays": {
       "merchantId": "union-bank",
       "origin": "discovered",
-      "result": "error",
+      "result": "unchanged",
       "offers": 0,
       "via": "https://www.unionb.com/credit-cards-offers",
-      "message": "fetch failed",
-      "checkedOn": "2026-12-03"
+      "extractor": "rules@6",
+      "checkedOn": "2026-12-04"
     },
     "https://www.unionb.com/offer/r-v-fashion": {
       "merchantId": "union-bank",
@@ -3731,7 +3731,7 @@
       "offers": 0,
       "via": "https://www.unionb.com/credit-cards-offers",
       "extractor": "rules@6",
-      "checkedOn": "2026-12-03"
+      "checkedOn": "2026-12-04"
     },
     "https://www.unionb.com/offer/taj-samudra-colombo-ports-of-call": {
       "merchantId": "union-bank",
@@ -3740,7 +3740,7 @@
       "offers": 0,
       "via": "https://www.unionb.com/credit-cards-offers",
       "extractor": "rules@6",
-      "checkedOn": "2026-12-03"
+      "checkedOn": "2026-12-04"
     },
     "https://www.unionb.com/offer/taj-samudra-colombo-yumi": {
       "merchantId": "union-bank",
@@ -3749,7 +3749,7 @@
       "offers": 0,
       "via": "https://www.unionb.com/credit-cards-offers",
       "extractor": "rules@6",
-      "checkedOn": "2026-12-03"
+      "checkedOn": "2026-12-04"
     },
     "https://www.unionb.com/offer/taj-samudra-golden-dragon": {
       "merchantId": "union-bank",
@@ -3758,7 +3758,7 @@
       "offers": 0,
       "via": "https://www.unionb.com/credit-cards-offers",
       "extractor": "rules@6",
-      "checkedOn": "2026-12-03"
+      "checkedOn": "2026-12-04"
     },
     "https://www.unionb.com/offer/taj-samudra-navaratna": {
       "merchantId": "union-bank",
@@ -3767,7 +3767,7 @@
       "offers": 0,
       "via": "https://www.unionb.com/credit-cards-offers",
       "extractor": "rules@6",
-      "checkedOn": "2026-12-03"
+      "checkedOn": "2026-12-04"
     },
     "https://www.unionb.com/personal-banking/credit-cards-offers": {
       "merchantId": "union-bank",
@@ -3776,7 +3776,7 @@
       "offers": 3,
       "finalUrl": "https://www.unionb.com/credit-cards-offers/",
       "extractor": "rules@6",
-      "checkedOn": "2026-12-03"
+      "checkedOn": "2026-12-04"
     },
     "https://www.unionb.com/personal-banking/credit-cards/credit-cards-offers-dining": {
       "merchantId": "union-bank",
@@ -3785,7 +3785,7 @@
       "offers": 0,
       "via": "https://www.unionb.com/debit-card-offers",
       "message": "https://www.unionb.com/personal-banking/credit-cards/credit-cards-offers-dining answered 404",
-      "checkedOn": "2026-12-03"
+      "checkedOn": "2026-12-04"
     },
     "https://www.unionb.com/personal-banking/union-bank-debit-card/debit-card-offers": {
       "merchantId": "union-bank",
@@ -3794,7 +3794,7 @@
       "offers": 0,
       "via": "https://www.unionb.com/debit-card-offers",
       "message": "https://www.unionb.com/personal-banking/union-bank-debit-card/debit-card-offers answered 404",
-      "checkedOn": "2026-12-03"
+      "checkedOn": "2026-12-04"
     },
     "https://www.unionb.com/si/credit-cards-offers-sinhala": {
       "merchantId": "union-bank",
@@ -3803,7 +3803,7 @@
       "offers": 0,
       "via": "https://www.unionb.com/credit-cards-offers",
       "extractor": "rules@6",
-      "checkedOn": "2026-12-03"
+      "checkedOn": "2026-12-04"
     },
     "https://www.unionb.com/si/visa-debit-card-offers-sinhala": {
       "merchantId": "union-bank",
@@ -3812,7 +3812,7 @@
       "offers": 0,
       "via": "https://www.unionb.com/debit-card-offers",
       "extractor": "rules@6",
-      "checkedOn": "2026-12-03"
+      "checkedOn": "2026-12-04"
     },
     "https://www.unionb.com/ta/credit-cards-offers-tamil": {
       "merchantId": "union-bank",
@@ -3821,7 +3821,7 @@
       "offers": 0,
       "via": "https://www.unionb.com/credit-cards-offers",
       "extractor": "rules@6",
-      "checkedOn": "2026-12-03"
+      "checkedOn": "2026-12-04"
     },
     "https://www.unionb.com/ta/visa-debit-card-offers-tamil": {
       "merchantId": "union-bank",
@@ -3830,7 +3830,7 @@
       "offers": 0,
       "via": "https://www.unionb.com/debit-card-offers",
       "extractor": "rules@6",
-      "checkedOn": "2026-12-03"
+      "checkedOn": "2026-12-04"
     }
   }
 }

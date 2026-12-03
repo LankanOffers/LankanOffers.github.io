@@ -98,12 +98,12 @@
     },
     "https://hameedia.com/collections/adidas-clearance-sale": {
       "merchantId": "hameedia",
-      "hash": "31383e91d8",
+      "hash": "1c2a9782ad",
       "extractor": "rules@6"
     },
     "https://hameedia.com/pages/offers": {
       "merchantId": "hameedia",
-      "hash": "e1a5cbc3e1",
+      "hash": "3f66eb57bf",
       "extractor": "rules@6"
     },
     "https://kellyfelder.com/collections/sale": {
@@ -133,7 +133,7 @@
     },
     "https://spar2u.lk/collections/offers-promotions": {
       "merchantId": "spar",
-      "hash": "003407678b",
+      "hash": "4c34dd3027",
       "extractor": "rules@6"
     },
     "https://spar2u.lk/collections/weekly-freshline-promotion": {
@@ -463,7 +463,7 @@
     },
     "https://www.kapruka.com/online/christmas": {
       "merchantId": "kapruka",
-      "hash": "9a3897f527",
+      "hash": "34b5be0960",
       "extractor": "rules@6"
     },
     "https://www.kapruka.com/online/promotions": {
@@ -499,7 +499,7 @@
     "https://www.kapruka.com/online/promotions/price/bedroom": {
       "merchantId": "kapruka",
       "hash": "ba9d9c4d04",
-      "extractor": "rules@3"
+      "extractor": "rules@6"
     },
     "https://www.kapruka.com/online/promotions/price/building_blocks_and_lego_sets": {
       "merchantId": "kapruka",
@@ -559,7 +559,7 @@
     "https://www.kapruka.com/online/promotions/price/lighting": {
       "merchantId": "kapruka",
       "hash": "c039e50b1c",
-      "extractor": "rules@5"
+      "extractor": "rules@6"
     },
     "https://www.kapruka.com/online/promotions/price/medical_care_and_aid": {
       "merchantId": "kapruka",
@@ -583,7 +583,7 @@
     },
     "https://www.kapruka.com/online/promotions/price/surgical_accessories": {
       "merchantId": "kapruka",
-      "hash": "d6fab8f955",
+      "hash": "6be907f9d1",
       "extractor": "rules@6"
     },
     "https://www.kapruka.com/online/promotions/price/tools_-and-_diy_-and-_outdoor": {
@@ -743,7 +743,7 @@
     },
     "https://www.ndbbank.com/cards/card-offers": {
       "merchantId": "ndb",
-      "hash": "f87d390aea",
+      "hash": "be3420e846",
       "extractor": "rules@6"
     },
     "https://www.ndbbank.com/cards/card-offers/automobile": {
@@ -753,7 +753,7 @@
     },
     "https://www.ndbbank.com/cards/card-offers/clothing-accessories": {
       "merchantId": "ndb",
-      "hash": "6f01c1b761",
+      "hash": "ed04093171",
       "extractor": "rules@6"
     },
     "https://www.ndbbank.com/cards/card-offers/education": {
@@ -848,12 +848,12 @@
     },
     "https://www.ndbbank.com/si/cards/card-offers": {
       "merchantId": "ndb",
-      "hash": "e2e8c5a559",
+      "hash": "170be78ad8",
       "extractor": "rules@6"
     },
     "https://www.ndbbank.com/ta/cards/card-offers": {
       "merchantId": "ndb",
-      "hash": "11cb16a617",
+      "hash": "6cb5996a3e",
       "extractor": "rules@6"
     },
     "https://www.ndbbank.com/wholesale-banking/chinese-business-desk": {
@@ -883,7 +883,7 @@
     },
     "https://www.nolimit.lk/collections/offers": {
       "merchantId": "nolimit",
-      "hash": "6bde2fd910",
+      "hash": "80bacac975",
       "extractor": "rules@6"
     },
     "https://www.nolimit.lk/promotions": {
@@ -938,7 +938,7 @@
     },
     "https://www.sampath.lk/sampath-cards/credit-card-offer?firstTab=hotels": {
       "merchantId": "sampath",
-      "hash": "3af80474bf",
+      "hash": "40bb73ba3c",
       "extractor": "rules@6"
     },
     "https://www.sampath.lk/sampath-cards/credit-card-offer/1439": {
@@ -1853,12 +1853,12 @@
     },
     "https://www.singersl.com/products?availability=-%401&brands=-&category=-&lastChange=availability&offers=-%402091&page=1&search=&order_by=popular": {
       "merchantId": "singer",
-      "hash": "6938682ec1",
+      "hash": "f223f01eaa",
       "extractor": "rules@6"
     },
     "https://www.singersl.com/products?availability=-%401&offers=-%402090%402091%402097%402119&order_by=popular": {
       "merchantId": "singer",
-      "hash": "56872bd0fb",
+      "hash": "187e7b078f",
       "extractor": "rules@6"
     },
     "https://www.sltmobitel.lk/personal/mobitel-rewards": {
