@@ -859,3 +859,25 @@ describe("rendered bank listings (rules@5)", () => {
     expect(isGoodTitle("Apply NOW – 75% off")).toBe(false);
   });
 });
+
+describe("long bank listings (rules@6)", () => {
+  const ms = merchants as unknown as Merchant[];
+  const hnb = ms.find((m) => m.id === "hnb")!;
+  it("keeps shops whose names start with 'New' and reads more than 25 offers on one page", () => {
+    const shops = ["New Jayalalitha Jewellers", ...Array.from({ length: 40 }, (_, i) => `Jeweller Number${String.fromCharCode(65 + (i % 26))}${i} Stores`)];
+    const text = shops.map((s) => `## Up to 12 months 0% installments at ${s}\n## Valid Until 2026-12-31\nView More`).join("\n");
+    const offers = extractWithRules({ merchant: hnb, url: "x", text, today: "2026-12-03" } as never, ms);
+    expect(offers.length).toBe(41);
+    expect(offers[0]!.title).toBe("New Jayalalitha Jewellers – 0% instalments up to 12 months");
+    expect(extractWithRules({ merchant: hnb, url: "x", text: "## Up to 20% off at New Offers", today: "2026-12-03" } as never, ms)).toHaveLength(0);
+  });
+});
+
+describe("offer names for de-duplication", () => {
+  it("ignores company suffixes and punctuation", async () => {
+    const { offerName } = await import("../scripts/refresh/adapters/official-pages");
+    expect(offerName("Laugfs Supermarkets (Pvt) Limited – 20% off")).toBe("laugfs supermarkets");
+    expect(offerName("Hotel Sudu Araliya (Pvt) Ltd – 40% off")).toBe("hotel sudu araliya");
+    expect(offerName("Abans PLC – 0% instalments up to 40 months")).toBe("abans");
+  });
+});

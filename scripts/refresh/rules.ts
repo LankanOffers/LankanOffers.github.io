@@ -184,13 +184,13 @@ function detect(line: string): Detected | null {
   return null;
 }
 
-const MAX_OFFERS_PER_PAGE = 25;
+const MAX_OFFERS_PER_PAGE = 120; // bank listings (HNB, Sampath) carry 50+ real offers
 
 /**
  * Bump when the rules change, so pages read with older rules are read again
  * (otherwise unchanged pages keep the offers the old rules produced).
  */
-export const RULES_ID = "rules@5";
+export const RULES_ID = "rules@6";
 
 const PRICE = /(?:Rs\.?|LKR|US\$|USD)\s?\d[\d,]*(?:\.\d+)?/gi;
 
@@ -317,7 +317,8 @@ function headlineOffer(heading: string, after: string[], merchant: Merchant, mer
   const at = /\bat\s+([^,;|]+?)\s*$/i.exec(text);
   if (!at) return null;
   const name = cleanName(at[1]!);
-  if (name.length < 3 || isNotAName(name) || isGenericHeading(name)) return null;
+  // "New Jayalalitha Jewellers" is a shop; "New Offers" is not (isGenericHeading rejects both).
+  if (name.length < 3 || isNotAName(name) || (isGenericHeading(name) && !/^New\s+\p{Lu}\p{Ll}+\s+\p{Lu}/u.test(name))) return null;
   const title = shorten(composeTitle(name, found), 80);
   if (!isGoodTitle(title)) return null;
   const extra = after.filter((l) => !detect(l) && l.length < 120).map((l) => l.replace(/^##\s*/, ""));
