@@ -1,9 +1,14 @@
 {
   "version": 1,
   "pages": {
+    "https://amante.lk/collections/bras-1": {
+      "merchantId": "amante",
+      "hash": "086763ee6d",
+      "extractor": "rules@6"
+    },
     "https://amante.lk/collections/sale-1": {
       "merchantId": "amante",
-      "hash": "7326f6fa40",
+      "hash": "6cd139c291",
       "extractor": "rules@6"
     },
     "https://buyabans.com/todays-offer": {
@@ -43,7 +48,7 @@
     },
     "https://coolplanet.lk/collections/pongal-offer": {
       "merchantId": "cool-planet",
-      "hash": "459a4cfe70",
+      "hash": "1e9c7c2b95",
       "extractor": "rules@6"
     },
     "https://coolplanet.lk/collections/sale": {
@@ -71,34 +76,14 @@
       "hash": "dfacbedf19",
       "extractor": "rules@6"
     },
-    "https://fashionbug.lk/collections/for-men-sale": {
-      "merchantId": "fashion-bug",
-      "hash": "29313f5cdf",
-      "extractor": "rules@6"
-    },
-    "https://fashionbug.lk/collections/for-women-sale": {
-      "merchantId": "fashion-bug",
-      "hash": "09f8bafef8",
-      "extractor": "rules@6"
-    },
-    "https://fashionbug.lk/collections/homeware-sale": {
-      "merchantId": "fashion-bug",
-      "hash": "a40fe78c06",
-      "extractor": "rules@6"
-    },
     "https://fashionbug.lk/collections/sale": {
       "merchantId": "fashion-bug",
-      "hash": "3f7db4b3d1",
-      "extractor": "rules@6"
-    },
-    "https://fashionbug.lk/collections/sale-kids": {
-      "merchantId": "fashion-bug",
-      "hash": "241fb17e03",
+      "hash": "6ab8dc4734",
       "extractor": "rules@6"
     },
     "https://fashionbug.lk/pages/corporate-sale-1": {
       "merchantId": "fashion-bug",
-      "hash": "823937d50f",
+      "hash": "682ac3b215",
       "extractor": "rules@6"
     },
     "https://glomark.lk/deal-page": {
@@ -113,22 +98,17 @@
     },
     "https://hameedia.com/collections/adidas-clearance-sale": {
       "merchantId": "hameedia",
-      "hash": "df8c247fee",
-      "extractor": "rules@6"
-    },
-    "https://hameedia.com/collections/nestle-staff-special-offer": {
-      "merchantId": "hameedia",
-      "hash": "4f7e22e79e",
+      "hash": "1c2a9782ad",
       "extractor": "rules@6"
     },
     "https://hameedia.com/pages/offers": {
       "merchantId": "hameedia",
-      "hash": "e1a5cbc3e1",
+      "hash": "980a771903",
       "extractor": "rules@6"
     },
     "https://kellyfelder.com/collections/sale": {
       "merchantId": "kelly-felder",
-      "hash": "b7ffb64338",
+      "hash": "0ecddcbd97",
       "extractor": "rules@6"
     },
     "https://myarpico.com/index.php": {
@@ -153,12 +133,12 @@
     },
     "https://spar2u.lk/collections/offers-promotions": {
       "merchantId": "spar",
-      "hash": "440e11cb48",
+      "hash": "19bf5e8ffd",
       "extractor": "rules@6"
     },
     "https://spar2u.lk/collections/weekly-freshline-promotion": {
       "merchantId": "spar",
-      "hash": "b2d0f96627",
+      "hash": "bd74472385",
       "extractor": "rules@6"
     },
     "https://www.airtel.lk/airtel-airpay-first-telco-to-offer-direct-carrier-billing-for-google-play-store-in-sri-lanka-since-2017/": {
@@ -178,47 +158,47 @@
     },
     "https://www.amanabank.lk/personal/services/visa-debit-card/offers/": {
       "merchantId": "amana-bank",
-      "hash": "462176a08d",
+      "hash": "1da6de5fcd",
       "extractor": "rules@6"
     },
     "https://www.amanabank.lk/personal/services/visa-debit-card/offers/clothing-and-retail.html": {
       "merchantId": "amana-bank",
-      "hash": "8ff1a52780",
+      "hash": "d228b4f610",
       "extractor": "rules@6"
     },
     "https://www.amanabank.lk/personal/services/visa-debit-card/offers/dining.html": {
       "merchantId": "amana-bank",
-      "hash": "34394256f5",
+      "hash": "ed38950706",
       "extractor": "rules@6"
     },
     "https://www.amanabank.lk/personal/services/visa-debit-card/offers/healthcare-and-wellness.html": {
       "merchantId": "amana-bank",
-      "hash": "bbcff09a20",
+      "hash": "6d2eef9542",
       "extractor": "rules@6"
     },
     "https://www.amanabank.lk/personal/services/visa-debit-card/offers/leisure-and-hospitality.html": {
       "merchantId": "amana-bank",
-      "hash": "7ef0e96096",
+      "hash": "a078e955c5",
       "extractor": "rules@6"
     },
     "https://www.amanabank.lk/personal/services/visa-debit-card/offers/lifestyle-and-others.html": {
       "merchantId": "amana-bank",
-      "hash": "b3745cb730",
+      "hash": "3ebf09359f",
       "extractor": "rules@6"
     },
     "https://www.amanabank.lk/personal/services/visa-debit-card/offers/supermarket.html": {
       "merchantId": "amana-bank",
-      "hash": "e672e00be9",
+      "hash": "a14ec25210",
       "extractor": "rules@6"
     },
     "https://www.amanabank.lk/personal/services/visa-debit-card/offers/visa.html": {
       "merchantId": "amana-bank",
-      "hash": "fa101ef9d3",
+      "hash": "23c9f4c0fd",
       "extractor": "rules@6"
     },
     "https://www.amanabank.lk/promotions/": {
       "merchantId": "amana-bank",
-      "hash": "33a6caeb87",
+      "hash": "f9f70eb489",
       "extractor": "rules@6"
     },
     "https://www.boc.lk/personal-banking/card-offers": {
@@ -326,7 +306,52 @@
       "hash": "a6952fe7da",
       "extractor": "rules@6"
     },
+    "https://www.dfcc.lk/cards/debit-card-offers": {
+      "merchantId": "dfcc",
+      "hash": "a6952fe7da",
+      "extractor": "rules@6"
+    },
     "https://www.dfcc.lk/cards/dfcc-card-offers/today-promotions": {
+      "merchantId": "dfcc",
+      "hash": "5197e3fe3e",
+      "extractor": "rules@6"
+    },
+    "https://www.dfcc.lk/personal/credit-card-offers": {
+      "merchantId": "dfcc",
+      "hash": "db6f76aa1e",
+      "extractor": "rules@6"
+    },
+    "https://www.dfcc.lk/personal/dfcc-aloka-offers": {
+      "merchantId": "dfcc",
+      "hash": "2504fa6949",
+      "extractor": "rules@6"
+    },
+    "https://www.dfcc.lk/personal/dfcc-garusaru-offers": {
+      "merchantId": "dfcc",
+      "hash": "71ef80c0a1",
+      "extractor": "rules@6"
+    },
+    "https://www.dfcc.lk/personal/dfcc-junior-offers/dfcc-junior-october-campaign": {
+      "merchantId": "dfcc",
+      "hash": "a808f011a6",
+      "extractor": "rules@6"
+    },
+    "https://www.dfcc.lk/personal/dfcc-one-offers": {
+      "merchantId": "dfcc",
+      "hash": "8b16bf4e20",
+      "extractor": "rules@6"
+    },
+    "https://www.dfcc.lk/personal/dfcc-promotions": {
+      "merchantId": "dfcc",
+      "hash": "209570a748",
+      "extractor": "rules@6"
+    },
+    "https://www.dfcc.lk/personal/dfcc-teen-offers": {
+      "merchantId": "dfcc",
+      "hash": "6cecaeb4dc",
+      "extractor": "rules@6"
+    },
+    "https://www.dfcc.lk/personal/today-promotions": {
       "merchantId": "dfcc",
       "hash": "5197e3fe3e",
       "extractor": "rules@6"
@@ -438,7 +463,7 @@
     },
     "https://www.kapruka.com/online/christmas": {
       "merchantId": "kapruka",
-      "hash": "da64587117",
+      "hash": "61da655d98",
       "extractor": "rules@6"
     },
     "https://www.kapruka.com/online/promotions": {
@@ -469,7 +494,7 @@
     "https://www.kapruka.com/online/promotions/price/bedding_and_nursery": {
       "merchantId": "kapruka",
       "hash": "7daad99a3f",
-      "extractor": "rules@2"
+      "extractor": "rules@6"
     },
     "https://www.kapruka.com/online/promotions/price/bedroom": {
       "merchantId": "kapruka",
@@ -718,7 +743,7 @@
     },
     "https://www.ndbbank.com/cards/card-offers": {
       "merchantId": "ndb",
-      "hash": "02c21191a6",
+      "hash": "f87d390aea",
       "extractor": "rules@6"
     },
     "https://www.ndbbank.com/cards/card-offers/automobile": {
@@ -728,7 +753,7 @@
     },
     "https://www.ndbbank.com/cards/card-offers/clothing-accessories": {
       "merchantId": "ndb",
-      "hash": "f4a59abe87",
+      "hash": "6f01c1b761",
       "extractor": "rules@6"
     },
     "https://www.ndbbank.com/cards/card-offers/education": {
@@ -753,7 +778,7 @@
     },
     "https://www.ndbbank.com/cards/card-offers/marino-mall-card-promotion": {
       "merchantId": "ndb",
-      "hash": "4a111b7136",
+      "hash": "37f74d03f8",
       "extractor": "rules@6"
     },
     "https://www.ndbbank.com/cards/card-offers/online-stores": {
@@ -823,12 +848,12 @@
     },
     "https://www.ndbbank.com/si/cards/card-offers": {
       "merchantId": "ndb",
-      "hash": "3b15de6abf",
+      "hash": "e2e8c5a559",
       "extractor": "rules@6"
     },
     "https://www.ndbbank.com/ta/cards/card-offers": {
       "merchantId": "ndb",
-      "hash": "0f0d2577fa",
+      "hash": "11cb16a617",
       "extractor": "rules@6"
     },
     "https://www.ndbbank.com/wholesale-banking/chinese-business-desk": {
@@ -858,7 +883,7 @@
     },
     "https://www.nolimit.lk/collections/offers": {
       "merchantId": "nolimit",
-      "hash": "1fcdf732d4",
+      "hash": "3e471e2dfc",
       "extractor": "rules@6"
     },
     "https://www.nolimit.lk/promotions": {
@@ -913,7 +938,7 @@
     },
     "https://www.sampath.lk/sampath-cards/credit-card-offer?firstTab=hotels": {
       "merchantId": "sampath",
-      "hash": "2468412b9e",
+      "hash": "88e9715607",
       "extractor": "rules@6"
     },
     "https://www.sampath.lk/sampath-cards/credit-card-offer/1439": {
@@ -1626,6 +1651,11 @@
       "hash": "cd8ed85f37",
       "extractor": "rules@6"
     },
+    "https://www.sampath.lk/sampath-cards/credit-card-offer/3853": {
+      "merchantId": "sampath",
+      "hash": "2ad2b85ac5",
+      "extractor": "rules@6"
+    },
     "https://www.sc.com/bd/credit-cards/platinum-visa-mastercard/": {
       "merchantId": "standard-chartered",
       "hash": "434d27f0a6",
@@ -1693,7 +1723,7 @@
     },
     "https://www.seylan.lk/promotions/cards": {
       "merchantId": "seylan",
-      "hash": "88ec0f6f2c",
+      "hash": "23e98142ee",
       "extractor": "rules@6"
     },
     "https://www.seylan.lk/promotions/cards/auto": {
@@ -1798,12 +1828,12 @@
     },
     "https://www.seylan.lk/promotions/cards/style": {
       "merchantId": "seylan",
-      "hash": "90d617ecf1",
+      "hash": "f51d460afb",
       "extractor": "rules@6"
     },
-    "https://www.seylan.lk/promotions/cards/style/prasad-fashion-square": {
+    "https://www.seylan.lk/promotions/cards/style/prasad-textiles": {
       "merchantId": "seylan",
-      "hash": "76f3a5b6ca",
+      "hash": "cc2957f804",
       "extractor": "rules@6"
     },
     "https://www.seylan.lk/promotions/cards/supermarket": {
@@ -1823,12 +1853,12 @@
     },
     "https://www.singersl.com/products?availability=-%401&brands=-&category=-&lastChange=availability&offers=-%402091&page=1&search=&order_by=popular": {
       "merchantId": "singer",
-      "hash": "6d34b3775f",
+      "hash": "b7d4e0679f",
       "extractor": "rules@6"
     },
     "https://www.singersl.com/products?availability=-%401&offers=-%402090%402091%402097%402119&order_by=popular": {
       "merchantId": "singer",
-      "hash": "b2c3db2994",
+      "hash": "7a10c0de01",
       "extractor": "rules@6"
     },
     "https://www.sltmobitel.lk/personal/mobitel-rewards": {
@@ -1843,7 +1873,7 @@
     },
     "https://www.unionb.com/credit-cards-offers/": {
       "merchantId": "union-bank",
-      "hash": "75585c09fc",
+      "hash": "73851beecb",
       "extractor": "rules@6"
     },
     "https://www.unionb.com/debit-card-offers/": {
@@ -1926,6 +1956,11 @@
       "hash": "72712d9732",
       "extractor": "rules@6"
     },
+    "https://www.unionb.com/offer/r-v-fashion/": {
+      "merchantId": "union-bank",
+      "hash": "5b184ab693",
+      "extractor": "rules@6"
+    },
     "https://www.unionb.com/offer/taj-samudra-colombo-ports-of-call/": {
       "merchantId": "union-bank",
       "hash": "4e3f2d5dcb",
@@ -1948,7 +1983,7 @@
     },
     "https://www.unionb.com/si/credit-cards-offers-sinhala/": {
       "merchantId": "union-bank",
-      "hash": "5435381a5f",
+      "hash": "5622c11fcc",
       "extractor": "rules@6"
     },
     "https://www.unionb.com/si/visa-debit-card-offers-sinhala/": {
@@ -1958,7 +1993,7 @@
     },
     "https://www.unionb.com/ta/credit-cards-offers-tamil/": {
       "merchantId": "union-bank",
-      "hash": "d6442df383",
+      "hash": "60747b4162",
       "extractor": "rules@6"
     },
     "https://www.unionb.com/ta/visa-debit-card-offers-tamil/": {
