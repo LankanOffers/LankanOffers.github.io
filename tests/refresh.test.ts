@@ -856,6 +856,8 @@ describe("rendered bank listings (rules@5)", () => {
     expect(isNotAName("Cash Recycler Machine")).toBe(true);
     expect(isNotAName("Easy Cash Installment Plan")).toBe(true);
     expect(isNotAName("Colombo 07")).toBe(true);
+    for (const bad of ["Weekday Discounts (Sun", "Suspension parts, Bearing & Filters)", "Wattala, Galle, Kotte, Kandy", "Weekends", "Repair", "Anything at Supun", "Lolc Finance PLC - Sitewide", "Lolc Finance Credit 111 Minute Deal"]) expect(isNotAName(bad), bad).toBe(true);
+    for (const good of ["Maalu Maalu Resort & Spa, Pasikuda", "Premadasa & Co. (Jewellers)", "Abans / BuyAbans", "Kelly Felder"]) expect(isNotAName(good), good).toBe(false);
     expect(isGoodTitle("Apply NOW – 75% off")).toBe(false);
   });
 });
