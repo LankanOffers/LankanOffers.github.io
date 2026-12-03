@@ -417,34 +417,6 @@
     "isSample": false
   },
   {
-    "id": "auto-seylan-24d43b4e89",
-    "merchantId": "seylan",
-    "title": "Cool Planet – 25% off",
-    "description": "25% off on Total Bill for Credit Cards, 10% off on Total Bill for Debit Cards...",
-    "kind": "percent",
-    "discountPercent": 25,
-    "bankIds": [
-      "seylan"
-    ],
-    "merchantIds": [
-      "cool-planet"
-    ],
-    "cardTypes": [
-      "credit",
-      "debit"
-    ],
-    "channel": [
-      "in_store"
-    ],
-    "category": "other",
-    "validFrom": null,
-    "validUntil": null,
-    "sourceUrl": "https://www.seylan.lk/promotions/cards/style",
-    "lastVerified": "2026-12-03",
-    "terms": "Imported automatically from the official page. Check it before you buy.",
-    "isSample": false
-  },
-  {
     "id": "auto-seylan-0febffa86c",
     "merchantId": "seylan",
     "title": "Softlogic & Softlogic MAX – 25% off",
@@ -743,32 +715,6 @@
     "validFrom": null,
     "validUntil": null,
     "sourceUrl": "https://www.seylan.lk/promotions/cards/kiddies",
-    "lastVerified": "2026-12-03",
-    "terms": "Imported automatically from the official page. Check it before you buy.",
-    "isSample": false
-  },
-  {
-    "id": "auto-seylan-ffd8ab9b14",
-    "merchantId": "seylan",
-    "title": "Helanka Shoes – 15% off",
-    "description": "Upto 15% off on your Seylan Credit & Debit Cards...",
-    "kind": "percent",
-    "discountPercent": 15,
-    "bankIds": [
-      "seylan"
-    ],
-    "merchantIds": [],
-    "cardTypes": [
-      "credit",
-      "debit"
-    ],
-    "channel": [
-      "in_store"
-    ],
-    "category": "fashion",
-    "validFrom": null,
-    "validUntil": null,
-    "sourceUrl": "https://www.seylan.lk/promotions/cards/shoes-accessories",
     "lastVerified": "2026-12-03",
     "terms": "Imported automatically from the official page. Check it before you buy.",
     "isSample": false
@@ -2872,28 +2818,6 @@
     "isSample": false
   },
   {
-    "id": "auto-peoples-bank-3e291dda24",
-    "merchantId": "peoples-bank",
-    "title": "Information – 20% off",
-    "description": "www.crazyjets.com – 20% off – Credit",
-    "kind": "percent",
-    "discountPercent": 20,
-    "bankIds": [
-      "peoples-bank"
-    ],
-    "merchantIds": [],
-    "channel": [
-      "in_store"
-    ],
-    "category": "electronics",
-    "validFrom": null,
-    "validUntil": "2026-12-31",
-    "sourceUrl": "https://www.peoplesbank.lk/promotion/www-crazyjets-com-25-off-credit/",
-    "lastVerified": "2026-12-03",
-    "terms": "Imported automatically from the official page. Check it before you buy.",
-    "isSample": false
-  },
-  {
     "id": "auto-union-bank-1ad2ee9946",
     "merchantId": "union-bank",
     "title": "Glomark – Softlogic Supermarkets – 30% off",
@@ -2991,53 +2915,6 @@
     "isSample": false
   },
   {
-    "id": "auto-union-bank-480192e73e",
-    "merchantId": "union-bank",
-    "title": "Maalu Maalu Resort & Spa, Passekudah – 60% off",
-    "description": "## Flash Sale – 60% off on FB/HB Rates",
-    "kind": "percent",
-    "discountPercent": 60,
-    "bankIds": [
-      "union-bank"
-    ],
-    "merchantIds": [],
-    "channel": [
-      "in_store"
-    ],
-    "category": "travel",
-    "validFrom": null,
-    "validUntil": null,
-    "sourceUrl": "https://www.unionb.com/si/visa-debit-card-offers-sinhala/",
-    "lastVerified": "2026-12-03",
-    "terms": "Imported automatically from the official page. Check it before you buy.",
-    "isSample": false
-  },
-  {
-    "id": "auto-standard-chartered-cbd2ec48da",
-    "merchantId": "standard-chartered",
-    "title": "Apply Now – 10% cashback",
-    "description": "10% Cash back",
-    "kind": "cashback",
-    "discountPercent": 10,
-    "bankIds": [
-      "standard-chartered"
-    ],
-    "merchantIds": [],
-    "cardTypes": [
-      "credit"
-    ],
-    "channel": [
-      "in_store"
-    ],
-    "category": "food",
-    "validFrom": null,
-    "validUntil": null,
-    "sourceUrl": "https://www.sc.com/bd/credit-cards/visa-signature/",
-    "lastVerified": "2026-12-03",
-    "terms": "Imported automatically from the official page. Check it before you buy.",
-    "isSample": false
-  },
-  {
     "id": "auto-standard-chartered-c7dd19016c",
     "merchantId": "standard-chartered",
     "title": "Foreign Exchange Time Deposit – 5% cashback",
@@ -3063,14 +2940,838 @@
     "isSample": false
   },
   {
-    "id": "auto-union-bank-38ed0767c3",
-    "merchantId": "union-bank",
-    "title": "Mallika Hemachandra – 0% instalments up to 24 months",
-    "description": "Up to 40% off & up to 24 months 0% Instalments",
+    "id": "auto-hnb-b690806d03",
+    "merchantId": "hnb",
+    "title": "Ashadi Jewellers – 0% instalments up to 12 months",
+    "description": "Up to 50% off on selected jewellery items + Up to 12 Months 0% Installments at Ashadi Jewellers",
     "kind": "emi",
-    "emiMonths": 24,
+    "emiMonths": 12,
     "bankIds": [
-      "union-bank"
+      "hnb"
+    ],
+    "merchantIds": [],
+    "channel": [
+      "in_store"
+    ],
+    "category": "fashion",
+    "validFrom": null,
+    "validUntil": "2026-12-31",
+    "sourceUrl": "https://www.hnb.lk/card-promotion",
+    "lastVerified": "2026-12-03",
+    "terms": "Imported automatically from the official page. Check it before you buy.",
+    "isSample": false
+  },
+  {
+    "id": "auto-hnb-c2ded147e0",
+    "merchantId": "hnb",
+    "title": "Mallika Hemachandra Jewellers – 0% instalments up to 12 months",
+    "description": "Up to 12 months 0% installments at Mallika Hemachandra Jewellers",
+    "kind": "emi",
+    "emiMonths": 12,
+    "bankIds": [
+      "hnb"
+    ],
+    "merchantIds": [],
+    "channel": [
+      "in_store"
+    ],
+    "category": "other",
+    "validFrom": null,
+    "validUntil": "2026-12-31",
+    "sourceUrl": "https://www.hnb.lk/card-promotion",
+    "lastVerified": "2026-12-03",
+    "terms": "Imported automatically from the official page. Check it before you buy.",
+    "isSample": false
+  },
+  {
+    "id": "auto-hnb-d9e36c08e4",
+    "merchantId": "hnb",
+    "title": "Serendip Gems International (Pvt) Ltd – 0% instalments up to 12 months",
+    "description": "Up to 12 months 0% installments at Serendip Gems International (Pvt) Ltd",
+    "kind": "emi",
+    "emiMonths": 12,
+    "bankIds": [
+      "hnb"
+    ],
+    "merchantIds": [],
+    "channel": [
+      "in_store"
+    ],
+    "category": "other",
+    "validFrom": null,
+    "validUntil": "2026-12-31",
+    "sourceUrl": "https://www.hnb.lk/card-promotion",
+    "lastVerified": "2026-12-03",
+    "terms": "Imported automatically from the official page. Check it before you buy.",
+    "isSample": false
+  },
+  {
+    "id": "auto-hnb-b64ce76362",
+    "merchantId": "hnb",
+    "title": "Abdeen Jewellers (Pvt) Ltd – 0% instalments up to 12 months",
+    "description": "Up to 12 months 0% installments at Abdeen Jewellers (Pvt) Ltd",
+    "kind": "emi",
+    "emiMonths": 12,
+    "bankIds": [
+      "hnb"
+    ],
+    "merchantIds": [],
+    "channel": [
+      "in_store"
+    ],
+    "category": "other",
+    "validFrom": null,
+    "validUntil": "2026-12-31",
+    "sourceUrl": "https://www.hnb.lk/card-promotion",
+    "lastVerified": "2026-12-03",
+    "terms": "Imported automatically from the official page. Check it before you buy.",
+    "isSample": false
+  },
+  {
+    "id": "auto-hnb-8a10c0f074",
+    "merchantId": "hnb",
+    "title": "Flawless Diamond Jewellery – 0% instalments up to 12 months",
+    "description": "Up to 12 months 0% installments at Flawless Diamond Jewellery",
+    "kind": "emi",
+    "emiMonths": 12,
+    "bankIds": [
+      "hnb"
+    ],
+    "merchantIds": [],
+    "channel": [
+      "in_store"
+    ],
+    "category": "fashion",
+    "validFrom": null,
+    "validUntil": "2026-12-31",
+    "sourceUrl": "https://www.hnb.lk/card-promotion",
+    "lastVerified": "2026-12-03",
+    "terms": "Imported automatically from the official page. Check it before you buy.",
+    "isSample": false
+  },
+  {
+    "id": "auto-hnb-04f9910ab0",
+    "merchantId": "hnb",
+    "title": "Arthur De Silva Jewellery – 0% instalments up to 12 months",
+    "description": "Up to 12 months 0% installments at Arthur De Silva Jewellery",
+    "kind": "emi",
+    "emiMonths": 12,
+    "bankIds": [
+      "hnb"
+    ],
+    "merchantIds": [],
+    "channel": [
+      "in_store"
+    ],
+    "category": "fashion",
+    "validFrom": null,
+    "validUntil": "2026-12-31",
+    "sourceUrl": "https://www.hnb.lk/card-promotion",
+    "lastVerified": "2026-12-03",
+    "terms": "Imported automatically from the official page. Check it before you buy.",
+    "isSample": false
+  },
+  {
+    "id": "auto-hnb-2454dca0d4",
+    "merchantId": "hnb",
+    "title": "Beverly Jewellers – 0% instalments up to 12 months",
+    "description": "Up to 12 months 0% installments at Beverly Jewellers",
+    "kind": "emi",
+    "emiMonths": 12,
+    "bankIds": [
+      "hnb"
+    ],
+    "merchantIds": [],
+    "channel": [
+      "in_store"
+    ],
+    "category": "other",
+    "validFrom": null,
+    "validUntil": "2026-12-31",
+    "sourceUrl": "https://www.hnb.lk/card-promotion",
+    "lastVerified": "2026-12-03",
+    "terms": "Imported automatically from the official page. Check it before you buy.",
+    "isSample": false
+  },
+  {
+    "id": "auto-hnb-9826004097",
+    "merchantId": "hnb",
+    "title": "The Gold Avenue Jewellers – 0% instalments up to 12 months",
+    "description": "Up to 12 months 0% installments at The Gold Avenue Jewellers",
+    "kind": "emi",
+    "emiMonths": 12,
+    "bankIds": [
+      "hnb"
+    ],
+    "merchantIds": [],
+    "channel": [
+      "in_store"
+    ],
+    "category": "other",
+    "validFrom": null,
+    "validUntil": "2026-12-31",
+    "sourceUrl": "https://www.hnb.lk/card-promotion",
+    "lastVerified": "2026-12-03",
+    "terms": "Imported automatically from the official page. Check it before you buy.",
+    "isSample": false
+  },
+  {
+    "id": "auto-hnb-d0d0239ba7",
+    "merchantId": "hnb",
+    "title": "Swarnamahal Jewellers – 0% instalments up to 12 months",
+    "description": "Up to 12 months 0% installments at Swarnamahal Jewellers",
+    "kind": "emi",
+    "emiMonths": 12,
+    "bankIds": [
+      "hnb"
+    ],
+    "merchantIds": [],
+    "channel": [
+      "in_store"
+    ],
+    "category": "other",
+    "validFrom": null,
+    "validUntil": "2026-12-31",
+    "sourceUrl": "https://www.hnb.lk/card-promotion",
+    "lastVerified": "2026-12-03",
+    "terms": "Imported automatically from the official page. Check it before you buy.",
+    "isSample": false
+  },
+  {
+    "id": "auto-hnb-1de44b0f5e",
+    "merchantId": "hnb",
+    "title": "Diamond Dreams (Pvt) Ltd – 0% instalments up to 12 months",
+    "description": "Up to 12 months 0% installments at Diamond Dreams (Pvt) Ltd",
+    "kind": "emi",
+    "emiMonths": 12,
+    "bankIds": [
+      "hnb"
+    ],
+    "merchantIds": [],
+    "channel": [
+      "in_store"
+    ],
+    "category": "other",
+    "validFrom": null,
+    "validUntil": "2026-12-31",
+    "sourceUrl": "https://www.hnb.lk/card-promotion",
+    "lastVerified": "2026-12-03",
+    "terms": "Imported automatically from the official page. Check it before you buy.",
+    "isSample": false
+  },
+  {
+    "id": "auto-hnb-9463fb2412",
+    "merchantId": "hnb",
+    "title": "Shri Nadika Gem & Jewellery – 0% instalments up to 12 months",
+    "description": "Up to 12 months 0% installments at Shri Nadika Gem & Jewellery",
+    "kind": "emi",
+    "emiMonths": 12,
+    "bankIds": [
+      "hnb"
+    ],
+    "merchantIds": [],
+    "channel": [
+      "in_store"
+    ],
+    "category": "fashion",
+    "validFrom": null,
+    "validUntil": "2026-12-31",
+    "sourceUrl": "https://www.hnb.lk/card-promotion",
+    "lastVerified": "2026-12-03",
+    "terms": "Imported automatically from the official page. Check it before you buy.",
+    "isSample": false
+  },
+  {
+    "id": "auto-hnb-821d756611",
+    "merchantId": "hnb",
+    "title": "Raja Jewellers – 0% instalments up to 12 months",
+    "description": "Up to 12 months 0% installments at Raja Jewellers",
+    "kind": "emi",
+    "emiMonths": 12,
+    "bankIds": [
+      "hnb"
+    ],
+    "merchantIds": [],
+    "channel": [
+      "in_store"
+    ],
+    "category": "other",
+    "validFrom": null,
+    "validUntil": "2026-12-31",
+    "sourceUrl": "https://www.hnb.lk/card-promotion",
+    "lastVerified": "2026-12-03",
+    "terms": "Imported automatically from the official page. Check it before you buy.",
+    "isSample": false
+  },
+  {
+    "id": "auto-hnb-595219e227",
+    "merchantId": "hnb",
+    "title": "Ambals Jewel House – 0% instalments up to 12 months",
+    "description": "Up to 12 months 0% installments at Ambals Jewel House",
+    "kind": "emi",
+    "emiMonths": 12,
+    "bankIds": [
+      "hnb"
+    ],
+    "merchantIds": [],
+    "channel": [
+      "in_store"
+    ],
+    "category": "other",
+    "validFrom": null,
+    "validUntil": "2026-12-31",
+    "sourceUrl": "https://www.hnb.lk/card-promotion",
+    "lastVerified": "2026-12-03",
+    "terms": "Imported automatically from the official page. Check it before you buy.",
+    "isSample": false
+  },
+  {
+    "id": "auto-hnb-973ddbd66f",
+    "merchantId": "hnb",
+    "title": "Vogue Jewellers (Pvt) Ltd – 0% instalments up to 12 months",
+    "description": "Up to 12 months 0% installments at Vogue Jewellers (Pvt) Ltd",
+    "kind": "emi",
+    "emiMonths": 12,
+    "bankIds": [
+      "hnb"
+    ],
+    "merchantIds": [],
+    "channel": [
+      "in_store"
+    ],
+    "category": "other",
+    "validFrom": null,
+    "validUntil": "2026-12-31",
+    "sourceUrl": "https://www.hnb.lk/card-promotion",
+    "lastVerified": "2026-12-03",
+    "terms": "Imported automatically from the official page. Check it before you buy.",
+    "isSample": false
+  },
+  {
+    "id": "auto-hnb-ea70d014ad",
+    "merchantId": "hnb",
+    "title": "Gitano Collection – 0% instalments up to 12 months",
+    "description": "Up to 12 months 0% installments at Gitano Collection",
+    "kind": "emi",
+    "emiMonths": 12,
+    "bankIds": [
+      "hnb"
+    ],
+    "merchantIds": [],
+    "channel": [
+      "in_store"
+    ],
+    "category": "other",
+    "validFrom": null,
+    "validUntil": "2026-12-31",
+    "sourceUrl": "https://www.hnb.lk/card-promotion",
+    "lastVerified": "2026-12-03",
+    "terms": "Imported automatically from the official page. Check it before you buy.",
+    "isSample": false
+  },
+  {
+    "id": "auto-hnb-5f480107c5",
+    "merchantId": "hnb",
+    "title": "Ganesha Jewellery Mart – 0% instalments up to 12 months",
+    "description": "Up to 12 months 0% installments at Ganesha Jewellery Mart",
+    "kind": "emi",
+    "emiMonths": 12,
+    "bankIds": [
+      "hnb"
+    ],
+    "merchantIds": [],
+    "channel": [
+      "in_store"
+    ],
+    "category": "fashion",
+    "validFrom": null,
+    "validUntil": "2026-12-31",
+    "sourceUrl": "https://www.hnb.lk/card-promotion",
+    "lastVerified": "2026-12-03",
+    "terms": "Imported automatically from the official page. Check it before you buy.",
+    "isSample": false
+  },
+  {
+    "id": "auto-hnb-44dfcd335e",
+    "merchantId": "hnb",
+    "title": "Bullion Exchange Jeweller – 0% instalments up to 12 months",
+    "description": "Up to 12 months 0% installments at Bullion Exchange Jeweller",
+    "kind": "emi",
+    "emiMonths": 12,
+    "bankIds": [
+      "hnb"
+    ],
+    "merchantIds": [],
+    "channel": [
+      "in_store"
+    ],
+    "category": "other",
+    "validFrom": null,
+    "validUntil": "2026-12-31",
+    "sourceUrl": "https://www.hnb.lk/card-promotion",
+    "lastVerified": "2026-12-03",
+    "terms": "Imported automatically from the official page. Check it before you buy.",
+    "isSample": false
+  },
+  {
+    "id": "auto-sampath-9368636a02",
+    "merchantId": "sampath",
+    "title": "Breeze Pasikudah – 42% off",
+    "description": "Up to 42% Discount Breeze Pasikudah",
+    "kind": "percent",
+    "discountPercent": 42,
+    "bankIds": [
+      "sampath"
+    ],
+    "merchantIds": [],
+    "channel": [
+      "in_store"
+    ],
+    "category": "other",
+    "validFrom": null,
+    "validUntil": null,
+    "sourceUrl": "https://www.sampath.lk/sampath-cards/credit-card-offer?firstTab=hotels",
+    "lastVerified": "2026-12-03",
+    "terms": "Imported automatically from the official page. Check it before you buy.",
+    "isSample": false
+  },
+  {
+    "id": "auto-sampath-d477f490a6",
+    "merchantId": "sampath",
+    "title": "Palliyaguruge Jewellers – 0% instalments up to 12 months",
+    "description": "Up to 12 months 0% Instalment Plans Palliyaguruge Jewellers",
+    "kind": "emi",
+    "emiMonths": 12,
+    "bankIds": [
+      "sampath"
+    ],
+    "merchantIds": [],
+    "channel": [
+      "in_store"
+    ],
+    "category": "other",
+    "validFrom": null,
+    "validUntil": null,
+    "sourceUrl": "https://www.sampath.lk/sampath-cards/credit-card-offer?firstTab=hotels",
+    "lastVerified": "2026-12-03",
+    "terms": "Imported automatically from the official page. Check it before you buy.",
+    "isSample": false
+  },
+  {
+    "id": "auto-sampath-cb389f61ab",
+    "merchantId": "sampath",
+    "title": "Maalu By Fresh Harvest – 20% off",
+    "description": "Enjoy 20% Discount Maalu By Fresh Harvest",
+    "kind": "percent",
+    "discountPercent": 20,
+    "bankIds": [
+      "sampath"
+    ],
+    "merchantIds": [],
+    "channel": [
+      "in_store"
+    ],
+    "category": "other",
+    "validFrom": null,
+    "validUntil": null,
+    "sourceUrl": "https://www.sampath.lk/sampath-cards/credit-card-offer?firstTab=hotels",
+    "lastVerified": "2026-12-03",
+    "terms": "Imported automatically from the official page. Check it before you buy.",
+    "isSample": false
+  },
+  {
+    "id": "auto-sampath-3278189f35",
+    "merchantId": "sampath",
+    "title": "The Grand Hotel – 25% off",
+    "description": "Enjoy 25% Discount The Grand Hotel",
+    "kind": "percent",
+    "discountPercent": 25,
+    "bankIds": [
+      "sampath"
+    ],
+    "merchantIds": [],
+    "channel": [
+      "in_store"
+    ],
+    "category": "travel",
+    "validFrom": null,
+    "validUntil": null,
+    "sourceUrl": "https://www.sampath.lk/sampath-cards/credit-card-offer?firstTab=hotels",
+    "lastVerified": "2026-12-03",
+    "terms": "Imported automatically from the official page. Check it before you buy.",
+    "isSample": false
+  },
+  {
+    "id": "auto-sampath-ec4681d2e2",
+    "merchantId": "sampath",
+    "title": "Emperor’s Wok - Hilton Colombo – 25% off",
+    "description": "Enjoy 25% Discount Emperor’s Wok - Hilton Colombo",
+    "kind": "percent",
+    "discountPercent": 25,
+    "bankIds": [
+      "sampath"
+    ],
+    "merchantIds": [],
+    "channel": [
+      "in_store"
+    ],
+    "category": "other",
+    "validFrom": null,
+    "validUntil": null,
+    "sourceUrl": "https://www.sampath.lk/sampath-cards/credit-card-offer?firstTab=hotels",
+    "lastVerified": "2026-12-03",
+    "terms": "Imported automatically from the official page. Check it before you buy.",
+    "isSample": false
+  },
+  {
+    "id": "auto-sampath-0ac959a394",
+    "merchantId": "sampath",
+    "title": "Spar Supermarket – 15% off",
+    "description": "15% Discount on Hamper Purchase SPAR Supermarket",
+    "kind": "percent",
+    "discountPercent": 15,
+    "bankIds": [
+      "sampath"
+    ],
+    "merchantIds": [
+      "spar"
+    ],
+    "channel": [
+      "in_store"
+    ],
+    "category": "groceries",
+    "validFrom": null,
+    "validUntil": null,
+    "sourceUrl": "https://www.sampath.lk/sampath-cards/credit-card-offer?firstTab=hotels",
+    "lastVerified": "2026-12-03",
+    "terms": "Imported automatically from the official page. Check it before you buy.",
+    "isSample": false
+  },
+  {
+    "id": "auto-sampath-7f3a872e73",
+    "merchantId": "sampath",
+    "title": "Anantaya Resort and Spa Passikuda – 40% off",
+    "description": "Up to 40% Discount Anantaya Resort and Spa Passikuda",
+    "kind": "percent",
+    "discountPercent": 40,
+    "bankIds": [
+      "sampath"
+    ],
+    "merchantIds": [],
+    "channel": [
+      "in_store"
+    ],
+    "category": "travel",
+    "validFrom": null,
+    "validUntil": null,
+    "sourceUrl": "https://www.sampath.lk/sampath-cards/credit-card-offer?firstTab=hotels",
+    "lastVerified": "2026-12-03",
+    "terms": "Imported automatically from the official page. Check it before you buy.",
+    "isSample": false
+  },
+  {
+    "id": "auto-sampath-a87ffe7a6f",
+    "merchantId": "sampath",
+    "title": "Anantaya Resort and Spa Chilaw – 40% off",
+    "description": "Up to 40% Discount Anantaya Resort and Spa Chilaw",
+    "kind": "percent",
+    "discountPercent": 40,
+    "bankIds": [
+      "sampath"
+    ],
+    "merchantIds": [],
+    "channel": [
+      "in_store"
+    ],
+    "category": "travel",
+    "validFrom": null,
+    "validUntil": null,
+    "sourceUrl": "https://www.sampath.lk/sampath-cards/credit-card-offer?firstTab=hotels",
+    "lastVerified": "2026-12-03",
+    "terms": "Imported automatically from the official page. Check it before you buy.",
+    "isSample": false
+  },
+  {
+    "id": "auto-sampath-d8a3d31f6c",
+    "merchantId": "sampath",
+    "title": "Royal Beach Hotel Hikkaduwa – 40% off",
+    "description": "40% Discount Royal Beach Hotel Hikkaduwa",
+    "kind": "percent",
+    "discountPercent": 40,
+    "bankIds": [
+      "sampath"
+    ],
+    "merchantIds": [],
+    "channel": [
+      "in_store"
+    ],
+    "category": "travel",
+    "validFrom": null,
+    "validUntil": null,
+    "sourceUrl": "https://www.sampath.lk/sampath-cards/credit-card-offer?firstTab=hotels",
+    "lastVerified": "2026-12-03",
+    "terms": "Imported automatically from the official page. Check it before you buy.",
+    "isSample": false
+  },
+  {
+    "id": "auto-sampath-fadc31abf0",
+    "merchantId": "sampath",
+    "title": "Spar Supermarket – 25% off",
+    "description": "25% Discount SPAR Supermarket",
+    "kind": "percent",
+    "discountPercent": 25,
+    "bankIds": [
+      "sampath"
+    ],
+    "merchantIds": [
+      "spar"
+    ],
+    "channel": [
+      "in_store"
+    ],
+    "category": "groceries",
+    "validFrom": null,
+    "validUntil": null,
+    "sourceUrl": "https://www.sampath.lk/sampath-cards/credit-card-offer?firstTab=hotels",
+    "lastVerified": "2026-12-03",
+    "terms": "Imported automatically from the official page. Check it before you buy.",
+    "isSample": false
+  },
+  {
+    "id": "auto-sampath-3e74e59afa",
+    "merchantId": "sampath",
+    "title": "Laugfs Supermarkets – 20% off",
+    "description": "20% Discount LAUGFS Supermarkets",
+    "kind": "percent",
+    "discountPercent": 20,
+    "bankIds": [
+      "sampath"
+    ],
+    "merchantIds": [
+      "laugfs-supermarket"
+    ],
+    "channel": [
+      "in_store"
+    ],
+    "category": "groceries",
+    "validFrom": null,
+    "validUntil": null,
+    "sourceUrl": "https://www.sampath.lk/sampath-cards/credit-card-offer?firstTab=hotels",
+    "lastVerified": "2026-12-03",
+    "terms": "Imported automatically from the official page. Check it before you buy.",
+    "isSample": false
+  },
+  {
+    "id": "auto-sampath-45ac8471ee",
+    "merchantId": "sampath",
+    "title": "Cargills Food City – 10% off",
+    "description": "10% Discount Cargills Food City",
+    "kind": "percent",
+    "discountPercent": 10,
+    "bankIds": [
+      "sampath"
+    ],
+    "merchantIds": [
+      "cargills-food-city"
+    ],
+    "channel": [
+      "in_store"
+    ],
+    "category": "groceries",
+    "validFrom": null,
+    "validUntil": null,
+    "sourceUrl": "https://www.sampath.lk/sampath-cards/credit-card-offer?firstTab=hotels",
+    "lastVerified": "2026-12-03",
+    "terms": "Imported automatically from the official page. Check it before you buy.",
+    "isSample": false
+  },
+  {
+    "id": "auto-sampath-68decb638f",
+    "merchantId": "sampath",
+    "title": "The Grand Hotel – 20% off",
+    "description": "Enjoy 20% Discount The Grand Hotel",
+    "kind": "percent",
+    "discountPercent": 20,
+    "bankIds": [
+      "sampath"
+    ],
+    "merchantIds": [],
+    "channel": [
+      "in_store"
+    ],
+    "category": "travel",
+    "validFrom": null,
+    "validUntil": null,
+    "sourceUrl": "https://www.sampath.lk/sampath-cards/credit-card-offer?firstTab=hotels",
+    "lastVerified": "2026-12-03",
+    "terms": "Imported automatically from the official page. Check it before you buy.",
+    "isSample": false
+  },
+  {
+    "id": "auto-sampath-729bc5869d",
+    "merchantId": "sampath",
+    "title": "Softlogic Glomark – 25% off",
+    "description": "25% Discount Softlogic GLOMARK",
+    "kind": "percent",
+    "discountPercent": 25,
+    "bankIds": [
+      "sampath"
+    ],
+    "merchantIds": [
+      "softlogic",
+      "glomark"
+    ],
+    "channel": [
+      "in_store"
+    ],
+    "category": "groceries",
+    "validFrom": null,
+    "validUntil": null,
+    "sourceUrl": "https://www.sampath.lk/sampath-cards/credit-card-offer?firstTab=hotels",
+    "lastVerified": "2026-12-03",
+    "terms": "Imported automatically from the official page. Check it before you buy.",
+    "isSample": false
+  },
+  {
+    "id": "auto-sampath-f1436e6572",
+    "merchantId": "sampath",
+    "title": "Mzion Hotel Weligama – 25% off",
+    "description": "25% Discount Mzion Hotel Weligama",
+    "kind": "percent",
+    "discountPercent": 25,
+    "bankIds": [
+      "sampath"
+    ],
+    "merchantIds": [],
+    "channel": [
+      "in_store"
+    ],
+    "category": "travel",
+    "validFrom": null,
+    "validUntil": null,
+    "sourceUrl": "https://www.sampath.lk/sampath-cards/credit-card-offer?firstTab=hotels",
+    "lastVerified": "2026-12-03",
+    "terms": "Imported automatically from the official page. Check it before you buy.",
+    "isSample": false
+  },
+  {
+    "id": "auto-sampath-ebc53affa6",
+    "merchantId": "sampath",
+    "title": "Hotel Sudu Araliya – 40% off",
+    "description": "40% Discount Hotel Sudu Araliya",
+    "kind": "percent",
+    "discountPercent": 40,
+    "bankIds": [
+      "sampath"
+    ],
+    "merchantIds": [],
+    "channel": [
+      "in_store"
+    ],
+    "category": "travel",
+    "validFrom": null,
+    "validUntil": null,
+    "sourceUrl": "https://www.sampath.lk/sampath-cards/credit-card-offer?firstTab=hotels",
+    "lastVerified": "2026-12-03",
+    "terms": "Imported automatically from the official page. Check it before you buy.",
+    "isSample": false
+  },
+  {
+    "id": "auto-sampath-f0dd7deb76",
+    "merchantId": "sampath",
+    "title": "Sigiriya King's Resort By Araliya Home – 35% off",
+    "description": "35% Discount Sigiriya King's Resort By Araliya Home",
+    "kind": "percent",
+    "discountPercent": 35,
+    "bankIds": [
+      "sampath"
+    ],
+    "merchantIds": [],
+    "channel": [
+      "in_store"
+    ],
+    "category": "travel",
+    "validFrom": null,
+    "validUntil": null,
+    "sourceUrl": "https://www.sampath.lk/sampath-cards/credit-card-offer?firstTab=hotels",
+    "lastVerified": "2026-12-03",
+    "terms": "Imported automatically from the official page. Check it before you buy.",
+    "isSample": false
+  },
+  {
+    "id": "auto-sampath-c07020b345",
+    "merchantId": "sampath",
+    "title": "Araliya Red – 30% off",
+    "description": "30% Discount Araliya Red",
+    "kind": "percent",
+    "discountPercent": 30,
+    "bankIds": [
+      "sampath"
+    ],
+    "merchantIds": [],
+    "channel": [
+      "in_store"
+    ],
+    "category": "other",
+    "validFrom": null,
+    "validUntil": null,
+    "sourceUrl": "https://www.sampath.lk/sampath-cards/credit-card-offer?firstTab=hotels",
+    "lastVerified": "2026-12-03",
+    "terms": "Imported automatically from the official page. Check it before you buy.",
+    "isSample": false
+  },
+  {
+    "id": "auto-sampath-10166ccd52",
+    "merchantId": "sampath",
+    "title": "Araliya Green Hills – 30% off",
+    "description": "30% Discount Araliya Green Hills",
+    "kind": "percent",
+    "discountPercent": 30,
+    "bankIds": [
+      "sampath"
+    ],
+    "merchantIds": [],
+    "channel": [
+      "in_store"
+    ],
+    "category": "other",
+    "validFrom": null,
+    "validUntil": null,
+    "sourceUrl": "https://www.sampath.lk/sampath-cards/credit-card-offer?firstTab=hotels",
+    "lastVerified": "2026-12-03",
+    "terms": "Imported automatically from the official page. Check it before you buy.",
+    "isSample": false
+  },
+  {
+    "id": "auto-dfcc-9930604783",
+    "merchantId": "dfcc",
+    "title": "Dfcc Bank PLC – 0% instalments",
+    "description": "0% Easy Payment Plans",
+    "kind": "other",
+    "bankIds": [
+      "dfcc"
+    ],
+    "merchantIds": [],
+    "channel": [
+      "in_store"
+    ],
+    "category": "groceries",
+    "validFrom": null,
+    "validUntil": null,
+    "sourceUrl": "https://www.dfcc.lk/personal/dfcc-aloka-offers",
+    "lastVerified": "2026-12-03",
+    "terms": "Imported automatically from the official page. Check it before you buy.",
+    "isSample": false
+  },
+  {
+    "id": "auto-sampath-57622a8906",
+    "merchantId": "sampath",
+    "title": "Oceanfront Condos – 20% off",
+    "description": "20% Discount at Ocean Front Condos, Nilaveli for Sampath Mastercard, Visa Credit Cardholders and Sampath Bank American Express® Platinum Ultramiles Credit Cardmember",
+    "kind": "percent",
+    "discountPercent": 20,
+    "bankIds": [
+      "sampath"
     ],
     "merchantIds": [],
     "cardTypes": [
@@ -3079,16 +3780,931 @@
     "channel": [
       "in_store"
     ],
-    "category": "fashion",
-    "validFrom": "2026-11-15",
-    "validUntil": "2026-12-31",
-    "sourceUrl": "https://www.unionb.com/offer-category/jewellery-watches/",
+    "category": "other",
+    "validFrom": null,
+    "validUntil": "2027-03-31",
+    "sourceUrl": "https://www.sampath.lk/sampath-cards/credit-card-offer/3839",
     "lastVerified": "2026-12-03",
     "terms": "Imported automatically from the official page. Check it before you buy.",
     "isSample": false
   },
   {
-    "id": "auto-union-bank-38669ca564",
+    "id": "auto-sampath-f42e6e1f70",
+    "merchantId": "sampath",
+    "title": "Welcombe Regency Hotel (Pvt) Ltd – 42% off",
+    "description": "Up to 42% Discount on double and triple room bookings on bed and breakfast, half board and full board at Breeze Pasikudah for Sampath Mastercard and Visa Credit/Debit Cardholders.",
+    "kind": "percent",
+    "discountPercent": 42,
+    "bankIds": [
+      "sampath"
+    ],
+    "merchantIds": [],
+    "cardTypes": [
+      "debit"
+    ],
+    "channel": [
+      "in_store"
+    ],
+    "category": "travel",
+    "validFrom": null,
+    "validUntil": "2026-12-17",
+    "sourceUrl": "https://www.sampath.lk/sampath-cards/credit-card-offer/3835",
+    "lastVerified": "2026-12-03",
+    "terms": "Imported automatically from the official page. Check it before you buy.",
+    "isSample": false
+  },
+  {
+    "id": "auto-sampath-2a29d2f5c1",
+    "merchantId": "sampath",
+    "title": "Palliyaguruge Jewellers (Pvt) Ltd – 0% instalments up to 12 months",
+    "description": "Up to 12 months 0% Instalment Plans at Palliyaguruge Jewellers outlets for all Sampath Mastercard & Visa Credit Cardholders.",
+    "kind": "emi",
+    "emiMonths": 12,
+    "bankIds": [
+      "sampath"
+    ],
+    "merchantIds": [],
+    "cardTypes": [
+      "credit"
+    ],
+    "channel": [
+      "in_store"
+    ],
+    "category": "other",
+    "validFrom": null,
+    "validUntil": "2026-12-31",
+    "sourceUrl": "https://www.sampath.lk/sampath-cards/credit-card-offer/3829",
+    "lastVerified": "2026-12-03",
+    "terms": "Imported automatically from the official page. Check it before you buy.",
+    "isSample": false
+  },
+  {
+    "id": "auto-sampath-94ea4157f6",
+    "merchantId": "sampath",
+    "title": "Fresh Harvest (Private) Limited – 20% off",
+    "description": "Enjoy 20% Discount on Dine in at Maalu by Fresh Harvest & Online Orders",
+    "kind": "percent",
+    "discountPercent": 20,
+    "bankIds": [
+      "sampath"
+    ],
+    "merchantIds": [],
+    "cardTypes": [
+      "credit"
+    ],
+    "channel": [
+      "online"
+    ],
+    "category": "other",
+    "validFrom": "2026-12-01",
+    "validUntil": "2026-12-31",
+    "sourceUrl": "https://www.sampath.lk/sampath-cards/credit-card-offer/3822",
+    "lastVerified": "2026-12-03",
+    "terms": "Imported automatically from the official page. Check it before you buy.",
+    "isSample": false
+  },
+  {
+    "id": "auto-sampath-0f2d54e474",
+    "merchantId": "sampath",
+    "title": "Nuwara Eliya Hotels Co PLC – 25% off",
+    "description": "Enjoy 25% Discount on Bed & Breakfast, Half Board and Full Board stays at Grand Hotel Nuwara Eliya",
+    "kind": "percent",
+    "discountPercent": 25,
+    "bankIds": [
+      "sampath"
+    ],
+    "merchantIds": [],
+    "cardTypes": [
+      "credit"
+    ],
+    "channel": [
+      "in_store"
+    ],
+    "category": "travel",
+    "validFrom": "2026-12-01",
+    "validUntil": "2026-12-19",
+    "sourceUrl": "https://www.sampath.lk/sampath-cards/credit-card-offer/3821",
+    "lastVerified": "2026-12-03",
+    "terms": "Imported automatically from the official page. Check it before you buy.",
+    "isSample": false
+  },
+  {
+    "id": "auto-peoples-bank-7ac5a48b38",
+    "merchantId": "peoples-bank",
+    "title": "Information – 20% off",
+    "description": "Sri Lankan Airlines – Black Friday- 20% Off – Credit",
+    "kind": "percent",
+    "discountPercent": 20,
+    "bankIds": [
+      "peoples-bank"
+    ],
+    "merchantIds": [],
+    "days": [
+      "fri"
+    ],
+    "channel": [
+      "in_store"
+    ],
+    "category": "travel",
+    "validFrom": "2026-11-26",
+    "validUntil": "2027-11-15",
+    "sourceUrl": "https://www.peoplesbank.lk/promotion/srilankan-airlines-valentines-day-offer/",
+    "lastVerified": "2026-12-03",
+    "terms": "Imported automatically from the official page. Check it before you buy.",
+    "isSample": false
+  },
+  {
+    "id": "auto-sampath-3a357470ce",
+    "merchantId": "sampath",
+    "title": "Hilton Colombo – 25% off",
+    "description": "Enjoy 25% Discount on dine in at Emperor’s Wok - Hilton Colombo",
+    "kind": "percent",
+    "discountPercent": 25,
+    "bankIds": [
+      "sampath"
+    ],
+    "merchantIds": [],
+    "cardTypes": [
+      "credit"
+    ],
+    "channel": [
+      "in_store"
+    ],
+    "category": "other",
+    "validFrom": "2026-12-01",
+    "validUntil": "2026-12-30",
+    "sourceUrl": "https://www.sampath.lk/sampath-cards/credit-card-offer/3820",
+    "lastVerified": "2026-12-03",
+    "terms": "Imported automatically from the official page. Check it before you buy.",
+    "isSample": false
+  },
+  {
+    "id": "auto-amana-bank-988be1faed",
+    "merchantId": "amana-bank",
+    "title": "Glomark – 15% off",
+    "description": "15% Off on the Total Bill (Min.Bill Value – 7,500/- Maximum Discount – 4,000/-), 5 Units/KG per Product for Amana Bank Debit Card Holders.",
+    "kind": "percent",
+    "discountPercent": 15,
+    "bankIds": [
+      "amana-bank"
+    ],
+    "merchantIds": [
+      "glomark"
+    ],
+    "cardTypes": [
+      "debit"
+    ],
+    "days": [
+      "wed"
+    ],
+    "channel": [
+      "online",
+      "in_store"
+    ],
+    "category": "groceries",
+    "validFrom": null,
+    "validUntil": null,
+    "sourceUrl": "https://www.amanabank.lk/personal/services/visa-debit-card/offers/supermarket.html",
+    "lastVerified": "2026-12-03",
+    "terms": "Imported automatically from the official page. Check it before you buy.",
+    "isSample": false
+  },
+  {
+    "id": "auto-sampath-f80dfeed4a",
+    "merchantId": "sampath",
+    "title": "Spar SL (Pvt) Limited – 15% off",
+    "description": "15% Discount on Hamper purchase at all SPAR Supermarket outlets for all Sampath Mastercard and Visa Corporate & Business Credit Cardholders.",
+    "kind": "percent",
+    "discountPercent": 15,
+    "bankIds": [
+      "sampath"
+    ],
+    "merchantIds": [
+      "spar"
+    ],
+    "cardTypes": [
+      "credit"
+    ],
+    "channel": [
+      "in_store"
+    ],
+    "category": "groceries",
+    "validFrom": "2026-12-01",
+    "validUntil": "2026-12-31",
+    "sourceUrl": "https://www.sampath.lk/sampath-cards/credit-card-offer/3817",
+    "lastVerified": "2026-12-03",
+    "terms": "Imported automatically from the official page. Check it before you buy.",
+    "isSample": false
+  },
+  {
+    "id": "auto-amana-bank-c16493bc13",
+    "merchantId": "amana-bank",
+    "title": "MediHelp – 25% off",
+    "description": "25% discount on Health Check Packages",
+    "kind": "percent",
+    "discountPercent": 25,
+    "bankIds": [
+      "amana-bank"
+    ],
+    "merchantIds": [],
+    "channel": [
+      "in_store"
+    ],
+    "category": "health",
+    "validFrom": null,
+    "validUntil": null,
+    "sourceUrl": "https://www.amanabank.lk/personal/services/visa-debit-card/offers/healthcare-and-wellness.html",
+    "lastVerified": "2026-12-03",
+    "terms": "Imported automatically from the official page. Check it before you buy.",
+    "isSample": false
+  },
+  {
+    "id": "auto-sampath-ee3fd60fce",
+    "merchantId": "sampath",
+    "title": "PickMe – 20% off",
+    "description": "Offer: 20% Discount for PickMe Pass Users on PickMe Food Every Tuesday for all Sampath Mastercard & Visa Credit and Debit Cardholders",
+    "kind": "percent",
+    "discountPercent": 20,
+    "minSpendLKR": 2000,
+    "maxDiscountLKR": 1000,
+    "bankIds": [
+      "sampath"
+    ],
+    "merchantIds": [
+      "pickme-food"
+    ],
+    "cardTypes": [
+      "debit"
+    ],
+    "days": [
+      "tue"
+    ],
+    "channel": [
+      "online"
+    ],
+    "category": "food",
+    "validFrom": "2026-11-24",
+    "validUntil": "2026-12-29",
+    "sourceUrl": "https://www.sampath.lk/sampath-cards/credit-card-offer/3814",
+    "lastVerified": "2026-12-03",
+    "terms": "Imported automatically from the official page. Check it before you buy.",
+    "isSample": false
+  },
+  {
+    "id": "auto-ndb-e2a9ac6ec6",
+    "merchantId": "ndb",
+    "title": "Privilege Weekend – 20% off",
+    "description": "## 20% Savings on the Total Bill for Credit Card Holders",
+    "kind": "percent",
+    "discountPercent": 20,
+    "bankIds": [
+      "ndb"
+    ],
+    "merchantIds": [],
+    "cardTypes": [
+      "credit",
+      "debit"
+    ],
+    "days": [
+      "sat",
+      "sun"
+    ],
+    "channel": [
+      "in_store"
+    ],
+    "category": "food",
+    "validFrom": null,
+    "validUntil": "2026-12-31",
+    "sourceUrl": "https://www.ndbbank.com/si/cards/card-offers",
+    "lastVerified": "2026-12-03",
+    "terms": "Imported automatically from the official page. Check it before you buy.",
+    "isSample": false
+  },
+  {
+    "id": "auto-amana-bank-40737b7bc0",
+    "merchantId": "amana-bank",
+    "title": "Museum OF ICE Cream – 15% off",
+    "description": "15% off Museum of Ice Cream Singapore tickets when you buy 4 tickets and more",
+    "kind": "percent",
+    "discountPercent": 15,
+    "bankIds": [
+      "amana-bank"
+    ],
+    "merchantIds": [],
+    "channel": [
+      "in_store"
+    ],
+    "category": "other",
+    "validFrom": null,
+    "validUntil": null,
+    "sourceUrl": "https://www.amanabank.lk/personal/services/visa-debit-card/offers/visa.html",
+    "lastVerified": "2026-12-03",
+    "terms": "Imported automatically from the official page. Check it before you buy.",
+    "isSample": false
+  },
+  {
+    "id": "auto-sampath-30e184d9f8",
+    "merchantId": "sampath",
+    "title": "Sun Siyam Pasikudah – 35% off",
+    "description": "35% Discount on double room & triple room bookings on bed Breakfast,half board and full board basis at Sun Siyam Pasikudah for Sampath Mastercard, Visa Credit/Debit Cardholders.",
+    "kind": "percent",
+    "discountPercent": 35,
+    "bankIds": [
+      "sampath"
+    ],
+    "merchantIds": [],
+    "cardTypes": [
+      "debit"
+    ],
+    "channel": [
+      "in_store"
+    ],
+    "category": "other",
+    "validFrom": null,
+    "validUntil": "2027-01-31",
+    "sourceUrl": "https://www.sampath.lk/sampath-cards/credit-card-offer/3793",
+    "lastVerified": "2026-12-03",
+    "terms": "Imported automatically from the official page. Check it before you buy.",
+    "isSample": false
+  },
+  {
+    "id": "auto-sampath-5253f791ce",
+    "merchantId": "sampath",
+    "title": "Sigiriya Jungles Resort & Spa – 30% off",
+    "description": "Up to 30% discount on double & triple room bookings on half board and full board basis stays at at Sigiriya Jungles for Sampath Bank Mastercard, Visa Credit Cardholders and Sampath Bank American Expresss® Platinum Ultramiles Credit Cardmembers",
+    "kind": "percent",
+    "discountPercent": 30,
+    "bankIds": [
+      "sampath"
+    ],
+    "merchantIds": [],
+    "cardTypes": [
+      "credit"
+    ],
+    "channel": [
+      "in_store"
+    ],
+    "category": "travel",
+    "validFrom": "2026-12-20",
+    "validUntil": "2026-12-31",
+    "sourceUrl": "https://www.sampath.lk/sampath-cards/credit-card-offer/3792",
+    "lastVerified": "2026-12-03",
+    "terms": "Imported automatically from the official page. Check it before you buy.",
+    "isSample": false
+  },
+  {
+    "id": "auto-sampath-110d0155a4",
+    "merchantId": "sampath",
+    "title": "Findmyfare – 40% off",
+    "description": "Up to 40% Discount on double and triple room bookings on bed and breakfast, half board & full board basis stays at Anantaya Resort and Spa Passikuda for Sampath Mastercard, Visa Credit/Debit Cardholders and Sampath Bank American Express® Platinum Ultramiles Credit Cardmembers.",
+    "kind": "percent",
+    "discountPercent": 40,
+    "bankIds": [
+      "sampath"
+    ],
+    "merchantIds": [],
+    "cardTypes": [
+      "credit",
+      "debit"
+    ],
+    "days": [
+      "thu",
+      "sun"
+    ],
+    "channel": [
+      "in_store"
+    ],
+    "category": "travel",
+    "validFrom": null,
+    "validUntil": "2026-12-31",
+    "sourceUrl": "https://www.sampath.lk/sampath-cards/credit-card-offer/3791",
+    "lastVerified": "2026-12-03",
+    "terms": "Imported automatically from the official page. Check it before you buy.",
+    "isSample": false
+  },
+  {
+    "id": "auto-sampath-cd99e9797c",
+    "merchantId": "sampath",
+    "title": "Royal Beach Hotel – 40% off",
+    "description": "40% Discount on double & triple room bookings on bed and breakfast, half board and full board basis stays at Royal Beach Hotel, Hikkaduwa for all Sampath Mastercard, Visa Credit Cardholders and Sampath Bank American Express Platinum Ultramiles Credit Cardmembers.",
+    "kind": "percent",
+    "discountPercent": 40,
+    "bankIds": [
+      "sampath"
+    ],
+    "merchantIds": [],
+    "cardTypes": [
+      "credit",
+      "debit"
+    ],
+    "channel": [
+      "in_store"
+    ],
+    "category": "travel",
+    "validFrom": "2026-12-01",
+    "validUntil": "2027-03-31",
+    "sourceUrl": "https://www.sampath.lk/sampath-cards/credit-card-offer/3721",
+    "lastVerified": "2026-12-03",
+    "terms": "Imported automatically from the official page. Check it before you buy.",
+    "isSample": false
+  },
+  {
+    "id": "auto-sampath-61a3097ea3",
+    "merchantId": "sampath",
+    "title": "Dufry - SRI Lanka Duty Free – 15% off",
+    "description": "15% Discount on non-promotional items available at Arrival and Departure shops of DUFRY - SRI LANKA DUTY FREE at Bandaranaike International Airport (BIA) for all Sampath Mastercard, Visa Credit Cardholders, Sampath Bank American Express Platinum Ultramiles Credit Cardmembers…",
+    "kind": "percent",
+    "discountPercent": 15,
+    "bankIds": [
+      "sampath"
+    ],
+    "merchantIds": [],
+    "cardTypes": [
+      "credit"
+    ],
+    "channel": [
+      "in_store"
+    ],
+    "category": "other",
+    "validFrom": null,
+    "validUntil": "2026-12-31",
+    "sourceUrl": "https://www.sampath.lk/sampath-cards/credit-card-offer/3695",
+    "lastVerified": "2026-12-03",
+    "terms": "Imported automatically from the official page. Check it before you buy.",
+    "isSample": false
+  },
+  {
+    "id": "auto-sampath-5ca44b5317",
+    "merchantId": "sampath",
+    "title": "Spar SL (Pvt) Limited – 25% off",
+    "description": "25% Discount on TOTAL BILL at all SPAR Supermarket outlets for all Sampath Mastercard and Visa Credit Cardholders.",
+    "kind": "percent",
+    "discountPercent": 25,
+    "minSpendLKR": 10000,
+    "bankIds": [
+      "sampath"
+    ],
+    "merchantIds": [
+      "spar"
+    ],
+    "cardTypes": [
+      "credit"
+    ],
+    "channel": [
+      "online",
+      "in_store"
+    ],
+    "category": "groceries",
+    "validFrom": null,
+    "validUntil": "2026-12-31",
+    "sourceUrl": "https://www.sampath.lk/sampath-cards/credit-card-offer/3737",
+    "lastVerified": "2026-12-03",
+    "terms": "Imported automatically from the official page. Check it before you buy.",
+    "isSample": false
+  },
+  {
+    "id": "auto-sampath-154c9014b9",
+    "merchantId": "sampath",
+    "title": "Laugfs Supermarkets (Pvt) Limited – 20% off",
+    "description": "20% OFF on TOTAL BILL at all LAUGFS Supermarkets for all Sampath Mastercard & Visa Credit Cardholders",
+    "kind": "percent",
+    "discountPercent": 20,
+    "minSpendLKR": 7500,
+    "bankIds": [
+      "sampath"
+    ],
+    "merchantIds": [
+      "laugfs-supermarket"
+    ],
+    "cardTypes": [
+      "credit"
+    ],
+    "channel": [
+      "in_store"
+    ],
+    "category": "groceries",
+    "validFrom": "2026-04-30",
+    "validUntil": "2026-12-30",
+    "sourceUrl": "https://www.sampath.lk/sampath-cards/credit-card-offer/3746",
+    "lastVerified": "2026-12-03",
+    "terms": "Imported automatically from the official page. Check it before you buy.",
+    "isSample": false
+  },
+  {
+    "id": "auto-ndb-3440cd523a",
+    "merchantId": "ndb",
+    "title": "PickMe Pass – 20% off",
+    "description": "## 20% Savings on Credit & 15% Savings on Debit Cards",
+    "kind": "percent",
+    "discountPercent": 20,
+    "bankIds": [
+      "ndb"
+    ],
+    "merchantIds": [
+      "pickme-food"
+    ],
+    "cardTypes": [
+      "credit",
+      "debit"
+    ],
+    "channel": [
+      "in_store"
+    ],
+    "category": "other",
+    "validFrom": null,
+    "validUntil": "2026-12-31",
+    "sourceUrl": "https://www.ndbbank.com/cards/card-offers/online-stores",
+    "lastVerified": "2026-12-03",
+    "terms": "Imported automatically from the official page. Check it before you buy.",
+    "isSample": false
+  },
+  {
+    "id": "auto-sampath-8a120f9c06",
+    "merchantId": "sampath",
+    "title": "Cargills Retail (Pvt) Ltd – 10% off",
+    "description": "10% Discount on the TOTAL BILL at all Cargills Food City outlets for all Sampath Mastercard & Visa Credit Cardholders.",
+    "kind": "percent",
+    "discountPercent": 10,
+    "minSpendLKR": 5000,
+    "maxDiscountLKR": 2000,
+    "bankIds": [
+      "sampath"
+    ],
+    "merchantIds": [],
+    "cardTypes": [
+      "credit"
+    ],
+    "channel": [
+      "in_store"
+    ],
+    "category": "groceries",
+    "validFrom": "2026-12-11",
+    "validUntil": "2026-12-20",
+    "sourceUrl": "https://www.sampath.lk/sampath-cards/credit-card-offer/3743",
+    "lastVerified": "2026-12-03",
+    "terms": "Imported automatically from the official page. Check it before you buy.",
+    "isSample": false
+  },
+  {
+    "id": "auto-sampath-887d86b89e",
+    "merchantId": "sampath",
+    "title": "Nuwara Eliya Hotels Co PLC – 20% off",
+    "description": "Enjoy 20% Discount on Bed & Breakfast, Half Board and Full Board stays at Grand Hotel Nuwara Eliya",
+    "kind": "percent",
+    "discountPercent": 20,
+    "bankIds": [
+      "sampath"
+    ],
+    "merchantIds": [],
+    "cardTypes": [
+      "credit"
+    ],
+    "channel": [
+      "in_store"
+    ],
+    "category": "travel",
+    "validFrom": "2026-11-01",
+    "validUntil": "2026-12-19",
+    "sourceUrl": "https://www.sampath.lk/sampath-cards/credit-card-offer/3749",
+    "lastVerified": "2026-12-03",
+    "terms": "Imported automatically from the official page. Check it before you buy.",
+    "isSample": false
+  },
+  {
+    "id": "auto-sampath-58cf0ad5ab",
+    "merchantId": "sampath",
+    "title": "Softlogic Supermarkets (Pvt) Ltd – 25% off",
+    "description": "25% Discount on TOTAL BILL at Softlogic GLOMARK for all Sampath Credit Cardholders.",
+    "kind": "percent",
+    "discountPercent": 25,
+    "minSpendLKR": 7500,
+    "bankIds": [
+      "sampath"
+    ],
+    "merchantIds": [
+      "softlogic"
+    ],
+    "cardTypes": [
+      "credit"
+    ],
+    "channel": [
+      "in_store"
+    ],
+    "category": "groceries",
+    "validFrom": null,
+    "validUntil": "2026-12-28",
+    "sourceUrl": "https://www.sampath.lk/sampath-cards/credit-card-offer/3740",
+    "lastVerified": "2026-12-03",
+    "terms": "Imported automatically from the official page. Check it before you buy.",
+    "isSample": false
+  },
+  {
+    "id": "auto-sampath-0ff6f55adf",
+    "merchantId": "sampath",
+    "title": "Mzion Hotel – 25% off",
+    "description": "25% Discount on double room bookings on bed breakfast and Half board at Mzion Hotel Weligama for Sampath Mastercard and Visa Credit Cardholders.",
+    "kind": "percent",
+    "discountPercent": 25,
+    "bankIds": [
+      "sampath"
+    ],
+    "merchantIds": [],
+    "cardTypes": [
+      "credit"
+    ],
+    "channel": [
+      "in_store"
+    ],
+    "category": "travel",
+    "validFrom": null,
+    "validUntil": "2026-12-10",
+    "sourceUrl": "https://www.sampath.lk/sampath-cards/credit-card-offer/3720",
+    "lastVerified": "2026-12-03",
+    "terms": "Imported automatically from the official page. Check it before you buy.",
+    "isSample": false
+  },
+  {
+    "id": "auto-sampath-c3e4bcbb12",
+    "merchantId": "sampath",
+    "title": "Hotel Sudu Araliya (Pvt) Ltd – 40% off",
+    "description": "40% Discount on double & triple room bookings on bed and breakfast, half board and full board at Sudu Araliya Hotel, Polonnaruwa for all Sampath Mastercard, Visa Credit Cardholders and Sampath Bank American Express® Platinum Ultramiles Credit Cardmembers.",
+    "kind": "percent",
+    "discountPercent": 40,
+    "bankIds": [
+      "sampath"
+    ],
+    "merchantIds": [],
+    "cardTypes": [
+      "credit"
+    ],
+    "channel": [
+      "in_store"
+    ],
+    "category": "travel",
+    "validFrom": "2026-12-20",
+    "validUntil": "2026-12-31",
+    "sourceUrl": "https://www.sampath.lk/sampath-cards/credit-card-offer/3706",
+    "lastVerified": "2026-12-03",
+    "terms": "Imported automatically from the official page. Check it before you buy.",
+    "isSample": false
+  },
+  {
+    "id": "auto-sampath-2731de74d1",
+    "merchantId": "sampath",
+    "title": "Aprota Villas – 25% off",
+    "description": "25% Discount on double & triple room bookings on half board & full board basis stays at Aprota Villas, Arugambay for Sampath Mastercard, Visa Credit & Debit Cardholders and Sampath Bank American Express Platinum Ultramiles Credit Cardmembers.",
+    "kind": "percent",
+    "discountPercent": 25,
+    "bankIds": [
+      "sampath"
+    ],
+    "merchantIds": [],
+    "cardTypes": [
+      "credit",
+      "debit"
+    ],
+    "channel": [
+      "in_store"
+    ],
+    "category": "other",
+    "validFrom": null,
+    "validUntil": "2026-12-20",
+    "sourceUrl": "https://www.sampath.lk/sampath-cards/credit-card-offer/3680",
+    "lastVerified": "2026-12-03",
+    "terms": "Imported automatically from the official page. Check it before you buy.",
+    "isSample": false
+  },
+  {
+    "id": "auto-sampath-b5ca361ec4",
+    "merchantId": "sampath",
+    "title": "Araliya Hotels & Resorts – 35% off",
+    "description": "35% Discount on double and triple room bookings on bed and breakfast, half board & full board at Sigiriya King's Resort By Araliya Home for all Sampath Mastercard, Visa Credit Cardholders and Sampath Bank American Express® Platinum Ultramiles Credit Cardmembers.",
+    "kind": "percent",
+    "discountPercent": 35,
+    "bankIds": [
+      "sampath"
+    ],
+    "merchantIds": [],
+    "cardTypes": [
+      "credit"
+    ],
+    "channel": [
+      "in_store"
+    ],
+    "category": "travel",
+    "validFrom": null,
+    "validUntil": "2026-12-19",
+    "sourceUrl": "https://www.sampath.lk/sampath-cards/credit-card-offer/3705",
+    "lastVerified": "2026-12-03",
+    "terms": "Imported automatically from the official page. Check it before you buy.",
+    "isSample": false
+  },
+  {
+    "id": "auto-sampath-6ef475c4a7",
+    "merchantId": "sampath",
+    "title": "Araliya Hotels & Resorts – 30% off",
+    "description": "30% Discount on double and triple room bookings on bed and breakfast, half board & full board at Araliya Red, Nuwara Eliya for all Sampath Mastercard, Visa Credit Cardholders and Sampath Bank American Express® Platinum Ultramiles Credit Cardmembers.",
+    "kind": "percent",
+    "discountPercent": 30,
+    "bankIds": [
+      "sampath"
+    ],
+    "merchantIds": [],
+    "cardTypes": [
+      "credit"
+    ],
+    "channel": [
+      "in_store"
+    ],
+    "category": "travel",
+    "validFrom": null,
+    "validUntil": "2026-12-19",
+    "sourceUrl": "https://www.sampath.lk/sampath-cards/credit-card-offer/3704",
+    "lastVerified": "2026-12-03",
+    "terms": "Imported automatically from the official page. Check it before you buy.",
+    "isSample": false
+  },
+  {
+    "id": "auto-sampath-3b92177695",
+    "merchantId": "sampath",
+    "title": "Araliya Beach Resort & Spa – 30% off",
+    "description": "30% Discount on double & triple room bookings on bed and breakfast, half board and full board stays at Araliya Beach Resot & Spa, Unawatuna for all Sampath Mastercard, Visa Credit Cardholders and Sampath Bank American Expres® Platinum Ultramiles Credit Cardmembers.",
+    "kind": "percent",
+    "discountPercent": 30,
+    "bankIds": [
+      "sampath"
+    ],
+    "merchantIds": [],
+    "cardTypes": [
+      "credit"
+    ],
+    "channel": [
+      "in_store"
+    ],
+    "category": "travel",
+    "validFrom": null,
+    "validUntil": "2026-12-19",
+    "sourceUrl": "https://www.sampath.lk/sampath-cards/credit-card-offer/3701",
+    "lastVerified": "2026-12-03",
+    "terms": "Imported automatically from the official page. Check it before you buy.",
+    "isSample": false
+  },
+  {
+    "id": "auto-sampath-037fa84033",
+    "merchantId": "sampath",
+    "title": "Artisan Diletto – 20% off",
+    "description": "Offer: 20% OFF on Dine in & Take away at Artisan Diletto Caffè for all Sampath Mastercard, Visa Credit & Debit Cardholders and Sampath Bank American Express® Platinum Ultramiles Credit Cardmembers",
+    "kind": "percent",
+    "discountPercent": 20,
+    "bankIds": [
+      "sampath"
+    ],
+    "merchantIds": [],
+    "cardTypes": [
+      "credit",
+      "debit"
+    ],
+    "channel": [
+      "in_store"
+    ],
+    "category": "food",
+    "validFrom": "2026-11-20",
+    "validUntil": "2026-12-31",
+    "sourceUrl": "https://www.sampath.lk/sampath-cards/credit-card-offer/3692",
+    "lastVerified": "2026-12-03",
+    "terms": "Imported automatically from the official page. Check it before you buy.",
+    "isSample": false
+  },
+  {
+    "id": "auto-sampath-8c05a47910",
+    "merchantId": "sampath",
+    "title": "Toyota Lanka – 70% off",
+    "description": "Up to 70% discount + 12 month 0% Extended Settlement Plan at Toyota Lanka for all Sampath Mastercard and Visa Credit Cardholders.",
+    "kind": "percent",
+    "discountPercent": 70,
+    "bankIds": [
+      "sampath"
+    ],
+    "merchantIds": [],
+    "cardTypes": [
+      "credit"
+    ],
+    "channel": [
+      "in_store"
+    ],
+    "category": "other",
+    "validFrom": null,
+    "validUntil": "2026-12-31",
+    "sourceUrl": "https://www.sampath.lk/sampath-cards/credit-card-offer/3683",
+    "lastVerified": "2026-12-03",
+    "terms": "Imported automatically from the official page. Check it before you buy.",
+    "isSample": false
+  },
+  {
+    "id": "auto-sampath-380978a62d",
+    "merchantId": "sampath",
+    "title": "David Pieris Leisure (PVT)Ltd – 25% off",
+    "description": "25% Off on standard tickets at SplashBay (Water park) @ Pearl Bay for Sampath Mastercard, Visa Credit Cardholders and Sampath Debit Cardholders.",
+    "kind": "percent",
+    "discountPercent": 25,
+    "bankIds": [
+      "sampath"
+    ],
+    "merchantIds": [],
+    "cardTypes": [
+      "credit",
+      "debit"
+    ],
+    "channel": [
+      "in_store"
+    ],
+    "category": "other",
+    "validFrom": null,
+    "validUntil": "2026-12-31",
+    "sourceUrl": "https://www.sampath.lk/sampath-cards/credit-card-offer/3677",
+    "lastVerified": "2026-12-03",
+    "terms": "Imported automatically from the official page. Check it before you buy.",
+    "isSample": false
+  },
+  {
+    "id": "auto-sampath-8f259ce18f",
+    "merchantId": "sampath",
+    "title": "Findmyfare – 20% off",
+    "description": "20% OFF + 12 months 0% Extended Settlement Plans on base fare for any Destination on Any Airline@ findmyfare.com for all Sampath Mastercard & Visa Credit Cardholders.",
+    "kind": "percent",
+    "discountPercent": 20,
+    "bankIds": [
+      "sampath"
+    ],
+    "merchantIds": [],
+    "cardTypes": [
+      "credit",
+      "debit"
+    ],
+    "channel": [
+      "online"
+    ],
+    "category": "travel",
+    "validFrom": "2026-12-31",
+    "validUntil": "2027-07-31",
+    "sourceUrl": "https://www.sampath.lk/sampath-cards/credit-card-offer/3686",
+    "lastVerified": "2026-12-03",
+    "terms": "Imported automatically from the official page. Check it before you buy.",
+    "isSample": false
+  },
+  {
+    "id": "auto-sampath-a3d1656fa2",
+    "merchantId": "sampath",
+    "title": "Galle Face Hotel – 20% off",
+    "description": "Offer: 20% OFF on Dine in at The Verandah, Travellers' Bar, 1864, Fire Beach, King of the Mambo and In...On the Green - Galle Face Hote l for all Sampath Mastercard, Visa Credit Cardholders and Sampath Bank American Express® Platinum Ultramiles Credit Cardmembers",
+    "kind": "percent",
+    "discountPercent": 20,
+    "bankIds": [
+      "sampath"
+    ],
+    "merchantIds": [],
+    "cardTypes": [
+      "credit"
+    ],
+    "channel": [
+      "in_store"
+    ],
+    "category": "food",
+    "validFrom": "2026-11-01",
+    "validUntil": "2026-12-30",
+    "sourceUrl": "https://www.sampath.lk/sampath-cards/credit-card-offer/3668",
+    "lastVerified": "2026-12-03",
+    "terms": "Imported automatically from the official page. Check it before you buy.",
+    "isSample": false
+  },
+  {
+    "id": "auto-sampath-beb4916c05",
+    "merchantId": "sampath",
+    "title": "Delizo – 15% off",
+    "description": "Offer 1: 15% OFF on Dine in & Take away at Delizo - Colombo 04 for all Sampath Mastercard, Visa Credit Cardholders and Sampath Bank American Express® Platinum Ultramiles Credit Cardmembers",
+    "kind": "percent",
+    "discountPercent": 15,
+    "bankIds": [
+      "sampath"
+    ],
+    "merchantIds": [],
+    "cardTypes": [
+      "credit",
+      "debit"
+    ],
+    "channel": [
+      "in_store"
+    ],
+    "category": "food",
+    "validFrom": "2026-11-05",
+    "validUntil": "2026-12-31",
+    "sourceUrl": "https://www.sampath.lk/sampath-cards/credit-card-offer/3543",
+    "lastVerified": "2026-12-03",
+    "terms": "Imported automatically from the official page. Check it before you buy.",
+    "isSample": false
+  },
+  {
+    "id": "auto-union-bank-70fced2237",
     "merchantId": "union-bank",
     "title": "Singhagiri – 0% instalments up to 24 months",
     "description": "Up to 24 months 0% installments at Singhagiri",
@@ -3101,108 +4717,21 @@
     "channel": [
       "in_store"
     ],
-    "category": "electronics",
-    "validFrom": "2026-11-01",
-    "validUntil": "2026-12-31",
-    "sourceUrl": "https://www.unionb.com/offer-category/household-electronics/",
-    "lastVerified": "2026-12-03",
-    "terms": "Imported automatically from the official page. Check it before you buy.",
-    "isSample": false
-  },
-  {
-    "id": "auto-union-bank-16789f8f9b",
-    "merchantId": "union-bank",
-    "title": "Softlogic, Softlogic Max & mysoftlogic.lk – 25% off",
-    "description": "Up to 25% off",
-    "kind": "percent",
-    "discountPercent": 25,
-    "bankIds": [
-      "union-bank"
-    ],
-    "merchantIds": [
-      "softlogic"
-    ],
-    "cardTypes": [
-      "credit"
-    ],
-    "channel": [
-      "in_store"
-    ],
     "category": "other",
-    "validFrom": "2026-11-01",
+    "validFrom": null,
     "validUntil": "2026-12-31",
-    "sourceUrl": "https://www.unionb.com/offer-category/e-commerce/",
+    "sourceUrl": "https://www.unionb.com/offer-category/instalment-plans/",
     "lastVerified": "2026-12-03",
     "terms": "Imported automatically from the official page. Check it before you buy.",
     "isSample": false
   },
   {
-    "id": "auto-sampath-b3adaff848",
+    "id": "auto-sampath-dfefa6fad6",
     "merchantId": "sampath",
-    "title": "Eligible Card Categories – 30% off",
-    "description": "Up to 30% Discount - Valid till 20th December 2026",
+    "title": "The Barnhouse – 20% off",
+    "description": "Offer: 20% OFF on A La Carte menu for Dine in at The Eatery by The Barnhouse - Panadura for all Sampath Mastercard, Visa Credit & Debit Cardholders and Sampath Bank American Express® Platinum Ultramiles Credit Cardmembers",
     "kind": "percent",
-    "discountPercent": 30,
-    "bankIds": [
-      "sampath",
-      "ntb"
-    ],
-    "merchantIds": [],
-    "cardTypes": [
-      "credit"
-    ],
-    "channel": [
-      "in_store"
-    ],
-    "category": "other",
-    "validFrom": "2026-12-20",
-    "validUntil": "2026-12-31",
-    "sourceUrl": "https://www.sampath.lk/sampath-cards/credit-card-offer/3792",
-    "lastVerified": "2026-12-03",
-    "terms": "Imported automatically from the official page. Check it before you buy.",
-    "isSample": false
-  },
-  {
-    "id": "auto-sampath-441b3fdade",
-    "merchantId": "sampath",
-    "title": "Eligible Card Categories – 40% off",
-    "description": "40% Discount on all room categories (from rack rate)",
-    "kind": "percent",
-    "discountPercent": 40,
-    "bankIds": [
-      "sampath",
-      "ntb"
-    ],
-    "merchantIds": [],
-    "cardTypes": [
-      "credit",
-      "debit"
-    ],
-    "days": [
-      "sat",
-      "sun",
-      "thu",
-      "fri"
-    ],
-    "channel": [
-      "in_store"
-    ],
-    "category": "travel",
-    "validFrom": "2026-12-31",
-    "validUntil": "2026-12-31",
-    "sourceUrl": "https://www.sampath.lk/sampath-cards/credit-card-offer/3791",
-    "lastVerified": "2026-12-03",
-    "terms": "Imported automatically from the official page. Check it before you buy.",
-    "isSample": false
-  },
-  {
-    "id": "auto-sampath-dd68407b6c",
-    "merchantId": "sampath",
-    "title": "Eligible Card Categories – 25% off",
-    "description": "12. Nithijaya Sarees & Clothing - The discount will be applicable as 25% off on sarees and 15% off on clothing items.",
-    "kind": "percent",
-    "discountPercent": 25,
-    "minSpendLKR": 15000,
+    "discountPercent": 20,
     "bankIds": [
       "sampath"
     ],
@@ -3214,23 +4743,1074 @@
     "channel": [
       "in_store"
     ],
-    "category": "fashion",
-    "validFrom": null,
-    "validUntil": null,
-    "sourceUrl": "https://www.sampath.lk/sampath-cards/credit-card-offer/3728",
+    "category": "food",
+    "validFrom": "2026-11-05",
+    "validUntil": "2026-12-31",
+    "sourceUrl": "https://www.sampath.lk/sampath-cards/credit-card-offer/3542",
     "lastVerified": "2026-12-03",
     "terms": "Imported automatically from the official page. Check it before you buy.",
     "isSample": false
   },
   {
-    "id": "auto-hnb-f280859daa",
-    "merchantId": "hnb",
-    "title": "What is it? – 75% off",
-    "description": "You can obtain and ECIP facility for up to 75% of your card limit (subject to the available balance on your Credit Card).",
+    "id": "auto-sampath-b1b4809737",
+    "merchantId": "sampath",
+    "title": "Yamato Japanese Restaurant – 15% off",
+    "description": "Offer: 15% OFF on Food for Dine in at Yamato Japanese Restaurant - Colombo 07 for all Sampath Mastercard, Visa Credit & Debit Cardholders and Sampath Bank American Express® Platinum Ultramiles Credit Cardmembers",
     "kind": "percent",
-    "discountPercent": 75,
+    "discountPercent": 15,
     "bankIds": [
-      "hnb"
+      "sampath"
+    ],
+    "merchantIds": [],
+    "cardTypes": [
+      "credit",
+      "debit"
+    ],
+    "channel": [
+      "in_store"
+    ],
+    "category": "food",
+    "validFrom": "2026-11-01",
+    "validUntil": "2026-12-31",
+    "sourceUrl": "https://www.sampath.lk/sampath-cards/credit-card-offer/3584",
+    "lastVerified": "2026-12-03",
+    "terms": "Imported automatically from the official page. Check it before you buy.",
+    "isSample": false
+  },
+  {
+    "id": "auto-sampath-5a2dd1839f",
+    "merchantId": "sampath",
+    "title": "Ristorante Via Torino – 15% off",
+    "description": "Offer: 15% OFF on Dine in at Ristorante Via Torino - Colombo 07 for all Sampath Mastercard, Visa Credit & Debit Cardholders and Sampath Bank American Express® Platinum Ultramiles Credit Cardmembers",
+    "kind": "percent",
+    "discountPercent": 15,
+    "bankIds": [
+      "sampath"
+    ],
+    "merchantIds": [],
+    "cardTypes": [
+      "credit",
+      "debit"
+    ],
+    "channel": [
+      "in_store"
+    ],
+    "category": "food",
+    "validFrom": "2026-11-01",
+    "validUntil": "2026-12-31",
+    "sourceUrl": "https://www.sampath.lk/sampath-cards/credit-card-offer/3583",
+    "lastVerified": "2026-12-03",
+    "terms": "Imported automatically from the official page. Check it before you buy.",
+    "isSample": false
+  },
+  {
+    "id": "auto-sampath-2ff40ba1d4",
+    "merchantId": "sampath",
+    "title": "Subway – 20% off",
+    "description": "Offer 1: 20% OFF on Dine in and Take away at Subway Every Thursday for all Sampath Mastercard, Visa Credit Cardholders & Sampath Bank American Express® Platinum Ultramiles Credit Cardmembers.",
+    "kind": "percent",
+    "discountPercent": 20,
+    "bankIds": [
+      "sampath"
+    ],
+    "merchantIds": [],
+    "cardTypes": [
+      "credit",
+      "debit"
+    ],
+    "days": [
+      "thu"
+    ],
+    "channel": [
+      "in_store"
+    ],
+    "category": "other",
+    "validFrom": "2026-11-05",
+    "validUntil": "2026-12-31",
+    "sourceUrl": "https://www.sampath.lk/sampath-cards/credit-card-offer/3582",
+    "lastVerified": "2026-12-03",
+    "terms": "Imported automatically from the official page. Check it before you buy.",
+    "isSample": false
+  },
+  {
+    "id": "auto-sampath-4b840339ce",
+    "merchantId": "sampath",
+    "title": "Street Burger – 25% off",
+    "description": "Offer: 25% OFF on Dine in & Take away at Street Burger outlets for all Sampath Mastercard, Visa Credit Cardholders and Sampath Bank American Express® Platinum Ultramiles Credit Cardmembers",
+    "kind": "percent",
+    "discountPercent": 25,
+    "bankIds": [
+      "sampath"
+    ],
+    "merchantIds": [],
+    "cardTypes": [
+      "credit"
+    ],
+    "channel": [
+      "online",
+      "in_store"
+    ],
+    "category": "food",
+    "validFrom": "2026-11-01",
+    "validUntil": "2026-12-31",
+    "sourceUrl": "https://www.sampath.lk/sampath-cards/credit-card-offer/3581",
+    "lastVerified": "2026-12-03",
+    "terms": "Imported automatically from the official page. Check it before you buy.",
+    "isSample": false
+  },
+  {
+    "id": "auto-sampath-b4a6dd5421",
+    "merchantId": "sampath",
+    "title": "Colombo Steak House – 20% off",
+    "description": "Offer: 20% OFF on Food for Dine in & Take Away at Colombo Steak House - Havelock City Mall & Colombo 04 for all Sampath Mastercard, Visa Credit Cardholders and Sampath Bank American Express® Platinum Ultramiles Credit Cardmembers",
+    "kind": "percent",
+    "discountPercent": 20,
+    "bankIds": [
+      "sampath"
+    ],
+    "merchantIds": [],
+    "cardTypes": [
+      "credit"
+    ],
+    "channel": [
+      "in_store"
+    ],
+    "category": "food",
+    "validFrom": "2026-11-01",
+    "validUntil": "2026-12-31",
+    "sourceUrl": "https://www.sampath.lk/sampath-cards/credit-card-offer/3580",
+    "lastVerified": "2026-12-03",
+    "terms": "Imported automatically from the official page. Check it before you buy.",
+    "isSample": false
+  },
+  {
+    "id": "auto-sampath-59e8cf1341",
+    "merchantId": "sampath",
+    "title": "Siam House – 20% off",
+    "description": "Offer: 20% OFF on Dine in at Siam House Restaurants for all Sampath Mastercard, Visa Credit Cardholders and Sampath Bank American Express® Platinum Ultramiles Credit Cardmembers",
+    "kind": "percent",
+    "discountPercent": 20,
+    "bankIds": [
+      "sampath"
+    ],
+    "merchantIds": [],
+    "cardTypes": [
+      "credit"
+    ],
+    "channel": [
+      "in_store"
+    ],
+    "category": "food",
+    "validFrom": "2026-11-01",
+    "validUntil": "2026-12-30",
+    "sourceUrl": "https://www.sampath.lk/sampath-cards/credit-card-offer/3579",
+    "lastVerified": "2026-12-03",
+    "terms": "Imported automatically from the official page. Check it before you buy.",
+    "isSample": false
+  },
+  {
+    "id": "auto-sampath-5490a09d78",
+    "merchantId": "sampath",
+    "title": "Red Orchids – 20% off",
+    "description": "Offer: 20% OFF on Dine in at Red Orchids Restaurant for all Sampath Mastercard, Visa Credit & Debit Cardholders and Sampath Bank American Express Platinum Ultramiles Credit Cardmembers",
+    "kind": "percent",
+    "discountPercent": 20,
+    "minSpendLKR": 5000,
+    "bankIds": [
+      "sampath"
+    ],
+    "merchantIds": [],
+    "cardTypes": [
+      "credit",
+      "debit"
+    ],
+    "channel": [
+      "in_store"
+    ],
+    "category": "food",
+    "validFrom": "2026-11-01",
+    "validUntil": "2026-12-31",
+    "sourceUrl": "https://www.sampath.lk/sampath-cards/credit-card-offer/3578",
+    "lastVerified": "2026-12-03",
+    "terms": "Imported automatically from the official page. Check it before you buy.",
+    "isSample": false
+  },
+  {
+    "id": "auto-sampath-3906cccae6",
+    "merchantId": "sampath",
+    "title": "Chambers At Park Street Mews – 20% off",
+    "description": "Offer: 20% OFF on Dine in at Chambers At Park Street Mews - Colombo 02 for all Sampath Visa Infinite, Visa Signature, Mastercard World Credit Cardholders and Sampath Bank American Express® Platinum Ultramiles Credit Cardmembers",
+    "kind": "percent",
+    "discountPercent": 20,
+    "bankIds": [
+      "sampath"
+    ],
+    "merchantIds": [],
+    "cardTypes": [
+      "credit"
+    ],
+    "channel": [
+      "in_store"
+    ],
+    "category": "food",
+    "validFrom": "2026-11-01",
+    "validUntil": "2026-12-30",
+    "sourceUrl": "https://www.sampath.lk/sampath-cards/credit-card-offer/3558",
+    "lastVerified": "2026-12-03",
+    "terms": "Imported automatically from the official page. Check it before you buy.",
+    "isSample": false
+  },
+  {
+    "id": "auto-sampath-d796fc048b",
+    "merchantId": "sampath",
+    "title": "Ramada Colombo – 20% off",
+    "description": "Offer: 20% OFF on Dine in at The Gardenia Coffee Shop, Alhambra Indian Cuisine Restaurant, Oasis Bar & Lounge and Secret Garden Lounge - Ramada Colombo for all Sampath Mastercard, Visa Credit Cardholders and Sampath Bank American Express® Platinum Ultramiles Credit Cardmembers",
+    "kind": "percent",
+    "discountPercent": 20,
+    "bankIds": [
+      "sampath"
+    ],
+    "merchantIds": [],
+    "cardTypes": [
+      "credit"
+    ],
+    "channel": [
+      "in_store"
+    ],
+    "category": "food",
+    "validFrom": "2026-11-01",
+    "validUntil": "2026-12-31",
+    "sourceUrl": "https://www.sampath.lk/sampath-cards/credit-card-offer/3577",
+    "lastVerified": "2026-12-03",
+    "terms": "Imported automatically from the official page. Check it before you buy.",
+    "isSample": false
+  },
+  {
+    "id": "auto-sampath-b7f5a65167",
+    "merchantId": "sampath",
+    "title": "Radisson Hotel Kandy – 20% off",
+    "description": "Offer: 20% OFF on Buffets at DINE Restaurant - Radisson Hotel Kandy for all Sampath Mastercard, Visa Credit & Debit Cardholders and Sampath Bank American Express Platinum Ultramiles Credit Cardmembers",
+    "kind": "percent",
+    "discountPercent": 20,
+    "bankIds": [
+      "sampath"
+    ],
+    "merchantIds": [],
+    "cardTypes": [
+      "credit",
+      "debit"
+    ],
+    "channel": [
+      "in_store"
+    ],
+    "category": "food",
+    "validFrom": "2026-11-01",
+    "validUntil": "2026-12-29",
+    "sourceUrl": "https://www.sampath.lk/sampath-cards/credit-card-offer/3576",
+    "lastVerified": "2026-12-03",
+    "terms": "Imported automatically from the official page. Check it before you buy.",
+    "isSample": false
+  },
+  {
+    "id": "auto-sampath-7f06e174cb",
+    "merchantId": "sampath",
+    "title": "Radisson Blu Resort Galle – 20% off",
+    "description": "Offer: 20% OFF on Buffets at FUSION Restaurant - Radisson Blu Resort Galle for all Sampath Mastercard, Visa Credit & Debit Cardholders and Sampath Bank American Express Platinum Ultramiles Credit Cardmembers",
+    "kind": "percent",
+    "discountPercent": 20,
+    "bankIds": [
+      "sampath"
+    ],
+    "merchantIds": [],
+    "cardTypes": [
+      "credit",
+      "debit"
+    ],
+    "channel": [
+      "in_store"
+    ],
+    "category": "food",
+    "validFrom": "2026-11-01",
+    "validUntil": "2026-12-29",
+    "sourceUrl": "https://www.sampath.lk/sampath-cards/credit-card-offer/3575",
+    "lastVerified": "2026-12-03",
+    "terms": "Imported automatically from the official page. Check it before you buy.",
+    "isSample": false
+  },
+  {
+    "id": "auto-sampath-440c92a442",
+    "merchantId": "sampath",
+    "title": "Radisson Hotel Colombo – 20% off",
+    "description": "Offer: 20% OFF on Buffets at DINE Restaurant - Radisson Hotel Colombo for all Sampath Mastercard, Visa Credit & Debit Cardholders and Sampath Bank American Express Platinum Ultramiles Credit Cardmembers",
+    "kind": "percent",
+    "discountPercent": 20,
+    "bankIds": [
+      "sampath"
+    ],
+    "merchantIds": [],
+    "cardTypes": [
+      "credit",
+      "debit"
+    ],
+    "channel": [
+      "in_store"
+    ],
+    "category": "food",
+    "validFrom": "2026-11-01",
+    "validUntil": "2026-12-29",
+    "sourceUrl": "https://www.sampath.lk/sampath-cards/credit-card-offer/3574",
+    "lastVerified": "2026-12-03",
+    "terms": "Imported automatically from the official page. Check it before you buy.",
+    "isSample": false
+  },
+  {
+    "id": "auto-sampath-9585e82e77",
+    "merchantId": "sampath",
+    "title": "Popeyes – 20% off",
+    "description": "Offer 1: 20% OFF on Dine in and Take away at Popeyes Every Thursday for all Sampath Mastercard, Visa Credit Cardholders & Sampath Bank American Express® Platinum Ultramiles Credit Cardmembers.",
+    "kind": "percent",
+    "discountPercent": 20,
+    "bankIds": [
+      "sampath"
+    ],
+    "merchantIds": [],
+    "cardTypes": [
+      "credit",
+      "debit"
+    ],
+    "days": [
+      "thu"
+    ],
+    "channel": [
+      "in_store"
+    ],
+    "category": "food",
+    "validFrom": "2026-11-05",
+    "validUntil": "2026-12-31",
+    "sourceUrl": "https://www.sampath.lk/sampath-cards/credit-card-offer/3573",
+    "lastVerified": "2026-12-03",
+    "terms": "Imported automatically from the official page. Check it before you buy.",
+    "isSample": false
+  },
+  {
+    "id": "auto-sampath-762454ae33",
+    "merchantId": "sampath",
+    "title": "Navro Seafood Family Restaurant – 15% off",
+    "description": "Offer 1: 15% OFF on Food for Dine in at Navro Seafood Family Restaurant - Panadura for all Sampath Mastercard, Visa Credit Cardholders and Sampath Bank American Express® Platinum Ultramiles Credit Cardmembers",
+    "kind": "percent",
+    "discountPercent": 15,
+    "bankIds": [
+      "sampath"
+    ],
+    "merchantIds": [],
+    "cardTypes": [
+      "credit",
+      "debit"
+    ],
+    "channel": [
+      "in_store"
+    ],
+    "category": "food",
+    "validFrom": "2026-11-01",
+    "validUntil": "2026-12-31",
+    "sourceUrl": "https://www.sampath.lk/sampath-cards/credit-card-offer/3572",
+    "lastVerified": "2026-12-03",
+    "terms": "Imported automatically from the official page. Check it before you buy.",
+    "isSample": false
+  },
+  {
+    "id": "auto-sampath-4721fb59a5",
+    "merchantId": "sampath",
+    "title": "Nagoya Japanese Restaurant – 20% off",
+    "description": "Offer 1: 20% OFF on Dine in & Take away at Nagoya Japanese Restaurant - Pelawatte for all Sampath Mastercard, Visa Credit Cardholders and Sampath Bank American Express® Platinum Ultramiles Credit Cardmembers",
+    "kind": "percent",
+    "discountPercent": 20,
+    "bankIds": [
+      "sampath"
+    ],
+    "merchantIds": [],
+    "cardTypes": [
+      "credit",
+      "debit"
+    ],
+    "channel": [
+      "in_store"
+    ],
+    "category": "food",
+    "validFrom": "2026-11-01",
+    "validUntil": "2026-12-31",
+    "sourceUrl": "https://www.sampath.lk/sampath-cards/credit-card-offer/3571",
+    "lastVerified": "2026-12-03",
+    "terms": "Imported automatically from the official page. Check it before you buy.",
+    "isSample": false
+  },
+  {
+    "id": "auto-sampath-8be8a75c4a",
+    "merchantId": "sampath",
+    "title": "MaRadha Colombo – 15% off",
+    "description": "Offer: 15% OFF on Dine in at A Healing Café, Royal Code and Sky Yard Bar & Lounge - MaRadha Colombo for all Sampath Mastercard, Visa Credit & Debit Cardholders and Sampath Bank American Express Platinum Ultramiles Credit Cardmembers",
+    "kind": "percent",
+    "discountPercent": 15,
+    "bankIds": [
+      "sampath"
+    ],
+    "merchantIds": [],
+    "cardTypes": [
+      "credit",
+      "debit"
+    ],
+    "channel": [
+      "in_store"
+    ],
+    "category": "food",
+    "validFrom": "2026-11-01",
+    "validUntil": "2026-12-31",
+    "sourceUrl": "https://www.sampath.lk/sampath-cards/credit-card-offer/3570",
+    "lastVerified": "2026-12-03",
+    "terms": "Imported automatically from the official page. Check it before you buy.",
+    "isSample": false
+  },
+  {
+    "id": "auto-sampath-3276d052ed",
+    "merchantId": "sampath",
+    "title": "Maniumpathy Hotel – 20% off",
+    "description": "Offer: 20% OFF on Dine in at Maniumpathy Café and Dr. Hallock's Bar & Lounge - Maniumpathy Hotel for all Sampath Mastercard, Visa Credit & Debit Cardholders and Sampath Bank American Express® Platinum Ultramiles Credit Cardmembers",
+    "kind": "percent",
+    "discountPercent": 20,
+    "bankIds": [
+      "sampath"
+    ],
+    "merchantIds": [],
+    "cardTypes": [
+      "credit",
+      "debit"
+    ],
+    "channel": [
+      "in_store"
+    ],
+    "category": "food",
+    "validFrom": "2026-11-01",
+    "validUntil": "2026-12-31",
+    "sourceUrl": "https://www.sampath.lk/sampath-cards/credit-card-offer/3569",
+    "lastVerified": "2026-12-03",
+    "terms": "Imported automatically from the official page. Check it before you buy.",
+    "isSample": false
+  },
+  {
+    "id": "auto-sampath-fff494ccac",
+    "merchantId": "sampath",
+    "title": "Kottu Lounge – 20% off",
+    "description": "Offer 1: 20% OFF on Dine in at Kottu Lounge Restaurant - Gampaha for all Sampath Mastercard, Visa Credit Cardholders and Sampath Bank American Express® Platinum Ultramiles Credit Cardmembers",
+    "kind": "percent",
+    "discountPercent": 20,
+    "bankIds": [
+      "sampath"
+    ],
+    "merchantIds": [],
+    "cardTypes": [
+      "credit",
+      "debit"
+    ],
+    "channel": [
+      "in_store"
+    ],
+    "category": "food",
+    "validFrom": "2026-12-01",
+    "validUntil": "2026-12-31",
+    "sourceUrl": "https://www.sampath.lk/sampath-cards/credit-card-offer/3568",
+    "lastVerified": "2026-12-03",
+    "terms": "Imported automatically from the official page. Check it before you buy.",
+    "isSample": false
+  },
+  {
+    "id": "auto-sampath-683126d465",
+    "merchantId": "sampath",
+    "title": "Jade Restaurants – 20% off",
+    "description": "Offer: 20% OFF on Total Bill at JADE Restaurants for all Sampath Mastercard, Visa Credit Cardholders & Sampath Bank American Express® Platinum Ultramiles Credit Cardmembers",
+    "kind": "percent",
+    "discountPercent": 20,
+    "minSpendLKR": 5000,
+    "bankIds": [
+      "sampath"
+    ],
+    "merchantIds": [],
+    "cardTypes": [
+      "credit"
+    ],
+    "channel": [
+      "in_store"
+    ],
+    "category": "food",
+    "validFrom": "2026-11-01",
+    "validUntil": "2026-12-31",
+    "sourceUrl": "https://www.sampath.lk/sampath-cards/credit-card-offer/3567",
+    "lastVerified": "2026-12-03",
+    "terms": "Imported automatically from the official page. Check it before you buy.",
+    "isSample": false
+  },
+  {
+    "id": "auto-sampath-9ebbedcddc",
+    "merchantId": "sampath",
+    "title": "Great Wall Restaurant – 25% off",
+    "description": "Offer 1: 25% OFF on Dine in at Great Wall Restaurant - Colombo 07 and Pelawatte for all Sampath Mastercard, Visa Credit Cardholders and Sampath Bank American Express® Platinum Ultramiles Credit Cardmembers",
+    "kind": "percent",
+    "discountPercent": 25,
+    "bankIds": [
+      "sampath"
+    ],
+    "merchantIds": [],
+    "cardTypes": [
+      "credit",
+      "debit"
+    ],
+    "channel": [
+      "in_store"
+    ],
+    "category": "food",
+    "validFrom": "2026-11-01",
+    "validUntil": "2026-12-31",
+    "sourceUrl": "https://www.sampath.lk/sampath-cards/credit-card-offer/3565",
+    "lastVerified": "2026-12-03",
+    "terms": "Imported automatically from the official page. Check it before you buy.",
+    "isSample": false
+  },
+  {
+    "id": "auto-sampath-b08caa253b",
+    "merchantId": "sampath",
+    "title": "The Emperor's Den – 15% off",
+    "description": "Offer 1: 15% OFF on Dine in at The Emperor's Den - Colombo 03 for all Sampath Mastercard, Visa Credit Cardholders and Sampath Bank American Express® Platinum Ultramiles Credit Cardmembers",
+    "kind": "percent",
+    "discountPercent": 15,
+    "bankIds": [
+      "sampath"
+    ],
+    "merchantIds": [],
+    "cardTypes": [
+      "credit",
+      "debit"
+    ],
+    "channel": [
+      "in_store"
+    ],
+    "category": "food",
+    "validFrom": "2026-11-01",
+    "validUntil": "2026-12-31",
+    "sourceUrl": "https://www.sampath.lk/sampath-cards/credit-card-offer/3564",
+    "lastVerified": "2026-12-03",
+    "terms": "Imported automatically from the official page. Check it before you buy.",
+    "isSample": false
+  },
+  {
+    "id": "auto-sampath-792a850a7d",
+    "merchantId": "sampath",
+    "title": "Diner's Lounge – 15% off",
+    "description": "Offer 1: 15% OFF on A La Carte menu for Dine-in & Take Away at Diner's Lounge - Colombo 03 for all Sampath Mastercard, Visa Credit Cardholders",
+    "kind": "percent",
+    "discountPercent": 15,
+    "bankIds": [
+      "sampath"
+    ],
+    "merchantIds": [],
+    "cardTypes": [
+      "credit",
+      "debit"
+    ],
+    "channel": [
+      "in_store"
+    ],
+    "category": "food",
+    "validFrom": "2026-11-01",
+    "validUntil": "2026-12-31",
+    "sourceUrl": "https://www.sampath.lk/sampath-cards/credit-card-offer/3563",
+    "lastVerified": "2026-12-03",
+    "terms": "Imported automatically from the official page. Check it before you buy.",
+    "isSample": false
+  },
+  {
+    "id": "auto-sampath-e09979777f",
+    "merchantId": "sampath",
+    "title": "Delifrance – 20% off",
+    "description": "Offer 1: 20% OFF on Dine in and Take away at Delifrance Every Thursday for all Sampath Mastercard, Visa Credit Cardholders & Sampath Bank American Express® Platinum Ultramiles Credit Cardmembers.",
+    "kind": "percent",
+    "discountPercent": 20,
+    "minSpendLKR": 2500,
+    "bankIds": [
+      "sampath"
+    ],
+    "merchantIds": [],
+    "cardTypes": [
+      "credit",
+      "debit"
+    ],
+    "days": [
+      "thu"
+    ],
+    "channel": [
+      "in_store"
+    ],
+    "category": "food",
+    "validFrom": "2026-11-05",
+    "validUntil": "2026-12-31",
+    "sourceUrl": "https://www.sampath.lk/sampath-cards/credit-card-offer/3562",
+    "lastVerified": "2026-12-03",
+    "terms": "Imported automatically from the official page. Check it before you buy.",
+    "isSample": false
+  },
+  {
+    "id": "auto-sampath-addd31a3f6",
+    "merchantId": "sampath",
+    "title": "Crystal Jade – 20% off",
+    "description": "Offer 1: 20% OFF on Dine in, Take away and Delivery at Crystal Jade restaurant Every Thursday for all Sampath Mastercard, Visa Credit Cardholders & Sampath Bank American Express® Platinum Ultramiles Credit Cardmembers.",
+    "kind": "percent",
+    "discountPercent": 20,
+    "bankIds": [
+      "sampath"
+    ],
+    "merchantIds": [],
+    "cardTypes": [
+      "credit",
+      "debit"
+    ],
+    "days": [
+      "thu"
+    ],
+    "channel": [
+      "in_store"
+    ],
+    "category": "food",
+    "validFrom": "2026-11-05",
+    "validUntil": "2026-12-31",
+    "sourceUrl": "https://www.sampath.lk/sampath-cards/credit-card-offer/3561",
+    "lastVerified": "2026-12-03",
+    "terms": "Imported automatically from the official page. Check it before you buy.",
+    "isSample": false
+  },
+  {
+    "id": "auto-sampath-57ecf5875a",
+    "merchantId": "sampath",
+    "title": "Clerk 2 CEO – 15% off",
+    "description": "Offer 1: 15% OFF on Dine in at CLERK 2 CEO Restaurant - Malabe for all Sampath Mastercard, Visa Credit Cardholders and Sampath Bank American Express® Platinum Ultramiles Credit Cardmembers",
+    "kind": "percent",
+    "discountPercent": 15,
+    "bankIds": [
+      "sampath"
+    ],
+    "merchantIds": [],
+    "cardTypes": [
+      "credit",
+      "debit"
+    ],
+    "channel": [
+      "in_store"
+    ],
+    "category": "food",
+    "validFrom": "2026-11-01",
+    "validUntil": "2026-12-31",
+    "sourceUrl": "https://www.sampath.lk/sampath-cards/credit-card-offer/3560",
+    "lastVerified": "2026-12-03",
+    "terms": "Imported automatically from the official page. Check it before you buy.",
+    "isSample": false
+  },
+  {
+    "id": "auto-sampath-e4108b55e2",
+    "merchantId": "sampath",
+    "title": "Chinese Dragon Cafe – 20% off",
+    "description": "Offer 1: 20% OFF on A La Carte menu for Dine-in & Take Away at Chinese Dragon Cafes for all Sampath Mastercard, Visa Credit Cardholders and Sampath Bank American Express® Platinum Ultramiles Credit Cardmembers",
+    "kind": "percent",
+    "discountPercent": 20,
+    "bankIds": [
+      "sampath"
+    ],
+    "merchantIds": [],
+    "cardTypes": [
+      "credit",
+      "debit"
+    ],
+    "channel": [
+      "in_store"
+    ],
+    "category": "food",
+    "validFrom": "2026-11-01",
+    "validUntil": "2026-12-31",
+    "sourceUrl": "https://www.sampath.lk/sampath-cards/credit-card-offer/3559",
+    "lastVerified": "2026-12-03",
+    "terms": "Imported automatically from the official page. Check it before you buy.",
+    "isSample": false
+  },
+  {
+    "id": "auto-sampath-0f4346d482",
+    "merchantId": "sampath",
+    "title": "Ceylon King Restaurant – 20% off",
+    "description": "Offer 1: 20% OFF on Dine in & Take away at Ceylon King Restaurant - Ethul Kotte for all Sampath Mastercard, Visa Credit Cardholders and Sampath Bank American Express® Platinum Ultramiles Credit Cardmembers",
+    "kind": "percent",
+    "discountPercent": 20,
+    "bankIds": [
+      "sampath"
+    ],
+    "merchantIds": [],
+    "cardTypes": [
+      "credit",
+      "debit"
+    ],
+    "channel": [
+      "in_store"
+    ],
+    "category": "food",
+    "validFrom": "2026-11-01",
+    "validUntil": "2026-12-31",
+    "sourceUrl": "https://www.sampath.lk/sampath-cards/credit-card-offer/3557",
+    "lastVerified": "2026-12-03",
+    "terms": "Imported automatically from the official page. Check it before you buy.",
+    "isSample": false
+  },
+  {
+    "id": "auto-sampath-7db8ab5c14",
+    "merchantId": "sampath",
+    "title": "Café Kinross – 15% off",
+    "description": "Offer: 15% OFF on A La Carte menu for Dine in & Take away at Café Kinross - Colombo 04 for all Sampath Mastercard, Visa Credit & Debit Cardholders and Sampath Bank American Express Platinum Ultramiles Credit Cardmembers",
+    "kind": "percent",
+    "discountPercent": 15,
+    "bankIds": [
+      "sampath"
+    ],
+    "merchantIds": [],
+    "cardTypes": [
+      "credit",
+      "debit"
+    ],
+    "channel": [
+      "in_store"
+    ],
+    "category": "food",
+    "validFrom": "2026-11-01",
+    "validUntil": "2026-12-31",
+    "sourceUrl": "https://www.sampath.lk/sampath-cards/credit-card-offer/3556",
+    "lastVerified": "2026-12-03",
+    "terms": "Imported automatically from the official page. Check it before you buy.",
+    "isSample": false
+  },
+  {
+    "id": "auto-sampath-253d39f9f0",
+    "merchantId": "sampath",
+    "title": "Cafe Brewtique – 20% off",
+    "description": "Offer: 20% OFF on Dine in & Take Away at Cafe Brewtique for all Sampath Mastercard, Visa Credit & Debit Cardholders and Sampath Bank American Express Platinum Ultramiles Credit Cardmembers",
+    "kind": "percent",
+    "discountPercent": 20,
+    "bankIds": [
+      "sampath"
+    ],
+    "merchantIds": [],
+    "cardTypes": [
+      "credit",
+      "debit"
+    ],
+    "channel": [
+      "in_store"
+    ],
+    "category": "food",
+    "validFrom": "2026-11-01",
+    "validUntil": "2026-12-31",
+    "sourceUrl": "https://www.sampath.lk/sampath-cards/credit-card-offer/3555",
+    "lastVerified": "2026-12-03",
+    "terms": "Imported automatically from the official page. Check it before you buy.",
+    "isSample": false
+  },
+  {
+    "id": "auto-sampath-ef07b47037",
+    "merchantId": "sampath",
+    "title": "Burley's – 15% off",
+    "description": "Offer 1: 15% OFF on Food for Dine in & Take Away at Burley's - Colombo 04 & Nugegoda for all Sampath Mastercard, Visa Credit Cardholders and Sampath Bank American Express® Platinum Ultramiles Credit Cardmembers",
+    "kind": "percent",
+    "discountPercent": 15,
+    "bankIds": [
+      "sampath"
+    ],
+    "merchantIds": [],
+    "cardTypes": [
+      "credit",
+      "debit"
+    ],
+    "channel": [
+      "in_store"
+    ],
+    "category": "food",
+    "validFrom": "2026-11-29",
+    "validUntil": "2026-12-22",
+    "sourceUrl": "https://www.sampath.lk/sampath-cards/credit-card-offer/3554",
+    "lastVerified": "2026-12-03",
+    "terms": "Imported automatically from the official page. Check it before you buy.",
+    "isSample": false
+  },
+  {
+    "id": "auto-sampath-fb6749c244",
+    "merchantId": "sampath",
+    "title": "Burger King – 20% off",
+    "description": "Offer 1: 20% OFF on Dine in and Take away at Burger King Every Thursday for all Sampath Mastercard, Visa Credit Cardholders & Sampath Bank American Express® Platinum Ultramiles Credit Cardmembers.",
+    "kind": "percent",
+    "discountPercent": 20,
+    "bankIds": [
+      "sampath"
+    ],
+    "merchantIds": [],
+    "cardTypes": [
+      "credit",
+      "debit"
+    ],
+    "days": [
+      "thu"
+    ],
+    "channel": [
+      "in_store"
+    ],
+    "category": "food",
+    "validFrom": "2026-11-05",
+    "validUntil": "2026-12-31",
+    "sourceUrl": "https://www.sampath.lk/sampath-cards/credit-card-offer/3553",
+    "lastVerified": "2026-12-03",
+    "terms": "Imported automatically from the official page. Check it before you buy.",
+    "isSample": false
+  },
+  {
+    "id": "auto-sampath-e57c640feb",
+    "merchantId": "sampath",
+    "title": "The Blue Water Hotel & Spa – 20% off",
+    "description": "Offer: 20% OFF on Dine in at The Dragon Boat, The Deck, The Clipper Bar and The Admiral’s Room - The Blue Water Hotel & Spa for all Sampath Mastercard, Visa Credit Cardholders and Sampath Bank American Express® Platinum Ultramiles Credit Cardmembers",
+    "kind": "percent",
+    "discountPercent": 20,
+    "bankIds": [
+      "sampath"
+    ],
+    "merchantIds": [],
+    "cardTypes": [
+      "credit"
+    ],
+    "channel": [
+      "in_store"
+    ],
+    "category": "food",
+    "validFrom": "2026-11-01",
+    "validUntil": "2026-12-30",
+    "sourceUrl": "https://www.sampath.lk/sampath-cards/credit-card-offer/3552",
+    "lastVerified": "2026-12-03",
+    "terms": "Imported automatically from the official page. Check it before you buy.",
+    "isSample": false
+  },
+  {
+    "id": "auto-sampath-0f421b6172",
+    "merchantId": "sampath",
+    "title": "Blooming Breakfast Resto Bar & Cafe – 20% off",
+    "description": "Offer 1: 20% OFF on Dine in at Blooming Breakfast Resto Bar & Cafe - Colombo 07 for all Sampath Mastercard, Visa Credit Cardholders and Sampath Bank American Express® Platinum Ultramiles Credit Cardmembers",
+    "kind": "percent",
+    "discountPercent": 20,
+    "bankIds": [
+      "sampath"
+    ],
+    "merchantIds": [],
+    "cardTypes": [
+      "credit",
+      "debit"
+    ],
+    "channel": [
+      "in_store"
+    ],
+    "category": "food",
+    "validFrom": "2026-11-01",
+    "validUntil": "2026-12-31",
+    "sourceUrl": "https://www.sampath.lk/sampath-cards/credit-card-offer/3551",
+    "lastVerified": "2026-12-03",
+    "terms": "Imported automatically from the official page. Check it before you buy.",
+    "isSample": false
+  },
+  {
+    "id": "auto-sampath-c92238927c",
+    "merchantId": "sampath",
+    "title": "Baskin Robbins – 20% off",
+    "description": "Offer 1: 20% OFF on Dine in and Take away at Baskin Robbins Every Thursday for all Sampath Mastercard, Visa Credit Cardholders & Sampath Bank American Express® Platinum Ultramiles Credit Cardmembers.",
+    "kind": "percent",
+    "discountPercent": 20,
+    "bankIds": [
+      "sampath"
+    ],
+    "merchantIds": [],
+    "cardTypes": [
+      "credit",
+      "debit"
+    ],
+    "days": [
+      "thu"
+    ],
+    "channel": [
+      "in_store"
+    ],
+    "category": "food",
+    "validFrom": "2026-11-05",
+    "validUntil": "2026-12-31",
+    "sourceUrl": "https://www.sampath.lk/sampath-cards/credit-card-offer/3550",
+    "lastVerified": "2026-12-03",
+    "terms": "Imported automatically from the official page. Check it before you buy.",
+    "isSample": false
+  },
+  {
+    "id": "auto-sampath-ab9766a034",
+    "merchantId": "sampath",
+    "title": "Adikted – 15% off",
+    "description": "Offer: 15% OFF on Dine in & Take away at ADIKTED - Nawala for all Sampath Mastercard, Visa Credit & Debit Cardholders and Sampath Bank American Express® Platinum Ultramiles Credit Cardmembers",
+    "kind": "percent",
+    "discountPercent": 15,
+    "bankIds": [
+      "sampath"
+    ],
+    "merchantIds": [],
+    "cardTypes": [
+      "credit",
+      "debit"
+    ],
+    "channel": [
+      "online"
+    ],
+    "category": "food",
+    "validFrom": "2026-11-01",
+    "validUntil": "2026-12-31",
+    "sourceUrl": "https://www.sampath.lk/sampath-cards/credit-card-offer/3548",
+    "lastVerified": "2026-12-03",
+    "terms": "Imported automatically from the official page. Check it before you buy.",
+    "isSample": false
+  },
+  {
+    "id": "auto-sampath-78f777bc00",
+    "merchantId": "sampath",
+    "title": "Pullman Colombo Downtown – 20% off",
+    "description": "Offer: 20% OFF on Food for Dine in at AYU, Thai Rasa, Adityaa and Vistas Roof Top Bar - Pullman Colombo Downtown for all Sampath Mastercard, Visa Credit Cardholders and Sampath Bank American Express® Platinum Ultramiles Credit Cardmembers",
+    "kind": "percent",
+    "discountPercent": 20,
+    "bankIds": [
+      "sampath"
+    ],
+    "merchantIds": [],
+    "cardTypes": [
+      "credit"
+    ],
+    "channel": [
+      "in_store"
+    ],
+    "category": "food",
+    "validFrom": "2026-11-01",
+    "validUntil": "2026-12-31",
+    "sourceUrl": "https://www.sampath.lk/sampath-cards/credit-card-offer/3515",
+    "lastVerified": "2026-12-03",
+    "terms": "Imported automatically from the official page. Check it before you buy.",
+    "isSample": false
+  },
+  {
+    "id": "auto-sampath-bf5ac2d03c",
+    "merchantId": "sampath",
+    "title": "Layards Wharf by Food Studio – 20% off",
+    "description": "Offer: 20% OFF on Dine in at Layards Wharf by Food Studio outlets - Havelock City Mall for all Sampath Mastercard, Visa Credit Cardholders and Sampath Bank American Express® Platinum Ultramiles Credit Cardmembers",
+    "kind": "percent",
+    "discountPercent": 20,
+    "bankIds": [
+      "sampath"
+    ],
+    "merchantIds": [],
+    "cardTypes": [
+      "credit"
+    ],
+    "channel": [
+      "in_store"
+    ],
+    "category": "food",
+    "validFrom": "2026-11-05",
+    "validUntil": "2026-12-10",
+    "sourceUrl": "https://www.sampath.lk/sampath-cards/credit-card-offer/3514",
+    "lastVerified": "2026-12-03",
+    "terms": "Imported automatically from the official page. Check it before you buy.",
+    "isSample": false
+  },
+  {
+    "id": "auto-sampath-599590971d",
+    "merchantId": "sampath",
+    "title": "Food Studio – 20% off",
+    "description": "Offer: 20% OFF on Dine in at Bamboo Boy, Kimono, Hotel Manoli, Wide Eyes and Primo - Colombo City Centre for all Sampath Mastercard, Visa Credit Cardholders and Sampath Bank American Express® Platinum Ultramiles Credit Cardmembers",
+    "kind": "percent",
+    "discountPercent": 20,
+    "bankIds": [
+      "sampath"
+    ],
+    "merchantIds": [],
+    "cardTypes": [
+      "credit"
+    ],
+    "channel": [
+      "in_store"
+    ],
+    "category": "food",
+    "validFrom": "2026-11-05",
+    "validUntil": "2026-12-10",
+    "sourceUrl": "https://www.sampath.lk/sampath-cards/credit-card-offer/3513",
+    "lastVerified": "2026-12-03",
+    "terms": "Imported automatically from the official page. Check it before you buy.",
+    "isSample": false
+  },
+  {
+    "id": "auto-sampath-bc416b2c69",
+    "merchantId": "sampath",
+    "title": "Inidi Leisure Pvt Ltd – 40% off",
+    "description": "40% Discount on double room bookings on full board basis stays at Inidi Leisure, Wadduwa for Sampath Mastercard & Visa Credit/Debit Cardholders.",
+    "kind": "percent",
+    "discountPercent": 40,
+    "bankIds": [
+      "sampath"
+    ],
+    "merchantIds": [],
+    "cardTypes": [
+      "debit"
+    ],
+    "channel": [
+      "in_store"
+    ],
+    "category": "other",
+    "validFrom": null,
+    "validUntil": "2026-12-20",
+    "sourceUrl": "https://www.sampath.lk/sampath-cards/credit-card-offer/3492",
+    "lastVerified": "2026-12-03",
+    "terms": "Imported automatically from the official page. Check it before you buy.",
+    "isSample": false
+  },
+  {
+    "id": "auto-sampath-5116131897",
+    "merchantId": "sampath",
+    "title": "Grand Udawalawe Safari Resort – 30% off",
+    "description": "30% Discount on double room & triple room bookings on full board basis stays at Grand Udawalawe Safari Resort, Udawalawa for Sampath Mastercard, Visa Credit/Debit Cardholders and Sampath Bank American Express® Platinum Ultramiles Credit Cardmembers.",
+    "kind": "percent",
+    "discountPercent": 30,
+    "bankIds": [
+      "sampath"
+    ],
+    "merchantIds": [],
+    "cardTypes": [
+      "credit",
+      "debit"
+    ],
+    "channel": [
+      "in_store"
+    ],
+    "category": "travel",
+    "validFrom": null,
+    "validUntil": "2026-12-31",
+    "sourceUrl": "https://www.sampath.lk/sampath-cards/credit-card-offer/3491",
+    "lastVerified": "2026-12-03",
+    "terms": "Imported automatically from the official page. Check it before you buy.",
+    "isSample": false
+  },
+  {
+    "id": "auto-sampath-769f3be87d",
+    "merchantId": "sampath",
+    "title": "Ceylon Furniture – 0% instalments up to 24 months",
+    "description": "Up to 24 months 0% Instalment Plans at all Ceylon Furniture outlets for Sampath Mastercard & Visa Credit Cardholders.",
+    "kind": "emi",
+    "emiMonths": 24,
+    "bankIds": [
+      "sampath"
     ],
     "merchantIds": [],
     "cardTypes": [
@@ -3241,8 +5821,958 @@
     ],
     "category": "other",
     "validFrom": null,
+    "validUntil": "2026-12-31",
+    "sourceUrl": "https://www.sampath.lk/sampath-cards/credit-card-offer/3536",
+    "lastVerified": "2026-12-03",
+    "terms": "Imported automatically from the official page. Check it before you buy.",
+    "isSample": false
+  },
+  {
+    "id": "auto-sampath-b3d9d13030",
+    "merchantId": "sampath",
+    "title": "Mabroc Teas (Pvt) Ltd – 20% off",
+    "description": "Offer 1: 20% Discount at www.mabrocteas.com for all Sampath Mastercard & Visa Credit Cardholders",
+    "kind": "percent",
+    "discountPercent": 20,
+    "bankIds": [
+      "sampath"
+    ],
+    "merchantIds": [],
+    "cardTypes": [
+      "credit",
+      "debit"
+    ],
+    "channel": [
+      "online"
+    ],
+    "category": "other",
+    "validFrom": "2026-11-01",
+    "validUntil": "2026-12-31",
+    "sourceUrl": "https://www.sampath.lk/sampath-cards/credit-card-offer/3527",
+    "lastVerified": "2026-12-03",
+    "terms": "Imported automatically from the official page. Check it before you buy.",
+    "isSample": false
+  },
+  {
+    "id": "auto-sampath-3cb69be575",
+    "merchantId": "sampath",
+    "title": "Cargills Online – 15% off",
+    "description": "Offer: 15% OFF on total bill at www.cargillsonline.com / Cargills Online Mobile App for all Sampath Mastercard and Visa Credit Cardholders",
+    "kind": "percent",
+    "discountPercent": 15,
+    "bankIds": [
+      "sampath"
+    ],
+    "merchantIds": [
+      "cargills-food-city"
+    ],
+    "cardTypes": [
+      "credit"
+    ],
+    "channel": [
+      "online",
+      "app"
+    ],
+    "category": "food",
+    "validFrom": "2026-12-05",
+    "validUntil": "2026-12-25",
+    "sourceUrl": "https://www.sampath.lk/sampath-cards/credit-card-offer/3526",
+    "lastVerified": "2026-12-03",
+    "terms": "Imported automatically from the official page. Check it before you buy.",
+    "isSample": false
+  },
+  {
+    "id": "auto-sampath-0c74d4b219",
+    "merchantId": "sampath",
+    "title": "D R Industries (Pvt) Ltd – 0% instalments up to 40 months",
+    "description": "Up to 40 months 0% instalment plans at Damro showrooms for all Sampath Mastercard & Visa Credit Cardholders.",
+    "kind": "emi",
+    "emiMonths": 40,
+    "bankIds": [
+      "sampath"
+    ],
+    "merchantIds": [],
+    "cardTypes": [
+      "credit"
+    ],
+    "channel": [
+      "in_store"
+    ],
+    "category": "other",
+    "validFrom": null,
+    "validUntil": "2026-12-31",
+    "sourceUrl": "https://www.sampath.lk/sampath-cards/credit-card-offer/3153",
+    "lastVerified": "2026-12-03",
+    "terms": "Imported automatically from the official page. Check it before you buy.",
+    "isSample": false
+  },
+  {
+    "id": "auto-sampath-709bf743ca",
+    "merchantId": "sampath",
+    "title": "Abans PLC – 0% instalments up to 40 months",
+    "description": "Up to 40 months 0% interest instalment plans at www.buyabans.com for Sampath Mastercard & Visa Credit Cardholders.",
+    "kind": "emi",
+    "emiMonths": 40,
+    "minSpendLKR": 5000,
+    "bankIds": [
+      "sampath"
+    ],
+    "merchantIds": [
+      "abans"
+    ],
+    "cardTypes": [
+      "credit"
+    ],
+    "channel": [
+      "online"
+    ],
+    "category": "other",
+    "validFrom": null,
+    "validUntil": "2026-12-31",
+    "sourceUrl": "https://www.sampath.lk/sampath-cards/credit-card-offer/3152",
+    "lastVerified": "2026-12-03",
+    "terms": "Imported automatically from the official page. Check it before you buy.",
+    "isSample": false
+  },
+  {
+    "id": "auto-sampath-80d2ab1195",
+    "merchantId": "sampath",
+    "title": "Atlas Axillia Company (Pvt) Ltd – 15% off",
+    "description": "Offer 1: 15% Discount at www.atlas.lk/myshop for all Sampath Mastercard and Visa Credit Cardholders",
+    "kind": "percent",
+    "discountPercent": 15,
+    "bankIds": [
+      "sampath"
+    ],
+    "merchantIds": [],
+    "cardTypes": [
+      "credit",
+      "debit"
+    ],
+    "channel": [
+      "online"
+    ],
+    "category": "other",
+    "validFrom": "2026-11-01",
+    "validUntil": "2026-12-31",
+    "sourceUrl": "https://www.sampath.lk/sampath-cards/credit-card-offer/3524",
+    "lastVerified": "2026-12-03",
+    "terms": "Imported automatically from the official page. Check it before you buy.",
+    "isSample": false
+  },
+  {
+    "id": "auto-sampath-35a436dace",
+    "merchantId": "sampath",
+    "title": "Crazyjets – 15% off",
+    "description": "15% Off + 12 months 0% Extended Settlement plans on base fare for flight bookings at www.crazyjets.com for all Sampath Mastercard & Visa Credit Cardholders.",
+    "kind": "percent",
+    "discountPercent": 15,
+    "bankIds": [
+      "sampath"
+    ],
+    "merchantIds": [],
+    "cardTypes": [
+      "credit",
+      "debit"
+    ],
+    "channel": [
+      "online"
+    ],
+    "category": "travel",
+    "validFrom": null,
+    "validUntil": "2026-12-31",
+    "sourceUrl": "https://www.sampath.lk/sampath-cards/credit-card-offer/3464",
+    "lastVerified": "2026-12-03",
+    "terms": "Imported automatically from the official page. Check it before you buy.",
+    "isSample": false
+  },
+  {
+    "id": "auto-sampath-036b5da44b",
+    "merchantId": "sampath",
+    "title": "Drtv Products (Pvt) Ltd – 0% instalments up to 24 months",
+    "description": "Up to 24 months 0% Instalment Plans at all Quantum Fitness Outlets and www.quantum.lk for all Sampath Mastercard & Visa Credit Cardholders.",
+    "kind": "emi",
+    "emiMonths": 24,
+    "bankIds": [
+      "sampath"
+    ],
+    "merchantIds": [],
+    "cardTypes": [
+      "credit"
+    ],
+    "channel": [
+      "in_store"
+    ],
+    "category": "electronics",
+    "validFrom": null,
+    "validUntil": "2026-12-31",
+    "sourceUrl": "https://www.sampath.lk/sampath-cards/credit-card-offer/3458",
+    "lastVerified": "2026-12-03",
+    "terms": "Imported automatically from the official page. Check it before you buy.",
+    "isSample": false
+  },
+  {
+    "id": "auto-sampath-d189f34e75",
+    "merchantId": "sampath",
+    "title": "Amaara Hotels – 40% off",
+    "description": "Up to 40% Discount on double & triple room bookings on half board & full board basis stays at Amaara Sky Hotel, Kandy for Sampath Bank Mastercard and Visa Credit Cardholders.",
+    "kind": "percent",
+    "discountPercent": 40,
+    "bankIds": [
+      "sampath"
+    ],
+    "merchantIds": [],
+    "cardTypes": [
+      "credit"
+    ],
+    "channel": [
+      "in_store"
+    ],
+    "category": "travel",
+    "validFrom": "2026-11-01",
+    "validUntil": "2026-12-31",
+    "sourceUrl": "https://www.sampath.lk/sampath-cards/credit-card-offer/3450",
+    "lastVerified": "2026-12-03",
+    "terms": "Imported automatically from the official page. Check it before you buy.",
+    "isSample": false
+  },
+  {
+    "id": "auto-sampath-cd15cf66ce",
+    "merchantId": "sampath",
+    "title": "Pigeon Island Beach Resort – 25% off",
+    "description": "25% Discount on double & triple room bookings on bed and breakfast, half board and full board at Pigeon Island Beach Resort, Nilaveli for all Sampath Mastercard, Visa Credit Cardholders and Sampath Bank American Express® Platinum Ultramiles Credit Cardmembers.",
+    "kind": "percent",
+    "discountPercent": 25,
+    "bankIds": [
+      "sampath"
+    ],
+    "merchantIds": [],
+    "cardTypes": [
+      "credit"
+    ],
+    "channel": [
+      "in_store"
+    ],
+    "category": "travel",
+    "validFrom": null,
+    "validUntil": "2026-12-15",
+    "sourceUrl": "https://www.sampath.lk/sampath-cards/credit-card-offer/3431",
+    "lastVerified": "2026-12-03",
+    "terms": "Imported automatically from the official page. Check it before you buy.",
+    "isSample": false
+  },
+  {
+    "id": "auto-sampath-c18e84faf8",
+    "merchantId": "sampath",
+    "title": "Asia Leisure Holdings – 35% off",
+    "description": "35% Discount on double & triple room bookings on half board & full board basis stays at The Habitat, Kosgoda for Sampath Mastercard, Visa Credit/Debit Cardholders and Sampath Bank American Express Platinum Ultramiles Credit Cardmembers.",
+    "kind": "percent",
+    "discountPercent": 35,
+    "bankIds": [
+      "sampath"
+    ],
+    "merchantIds": [],
+    "cardTypes": [
+      "credit",
+      "debit"
+    ],
+    "channel": [
+      "in_store"
+    ],
+    "category": "travel",
+    "validFrom": "2026-11-01",
+    "validUntil": "2026-12-18",
+    "sourceUrl": "https://www.sampath.lk/sampath-cards/credit-card-offer/3300",
+    "lastVerified": "2026-12-03",
+    "terms": "Imported automatically from the official page. Check it before you buy.",
+    "isSample": false
+  },
+  {
+    "id": "auto-sampath-86d2346129",
+    "merchantId": "sampath",
+    "title": "Clove Villa – 40% off",
+    "description": "40% Discount on double room bookings on Half board and full board at Clove Villa, Kandy for Sampath Mastercard and Visa Credit Cardholders.",
+    "kind": "percent",
+    "discountPercent": 40,
+    "bankIds": [
+      "sampath"
+    ],
+    "merchantIds": [],
+    "cardTypes": [
+      "credit"
+    ],
+    "channel": [
+      "in_store"
+    ],
+    "category": "other",
+    "validFrom": null,
+    "validUntil": "2026-12-15",
+    "sourceUrl": "https://www.sampath.lk/sampath-cards/credit-card-offer/3395",
+    "lastVerified": "2026-12-03",
+    "terms": "Imported automatically from the official page. Check it before you buy.",
+    "isSample": false
+  },
+  {
+    "id": "auto-sampath-c3e9833dd2",
+    "merchantId": "sampath",
+    "title": "Debug Hospitality (Pvt) Ltd – 15% off",
+    "description": "Enjoy 15% discount on selected featured packages at Sea-Doo Safari Sri Lanka",
+    "kind": "percent",
+    "discountPercent": 15,
+    "bankIds": [
+      "sampath"
+    ],
+    "merchantIds": [],
+    "cardTypes": [
+      "credit"
+    ],
+    "channel": [
+      "in_store"
+    ],
+    "category": "health",
+    "validFrom": "2026-12-31",
+    "validUntil": "2027-09-27",
+    "sourceUrl": "https://www.sampath.lk/sampath-cards/credit-card-offer/3362",
+    "lastVerified": "2026-12-03",
+    "terms": "Imported automatically from the official page. Check it before you buy.",
+    "isSample": false
+  },
+  {
+    "id": "auto-sampath-812aaa768d",
+    "merchantId": "sampath",
+    "title": "Oak Ray & Senani Group of Companies – 35% off",
+    "description": "Up to 35% discount on double and triple room bookings on full board stays at selected Oak Ray Hotels & Resorts for Sampath Mastercard, Visa Credit Cardholders and Sampath Bank American Express® Platinum Ultramiles Credit Cardmembers.",
+    "kind": "percent",
+    "discountPercent": 35,
+    "bankIds": [
+      "sampath"
+    ],
+    "merchantIds": [],
+    "cardTypes": [
+      "credit"
+    ],
+    "channel": [
+      "in_store"
+    ],
+    "category": "travel",
+    "validFrom": null,
     "validUntil": null,
-    "sourceUrl": "https://www.hnb.lk/personal/cards/value-added-services/easy-cash-installment-plan",
+    "sourceUrl": "https://www.sampath.lk/sampath-cards/credit-card-offer/3385",
+    "lastVerified": "2026-12-03",
+    "terms": "Imported automatically from the official page. Check it before you buy.",
+    "isSample": false
+  },
+  {
+    "id": "auto-sampath-18f0b0f483",
+    "merchantId": "sampath",
+    "title": "Trio Lodge – 35% off",
+    "description": "35% Discount on double and triple room bookings on bed and breakfast, half board & full board basis stays at Trio Lodge,Habarana for Sampath Bank Mastercard and Visa Credit/Debit Cardholders.",
+    "kind": "percent",
+    "discountPercent": 35,
+    "bankIds": [
+      "sampath"
+    ],
+    "merchantIds": [],
+    "cardTypes": [
+      "debit"
+    ],
+    "channel": [
+      "in_store"
+    ],
+    "category": "other",
+    "validFrom": null,
+    "validUntil": "2026-12-20",
+    "sourceUrl": "https://www.sampath.lk/sampath-cards/credit-card-offer/3312",
+    "lastVerified": "2026-12-03",
+    "terms": "Imported automatically from the official page. Check it before you buy.",
+    "isSample": false
+  },
+  {
+    "id": "auto-sampath-a6bd77c0bf",
+    "merchantId": "sampath",
+    "title": "Hunas Falls Hotel – 45% off",
+    "description": "Up to 45% discount on double room bookings on half board & full board basis stays at Hunas Falls Hotel,Elkaduwa for Sampath Mastercard and Visa Credit/Debit Cardholders.",
+    "kind": "percent",
+    "discountPercent": 45,
+    "bankIds": [
+      "sampath"
+    ],
+    "merchantIds": [],
+    "cardTypes": [
+      "credit",
+      "debit"
+    ],
+    "channel": [
+      "in_store"
+    ],
+    "category": "travel",
+    "validFrom": "2026-11-01",
+    "validUntil": "2026-12-10",
+    "sourceUrl": "https://www.sampath.lk/sampath-cards/credit-card-offer/3311",
+    "lastVerified": "2026-12-03",
+    "terms": "Imported automatically from the official page. Check it before you buy.",
+    "isSample": false
+  },
+  {
+    "id": "auto-sampath-35abcc953f",
+    "merchantId": "sampath",
+    "title": "Dream Cliff Mountain Resort – 20% off",
+    "description": "Offer 1: 20% Discount on double room bookings on half board basis stays at Dream Cliff Mountain Resort, Haputale for Sampath Mastercard, Visa Credit Cardholders and Sampath Bank American Express Platinum Ultramiles Credit Cardmembers.",
+    "kind": "percent",
+    "discountPercent": 20,
+    "bankIds": [
+      "sampath"
+    ],
+    "merchantIds": [],
+    "cardTypes": [
+      "credit",
+      "debit"
+    ],
+    "channel": [
+      "in_store"
+    ],
+    "category": "travel",
+    "validFrom": "2026-11-01",
+    "validUntil": "2026-12-10",
+    "sourceUrl": "https://www.sampath.lk/sampath-cards/credit-card-offer/3309",
+    "lastVerified": "2026-12-03",
+    "terms": "Imported automatically from the official page. Check it before you buy.",
+    "isSample": false
+  },
+  {
+    "id": "auto-sampath-93491c613e",
+    "merchantId": "sampath",
+    "title": "Asia Leisure (Pvt) Ltd – 35% off",
+    "description": "35% Discount on double and triple room bookings on bed and breakfast, half board and full board basis stays for Sampath Mastercard, Visa Credit/Debit Cardholders and Sampath Bank American Express Platinum Ultramiles Credit Cardmembers.",
+    "kind": "percent",
+    "discountPercent": 35,
+    "bankIds": [
+      "sampath"
+    ],
+    "merchantIds": [],
+    "cardTypes": [
+      "credit",
+      "debit"
+    ],
+    "channel": [
+      "in_store"
+    ],
+    "category": "other",
+    "validFrom": "2026-11-01",
+    "validUntil": "2026-12-18",
+    "sourceUrl": "https://www.sampath.lk/sampath-cards/credit-card-offer/3302",
+    "lastVerified": "2026-12-03",
+    "terms": "Imported automatically from the official page. Check it before you buy.",
+    "isSample": false
+  },
+  {
+    "id": "auto-sampath-c074d3db7a",
+    "merchantId": "sampath",
+    "title": "Serenity Leisure Park Hotels (Pvt) Ltd – 15% off",
+    "description": "15% Discount on double and triple room bookings on half board and full board at Serenity Village,Wewila for Sampath Mastercard and Visa Credit Cardholders.",
+    "kind": "percent",
+    "discountPercent": 15,
+    "bankIds": [
+      "sampath"
+    ],
+    "merchantIds": [],
+    "cardTypes": [
+      "credit"
+    ],
+    "days": [
+      "mon",
+      "tue",
+      "wed",
+      "thu",
+      "fri"
+    ],
+    "channel": [
+      "in_store"
+    ],
+    "category": "travel",
+    "validFrom": "2026-11-01",
+    "validUntil": "2027-01-31",
+    "sourceUrl": "https://www.sampath.lk/sampath-cards/credit-card-offer/3301",
+    "lastVerified": "2026-12-03",
+    "terms": "Imported automatically from the official page. Check it before you buy.",
+    "isSample": false
+  },
+  {
+    "id": "auto-sampath-4e89d94f3a",
+    "merchantId": "sampath",
+    "title": "Atulya Villas – 25% off",
+    "description": "25% Discount on deluxe double room bookings on bed and breakfast at Atulya Villas for Sampath Mastercard and Visa Credit Cardholders.",
+    "kind": "percent",
+    "discountPercent": 25,
+    "bankIds": [
+      "sampath"
+    ],
+    "merchantIds": [],
+    "cardTypes": [
+      "credit"
+    ],
+    "channel": [
+      "in_store"
+    ],
+    "category": "other",
+    "validFrom": null,
+    "validUntil": "2026-12-15",
+    "sourceUrl": "https://www.sampath.lk/sampath-cards/credit-card-offer/3198",
+    "lastVerified": "2026-12-03",
+    "terms": "Imported automatically from the official page. Check it before you buy.",
+    "isSample": false
+  },
+  {
+    "id": "auto-sampath-9796a3bd83",
+    "merchantId": "sampath",
+    "title": "Vision Care Opticals (Pvt) Ltd – 0% instalments up to 24 months",
+    "description": "Up to 24 months 0% Instalment plans on Spectacles, Sunglasses and hearing aids at Vision Care Outlets for all Sampath Mastercard & Visa Credit Cardholders.",
+    "kind": "emi",
+    "emiMonths": 24,
+    "minSpendLKR": 25000,
+    "bankIds": [
+      "sampath"
+    ],
+    "merchantIds": [],
+    "cardTypes": [
+      "credit"
+    ],
+    "channel": [
+      "in_store"
+    ],
+    "category": "other",
+    "validFrom": null,
+    "validUntil": "2026-12-31",
+    "sourceUrl": "https://www.sampath.lk/sampath-cards/credit-card-offer/3147",
+    "lastVerified": "2026-12-03",
+    "terms": "Imported automatically from the official page. Check it before you buy.",
+    "isSample": false
+  },
+  {
+    "id": "auto-sampath-6572e72895",
+    "merchantId": "sampath",
+    "title": "Hayleys Fentons Limited – 0% instalments up to 12 months",
+    "description": "12 months 0% Instalment Plans at Hayleys Fentons Solar Outlets for Sampath Mastercard & Visa Credit Cardholders.",
+    "kind": "emi",
+    "emiMonths": 12,
+    "bankIds": [
+      "sampath"
+    ],
+    "merchantIds": [],
+    "cardTypes": [
+      "credit"
+    ],
+    "channel": [
+      "in_store"
+    ],
+    "category": "other",
+    "validFrom": null,
+    "validUntil": "2026-12-31",
+    "sourceUrl": "https://www.sampath.lk/sampath-cards/credit-card-offer/3165",
+    "lastVerified": "2026-12-03",
+    "terms": "Imported automatically from the official page. Check it before you buy.",
+    "isSample": false
+  },
+  {
+    "id": "auto-sampath-7abbcc0909",
+    "merchantId": "sampath",
+    "title": "Singhagiri – 0% instalments up to 20 months",
+    "description": "Up to 20 months 0% interest instalment plans at all Singhagiri Plaza Outlets for all Sampath Mastercard & Visa Credit Cardholders.",
+    "kind": "emi",
+    "emiMonths": 20,
+    "bankIds": [
+      "sampath"
+    ],
+    "merchantIds": [],
+    "cardTypes": [
+      "credit"
+    ],
+    "channel": [
+      "in_store"
+    ],
+    "category": "other",
+    "validFrom": null,
+    "validUntil": "2026-12-31",
+    "sourceUrl": "https://www.sampath.lk/sampath-cards/credit-card-offer/3164",
+    "lastVerified": "2026-12-03",
+    "terms": "Imported automatically from the official page. Check it before you buy.",
+    "isSample": false
+  },
+  {
+    "id": "auto-sampath-bce0974312",
+    "merchantId": "sampath",
+    "title": "Singer Sri Lanka (Pvt) Ltd – 0% instalments up to 24 months",
+    "description": "06,12, 20 & 24 months 0% instalment plans at www.singer.lk for Sampath Mastercard & Visa Credit Cardholders",
+    "kind": "emi",
+    "emiMonths": 24,
+    "minSpendLKR": 5000,
+    "bankIds": [
+      "sampath"
+    ],
+    "merchantIds": [
+      "singer"
+    ],
+    "cardTypes": [
+      "credit"
+    ],
+    "channel": [
+      "online"
+    ],
+    "category": "other",
+    "validFrom": null,
+    "validUntil": "2026-12-31",
+    "sourceUrl": "https://www.sampath.lk/sampath-cards/credit-card-offer/3163",
+    "lastVerified": "2026-12-03",
+    "terms": "Imported automatically from the official page. Check it before you buy.",
+    "isSample": false
+  },
+  {
+    "id": "auto-sampath-7aa96fba2c",
+    "merchantId": "sampath",
+    "title": "Seetha Holdings – 0% instalments up to 24 months",
+    "description": "Up to 24 months 0% interest Instalment Plan at all Seetha Holdings outlets for Sampath Mastercard & Visa Credit Cardholders.",
+    "kind": "emi",
+    "emiMonths": 24,
+    "bankIds": [
+      "sampath"
+    ],
+    "merchantIds": [],
+    "cardTypes": [
+      "credit"
+    ],
+    "channel": [
+      "in_store"
+    ],
+    "category": "other",
+    "validFrom": null,
+    "validUntil": "2026-12-31",
+    "sourceUrl": "https://www.sampath.lk/sampath-cards/credit-card-offer/3161",
+    "lastVerified": "2026-12-03",
+    "terms": "Imported automatically from the official page. Check it before you buy.",
+    "isSample": false
+  },
+  {
+    "id": "auto-sampath-17c2d9b6c2",
+    "merchantId": "sampath",
+    "title": "Royal Ceramics Lanka PLC – 0% instalments up to 24 months",
+    "description": "12 & 24 months 0% instalment plans at all Rocell Showrooms exclusively for Sampath Mastercard & Visa Credit Cardholders",
+    "kind": "emi",
+    "emiMonths": 24,
+    "bankIds": [
+      "sampath"
+    ],
+    "merchantIds": [],
+    "cardTypes": [
+      "credit"
+    ],
+    "channel": [
+      "online",
+      "in_store"
+    ],
+    "category": "other",
+    "validFrom": null,
+    "validUntil": "2026-12-31",
+    "sourceUrl": "https://www.sampath.lk/sampath-cards/credit-card-offer/3160",
+    "lastVerified": "2026-12-03",
+    "terms": "Imported automatically from the official page. Check it before you buy.",
+    "isSample": false
+  },
+  {
+    "id": "auto-sampath-e35c677108",
+    "merchantId": "sampath",
+    "title": "Raja Jewellers (Pvt) Ltd – 0% instalments up to 6 months",
+    "description": "06 months 0% Instalment Plans at Raja Jewellers outlets for all Sampath Mastercard & Visa Credit Cardholders.",
+    "kind": "emi",
+    "emiMonths": 6,
+    "bankIds": [
+      "sampath"
+    ],
+    "merchantIds": [],
+    "cardTypes": [
+      "credit"
+    ],
+    "channel": [
+      "in_store"
+    ],
+    "category": "other",
+    "validFrom": null,
+    "validUntil": "2026-12-31",
+    "sourceUrl": "https://www.sampath.lk/sampath-cards/credit-card-offer/3159",
+    "lastVerified": "2026-12-03",
+    "terms": "Imported automatically from the official page. Check it before you buy.",
+    "isSample": false
+  },
+  {
+    "id": "auto-sampath-df13b3de8b",
+    "merchantId": "sampath",
+    "title": "Nisaco – 0% instalments up to 24 months",
+    "description": "Up to 24 months 0% Instalment Plans at Nisaco outlets for Sampath Mastercard & Visa Credit Cardholders.",
+    "kind": "emi",
+    "emiMonths": 24,
+    "bankIds": [
+      "sampath"
+    ],
+    "merchantIds": [],
+    "cardTypes": [
+      "credit"
+    ],
+    "channel": [
+      "in_store"
+    ],
+    "category": "other",
+    "validFrom": null,
+    "validUntil": "2026-12-31",
+    "sourceUrl": "https://www.sampath.lk/sampath-cards/credit-card-offer/3157",
+    "lastVerified": "2026-12-03",
+    "terms": "Imported automatically from the official page. Check it before you buy.",
+    "isSample": false
+  },
+  {
+    "id": "auto-sampath-836517ab23",
+    "merchantId": "sampath",
+    "title": "Gnext Communications Retail (Pvt) Ltd – 0% instalments up to 24 months",
+    "description": "Up to 24 months 0% interest Instalment Plan at all GNEXT Communications Retail outlets for Sampath Mastercard & Visa Credit Cardholders.",
+    "kind": "emi",
+    "emiMonths": 24,
+    "bankIds": [
+      "sampath"
+    ],
+    "merchantIds": [],
+    "cardTypes": [
+      "credit"
+    ],
+    "channel": [
+      "in_store"
+    ],
+    "category": "other",
+    "validFrom": null,
+    "validUntil": "2026-12-31",
+    "sourceUrl": "https://www.sampath.lk/sampath-cards/credit-card-offer/3156",
+    "lastVerified": "2026-12-03",
+    "terms": "Imported automatically from the official page. Check it before you buy.",
+    "isSample": false
+  },
+  {
+    "id": "auto-sampath-1a4965f9fe",
+    "merchantId": "sampath",
+    "title": "Eser Marketing Fitness – 0% instalments up to 24 months",
+    "description": "12 & 24 months 0% interest Instalment Plans at all Eser Marketing Fitness outlets for Sampath Mastercard & Visa Credit Cardholders",
+    "kind": "emi",
+    "emiMonths": 24,
+    "bankIds": [
+      "sampath"
+    ],
+    "merchantIds": [],
+    "cardTypes": [
+      "credit"
+    ],
+    "channel": [
+      "in_store"
+    ],
+    "category": "other",
+    "validFrom": null,
+    "validUntil": "2026-12-31",
+    "sourceUrl": "https://www.sampath.lk/sampath-cards/credit-card-offer/3155",
+    "lastVerified": "2026-12-03",
+    "terms": "Imported automatically from the official page. Check it before you buy.",
+    "isSample": false
+  },
+  {
+    "id": "auto-sampath-513ad51f68",
+    "merchantId": "sampath",
+    "title": "Dinapala Group – 0% instalments up to 24 months",
+    "description": "Up to 24 months 0% Instalment Plans at Dinapala outlets for Sampath Mastercard & Visa Credit Cardholders.",
+    "kind": "emi",
+    "emiMonths": 24,
+    "bankIds": [
+      "sampath"
+    ],
+    "merchantIds": [],
+    "cardTypes": [
+      "credit"
+    ],
+    "channel": [
+      "in_store"
+    ],
+    "category": "other",
+    "validFrom": null,
+    "validUntil": "2026-12-31",
+    "sourceUrl": "https://www.sampath.lk/sampath-cards/credit-card-offer/3154",
+    "lastVerified": "2026-12-03",
+    "terms": "Imported automatically from the official page. Check it before you buy.",
+    "isSample": false
+  },
+  {
+    "id": "auto-sampath-5d2d9f0a7d",
+    "merchantId": "sampath",
+    "title": "Richard Pieris Distributors Ltd – 0% instalments up to 24 months",
+    "description": "Up to 24 months 0% interest installment Plans at Arpico Furniture outlets for Sampath Mastercard & Visa Credit Cardholders.",
+    "kind": "emi",
+    "emiMonths": 24,
+    "bankIds": [
+      "sampath"
+    ],
+    "merchantIds": [],
+    "cardTypes": [
+      "credit"
+    ],
+    "channel": [
+      "in_store"
+    ],
+    "category": "groceries",
+    "validFrom": null,
+    "validUntil": "2026-12-31",
+    "sourceUrl": "https://www.sampath.lk/sampath-cards/credit-card-offer/3151",
+    "lastVerified": "2026-12-03",
+    "terms": "Imported automatically from the official page. Check it before you buy.",
+    "isSample": false
+  },
+  {
+    "id": "auto-sampath-68790a2cd1",
+    "merchantId": "sampath",
+    "title": "Skyloft Kandy – 15% off",
+    "description": "15% Discount on double & triple room bookings on bed and breakfast, half board & full board basis stays at Skyloft Kandy for Sampath Mastercard and Visa Credit Cardholders.",
+    "kind": "percent",
+    "discountPercent": 15,
+    "bankIds": [
+      "sampath"
+    ],
+    "merchantIds": [],
+    "cardTypes": [
+      "credit"
+    ],
+    "channel": [
+      "in_store"
+    ],
+    "category": "other",
+    "validFrom": "2026-12-20",
+    "validUntil": "2027-09-01",
+    "sourceUrl": "https://www.sampath.lk/sampath-cards/credit-card-offer/3017",
+    "lastVerified": "2026-12-03",
+    "terms": "Imported automatically from the official page. Check it before you buy.",
+    "isSample": false
+  },
+  {
+    "id": "auto-sampath-47b3b4f5fd",
+    "merchantId": "sampath",
+    "title": "Park Street Suites – 30% off",
+    "description": "Enjoy 30% Discount at Park Street Suites",
+    "kind": "percent",
+    "discountPercent": 30,
+    "bankIds": [
+      "sampath"
+    ],
+    "merchantIds": [],
+    "cardTypes": [
+      "debit"
+    ],
+    "channel": [
+      "in_store"
+    ],
+    "category": "other",
+    "validFrom": "2027-06-30",
+    "validUntil": "2027-08-18",
+    "sourceUrl": "https://www.sampath.lk/sampath-cards/credit-card-offer/2969",
+    "lastVerified": "2026-12-03",
+    "terms": "Imported automatically from the official page. Check it before you buy.",
+    "isSample": false
+  },
+  {
+    "id": "auto-sampath-0501f006c8",
+    "merchantId": "sampath",
+    "title": "Somar House (PVT) LTD – 30% off",
+    "description": "30% discount for stays on BB, Half Board & Full Board basis at Ishq Luxury Villas",
+    "kind": "percent",
+    "discountPercent": 30,
+    "bankIds": [
+      "sampath"
+    ],
+    "merchantIds": [],
+    "cardTypes": [
+      "credit"
+    ],
+    "channel": [
+      "in_store"
+    ],
+    "category": "other",
+    "validFrom": "2026-07-20",
+    "validUntil": "2027-02-28",
+    "sourceUrl": "https://www.sampath.lk/sampath-cards/credit-card-offer/2751",
+    "lastVerified": "2026-12-03",
+    "terms": "Imported automatically from the official page. Check it before you buy.",
+    "isSample": false
+  },
+  {
+    "id": "auto-sampath-e8553072a2",
+    "merchantId": "sampath",
+    "title": "Centauria Wild – 20% off",
+    "description": "20% Discount on double and triple room bookings on bed and breakfast, half board & full board basis stays at Centauria Wild, Udawalawa for Sampath Mastercard, Visa Credit Cardholders and Sampath Bank American Express® Platinum Ultramiles Credit Cardmembers.",
+    "kind": "percent",
+    "discountPercent": 20,
+    "bankIds": [
+      "sampath"
+    ],
+    "merchantIds": [],
+    "cardTypes": [
+      "credit"
+    ],
+    "channel": [
+      "in_store"
+    ],
+    "category": "travel",
+    "validFrom": null,
+    "validUntil": "2026-12-20",
+    "sourceUrl": "https://www.sampath.lk/sampath-cards/credit-card-offer/2743",
+    "lastVerified": "2026-12-03",
+    "terms": "Imported automatically from the official page. Check it before you buy.",
+    "isSample": false
+  },
+  {
+    "id": "auto-sampath-ea5b378e66",
+    "merchantId": "sampath",
+    "title": "Centauria Lake Resort – 15% off",
+    "description": "15% Discount on double and triple room bookings on bed and breakfast, half board & full board basis stays at Centauria Lake Resort, Embilipitiya for Sampath Mastercard, Visa Credit Cardholders and Sampath Bank American Express® Platinum Ultramiles Credit Cardmembers.",
+    "kind": "percent",
+    "discountPercent": 15,
+    "bankIds": [
+      "sampath"
+    ],
+    "merchantIds": [],
+    "cardTypes": [
+      "credit"
+    ],
+    "channel": [
+      "in_store"
+    ],
+    "category": "travel",
+    "validFrom": null,
+    "validUntil": "2026-12-20",
+    "sourceUrl": "https://www.sampath.lk/sampath-cards/credit-card-offer/2742",
+    "lastVerified": "2026-12-03",
+    "terms": "Imported automatically from the official page. Check it before you buy.",
+    "isSample": false
+  },
+  {
+    "id": "auto-sampath-05749df80c",
+    "merchantId": "sampath",
+    "title": "Centauria Hill – 15% off",
+    "description": "15% Discount on double and triple room bookings on bed and breakfast, half board & full board basis stays at Centauria Hill,Rathnapura for Sampath Mastercard, Visa Credit Cardholders and Sampath Bank American Express® Platinum Ultramiles Credit Cardmembers.",
+    "kind": "percent",
+    "discountPercent": 15,
+    "bankIds": [
+      "sampath"
+    ],
+    "merchantIds": [],
+    "cardTypes": [
+      "credit"
+    ],
+    "channel": [
+      "in_store"
+    ],
+    "category": "travel",
+    "validFrom": null,
+    "validUntil": "2026-12-20",
+    "sourceUrl": "https://www.sampath.lk/sampath-cards/credit-card-offer/2737",
     "lastVerified": "2026-12-03",
     "terms": "Imported automatically from the official page. Check it before you buy.",
     "isSample": false
