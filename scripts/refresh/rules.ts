@@ -200,7 +200,7 @@ export function looksLikeProductList(lines: readonly string[]): boolean {
   return priceLines >= 8 && priceLines / Math.max(lines.length, 1) > 0.12;
 }
 
-const GENERIC_TITLE = /^(?:view|see|read|learn|shop|click|discover|explore|find|more|details|terms|conditions|t&cs?|only|offers?|promotions?|deals?|discount(?:s| range)?|sale|up\s?to\b|valid|applicable|available|enjoy|get|save|from|starting)\b/i;
+const GENERIC_TITLE = /^(?:apply|register|sign\s+up|subscribe|view|see|read|learn|shop|click|discover|explore|find|more|details|terms|conditions|t&cs?|only|offers?|promotions?|deals?|discount(?:s| range)?|sale|up\s?to\b|valid|applicable|available|enjoy|get|save|from|starting)\b/i;
 
 /** A title a person would recognise as an offer name, not a price, button or sentence fragment. */
 export function isGoodTitle(title: string): boolean {
@@ -236,6 +236,7 @@ export function isNotAName(name: string): boolean {
   return (
     CATEGORY_NAME.test(name.trim()) ||
     /,\s*sri\s+lanka\.?$/i.test(name) ||
+    /^colombo\s*0?\d{1,2}$/i.test(name.trim()) || // postal districts ("Colombo 07")
     /\b(?:cash\s+advances?|balance\s+transfers?|loans?|leasing|fixed\s+deposits?|accounts?|payments?|annual\s+fees?|joining\s+fees?|card\s+fees?|remittances?|banking|cash\s+recycler|machines?|installment\s+plans?|instalment\s+plans?)\b/i.test(name) ||
     /\bcard\s+(?:offers?|promotions?)\b/i.test(name) ||
     /\b(?:reservations?|inquir(?:y|ies)|enquir(?:y|ies)|hotline|call\s+us|contact|tel|phone|whatsapp)\b/i.test(name) ||

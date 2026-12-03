@@ -855,5 +855,7 @@ describe("rendered bank listings (rules@5)", () => {
   it("rejects machines and plans as merchant names", () => {
     expect(isNotAName("Cash Recycler Machine")).toBe(true);
     expect(isNotAName("Easy Cash Installment Plan")).toBe(true);
+    expect(isNotAName("Colombo 07")).toBe(true);
+    expect(isGoodTitle("Apply NOW – 75% off")).toBe(false);
   });
 });
