@@ -818,3 +818,17 @@ describe("sitemaps", () => {
     expect(result.offers.map((o) => o.title)).toEqual(["Pizza Hut Weekend – 15% off"]);
   });
 });
+
+describe("fourth preview feedback", () => {
+  it("card products, headlines with percentages and navigation words aren't names", () => {
+    for (const bad of ["Rewards Visa Signature Credit Card", "Cathay Mastercard", "Menu", "100% Cashback on PickMe Pass Monthly Subscription"]) {
+      expect(isNotAName(bad), bad).toBe(true);
+    }
+    expect(isNotAName("Bio-xin Cosmeceuticals")).toBe(false);
+  });
+  it("links the most specific merchant", () => {
+    expect(matchMerchantId("Softlogic GLOMARK", merchants, "shop")).toBe("glomark");
+    expect(matchMerchantId("Glomark – Softlogic Supermarkets", merchants, "shop")).toBe("glomark");
+    expect(matchMerchantId("Softlogic", merchants, "shop")).toBe("softlogic");
+  });
+});

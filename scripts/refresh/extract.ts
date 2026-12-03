@@ -207,11 +207,19 @@ export function matchMerchantId(name: string, merchants: readonly Merchant[], ty
   const needle = normalizeText(name).replace(/[^a-z0-9 ]/g, " ").replace(/\s+/g, " ").trim();
   if (!needle) return null;
   const candidates = merchants.filter((m) => (type === "bank" ? m.type === "bank" : m.type !== "bank"));
+  // The most specific match wins: "Softlogic GLOMARK" is Glomark, not Softlogic.
+  let best: { id: string; score: number } | null = null;
   for (const m of candidates) {
-    const names = aliasNames(m);
-    if (names.some((n) => n && (needle === n || needle.includes(n) || n.includes(needle)))) return m.id;
+    for (const n of aliasNames(m)) {
+      if (!n) continue;
+      // Exact name first; then the name mentioned earliest (the subject: "Glomark – Softlogic
+      // Supermarkets" is Glomark), longer names breaking ties; a partial name last.
+      const at = ` ${needle} `.indexOf(` ${n} `);
+      const score = needle === n ? 1000 : at >= 0 ? 500 - at + n.length / 100 : n.includes(needle) ? 300 + needle.length / 100 : 0;
+      if (score > 0 && (!best || score > best.score)) best = { id: m.id, score };
+    }
   }
-  return null;
+  return best?.id ?? null;
 }
 
 function numberAppears(value: number, evidence: string): boolean {

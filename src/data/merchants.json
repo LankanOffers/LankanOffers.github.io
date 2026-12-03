@@ -272,51 +272,6 @@
     ]
   },
   {
-    "id": "citibank",
-    "name": "Citibank",
-    "type": "bank",
-    "website": "https://www.citigroup.com/global/about-us/global-presence/srilanka",
-    "categories": [
-      "cards"
-    ]
-  },
-  {
-    "id": "deutsche-bank",
-    "name": "Deutsche Bank",
-    "type": "bank",
-    "website": "https://www.db.com/srilanka/",
-    "categories": [
-      "cards"
-    ]
-  },
-  {
-    "id": "habib-bank",
-    "name": "Habib Bank",
-    "type": "bank",
-    "website": "https://www.hbl.com",
-    "categories": [
-      "cards"
-    ]
-  },
-  {
-    "id": "indian-bank",
-    "name": "Indian Bank",
-    "type": "bank",
-    "website": "https://www.indianbank.in",
-    "categories": [
-      "cards"
-    ]
-  },
-  {
-    "id": "indian-overseas-bank",
-    "name": "Indian Overseas Bank",
-    "type": "bank",
-    "website": "https://www.iob.in",
-    "categories": [
-      "cards"
-    ]
-  },
-  {
     "id": "mcb-bank",
     "name": "MCB Bank",
     "type": "bank",
@@ -339,15 +294,6 @@
     "name": "Pan Asia Bank",
     "type": "bank",
     "website": "https://www.pabc.com",
-    "categories": [
-      "cards"
-    ]
-  },
-  {
-    "id": "public-bank",
-    "name": "Public Bank",
-    "type": "bank",
-    "website": "https://www.publicbank.com.my",
     "categories": [
       "cards"
     ]
@@ -402,15 +348,6 @@
     "name": "SPAR Sri Lanka",
     "type": "supermarket",
     "website": "https://www.spar2u.lk",
-    "categories": [
-      "groceries"
-    ]
-  },
-  {
-    "id": "lanka-sathosa",
-    "name": "Lanka Sathosa",
-    "type": "supermarket",
-    "website": "https://www.lankasathosa.lk",
     "categories": [
       "groceries"
     ]
@@ -480,15 +417,6 @@
     ]
   },
   {
-    "id": "avirate",
-    "name": "Aviraté",
-    "type": "retail",
-    "website": "https://www.avirate.com",
-    "categories": [
-      "fashion"
-    ]
-  },
-  {
     "id": "ministry-of-brands",
     "name": "Ministry of Brands",
     "type": "retail",
@@ -538,15 +466,6 @@
     "name": "Nestlé Lanka",
     "type": "food",
     "website": "https://www.nestle.lk",
-    "categories": [
-      "food"
-    ]
-  },
-  {
-    "id": "burger-king",
-    "name": "Burger King",
-    "type": "food",
-    "website": "https://www.burgerking.lk",
     "categories": [
       "food"
     ]

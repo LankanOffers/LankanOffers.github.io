@@ -236,7 +236,13 @@ export function isNotAName(name: string): boolean {
     /,\s*sri\s+lanka\.?$/i.test(name) ||
     /\b(?:cash\s+advances?|balance\s+transfers?|loans?|leasing|fixed\s+deposits?|accounts?|payments?|annual\s+fees?|joining\s+fees?|card\s+fees?|remittances?)\b/i.test(name) ||
     /\b(?:reservations?|inquir(?:y|ies)|enquir(?:y|ies)|hotline|call\s+us|contact|tel|phone|whatsapp)\b/i.test(name) ||
-    (name.match(/\d/g) ?? []).length >= 5
+    (name.match(/\d/g) ?? []).length >= 5 ||
+    // A percentage in the name means it is a headline, not the name of a shop or place.
+    /\d\s?%/.test(name) ||
+    // Card products and their benefits ("Rewards Visa Signature Credit Card"), not shop offers.
+    /\b(?:credit|debit|prepaid)\s+cards?\b|\bmastercard\b|\bvisa\s+(?:signature|infinite|platinum|gold|classic|card)\b|\bamex\b|\bamerican\s+express\b|\bcards?$/i.test(name) ||
+    // Navigation words.
+    /^(?:menu|home|navigation|main\s+menu|back|next|previous|close|search)$/i.test(name.trim())
   );
 }
 
