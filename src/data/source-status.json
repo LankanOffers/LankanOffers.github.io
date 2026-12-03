@@ -3,7 +3,7 @@
     "https://amante.lk/collections/bras-1": {
       "merchantId": "amante",
       "origin": "discovered",
-      "result": "no-offers",
+      "result": "unchanged",
       "offers": 0,
       "extractor": "rules@6",
       "checkedOn": "2026-12-03"
@@ -11,7 +11,7 @@
     "https://amante.lk/collections/sale-1": {
       "merchantId": "amante",
       "origin": "discovered",
-      "result": "no-offers",
+      "result": "unchanged",
       "offers": 0,
       "extractor": "rules@6",
       "checkedOn": "2026-12-03"
@@ -60,7 +60,7 @@
     "https://buyabans.com/todays-offer/jvc-audio-flash-sale": {
       "merchantId": "abans",
       "origin": "discovered",
-      "result": "no-offers",
+      "result": "unchanged",
       "offers": 0,
       "extractor": "rules@6",
       "checkedOn": "2026-12-03"
@@ -118,7 +118,7 @@
     "https://coolplanet.lk/collections/pongal-offer": {
       "merchantId": "cool-planet",
       "origin": "discovered",
-      "result": "no-offers",
+      "result": "unchanged",
       "offers": 0,
       "extractor": "rules@6",
       "checkedOn": "2026-12-03"
@@ -194,7 +194,7 @@
     "https://fashionbug.lk/collections/sale": {
       "merchantId": "fashion-bug",
       "origin": "discovered",
-      "result": "no-offers",
+      "result": "unchanged",
       "offers": 0,
       "extractor": "rules@6",
       "checkedOn": "2026-12-03"
@@ -210,7 +210,7 @@
     "https://fashionbug.lk/pages/corporate-sale-1": {
       "merchantId": "fashion-bug",
       "origin": "discovered",
-      "result": "no-offers",
+      "result": "unchanged",
       "offers": 0,
       "extractor": "rules@6",
       "checkedOn": "2026-12-03"
@@ -259,7 +259,7 @@
     "https://kellyfelder.com/collections/sale": {
       "merchantId": "kelly-felder",
       "origin": "discovered",
-      "result": "no-offers",
+      "result": "unchanged",
       "offers": 0,
       "extractor": "rules@6",
       "checkedOn": "2026-12-03"
@@ -284,7 +284,7 @@
     "https://pages.daraz.lk/wow/gcp/route/daraz/lk/upr/router": {
       "merchantId": "daraz",
       "origin": "discovered",
-      "result": "unchanged",
+      "result": "no-offers",
       "offers": 0,
       "extractor": "rules@6",
       "checkedOn": "2026-12-03"
@@ -292,7 +292,7 @@
     "https://spar2u.lk/collections/exclusive-deals": {
       "merchantId": "spar",
       "origin": "discovered",
-      "result": "unchanged",
+      "result": "no-offers",
       "offers": 0,
       "extractor": "rules@6",
       "checkedOn": "2026-12-03"
@@ -308,7 +308,7 @@
     "https://spar2u.lk/collections/weekly-freshline-promotion": {
       "merchantId": "spar",
       "origin": "discovered",
-      "result": "no-offers",
+      "result": "unchanged",
       "offers": 0,
       "extractor": "rules@6",
       "checkedOn": "2026-12-03"
@@ -340,16 +340,16 @@
     "https://www.amanabank.lk/personal/services/visa-debit-card/offers": {
       "merchantId": "amana-bank",
       "origin": "discovered",
-      "result": "ok",
-      "offers": 113,
+      "result": "unchanged",
+      "offers": 112,
       "extractor": "rules@6",
       "checkedOn": "2026-12-03"
     },
     "https://www.amanabank.lk/personal/services/visa-debit-card/offers/clothing-and-retail.html": {
       "merchantId": "amana-bank",
       "origin": "discovered",
-      "result": "ok",
-      "offers": 1,
+      "result": "unchanged",
+      "offers": 0,
       "via": "https://www.amanabank.lk/personal/services/visa-debit-card/offers",
       "extractor": "rules@6",
       "checkedOn": "2026-12-03"
@@ -357,8 +357,8 @@
     "https://www.amanabank.lk/personal/services/visa-debit-card/offers/dining.html": {
       "merchantId": "amana-bank",
       "origin": "discovered",
-      "result": "ok",
-      "offers": 1,
+      "result": "unchanged",
+      "offers": 0,
       "via": "https://www.amanabank.lk/personal/services/visa-debit-card/offers",
       "extractor": "rules@6",
       "checkedOn": "2026-12-03"
@@ -366,8 +366,8 @@
     "https://www.amanabank.lk/personal/services/visa-debit-card/offers/healthcare-and-wellness.html": {
       "merchantId": "amana-bank",
       "origin": "discovered",
-      "result": "ok",
-      "offers": 1,
+      "result": "unchanged",
+      "offers": 0,
       "via": "https://www.amanabank.lk/personal/services/visa-debit-card/offers",
       "extractor": "rules@6",
       "checkedOn": "2026-12-03"
@@ -375,7 +375,7 @@
     "https://www.amanabank.lk/personal/services/visa-debit-card/offers/leisure-and-hospitality.html": {
       "merchantId": "amana-bank",
       "origin": "discovered",
-      "result": "no-offers",
+      "result": "unchanged",
       "offers": 0,
       "via": "https://www.amanabank.lk/personal/services/visa-debit-card/offers",
       "extractor": "rules@6",
@@ -384,8 +384,8 @@
     "https://www.amanabank.lk/personal/services/visa-debit-card/offers/lifestyle-and-others.html": {
       "merchantId": "amana-bank",
       "origin": "discovered",
-      "result": "ok",
-      "offers": 1,
+      "result": "unchanged",
+      "offers": 0,
       "via": "https://www.amanabank.lk/personal/services/visa-debit-card/offers",
       "extractor": "rules@6",
       "checkedOn": "2026-12-03"
@@ -402,8 +402,8 @@
     "https://www.amanabank.lk/personal/services/visa-debit-card/offers/supermarket.html": {
       "merchantId": "amana-bank",
       "origin": "discovered",
-      "result": "ok",
-      "offers": 1,
+      "result": "unchanged",
+      "offers": 0,
       "via": "https://www.amanabank.lk/personal/services/visa-debit-card/offers",
       "extractor": "rules@6",
       "checkedOn": "2026-12-03"
@@ -411,8 +411,8 @@
     "https://www.amanabank.lk/personal/services/visa-debit-card/offers/visa.html": {
       "merchantId": "amana-bank",
       "origin": "discovered",
-      "result": "ok",
-      "offers": 1,
+      "result": "unchanged",
+      "offers": 0,
       "via": "https://www.amanabank.lk/personal/services/visa-debit-card/offers",
       "extractor": "rules@6",
       "checkedOn": "2026-12-03"
@@ -420,7 +420,7 @@
     "https://www.amanabank.lk/promotions": {
       "merchantId": "amana-bank",
       "origin": "discovered",
-      "result": "no-offers",
+      "result": "unchanged",
       "offers": 0,
       "extractor": "rules@6",
       "checkedOn": "2026-12-03"
@@ -654,7 +654,7 @@
     "https://www.dfcc.lk/cards/debit-card-offers": {
       "merchantId": "dfcc",
       "origin": "discovered",
-      "result": "no-offers",
+      "result": "unchanged",
       "offers": 0,
       "via": "https://www.dfcc.lk/personal/dfcc-promotions",
       "extractor": "rules@6",
@@ -672,7 +672,7 @@
     "https://www.dfcc.lk/personal/credit-card-offers": {
       "merchantId": "dfcc",
       "origin": "discovered",
-      "result": "ok",
+      "result": "unchanged",
       "offers": 1,
       "via": "https://www.dfcc.lk/personal/dfcc-promotions",
       "extractor": "rules@6",
@@ -681,7 +681,7 @@
     "https://www.dfcc.lk/personal/dfcc-aloka-offers": {
       "merchantId": "dfcc",
       "origin": "discovered",
-      "result": "ok",
+      "result": "unchanged",
       "offers": 1,
       "via": "https://www.dfcc.lk/personal/dfcc-promotions",
       "extractor": "rules@6",
@@ -690,7 +690,7 @@
     "https://www.dfcc.lk/personal/dfcc-garusaru-offers": {
       "merchantId": "dfcc",
       "origin": "discovered",
-      "result": "no-offers",
+      "result": "unchanged",
       "offers": 0,
       "via": "https://www.dfcc.lk/personal/dfcc-promotions",
       "extractor": "rules@6",
@@ -699,7 +699,7 @@
     "https://www.dfcc.lk/personal/dfcc-junior-offers/dfcc-junior-october-campaign": {
       "merchantId": "dfcc",
       "origin": "discovered",
-      "result": "no-offers",
+      "result": "unchanged",
       "offers": 0,
       "via": "https://www.dfcc.lk/personal/dfcc-promotions",
       "extractor": "rules@6",
@@ -708,7 +708,7 @@
     "https://www.dfcc.lk/personal/dfcc-one-offers": {
       "merchantId": "dfcc",
       "origin": "discovered",
-      "result": "no-offers",
+      "result": "unchanged",
       "offers": 0,
       "via": "https://www.dfcc.lk/personal/dfcc-promotions",
       "extractor": "rules@6",
@@ -717,7 +717,7 @@
     "https://www.dfcc.lk/personal/dfcc-promotions": {
       "merchantId": "dfcc",
       "origin": "discovered",
-      "result": "no-offers",
+      "result": "unchanged",
       "offers": 0,
       "extractor": "rules@6",
       "checkedOn": "2026-12-03"
@@ -725,7 +725,7 @@
     "https://www.dfcc.lk/personal/dfcc-teen-offers": {
       "merchantId": "dfcc",
       "origin": "discovered",
-      "result": "no-offers",
+      "result": "unchanged",
       "offers": 0,
       "via": "https://www.dfcc.lk/personal/dfcc-promotions",
       "extractor": "rules@6",
@@ -734,7 +734,7 @@
     "https://www.dfcc.lk/personal/today-promotions": {
       "merchantId": "dfcc",
       "origin": "discovered",
-      "result": "no-offers",
+      "result": "unchanged",
       "offers": 0,
       "via": "https://www.dfcc.lk/personal/dfcc-promotions",
       "extractor": "rules@6",
@@ -942,7 +942,7 @@
     "https://www.kapruka.com/online/christmas": {
       "merchantId": "kapruka",
       "origin": "discovered",
-      "result": "no-offers",
+      "result": "unchanged",
       "offers": 0,
       "extractor": "rules@6",
       "checkedOn": "2026-12-03"
@@ -976,28 +976,28 @@
     "https://www.kapruka.com/online/promotions/price/bags": {
       "merchantId": "kapruka",
       "origin": "discovered",
+      "result": "no-offers",
+      "offers": 0,
+      "via": "https://www.kapruka.com/online/promotions",
+      "extractor": "rules@6",
+      "checkedOn": "2026-12-03"
+    },
+    "https://www.kapruka.com/online/promotions/price/bath_and_skincare": {
+      "merchantId": "kapruka",
+      "origin": "discovered",
       "result": "blocked",
       "offers": 0,
       "via": "https://www.kapruka.com/online/promotions",
       "message": "www.kapruka.com answered 429. Stopping: do not try to bypass access controls.",
       "checkedOn": "2026-12-03"
     },
-    "https://www.kapruka.com/online/promotions/price/bath_and_skincare": {
-      "merchantId": "kapruka",
-      "origin": "discovered",
-      "result": "unchanged",
-      "offers": 0,
-      "via": "https://www.kapruka.com/online/promotions",
-      "extractor": "rules@6",
-      "checkedOn": "2026-12-03"
-    },
     "https://www.kapruka.com/online/promotions/price/bedding_and_nursery": {
       "merchantId": "kapruka",
       "origin": "discovered",
-      "result": "no-offers",
+      "result": "blocked",
       "offers": 0,
       "via": "https://www.kapruka.com/online/promotions",
-      "extractor": "rules@6",
+      "message": "www.kapruka.com answered 429. Stopping: do not try to bypass access controls.",
       "checkedOn": "2026-12-03"
     },
     "https://www.kapruka.com/online/promotions/price/bedroom": {
@@ -1030,28 +1030,28 @@
     "https://www.kapruka.com/online/promotions/price/education_and_textbooks": {
       "merchantId": "kapruka",
       "origin": "discovered",
-      "result": "blocked",
+      "result": "no-offers",
       "offers": 0,
       "via": "https://www.kapruka.com/online/promotions",
-      "message": "www.kapruka.com answered 429. Stopping: do not try to bypass access controls.",
+      "extractor": "rules@6",
       "checkedOn": "2026-12-03"
     },
     "https://www.kapruka.com/online/promotions/price/fitness-and-_personal_care": {
       "merchantId": "kapruka",
       "origin": "discovered",
-      "result": "blocked",
+      "result": "no-offers",
       "offers": 0,
       "via": "https://www.kapruka.com/online/promotions",
-      "message": "www.kapruka.com answered 429. Stopping: do not try to bypass access controls.",
+      "extractor": "rules@6",
       "checkedOn": "2026-12-03"
     },
     "https://www.kapruka.com/online/promotions/price/gift_sets": {
       "merchantId": "kapruka",
       "origin": "discovered",
-      "result": "unchanged",
+      "result": "blocked",
       "offers": 0,
       "via": "https://www.kapruka.com/online/promotions",
-      "extractor": "rules@6",
+      "message": "www.kapruka.com answered 429. Stopping: do not try to bypass access controls.",
       "checkedOn": "2026-12-03"
     },
     "https://www.kapruka.com/online/promotions/price/hair_care": {
@@ -1084,10 +1084,10 @@
     "https://www.kapruka.com/online/promotions/price/hot_wheels_and_toy_vehicles": {
       "merchantId": "kapruka",
       "origin": "discovered",
-      "result": "blocked",
+      "result": "no-offers",
       "offers": 0,
       "via": "https://www.kapruka.com/online/promotions",
-      "message": "www.kapruka.com answered 429. Stopping: do not try to bypass access controls.",
+      "extractor": "rules@6",
       "checkedOn": "2026-12-03"
     },
     "https://www.kapruka.com/online/promotions/price/kitchen_and_dining": {
@@ -1156,19 +1156,19 @@
     "https://www.kapruka.com/online/promotions/price/surgical_accessories": {
       "merchantId": "kapruka",
       "origin": "discovered",
-      "result": "blocked",
+      "result": "no-offers",
       "offers": 0,
       "via": "https://www.kapruka.com/online/promotions",
-      "message": "www.kapruka.com answered 429. Stopping: do not try to bypass access controls.",
+      "extractor": "rules@6",
       "checkedOn": "2026-12-03"
     },
     "https://www.kapruka.com/online/promotions/price/tools_-and-_diy_-and-_outdoor": {
       "merchantId": "kapruka",
       "origin": "discovered",
-      "result": "blocked",
+      "result": "no-offers",
       "offers": 0,
       "via": "https://www.kapruka.com/online/promotions",
-      "message": "www.kapruka.com answered 429. Stopping: do not try to bypass access controls.",
+      "extractor": "rules@6",
       "checkedOn": "2026-12-03"
     },
     "https://www.kapruka.com/online/promotions/price/wearable_technology": {
@@ -1485,7 +1485,7 @@
     "https://www.ndbbank.com/cards/card-offers": {
       "merchantId": "ndb",
       "origin": "discovered",
-      "result": "no-offers",
+      "result": "unchanged",
       "offers": 0,
       "extractor": "rules@6",
       "checkedOn": "2026-12-03"
@@ -1502,7 +1502,7 @@
     "https://www.ndbbank.com/cards/card-offers/clothing-accessories": {
       "merchantId": "ndb",
       "origin": "discovered",
-      "result": "no-offers",
+      "result": "unchanged",
       "offers": 0,
       "via": "https://www.ndbbank.com/cards/card-offers",
       "extractor": "rules@6",
@@ -1547,7 +1547,7 @@
     "https://www.ndbbank.com/cards/card-offers/marino-mall-card-promotion": {
       "merchantId": "ndb",
       "origin": "discovered",
-      "result": "no-offers",
+      "result": "unchanged",
       "offers": 0,
       "via": "https://www.ndbbank.com/cards/card-offers",
       "extractor": "rules@6",
@@ -1680,7 +1680,7 @@
     "https://www.ndbbank.com/si/cards/card-offers": {
       "merchantId": "ndb",
       "origin": "discovered",
-      "result": "ok",
+      "result": "unchanged",
       "offers": 1,
       "via": "https://www.ndbbank.com/cards/card-offers",
       "extractor": "rules@6",
@@ -1689,8 +1689,8 @@
     "https://www.ndbbank.com/ta/cards/card-offers": {
       "merchantId": "ndb",
       "origin": "discovered",
-      "result": "ok",
-      "offers": 1,
+      "result": "unchanged",
+      "offers": 0,
       "via": "https://www.ndbbank.com/cards/card-offers",
       "extractor": "rules@6",
       "checkedOn": "2026-12-03"
@@ -1852,7 +1852,7 @@
       "merchantId": "sampath",
       "origin": "listed",
       "result": "ok",
-      "offers": 116,
+      "offers": 115,
       "extractor": "rules@6",
       "checkedOn": "2026-12-03"
     },
@@ -2957,11 +2957,11 @@
     "https://www.sampath.lk/sampath-cards/credit-card-offer/3749": {
       "merchantId": "sampath",
       "origin": "discovered",
+      "checkedOn": "2026-12-03",
       "result": "unchanged",
       "offers": 1,
-      "via": "https://www.sampath.lk/sampath-cards/credit-card-offer?firstTab=hotels",
       "extractor": "rules@6",
-      "checkedOn": "2026-12-03"
+      "via": "https://www.sampath.lk/sampath-cards/credit-card-offer?firstTab=hotels"
     },
     "https://www.sampath.lk/sampath-cards/credit-card-offer/3752": {
       "merchantId": "sampath",
@@ -3038,7 +3038,7 @@
     "https://www.sampath.lk/sampath-cards/credit-card-offer/3820": {
       "merchantId": "sampath",
       "origin": "discovered",
-      "result": "unchanged",
+      "result": "ok",
       "offers": 1,
       "via": "https://www.sampath.lk/sampath-cards/credit-card-offer?firstTab=hotels",
       "extractor": "rules@6",
@@ -3135,6 +3135,15 @@
       "checkedOn": "2026-12-03"
     },
     "https://www.sampath.lk/sampath-cards/credit-card-offer/3853": {
+      "merchantId": "sampath",
+      "origin": "discovered",
+      "result": "unchanged",
+      "offers": 1,
+      "via": "https://www.sampath.lk/sampath-cards/credit-card-offer?firstTab=hotels",
+      "extractor": "rules@6",
+      "checkedOn": "2026-12-03"
+    },
+    "https://www.sampath.lk/sampath-cards/credit-card-offer/3856": {
       "merchantId": "sampath",
       "origin": "discovered",
       "result": "ok",
@@ -3275,8 +3284,8 @@
     "https://www.seylan.lk/promotions/cards": {
       "merchantId": "seylan",
       "origin": "discovered",
-      "result": "ok",
-      "offers": 6,
+      "result": "unchanged",
+      "offers": 5,
       "extractor": "rules@6",
       "checkedOn": "2026-12-03"
     },
@@ -3463,8 +3472,8 @@
     "https://www.seylan.lk/promotions/cards/style": {
       "merchantId": "seylan",
       "origin": "discovered",
-      "result": "ok",
-      "offers": 1,
+      "result": "unchanged",
+      "offers": 0,
       "via": "https://www.seylan.lk/promotions/cards",
       "extractor": "rules@6",
       "checkedOn": "2026-12-03"
@@ -3481,7 +3490,7 @@
     "https://www.seylan.lk/promotions/cards/style/prasad-textiles": {
       "merchantId": "seylan",
       "origin": "discovered",
-      "result": "ok",
+      "result": "unchanged",
       "offers": 1,
       "via": "https://www.seylan.lk/promotions/cards",
       "extractor": "rules@6",
@@ -3551,10 +3560,10 @@
     "https://www.sltmobitel.lk/personal/mobitel-rewards": {
       "merchantId": "slt-mobitel",
       "origin": "discovered",
+      "checkedOn": "2026-12-03",
       "result": "unchanged",
       "offers": 0,
-      "extractor": "rules@6",
-      "checkedOn": "2026-12-03"
+      "extractor": "rules@6"
     },
     "https://www.ubereats.com/promo": {
       "merchantId": "uber-eats",
@@ -3567,8 +3576,8 @@
     "https://www.unionb.com/credit-cards-offers": {
       "merchantId": "union-bank",
       "origin": "discovered",
-      "result": "ok",
-      "offers": 4,
+      "result": "unchanged",
+      "offers": 3,
       "extractor": "rules@6",
       "checkedOn": "2026-12-03"
     },
@@ -3610,10 +3619,10 @@
     "https://www.unionb.com/offer-category/instalment-plans": {
       "merchantId": "union-bank",
       "origin": "discovered",
-      "result": "unchanged",
-      "offers": 1,
+      "result": "error",
+      "offers": 0,
       "via": "https://www.unionb.com/credit-cards-offers",
-      "extractor": "rules@6",
+      "message": "fetch failed",
       "checkedOn": "2026-12-03"
     },
     "https://www.unionb.com/offer-category/jewellery-watches": {
@@ -3637,10 +3646,10 @@
     "https://www.unionb.com/offer-category/ub-supper-offer": {
       "merchantId": "union-bank",
       "origin": "discovered",
-      "result": "unchanged",
+      "result": "error",
       "offers": 0,
       "via": "https://www.unionb.com/credit-cards-offers",
-      "extractor": "rules@6",
+      "message": "fetch failed",
       "checkedOn": "2026-12-03"
     },
     "https://www.unionb.com/offer-category/union-bank-elite-circle-offers": {
@@ -3700,10 +3709,10 @@
     "https://www.unionb.com/offer/cargills-mondays": {
       "merchantId": "union-bank",
       "origin": "discovered",
-      "result": "unchanged",
+      "result": "error",
       "offers": 0,
       "via": "https://www.unionb.com/credit-cards-offers",
-      "extractor": "rules@6",
+      "message": "fetch failed",
       "checkedOn": "2026-12-03"
     },
     "https://www.unionb.com/offer/keells-fridays": {
@@ -3718,7 +3727,7 @@
     "https://www.unionb.com/offer/r-v-fashion": {
       "merchantId": "union-bank",
       "origin": "discovered",
-      "result": "no-offers",
+      "result": "unchanged",
       "offers": 0,
       "via": "https://www.unionb.com/credit-cards-offers",
       "extractor": "rules@6",
@@ -3790,7 +3799,7 @@
     "https://www.unionb.com/si/credit-cards-offers-sinhala": {
       "merchantId": "union-bank",
       "origin": "discovered",
-      "result": "no-offers",
+      "result": "unchanged",
       "offers": 0,
       "via": "https://www.unionb.com/credit-cards-offers",
       "extractor": "rules@6",
@@ -3808,7 +3817,7 @@
     "https://www.unionb.com/ta/credit-cards-offers-tamil": {
       "merchantId": "union-bank",
       "origin": "discovered",
-      "result": "no-offers",
+      "result": "unchanged",
       "offers": 0,
       "via": "https://www.unionb.com/credit-cards-offers",
       "extractor": "rules@6",

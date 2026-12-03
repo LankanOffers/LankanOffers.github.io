@@ -3280,28 +3280,6 @@
     "isSample": false
   },
   {
-    "id": "auto-sampath-68decb638f",
-    "merchantId": "sampath",
-    "title": "The Grand Hotel – 20% off",
-    "description": "Enjoy 20% Discount The Grand Hotel",
-    "kind": "percent",
-    "discountPercent": 20,
-    "bankIds": [
-      "sampath"
-    ],
-    "merchantIds": [],
-    "channel": [
-      "in_store"
-    ],
-    "category": "travel",
-    "validFrom": null,
-    "validUntil": null,
-    "sourceUrl": "https://www.sampath.lk/sampath-cards/credit-card-offer?firstTab=hotels",
-    "lastVerified": "2026-12-03",
-    "terms": "Imported automatically from the official page. Check it before you buy.",
-    "isSample": false
-  },
-  {
     "id": "auto-sampath-729bc5869d",
     "merchantId": "sampath",
     "title": "Softlogic Glomark – 25% off",
@@ -3895,31 +3873,6 @@
     "validFrom": "2026-12-11",
     "validUntil": "2026-12-20",
     "sourceUrl": "https://www.sampath.lk/sampath-cards/credit-card-offer/3743",
-    "lastVerified": "2026-12-03",
-    "terms": "Imported automatically from the official page. Check it before you buy.",
-    "isSample": false
-  },
-  {
-    "id": "auto-sampath-887d86b89e",
-    "merchantId": "sampath",
-    "title": "Nuwara Eliya Hotels Co PLC – 20% off",
-    "description": "Enjoy 20% Discount on Bed & Breakfast, Half Board and Full Board stays at Grand Hotel Nuwara Eliya",
-    "kind": "percent",
-    "discountPercent": 20,
-    "bankIds": [
-      "sampath"
-    ],
-    "merchantIds": [],
-    "cardTypes": [
-      "credit"
-    ],
-    "channel": [
-      "in_store"
-    ],
-    "category": "travel",
-    "validFrom": "2026-11-01",
-    "validUntil": "2026-12-19",
-    "sourceUrl": "https://www.sampath.lk/sampath-cards/credit-card-offer/3749",
     "lastVerified": "2026-12-03",
     "terms": "Imported automatically from the official page. Check it before you buy.",
     "isSample": false
@@ -14364,6 +14317,57 @@
     "validFrom": "2026-12-24",
     "validUntil": "2026-12-25",
     "sourceUrl": "https://www.seylan.lk/promotions/cards/style/prasad-textiles",
+    "lastVerified": "2026-12-03",
+    "terms": "Imported automatically from the official page. Check it before you buy.",
+    "isSample": false
+  },
+  {
+    "id": "auto-sampath-629b4510d9",
+    "merchantId": "sampath",
+    "title": "Ligness Green Odyssey – 15% off",
+    "description": "15% discount Ligness Green Odyssey",
+    "kind": "percent",
+    "discountPercent": 15,
+    "bankIds": [
+      "sampath"
+    ],
+    "merchantIds": [],
+    "channel": [
+      "in_store"
+    ],
+    "category": "other",
+    "validFrom": null,
+    "validUntil": null,
+    "sourceUrl": "https://www.sampath.lk/sampath-cards/credit-card-offer?firstTab=hotels",
+    "lastVerified": "2026-12-03",
+    "terms": "Imported automatically from the official page. Check it before you buy.",
+    "isSample": false
+  },
+  {
+    "id": "auto-sampath-1fd08ffe76",
+    "merchantId": "sampath",
+    "title": "Odel and Softlogic Brand Stores – 30% off",
+    "description": "30% discount on total bill at below listed brand outlets and www.Odel.lk for all Sampath Mastercard & Visa Credit Cardholders.",
+    "kind": "percent",
+    "discountPercent": 30,
+    "bankIds": [
+      "sampath"
+    ],
+    "merchantIds": [
+      "softlogic",
+      "odel"
+    ],
+    "cardTypes": [
+      "credit",
+      "debit"
+    ],
+    "channel": [
+      "in_store"
+    ],
+    "category": "other",
+    "validFrom": "2026-12-05",
+    "validUntil": "2026-12-06",
+    "sourceUrl": "https://www.sampath.lk/sampath-cards/credit-card-offer/3856",
     "lastVerified": "2026-12-03",
     "terms": "Imported automatically from the official page. Check it before you buy.",
     "isSample": false

@@ -98,12 +98,12 @@
     },
     "https://hameedia.com/collections/adidas-clearance-sale": {
       "merchantId": "hameedia",
-      "hash": "1c2a9782ad",
+      "hash": "690ca5f8d9",
       "extractor": "rules@6"
     },
     "https://hameedia.com/pages/offers": {
       "merchantId": "hameedia",
-      "hash": "980a771903",
+      "hash": "c8b9409675",
       "extractor": "rules@6"
     },
     "https://kellyfelder.com/collections/sale": {
@@ -128,12 +128,12 @@
     },
     "https://spar2u.lk/collections/exclusive-deals": {
       "merchantId": "spar",
-      "hash": "8539691430",
+      "hash": "26e7d3e1f2",
       "extractor": "rules@6"
     },
     "https://spar2u.lk/collections/offers-promotions": {
       "merchantId": "spar",
-      "hash": "19bf5e8ffd",
+      "hash": "003407678b",
       "extractor": "rules@6"
     },
     "https://spar2u.lk/collections/weekly-freshline-promotion": {
@@ -484,7 +484,7 @@
     "https://www.kapruka.com/online/promotions/price/bags": {
       "merchantId": "kapruka",
       "hash": "c6a126df29",
-      "extractor": "rules@5"
+      "extractor": "rules@6"
     },
     "https://www.kapruka.com/online/promotions/price/bath_and_skincare": {
       "merchantId": "kapruka",
@@ -514,12 +514,12 @@
     "https://www.kapruka.com/online/promotions/price/education_and_textbooks": {
       "merchantId": "kapruka",
       "hash": "27f56ffa21",
-      "extractor": "rules@5"
+      "extractor": "rules@6"
     },
     "https://www.kapruka.com/online/promotions/price/fitness-and-_personal_care": {
       "merchantId": "kapruka",
       "hash": "50371e3cba",
-      "extractor": "rules@5"
+      "extractor": "rules@6"
     },
     "https://www.kapruka.com/online/promotions/price/gift_sets": {
       "merchantId": "kapruka",
@@ -544,7 +544,7 @@
     "https://www.kapruka.com/online/promotions/price/hot_wheels_and_toy_vehicles": {
       "merchantId": "kapruka",
       "hash": "a0eef57e1b",
-      "extractor": "rules@5"
+      "extractor": "rules@6"
     },
     "https://www.kapruka.com/online/promotions/price/kitchen_and_dining": {
       "merchantId": "kapruka",
@@ -584,12 +584,12 @@
     "https://www.kapruka.com/online/promotions/price/surgical_accessories": {
       "merchantId": "kapruka",
       "hash": "d6fab8f955",
-      "extractor": "rules@4"
+      "extractor": "rules@6"
     },
     "https://www.kapruka.com/online/promotions/price/tools_-and-_diy_-and-_outdoor": {
       "merchantId": "kapruka",
       "hash": "03c2d848c7",
-      "extractor": "rules@4"
+      "extractor": "rules@6"
     },
     "https://www.kapruka.com/online/promotions/price/wearable_technology": {
       "merchantId": "kapruka",
@@ -883,7 +883,7 @@
     },
     "https://www.nolimit.lk/collections/offers": {
       "merchantId": "nolimit",
-      "hash": "3e471e2dfc",
+      "hash": "adb2c9a505",
       "extractor": "rules@6"
     },
     "https://www.nolimit.lk/promotions": {
@@ -938,7 +938,7 @@
     },
     "https://www.sampath.lk/sampath-cards/credit-card-offer?firstTab=hotels": {
       "merchantId": "sampath",
-      "hash": "88e9715607",
+      "hash": "82536cfb84",
       "extractor": "rules@6"
     },
     "https://www.sampath.lk/sampath-cards/credit-card-offer/1439": {
@@ -1551,11 +1551,6 @@
       "hash": "059fa02617",
       "extractor": "rules@6"
     },
-    "https://www.sampath.lk/sampath-cards/credit-card-offer/3749": {
-      "merchantId": "sampath",
-      "hash": "373da77b43",
-      "extractor": "rules@6"
-    },
     "https://www.sampath.lk/sampath-cards/credit-card-offer/3752": {
       "merchantId": "sampath",
       "hash": "6d6db62870",
@@ -1598,7 +1593,7 @@
     },
     "https://www.sampath.lk/sampath-cards/credit-card-offer/3820": {
       "merchantId": "sampath",
-      "hash": "9a1f250a9e",
+      "hash": "c578bf8968",
       "extractor": "rules@6"
     },
     "https://www.sampath.lk/sampath-cards/credit-card-offer/3821": {
@@ -1654,6 +1649,11 @@
     "https://www.sampath.lk/sampath-cards/credit-card-offer/3853": {
       "merchantId": "sampath",
       "hash": "2ad2b85ac5",
+      "extractor": "rules@6"
+    },
+    "https://www.sampath.lk/sampath-cards/credit-card-offer/3856": {
+      "merchantId": "sampath",
+      "hash": "693b4783b0",
       "extractor": "rules@6"
     },
     "https://www.sc.com/bd/credit-cards/platinum-visa-mastercard/": {
@@ -1853,12 +1853,12 @@
     },
     "https://www.singersl.com/products?availability=-%401&brands=-&category=-&lastChange=availability&offers=-%402091&page=1&search=&order_by=popular": {
       "merchantId": "singer",
-      "hash": "b7d4e0679f",
+      "hash": "6938682ec1",
       "extractor": "rules@6"
     },
     "https://www.singersl.com/products?availability=-%401&offers=-%402090%402091%402097%402119&order_by=popular": {
       "merchantId": "singer",
-      "hash": "7a10c0de01",
+      "hash": "56872bd0fb",
       "extractor": "rules@6"
     },
     "https://www.sltmobitel.lk/personal/mobitel-rewards": {
