@@ -261,6 +261,11 @@ shows each page's status, when it was last checked and which offers came from it
 
 - `merchantId` can be left out when the URL is on a merchant's own website (it's matched by
   domain). Otherwise, name the merchant or bank from `merchants.json`.
+- `"render": true` opens the page in a headless browser (Chromium, in GitHub Actions)
+  for pages that only show their offers after JavaScript runs, such as Sampath Bank's
+  offer tabs and HNB's card promotions. The browser also clicks the page's tabs and
+  "Load more" buttons, and offer pages linked from it are opened the same way. No
+  internal APIs are called; robots.txt and the 2-second per-site spacing still apply.
 - The file is validated during the build and by `npm run validate`: https only, no
   duplicates, known merchants.
 - Helpers: `npm run url:check -- <url>` previews the offers a page would give (writes

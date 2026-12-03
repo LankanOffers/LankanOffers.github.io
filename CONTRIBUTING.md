@@ -46,6 +46,7 @@ with the **Suggest an offer page** issue form.
 | `merchantId` | when not inferable | An id from `merchants.json`. Needed for pages that aren't on the merchant's own site |
 | `label` | no | Short name shown on the site, e.g. "Card offers" |
 | `enabled` | no | `false` keeps the entry but stops reading it (shown as "Paused") |
+| `render` | no | `true` for pages whose offers only appear after JavaScript runs (opened in a headless browser; tabs and "Load more" are clicked). Use `npm run url:check -- <url> --render` to preview |
 | `notes` | no | Shown under the entry on the Offer sources page |
 
 ## Report a problem

@@ -1,4 +1,17 @@
 {
-  "$comment": "Web pages that show offers. The site reads each one every 3 hours and shows the offers it finds (see README → Offer URLs). Each entry: url (https, required), merchantId (optional when the URL is on a merchant's own website), label (optional), enabled (optional, default true), notes (optional). Add entries with: npm run url:add -- <url>",
-  "urls": []
+  "$comment": "Web pages that show offers. The site reads each one every 3 hours and shows the offers it finds (see README → Offer URLs). Each entry: url (https, required), merchantId (optional when the URL is on a merchant's own website), label (optional), enabled (optional, default true), render (optional: open the page in a headless browser when its offers only appear after JavaScript runs; tabs and 'Load more' buttons are opened too), notes (optional). Add entries with: npm run url:add -- <url> [--render]",
+  "urls": [
+    {
+      "url": "https://www.sampath.lk/sampath-cards/credit-card-offer?firstTab=hotels",
+      "label": "Credit card offers (all category tabs)",
+      "render": true,
+      "notes": "Offers load with JavaScript; every category tab is opened."
+    },
+    {
+      "url": "https://www.hnb.lk/card-promotion",
+      "label": "Card promotions",
+      "render": true,
+      "notes": "Offers load with JavaScript."
+    }
+  ]
 }

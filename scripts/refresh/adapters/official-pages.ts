@@ -16,6 +16,7 @@ import { acceptExtracted, createClaudeExtractor, shortHash, type Extractor } fro
 import { createGitHubModelsExtractor, GitHubModelsError } from "../github-models";
 import { extractLinks, htmlToText } from "../html";
 import { politeFetch, type FetchedPage } from "../http";
+import { createRenderer, type Renderer } from "../render";
 import { extractDetailWithRules, extractWithRules, RULES_ID } from "../rules";
 import type { AdapterContext, AdapterResult, OfferAdapter, PageReport } from "../types";
 
@@ -132,6 +133,8 @@ export interface OfficialPagesOptions {
   /** Pass null to force rules only; leave undefined to choose from the environment. */
   ai?: AiExtractor | null;
   fetchPage?: (url: string) => Promise<FetchedPage>;
+  /** Headless browser for pages marked "render" (created on demand when not given). */
+  renderer?: Renderer | null;
   /** Settings; missing fields get their defaults. */
   sources?: z.input<typeof SourcesSchema>;
 }
@@ -157,10 +160,18 @@ export async function refreshOfficialPages(ctx: AdapterContext, options: Officia
 
   const reports: PageReport[] = [];
   const listedByMerchant = new Map<string, string[]>();
+  const renderUrls = new Set<string>();
   for (const entry of ctx.offerUrls ?? []) {
     if (!entry.enabled) continue;
     listedByMerchant.set(entry.merchantId, [...(listedByMerchant.get(entry.merchantId) ?? []), entry.url]);
+    if (entry.render) renderUrls.add(entry.url);
   }
+  // A headless browser is started only when some listed page needs it.
+  let renderer: Renderer | null | undefined = options.renderer;
+  const ownRenderer = renderer === undefined && renderUrls.size > 0;
+  if (ownRenderer) renderer = await createRenderer(log);
+  const load = async (url: string, render: boolean | undefined): Promise<FetchedPage> =>
+    render && renderer ? renderer.render(url) : fetchPage(url);
   const existingCount = (url: string, finalUrl: string) =>
     ctx.existing.filter((o) => o.id.startsWith("auto-") && (o.sourceUrl === url || o.sourceUrl === finalUrl)).length;
 
@@ -203,17 +214,19 @@ export async function refreshOfficialPages(ctx: AdapterContext, options: Officia
       /** For an offer's own page: the listing page it was linked from, and that page's lines (site chrome). */
       via?: string;
       chrome?: ReadonlySet<string>;
+      /** Open in the headless browser (listed with "render", or found on such a page). */
+      render?: boolean;
     }
-    const queue: QueuedPage[] = [...pages].map(([url, origin]) => ({ url, origin }));
+    const queue: QueuedPage[] = [...pages].map(([url, origin]) => ({ url, origin, render: renderUrls.has(url) }));
     const queued = new Set(queue.map((q) => q.url));
     let detailCount = 0;
     for (let qi = 0; qi < queue.length; qi++) {
-      const { url: pageUrl, origin, via, chrome } = queue[qi]!;
+      const { url: pageUrl, origin, via, chrome, render } = queue[qi]!;
       const report = (result: PageReport["result"], extra: Partial<PageReport> = {}) =>
         reports.push({ url: pageUrl, merchantId: merchant.id, origin, result, offers: 0, ...(via && { via }), ...extra });
       let page: FetchedPage;
       try {
-        page = await fetchPage(pageUrl);
+        page = await load(pageUrl, render);
       } catch (error) {
         allLoaded = false;
         const message = (error as Error).message;
@@ -248,7 +261,7 @@ export async function refreshOfficialPages(ctx: AdapterContext, options: Officia
           if (queued.has(key) || detailCount >= sources.maxDetailPages) continue;
           queued.add(key);
           detailCount++;
-          queue.push({ url: key, origin: "discovered", via: pageUrl, chrome: lines });
+          queue.push({ url: key, origin: "discovered", via: pageUrl, chrome: lines, render });
         }
       }
       const hash = shortHash(text);
@@ -309,7 +322,11 @@ export async function refreshOfficialPages(ctx: AdapterContext, options: Officia
   const workers = Array.from({ length: Math.min(sources.concurrency, queueOfMerchants.length) }, async () => {
     for (let next = queueOfMerchants.shift(); next; next = queueOfMerchants.shift()) await processMerchant(next);
   });
-  await Promise.all(workers);
+  try {
+    await Promise.all(workers);
+  } finally {
+    if (ownRenderer) await renderer?.close();
+  }
 
   // Forget hashes of pages no longer linked, so they are re-read if they come back.
   for (const [url, entry] of Object.entries(state.pages)) {
