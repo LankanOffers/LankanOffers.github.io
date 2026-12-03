@@ -98,12 +98,12 @@
     },
     "https://hameedia.com/collections/adidas-clearance-sale": {
       "merchantId": "hameedia",
-      "hash": "690ca5f8d9",
+      "hash": "31383e91d8",
       "extractor": "rules@6"
     },
     "https://hameedia.com/pages/offers": {
       "merchantId": "hameedia",
-      "hash": "c8b9409675",
+      "hash": "e1a5cbc3e1",
       "extractor": "rules@6"
     },
     "https://kellyfelder.com/collections/sale": {
@@ -463,7 +463,7 @@
     },
     "https://www.kapruka.com/online/christmas": {
       "merchantId": "kapruka",
-      "hash": "61da655d98",
+      "hash": "9a3897f527",
       "extractor": "rules@6"
     },
     "https://www.kapruka.com/online/promotions": {
@@ -883,7 +883,7 @@
     },
     "https://www.nolimit.lk/collections/offers": {
       "merchantId": "nolimit",
-      "hash": "adb2c9a505",
+      "hash": "6bde2fd910",
       "extractor": "rules@6"
     },
     "https://www.nolimit.lk/promotions": {
@@ -938,7 +938,7 @@
     },
     "https://www.sampath.lk/sampath-cards/credit-card-offer?firstTab=hotels": {
       "merchantId": "sampath",
-      "hash": "82536cfb84",
+      "hash": "3af80474bf",
       "extractor": "rules@6"
     },
     "https://www.sampath.lk/sampath-cards/credit-card-offer/1439": {

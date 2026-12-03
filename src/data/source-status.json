@@ -60,7 +60,7 @@
     "https://buyabans.com/todays-offer/jvc-audio-flash-sale": {
       "merchantId": "abans",
       "origin": "discovered",
-      "result": "unchanged",
+      "result": "no-offers",
       "offers": 0,
       "extractor": "rules@6",
       "checkedOn": "2026-12-03"
@@ -292,7 +292,7 @@
     "https://spar2u.lk/collections/exclusive-deals": {
       "merchantId": "spar",
       "origin": "discovered",
-      "result": "no-offers",
+      "result": "unchanged",
       "offers": 0,
       "extractor": "rules@6",
       "checkedOn": "2026-12-03"
@@ -300,7 +300,7 @@
     "https://spar2u.lk/collections/offers-promotions": {
       "merchantId": "spar",
       "origin": "discovered",
-      "result": "no-offers",
+      "result": "unchanged",
       "offers": 0,
       "extractor": "rules@6",
       "checkedOn": "2026-12-03"
@@ -942,7 +942,7 @@
     "https://www.kapruka.com/online/christmas": {
       "merchantId": "kapruka",
       "origin": "discovered",
-      "result": "unchanged",
+      "result": "no-offers",
       "offers": 0,
       "extractor": "rules@6",
       "checkedOn": "2026-12-03"
@@ -976,7 +976,7 @@
     "https://www.kapruka.com/online/promotions/price/bags": {
       "merchantId": "kapruka",
       "origin": "discovered",
-      "result": "no-offers",
+      "result": "unchanged",
       "offers": 0,
       "via": "https://www.kapruka.com/online/promotions",
       "extractor": "rules@6",
@@ -1030,19 +1030,19 @@
     "https://www.kapruka.com/online/promotions/price/education_and_textbooks": {
       "merchantId": "kapruka",
       "origin": "discovered",
-      "result": "no-offers",
+      "result": "blocked",
       "offers": 0,
       "via": "https://www.kapruka.com/online/promotions",
-      "extractor": "rules@6",
+      "message": "www.kapruka.com answered 429. Stopping: do not try to bypass access controls.",
       "checkedOn": "2026-12-03"
     },
     "https://www.kapruka.com/online/promotions/price/fitness-and-_personal_care": {
       "merchantId": "kapruka",
       "origin": "discovered",
-      "result": "no-offers",
+      "result": "blocked",
       "offers": 0,
       "via": "https://www.kapruka.com/online/promotions",
-      "extractor": "rules@6",
+      "message": "www.kapruka.com answered 429. Stopping: do not try to bypass access controls.",
       "checkedOn": "2026-12-03"
     },
     "https://www.kapruka.com/online/promotions/price/gift_sets": {
@@ -1084,10 +1084,10 @@
     "https://www.kapruka.com/online/promotions/price/hot_wheels_and_toy_vehicles": {
       "merchantId": "kapruka",
       "origin": "discovered",
-      "result": "no-offers",
+      "result": "blocked",
       "offers": 0,
       "via": "https://www.kapruka.com/online/promotions",
-      "extractor": "rules@6",
+      "message": "www.kapruka.com answered 429. Stopping: do not try to bypass access controls.",
       "checkedOn": "2026-12-03"
     },
     "https://www.kapruka.com/online/promotions/price/kitchen_and_dining": {
@@ -1156,7 +1156,7 @@
     "https://www.kapruka.com/online/promotions/price/surgical_accessories": {
       "merchantId": "kapruka",
       "origin": "discovered",
-      "result": "no-offers",
+      "result": "unchanged",
       "offers": 0,
       "via": "https://www.kapruka.com/online/promotions",
       "extractor": "rules@6",
@@ -1165,7 +1165,7 @@
     "https://www.kapruka.com/online/promotions/price/tools_-and-_diy_-and-_outdoor": {
       "merchantId": "kapruka",
       "origin": "discovered",
-      "result": "no-offers",
+      "result": "unchanged",
       "offers": 0,
       "via": "https://www.kapruka.com/online/promotions",
       "extractor": "rules@6",
@@ -3038,7 +3038,7 @@
     "https://www.sampath.lk/sampath-cards/credit-card-offer/3820": {
       "merchantId": "sampath",
       "origin": "discovered",
-      "result": "ok",
+      "result": "unchanged",
       "offers": 1,
       "via": "https://www.sampath.lk/sampath-cards/credit-card-offer?firstTab=hotels",
       "extractor": "rules@6",
@@ -3146,7 +3146,7 @@
     "https://www.sampath.lk/sampath-cards/credit-card-offer/3856": {
       "merchantId": "sampath",
       "origin": "discovered",
-      "result": "ok",
+      "result": "unchanged",
       "offers": 1,
       "via": "https://www.sampath.lk/sampath-cards/credit-card-offer?firstTab=hotels",
       "extractor": "rules@6",
@@ -3526,7 +3526,7 @@
     "https://www.singersl.com/hot-deals": {
       "merchantId": "singer",
       "origin": "discovered",
-      "result": "no-offers",
+      "result": "unchanged",
       "offers": 0,
       "finalUrl": "https://www.singersl.com/products?availability=-%401&brands=-&category=-&lastChange=availability&offers=-%402091&page=1&search=&order_by=popular",
       "extractor": "rules@6",
@@ -3535,7 +3535,7 @@
     "https://www.singersl.com/offers": {
       "merchantId": "singer",
       "origin": "discovered",
-      "result": "no-offers",
+      "result": "unchanged",
       "offers": 0,
       "finalUrl": "https://www.singersl.com/products?availability=-%401&offers=-%402090%402091%402097%402119&order_by=popular",
       "extractor": "rules@6",
@@ -3560,10 +3560,10 @@
     "https://www.sltmobitel.lk/personal/mobitel-rewards": {
       "merchantId": "slt-mobitel",
       "origin": "discovered",
-      "checkedOn": "2026-12-03",
       "result": "unchanged",
       "offers": 0,
-      "extractor": "rules@6"
+      "extractor": "rules@6",
+      "checkedOn": "2026-12-03"
     },
     "https://www.ubereats.com/promo": {
       "merchantId": "uber-eats",
@@ -3619,10 +3619,10 @@
     "https://www.unionb.com/offer-category/instalment-plans": {
       "merchantId": "union-bank",
       "origin": "discovered",
-      "result": "error",
-      "offers": 0,
+      "result": "unchanged",
+      "offers": 1,
       "via": "https://www.unionb.com/credit-cards-offers",
-      "message": "fetch failed",
+      "extractor": "rules@6",
       "checkedOn": "2026-12-03"
     },
     "https://www.unionb.com/offer-category/jewellery-watches": {
@@ -3646,10 +3646,10 @@
     "https://www.unionb.com/offer-category/ub-supper-offer": {
       "merchantId": "union-bank",
       "origin": "discovered",
-      "result": "error",
+      "result": "unchanged",
       "offers": 0,
       "via": "https://www.unionb.com/credit-cards-offers",
-      "message": "fetch failed",
+      "extractor": "rules@6",
       "checkedOn": "2026-12-03"
     },
     "https://www.unionb.com/offer-category/union-bank-elite-circle-offers": {
@@ -3709,19 +3709,19 @@
     "https://www.unionb.com/offer/cargills-mondays": {
       "merchantId": "union-bank",
       "origin": "discovered",
-      "result": "error",
+      "result": "unchanged",
       "offers": 0,
       "via": "https://www.unionb.com/credit-cards-offers",
-      "message": "fetch failed",
+      "extractor": "rules@6",
       "checkedOn": "2026-12-03"
     },
     "https://www.unionb.com/offer/keells-fridays": {
       "merchantId": "union-bank",
       "origin": "discovered",
-      "result": "unchanged",
+      "result": "error",
       "offers": 0,
       "via": "https://www.unionb.com/credit-cards-offers",
-      "extractor": "rules@6",
+      "message": "fetch failed",
       "checkedOn": "2026-12-03"
     },
     "https://www.unionb.com/offer/r-v-fashion": {
