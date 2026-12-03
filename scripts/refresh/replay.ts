@@ -30,7 +30,7 @@ async function main() {
     const merchant = merchants.find((x) => x.id === s.merchantId)!;
     const via = s.via ? pages.get(s.via) : undefined;
     const input = { merchant, url, text, today };
-    const raw = s.via ? extractDetailWithRules(input, merchants, new Set((via ?? "").split("\n").map((l) => l.trim()).filter(Boolean))) : extractWithRules(input, merchants);
+    const raw = s.via ? extractDetailWithRules(input, merchants, (via ?? "").split("\n").map((l) => l.trim()).filter(Boolean)) : extractWithRules(input, merchants);
     for (const r of raw) {
       const { offer, reason } = acceptExtracted(r, { merchant, merchants, pageUrl: url, pageText: text, today });
       if (offer) {

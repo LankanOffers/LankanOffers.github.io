@@ -16,14 +16,15 @@ import { isAllowed, rateLimit, USER_AGENT, type FetchedPage } from "./http";
 
 const NAV_TIMEOUT_MS = 45_000;
 const MAX_TABS = 30;
-const MAX_LOAD_MORE = 15;
+const MAX_LOAD_MORE = 30;
 
 export interface Renderer {
   render(url: string): Promise<FetchedPage>;
   close(): Promise<void>;
 }
 
-const LOAD_MORE = /^\s*(?:load|view|show|see)\s+more\b|^\s*more\s+(?:offers|promotions|deals)\b/i;
+// "View more" usually opens one card's details, so it is not treated as "load more".
+const LOAD_MORE = /^\s*(?:load|show)\s+more\b|^\s*see\s+more\s+(?:offers|promotions|deals)\b|^\s*more\s+(?:offers|promotions|deals)\b/i;
 
 async function settle(page: Page) {
   await page.waitForLoadState("networkidle", { timeout: 10_000 }).catch(() => {});
@@ -43,7 +44,11 @@ async function scrollToEnd(page: Page) {
 
 async function clickLoadMore(page: Page) {
   for (let i = 0; i < MAX_LOAD_MORE; i++) {
-    const button = page.locator("button, a[role=button], a:not([href]), a[href='#'], a[href^='javascript']").filter({ hasText: LOAD_MORE }).first();
+    const button = page
+      .locator("button, [role=button], a:not([href]), a[href='#'], a[href^='javascript'], div, span")
+      .filter({ hasText: LOAD_MORE })
+      .filter({ hasNotText: /\n/ })
+      .last();
     if (!(await button.isVisible().catch(() => false))) return;
     await button.click({ timeout: 5_000 }).catch(() => {});
     await settle(page);

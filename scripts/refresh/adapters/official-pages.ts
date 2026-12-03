@@ -41,6 +41,8 @@ const SourcesSchema = z.object({
   disabled: z.array(z.string()).default([]),
   /** Individual offer pages followed from listing pages, per merchant per run. */
   maxDetailPages: z.number().int().min(0).max(60).default(25),
+  /** Offer pages followed from a listing opened in the headless browser (such listings link every offer). */
+  maxRenderedDetailPages: z.number().int().min(0).max(400).default(200),
   /** Sites read at the same time. */
   concurrency: z.number().int().min(1).max(16).default(6),
 });
@@ -213,7 +215,7 @@ export async function refreshOfficialPages(ctx: AdapterContext, options: Officia
       origin: "listed" | "discovered";
       /** For an offer's own page: the listing page it was linked from, and that page's lines (site chrome). */
       via?: string;
-      chrome?: ReadonlySet<string>;
+      chrome?: readonly string[];
       /** Open in the headless browser (listed with "render", or found on such a page). */
       render?: boolean;
     }
@@ -254,11 +256,12 @@ export async function refreshOfficialPages(ctx: AdapterContext, options: Officia
         log(`<<<PAGE ${page.url}\n${text.slice(-40_000)}\n<<<LINKS\n${[...new Set(links)].join("\n")}\n>>>PAGE`);
       }
       // Listing pages: queue the individual offer pages they link to.
-      if (!via && sources.maxDetailPages > 0) {
-        const lines = new Set(text.split("\n").map((l) => l.trim()).filter(Boolean));
-        for (const detail of discoverOfferDetailLinks(extractLinks(page.body, page.url), page.url, sources.maxDetailPages)) {
+      const detailLimit = render ? sources.maxRenderedDetailPages : sources.maxDetailPages;
+      if (!via && detailLimit > 0) {
+        const lines = text.split("\n").map((l) => l.trim()).filter(Boolean);
+        for (const detail of discoverOfferDetailLinks(extractLinks(page.body, page.url), page.url, detailLimit)) {
           const key = normalizeUrl(detail);
-          if (queued.has(key) || detailCount >= sources.maxDetailPages) continue;
+          if (queued.has(key) || detailCount >= detailLimit) continue;
           queued.add(key);
           detailCount++;
           queue.push({ url: key, origin: "discovered", via: pageUrl, chrome: lines, render });
