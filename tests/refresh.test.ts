@@ -778,3 +778,43 @@ describe("offer page with a related-promotions box", () => {
     expect(offer).toMatchObject({ title: "Prasad Fashion Square – 20% off", validFrom: "2026-12-24", validUntil: "2026-12-25" });
   });
 });
+
+// ---------------------------------------------------------------------------
+// Sitemaps: finding offer pages on sites whose homepage is built with JavaScript
+// ---------------------------------------------------------------------------
+import { parseSitemap, parseSitemapDirectives, pickChildSitemaps } from "../scripts/refresh/discover";
+
+describe("sitemaps", () => {
+  it("parses robots.txt directives, sitemap indexes and URL sets", () => {
+    expect(parseSitemapDirectives("User-agent: *\nDisallow: /cart\nSitemap: https://x.lk/sitemap_index.xml\nsitemap: http://x.lk/old.xml")).toEqual(["https://x.lk/sitemap_index.xml"]);
+    expect(parseSitemap(`<?xml version="1.0"?><sitemapindex><sitemap><loc>https://x.lk/page-sitemap.xml</loc></sitemap></sitemapindex>`)).toEqual({ index: true, urls: ["https://x.lk/page-sitemap.xml"] });
+    expect(parseSitemap(`<urlset><url><loc><![CDATA[ https://x.lk/promotions?a=1&amp;b=2 ]]></loc></url></urlset>`).urls).toEqual(["https://x.lk/promotions?a=1&b=2"]);
+    expect(pickChildSitemaps(["https://x.lk/product-sitemap.xml", "https://x.lk/page-sitemap.xml", "https://x.lk/offers-sitemap.xml"], 2)).toEqual([
+      "https://x.lk/offers-sitemap.xml",
+      "https://x.lk/page-sitemap.xml",
+    ]);
+  });
+
+  it("falls back to the sitemap when the homepage shows no offer links", async () => {
+    const hnb = merchants.find((m) => m.id === "hnb") as Merchant;
+    const site: Record<string, string> = {
+      "https://www.hnb.lk": `<div id="app"></div><script src="/app.js"></script>`,
+      "https://www.hnb.lk/robots.txt": "User-agent: *\nSitemap: https://www.hnb.lk/sitemap_index.xml",
+      "https://www.hnb.lk/sitemap_index.xml": `<sitemapindex><sitemap><loc>https://www.hnb.lk/page-sitemap.xml</loc></sitemap></sitemapindex>`,
+      "https://www.hnb.lk/page-sitemap.xml": `<urlset><url><loc>https://www.hnb.lk/about-us</loc></url><url><loc>https://www.hnb.lk/personal/card-offers</loc></url></urlset>`,
+      "https://www.hnb.lk/personal/card-offers": `<div>## Pizza Hut Weekend</div><div>Enjoy 15% off with HNB Credit Cards until 31/12/2026</div>${"<p>Terms and conditions apply to all card offers.</p>".repeat(4)}`,
+    };
+    const fetchPage = async (url: string) => {
+      const key = url.replace(/\/$/, "");
+      if (!(key in site)) throw new Error(`${url} answered 404`);
+      return { url: key, contentType: key.endsWith(".xml") ? "application/xml" : "text/html", body: site[key]! };
+    };
+    const lines: string[] = [];
+    const result = await refreshOfficialPages(
+      { merchants: [hnb], existing: [], state: emptyState(), today: TODAY, log: (l) => lines.push(l) },
+      { ai: null, fetchPage, sources: { maxPagesPerSource: 3, disabled: [] } },
+    );
+    expect(lines.some((l) => l.includes("found in the sitemap"))).toBe(true);
+    expect(result.offers.map((o) => o.title)).toEqual(["Pizza Hut Weekend – 15% off"]);
+  });
+});

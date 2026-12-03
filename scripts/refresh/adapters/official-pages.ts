@@ -3,7 +3,15 @@ import { fileURLToPath } from "node:url";
 import { z } from "zod";
 import type { Offer } from "../../../src/data/types";
 import { normalizeUrl } from "../../../src/data/sources";
-import { discoverOfferDetailLinks, discoverPromoPages, isSameSite } from "../discover";
+import {
+  discoverOfferDetailLinks,
+  discoverPromoPages,
+  isSameSite,
+  parseSitemap,
+  parseSitemapDirectives,
+  pickChildSitemaps,
+  promoPagesFromSitemap,
+} from "../discover";
 import { acceptExtracted, createClaudeExtractor, shortHash, type Extractor } from "../extract";
 import { createGitHubModelsExtractor, GitHubModelsError } from "../github-models";
 import { extractLinks, htmlToText } from "../html";
@@ -32,6 +40,8 @@ const SourcesSchema = z.object({
   disabled: z.array(z.string()).default([]),
   /** Individual offer pages followed from listing pages, per merchant per run. */
   maxDetailPages: z.number().int().min(0).max(60).default(25),
+  /** Sites read at the same time. */
+  concurrency: z.number().int().min(1).max(16).default(6),
 });
 export type SourcesConfig = z.infer<typeof SourcesSchema>;
 
@@ -82,6 +92,42 @@ export function chooseAiExtractor(env: Record<string, string | undefined> = proc
   return null;
 }
 
+/** Offer pages listed in a site's sitemap (declared in robots.txt, or /sitemap.xml). Never throws. */
+async function sitemapPromoPages(
+  homepage: string,
+  fetchPage: (url: string) => Promise<FetchedPage>,
+  max: number,
+  log: (line: string) => void,
+  name: string,
+): Promise<string[]> {
+  const origin = new URL(homepage).origin;
+  const read = async (url: string) => {
+    try {
+      return (await fetchPage(url)).body;
+    } catch {
+      return null;
+    }
+  };
+  const robots = await read(`${origin}/robots.txt`);
+  const roots = robots ? parseSitemapDirectives(robots) : [];
+  if (roots.length === 0) roots.push(`${origin}/sitemap.xml`);
+  const urls: string[] = [];
+  for (const root of roots.slice(0, 3)) {
+    const xml = await read(root);
+    if (!xml) continue;
+    const parsed = parseSitemap(xml);
+    if (!parsed.index) urls.push(...parsed.urls);
+    else
+      for (const child of pickChildSitemaps(parsed.urls, 4)) {
+        const childXml = await read(child);
+        if (childXml) urls.push(...parseSitemap(childXml).urls);
+      }
+  }
+  const found = promoPagesFromSitemap(urls, homepage, max);
+  if (found.length > 0) log(`- ${name}: ${found.length} offer page(s) found in the sitemap`);
+  return found;
+}
+
 export interface OfficialPagesOptions {
   /** Pass null to force rules only; leave undefined to choose from the environment. */
   ai?: AiExtractor | null;
@@ -118,7 +164,7 @@ export async function refreshOfficialPages(ctx: AdapterContext, options: Officia
   const existingCount = (url: string, finalUrl: string) =>
     ctx.existing.filter((o) => o.id.startsWith("auto-") && (o.sourceUrl === url || o.sourceUrl === finalUrl)).length;
 
-  for (const merchant of merchants) {
+  const processMerchant = async (merchant: (typeof merchants)[number]): Promise<void> => {
     const listed = listedByMerchant.get(merchant.id) ?? [];
     const pages = new Map<string, "listed" | "discovered">(listed.map((url) => [url, "listed"]));
     let homepageLoaded = true;
@@ -132,6 +178,13 @@ export async function refreshOfficialPages(ctx: AdapterContext, options: Officia
           const key = normalizeUrl(url);
           if (!pages.has(key)) pages.set(key, "discovered");
         }
+        // Homepages built with JavaScript show no links; the site's own sitemap still lists its pages.
+        if (pages.size === listed.length) {
+          for (const url of await sitemapPromoPages(home.url, fetchPage, sources.maxPagesPerSource, log, merchant.name)) {
+            const key = normalizeUrl(url);
+            if (!pages.has(key)) pages.set(key, "discovered");
+          }
+        }
       } catch (error) {
         log(`- ${merchant.name}: homepage not readable (${(error as Error).message})`);
         homepageLoaded = false;
@@ -139,7 +192,7 @@ export async function refreshOfficialPages(ctx: AdapterContext, options: Officia
     }
     if (pages.size === 0) {
       if (homepageLoaded) log(`- ${merchant.name}: no offer pages found`);
-      continue;
+      return;
     }
 
     const seen = new Set<string>();
@@ -249,7 +302,14 @@ export async function refreshOfficialPages(ctx: AdapterContext, options: Officia
       report(kept > 0 ? "ok" : "no-offers", { finalUrl, extractor: used, offers: kept });
     }
     if (allLoaded) fullyChecked.set(merchant.id, seen);
-  }
+  };
+
+  // Different sites are read in parallel; requests to the same site stay at least 2 s apart.
+  const queueOfMerchants = [...merchants];
+  const workers = Array.from({ length: Math.min(sources.concurrency, queueOfMerchants.length) }, async () => {
+    for (let next = queueOfMerchants.shift(); next; next = queueOfMerchants.shift()) await processMerchant(next);
+  });
+  await Promise.all(workers);
 
   // Forget hashes of pages no longer linked, so they are re-read if they come back.
   for (const [url, entry] of Object.entries(state.pages)) {

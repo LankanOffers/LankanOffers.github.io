@@ -109,3 +109,30 @@ export function discoverOfferDetailLinks(links: PageLink[], listingUrl: string, 
   }
   return found;
 }
+
+/** Sitemap URLs a site declares in its robots.txt ("Sitemap: https://…"). */
+export function parseSitemapDirectives(robotsTxt: string): string[] {
+  return [...robotsTxt.matchAll(/^\s*sitemap:\s*(\S+)/gim)].map((m) => m[1]!).filter((u) => /^https:\/\//i.test(u));
+}
+
+/** <loc> entries of a sitemap or sitemap index, and whether it is an index. */
+export function parseSitemap(xml: string): { index: boolean; urls: string[] } {
+  const index = /<sitemapindex\b/i.test(xml);
+  const urls = [...xml.matchAll(/<loc>\s*(?:<!\[CDATA\[)?\s*([^<\]\s]+)\s*(?:\]\]>)?\s*<\/loc>/gi)].map((m) => m[1]!.replace(/&amp;/g, "&"));
+  return { index, urls };
+}
+
+/** Child sitemaps worth opening from an index (pages and promotions before products and blog posts). */
+export function pickChildSitemaps(urls: string[], max: number): string[] {
+  const score = (u: string) => (/promo|offer|deal|discount|card/i.test(u) ? 3 : /page/i.test(u) ? 2 : /product|post|blog|news|author|tag|categor|image|video/i.test(u) ? 0 : 1);
+  return [...urls].sort((a, b) => score(b) - score(a)).filter((u) => score(u) > 0).slice(0, max);
+}
+
+/** Offer/promotion pages among a sitemap's URLs (same rules as homepage links, using the URL only). */
+export function promoPagesFromSitemap(urls: string[], homepage: string, max: number): string[] {
+  return discoverPromoPages(
+    urls.map((url) => ({ url, text: "" })),
+    homepage,
+    max,
+  );
+}

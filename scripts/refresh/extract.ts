@@ -170,6 +170,23 @@ const ALIASES: Record<string, string[]> = {
   "pickme-food": ["pickme"],
   "uber-eats": ["uber eats", "ubereats"],
   "pizza-hut": ["pizza hut"],
+  ndb: ["ndb", "national development bank", "ndb bank"],
+  "pan-asia-bank": ["pan asia bank", "pabc"],
+  "standard-chartered": ["standard chartered", "stanchart"],
+  "union-bank": ["union bank"],
+  "amana-bank": ["amana bank"],
+  nsb: ["nsb", "national savings bank"],
+  hsbc: ["hsbc"],
+  citibank: ["citibank", "citi bank"],
+  nolimit: ["nolimit", "no limit"],
+  "fashion-bug": ["fashion bug"],
+  spar: ["spar"],
+  "lanka-sathosa": ["sathosa"],
+  "burger-king": ["burger king"],
+  "ministry-of-crab": ["ministry of crab"],
+  "ministry-of-brands": ["ministry of brands"],
+  "slt-mobitel": ["mobitel", "slt mobitel", "sltmobitel"],
+  "elephant-house": ["elephant house"],
 };
 
 function aliasNames(m: Merchant): string[] {
