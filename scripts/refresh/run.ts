@@ -11,6 +11,7 @@
  *  6. validates everything with the same rules as the build and writes the files.
  */
 import { appendFile, readFile, writeFile } from "node:fs/promises";
+import { dedupeOffers } from "./dedupe";
 import { fileURLToPath } from "node:url";
 import type { Merchant, Offer, OfferUrl, SourceStatus } from "../../src/data/types";
 import { readSourceStatus, validateOfferUrls } from "../../src/data/sources";
@@ -99,6 +100,11 @@ export function applyResults(existing: readonly Offer[], results: readonly Adapt
     added += merged.added;
     updated += merged.updated;
   }
+
+  // A listing copy found this run and the offer-page copy kept from an earlier run are one offer.
+  const beforeDedupe = current.length;
+  current = dedupeOffers(current);
+  removed += beforeDedupe - current.length;
 
   // Once real offers exist for a publisher, its sample offers would only mislead.
   const withRealOffers = new Set(current.filter((o) => isAuto(o) && (!o.validUntil || o.validUntil >= today)).map((o) => o.merchantId));
