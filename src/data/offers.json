@@ -290,34 +290,6 @@
     "isSample": false
   },
   {
-    "id": "auto-seylan-de2dba1a3c",
-    "merchantId": "seylan",
-    "title": "Spar Visa Infinite Offer – 30% off",
-    "description": "Enjoy 30% off on Total Bill with your Seylan Infinite Credit Card...",
-    "kind": "percent",
-    "discountPercent": 30,
-    "bankIds": [
-      "seylan"
-    ],
-    "merchantIds": [],
-    "cardTypes": [
-      "credit"
-    ],
-    "days": [
-      "sat"
-    ],
-    "channel": [
-      "in_store"
-    ],
-    "category": "groceries",
-    "validFrom": null,
-    "validUntil": null,
-    "sourceUrl": "https://www.seylan.lk/promotions/cards/supermarket",
-    "lastVerified": "2026-12-03",
-    "terms": "Imported automatically from the official page. Check it before you buy.",
-    "isSample": false
-  },
-  {
     "id": "auto-seylan-6b4212fcaf",
     "merchantId": "seylan",
     "title": "Cinnamon Grand Banquet Offer – 0% instalments",
@@ -454,7 +426,9 @@
     "bankIds": [
       "seylan"
     ],
-    "merchantIds": [],
+    "merchantIds": [
+      "cool-planet"
+    ],
     "cardTypes": [
       "credit",
       "debit"
@@ -1436,6 +1410,1463 @@
     "validFrom": null,
     "validUntil": null,
     "sourceUrl": "https://www.lolcfinance.com/credit-card-offers",
+    "lastVerified": "2026-12-03",
+    "terms": "Imported automatically from the official page. Check it before you buy.",
+    "isSample": false
+  },
+  {
+    "id": "auto-boc-ddb1bd0349",
+    "merchantId": "boc",
+    "title": "No Ordinary Christmas – 70% off",
+    "description": "Up to 70% OFF with BOC Credit & Debit Cards e-Booklet",
+    "kind": "percent",
+    "discountPercent": 70,
+    "bankIds": [
+      "boc"
+    ],
+    "merchantIds": [],
+    "cardTypes": [
+      "credit",
+      "debit"
+    ],
+    "channel": [
+      "in_store"
+    ],
+    "category": "other",
+    "validFrom": null,
+    "validUntil": null,
+    "sourceUrl": "https://www.boc.lk/personal-banking/card-offers",
+    "lastVerified": "2026-12-03",
+    "terms": "Imported automatically from the official page. Check it before you buy.",
+    "isSample": false
+  },
+  {
+    "id": "auto-boc-22e546f41a",
+    "merchantId": "boc",
+    "title": "Breeze Pasikudah – 42% off",
+    "description": "Up to 42% off for BOC Credit & Debit Cardholders Expiration date :",
+    "kind": "percent",
+    "discountPercent": 42,
+    "bankIds": [
+      "boc"
+    ],
+    "merchantIds": [],
+    "cardTypes": [
+      "credit",
+      "debit"
+    ],
+    "channel": [
+      "in_store"
+    ],
+    "category": "other",
+    "validFrom": null,
+    "validUntil": null,
+    "sourceUrl": "https://www.boc.lk/personal-banking/card-offers",
+    "lastVerified": "2026-12-03",
+    "terms": "Imported automatically from the official page. Check it before you buy.",
+    "isSample": false
+  },
+  {
+    "id": "auto-boc-1bf066ba0d",
+    "merchantId": "boc",
+    "title": "The Swiss Residence – 40% off",
+    "description": "40% off for BOC Credit & Debit Cardholders Expiration date :",
+    "kind": "percent",
+    "discountPercent": 40,
+    "bankIds": [
+      "boc"
+    ],
+    "merchantIds": [],
+    "cardTypes": [
+      "credit",
+      "debit"
+    ],
+    "channel": [
+      "in_store"
+    ],
+    "category": "other",
+    "validFrom": null,
+    "validUntil": null,
+    "sourceUrl": "https://www.boc.lk/personal-banking/card-offers",
+    "lastVerified": "2026-12-03",
+    "terms": "Imported automatically from the official page. Check it before you buy.",
+    "isSample": false
+  },
+  {
+    "id": "auto-boc-fea2414be2",
+    "merchantId": "boc",
+    "title": "Clove Villa – 40% off",
+    "description": "40% off on local resident rates for BOC Credit & Debit Cardholders Expiration date :",
+    "kind": "percent",
+    "discountPercent": 40,
+    "bankIds": [
+      "boc"
+    ],
+    "merchantIds": [],
+    "cardTypes": [
+      "credit",
+      "debit"
+    ],
+    "channel": [
+      "in_store"
+    ],
+    "category": "other",
+    "validFrom": null,
+    "validUntil": null,
+    "sourceUrl": "https://www.boc.lk/personal-banking/card-offers",
+    "lastVerified": "2026-12-03",
+    "terms": "Imported automatically from the official page. Check it before you buy.",
+    "isSample": false
+  },
+  {
+    "id": "auto-boc-d0bd78ab88",
+    "merchantId": "boc",
+    "title": "Anantaya Resort & Spa – 40% off",
+    "description": "Up to 40% off for BOC Credit & Debit Cardholders Expiration date :",
+    "kind": "percent",
+    "discountPercent": 40,
+    "bankIds": [
+      "boc"
+    ],
+    "merchantIds": [],
+    "cardTypes": [
+      "credit",
+      "debit"
+    ],
+    "channel": [
+      "in_store"
+    ],
+    "category": "travel",
+    "validFrom": null,
+    "validUntil": null,
+    "sourceUrl": "https://www.boc.lk/personal-banking/card-offers",
+    "lastVerified": "2026-12-03",
+    "terms": "Imported automatically from the official page. Check it before you buy.",
+    "isSample": false
+  },
+  {
+    "id": "auto-boc-de897b593a",
+    "merchantId": "boc",
+    "title": "Trio Lodge Habarana – 35% off",
+    "description": "35% off for BOC Credit Cardholders Inquiries: 071 137 9105",
+    "kind": "percent",
+    "discountPercent": 35,
+    "bankIds": [
+      "boc"
+    ],
+    "merchantIds": [],
+    "cardTypes": [
+      "credit"
+    ],
+    "channel": [
+      "in_store"
+    ],
+    "category": "other",
+    "validFrom": null,
+    "validUntil": null,
+    "sourceUrl": "https://www.boc.lk/personal-banking/card-offers",
+    "lastVerified": "2026-12-03",
+    "terms": "Imported automatically from the official page. Check it before you buy.",
+    "isSample": false
+  },
+  {
+    "id": "auto-boc-4076ff92ce",
+    "merchantId": "boc",
+    "title": "Sennya Resort – 35% off",
+    "description": "35% off for BOC Credit & Debit Cardholders Reservations : 077 313 8844",
+    "kind": "percent",
+    "discountPercent": 35,
+    "bankIds": [
+      "boc"
+    ],
+    "merchantIds": [],
+    "cardTypes": [
+      "credit",
+      "debit"
+    ],
+    "channel": [
+      "in_store"
+    ],
+    "category": "travel",
+    "validFrom": null,
+    "validUntil": null,
+    "sourceUrl": "https://www.boc.lk/personal-banking/card-offers",
+    "lastVerified": "2026-12-03",
+    "terms": "Imported automatically from the official page. Check it before you buy.",
+    "isSample": false
+  },
+  {
+    "id": "auto-boc-5e4a6ba397",
+    "merchantId": "boc",
+    "title": "The Royal Peak Resort – 35% off",
+    "description": "35% off for BOC Credit & Debit Cardholders Reservations: 071 244 5577",
+    "kind": "percent",
+    "discountPercent": 35,
+    "bankIds": [
+      "boc"
+    ],
+    "merchantIds": [],
+    "cardTypes": [
+      "credit",
+      "debit"
+    ],
+    "channel": [
+      "in_store"
+    ],
+    "category": "travel",
+    "validFrom": null,
+    "validUntil": null,
+    "sourceUrl": "https://www.boc.lk/personal-banking/card-offers",
+    "lastVerified": "2026-12-03",
+    "terms": "Imported automatically from the official page. Check it before you buy.",
+    "isSample": false
+  },
+  {
+    "id": "auto-boc-5421e53f54",
+    "merchantId": "boc",
+    "title": "Lavanga Resort & Spa – 30% off",
+    "description": "30% off suite rooms & 25% off standard rooms for BOC Credit & Debit Cardholders Expiration date :",
+    "kind": "percent",
+    "discountPercent": 30,
+    "bankIds": [
+      "boc"
+    ],
+    "merchantIds": [],
+    "cardTypes": [
+      "credit",
+      "debit"
+    ],
+    "channel": [
+      "in_store"
+    ],
+    "category": "travel",
+    "validFrom": null,
+    "validUntil": null,
+    "sourceUrl": "https://www.boc.lk/personal-banking/card-offers",
+    "lastVerified": "2026-12-03",
+    "terms": "Imported automatically from the official page. Check it before you buy.",
+    "isSample": false
+  },
+  {
+    "id": "auto-boc-8cd12f6575",
+    "merchantId": "boc",
+    "title": "Aprota Villas Whiskey Point – 25% off",
+    "description": "25% off for BOC Credit & Debit Cardholders Inquiries: 077 722 2169",
+    "kind": "percent",
+    "discountPercent": 25,
+    "bankIds": [
+      "boc"
+    ],
+    "merchantIds": [],
+    "cardTypes": [
+      "credit",
+      "debit"
+    ],
+    "channel": [
+      "in_store"
+    ],
+    "category": "other",
+    "validFrom": null,
+    "validUntil": null,
+    "sourceUrl": "https://www.boc.lk/personal-banking/card-offers",
+    "lastVerified": "2026-12-03",
+    "terms": "Imported automatically from the official page. Check it before you buy.",
+    "isSample": false
+  },
+  {
+    "id": "auto-boc-ad2ba65c59",
+    "merchantId": "boc",
+    "title": "Findmyfare – 20% off",
+    "description": "Flat 20% off on base fare to any destination on any airline for BOC Credit & Debit Cardholders Reservation :",
+    "kind": "percent",
+    "discountPercent": 20,
+    "bankIds": [
+      "boc"
+    ],
+    "merchantIds": [],
+    "cardTypes": [
+      "credit",
+      "debit"
+    ],
+    "channel": [
+      "in_store"
+    ],
+    "category": "travel",
+    "validFrom": null,
+    "validUntil": null,
+    "sourceUrl": "https://www.boc.lk/personal-banking/card-offers",
+    "lastVerified": "2026-12-03",
+    "terms": "Imported automatically from the official page. Check it before you buy.",
+    "isSample": false
+  },
+  {
+    "id": "auto-boc-3e876bd31d",
+    "merchantId": "boc",
+    "title": "Centauria Wild Udawalawa – 20% off",
+    "description": "20% off for BOC Credit & Debit Cardholders Expiration date :",
+    "kind": "percent",
+    "discountPercent": 20,
+    "bankIds": [
+      "boc"
+    ],
+    "merchantIds": [],
+    "cardTypes": [
+      "credit",
+      "debit"
+    ],
+    "channel": [
+      "in_store"
+    ],
+    "category": "other",
+    "validFrom": null,
+    "validUntil": null,
+    "sourceUrl": "https://www.boc.lk/personal-banking/card-offers",
+    "lastVerified": "2026-12-03",
+    "terms": "Imported automatically from the official page. Check it before you buy.",
+    "isSample": false
+  },
+  {
+    "id": "auto-boc-d6a102a7f6",
+    "merchantId": "boc",
+    "title": "Uppuveli Beach By DSK – 20% off",
+    "description": "20% off on full board basis for BOC Credit & Debit Cardholders Expiration date :",
+    "kind": "percent",
+    "discountPercent": 20,
+    "bankIds": [
+      "boc"
+    ],
+    "merchantIds": [],
+    "cardTypes": [
+      "credit",
+      "debit"
+    ],
+    "channel": [
+      "in_store"
+    ],
+    "category": "other",
+    "validFrom": null,
+    "validUntil": null,
+    "sourceUrl": "https://www.boc.lk/personal-banking/card-offers",
+    "lastVerified": "2026-12-03",
+    "terms": "Imported automatically from the official page. Check it before you buy.",
+    "isSample": false
+  },
+  {
+    "id": "auto-boc-759f537460",
+    "merchantId": "boc",
+    "title": "Era Beach Thalpe – 20% off",
+    "description": "20% off on full board, half board and bed & breakfast basis for BOC Credit & Debit Cardholders Expiration date :",
+    "kind": "percent",
+    "discountPercent": 20,
+    "bankIds": [
+      "boc"
+    ],
+    "merchantIds": [],
+    "cardTypes": [
+      "credit",
+      "debit"
+    ],
+    "channel": [
+      "in_store"
+    ],
+    "category": "other",
+    "validFrom": null,
+    "validUntil": null,
+    "sourceUrl": "https://www.boc.lk/personal-banking/card-offers",
+    "lastVerified": "2026-12-03",
+    "terms": "Imported automatically from the official page. Check it before you buy.",
+    "isSample": false
+  },
+  {
+    "id": "auto-boc-337e38ec83",
+    "merchantId": "boc",
+    "title": "Joe’s Resort Unawatuna – 20% off",
+    "description": "20% off on full board, half board and bed & breakfast basis for BOC Credit & Debit Cardholders Expiration date :",
+    "kind": "percent",
+    "discountPercent": 20,
+    "bankIds": [
+      "boc"
+    ],
+    "merchantIds": [],
+    "cardTypes": [
+      "credit",
+      "debit"
+    ],
+    "channel": [
+      "in_store"
+    ],
+    "category": "travel",
+    "validFrom": null,
+    "validUntil": null,
+    "sourceUrl": "https://www.boc.lk/personal-banking/card-offers",
+    "lastVerified": "2026-12-03",
+    "terms": "Imported automatically from the official page. Check it before you buy.",
+    "isSample": false
+  },
+  {
+    "id": "auto-boc-8981d09214",
+    "merchantId": "boc",
+    "title": "Lotus Estate Colombo – 20% off",
+    "description": "20% off on full board, half board and bed & breakfast basis for BOC Credit & Debit Cardholders Expiration date :",
+    "kind": "percent",
+    "discountPercent": 20,
+    "bankIds": [
+      "boc"
+    ],
+    "merchantIds": [],
+    "cardTypes": [
+      "credit",
+      "debit"
+    ],
+    "channel": [
+      "in_store"
+    ],
+    "category": "other",
+    "validFrom": null,
+    "validUntil": null,
+    "sourceUrl": "https://www.boc.lk/personal-banking/card-offers",
+    "lastVerified": "2026-12-03",
+    "terms": "Imported automatically from the official page. Check it before you buy.",
+    "isSample": false
+  },
+  {
+    "id": "auto-boc-9089b2ccbd",
+    "merchantId": "boc",
+    "title": "Joe’s Resort Bentota – 20% off",
+    "description": "20% off on full board, half board and bed & breakfast basis for BOC Credit & Debit Cardholders Expiration date :",
+    "kind": "percent",
+    "discountPercent": 20,
+    "bankIds": [
+      "boc"
+    ],
+    "merchantIds": [],
+    "cardTypes": [
+      "credit",
+      "debit"
+    ],
+    "channel": [
+      "in_store"
+    ],
+    "category": "travel",
+    "validFrom": null,
+    "validUntil": null,
+    "sourceUrl": "https://www.boc.lk/personal-banking/card-offers",
+    "lastVerified": "2026-12-03",
+    "terms": "Imported automatically from the official page. Check it before you buy.",
+    "isSample": false
+  },
+  {
+    "id": "auto-boc-0713d30faa",
+    "merchantId": "boc",
+    "title": "Andriyala, Haputale – 20% off",
+    "description": "20% off for BOC Credit & Debit Cardholders Inquiries: 077 077 669",
+    "kind": "percent",
+    "discountPercent": 20,
+    "bankIds": [
+      "boc"
+    ],
+    "merchantIds": [],
+    "cardTypes": [
+      "credit",
+      "debit"
+    ],
+    "channel": [
+      "in_store"
+    ],
+    "category": "other",
+    "validFrom": null,
+    "validUntil": null,
+    "sourceUrl": "https://www.boc.lk/personal-banking/card-offers",
+    "lastVerified": "2026-12-03",
+    "terms": "Imported automatically from the official page. Check it before you buy.",
+    "isSample": false
+  },
+  {
+    "id": "auto-boc-4001c57e68",
+    "merchantId": "boc",
+    "title": "Centauria Lake – 15% off",
+    "description": "15% off for BOC Credit & Debit Cardholders Expiration date :",
+    "kind": "percent",
+    "discountPercent": 15,
+    "bankIds": [
+      "boc"
+    ],
+    "merchantIds": [],
+    "cardTypes": [
+      "credit",
+      "debit"
+    ],
+    "channel": [
+      "in_store"
+    ],
+    "category": "other",
+    "validFrom": null,
+    "validUntil": null,
+    "sourceUrl": "https://www.boc.lk/personal-banking/card-offers",
+    "lastVerified": "2026-12-03",
+    "terms": "Imported automatically from the official page. Check it before you buy.",
+    "isSample": false
+  },
+  {
+    "id": "auto-boc-d842fba1b9",
+    "merchantId": "boc",
+    "title": "Centauria Hill Resort – 15% off",
+    "description": "15% off for BOC Credit & Debit Cardholders Expiration date :",
+    "kind": "percent",
+    "discountPercent": 15,
+    "bankIds": [
+      "boc"
+    ],
+    "merchantIds": [],
+    "cardTypes": [
+      "credit",
+      "debit"
+    ],
+    "channel": [
+      "in_store"
+    ],
+    "category": "travel",
+    "validFrom": null,
+    "validUntil": null,
+    "sourceUrl": "https://www.boc.lk/personal-banking/card-offers",
+    "lastVerified": "2026-12-03",
+    "terms": "Imported automatically from the official page. Check it before you buy.",
+    "isSample": false
+  },
+  {
+    "id": "auto-boc-dd40845a65",
+    "merchantId": "boc",
+    "title": "Cargills Food City – 25% off",
+    "description": "25% off on Fresh Vegetables, Fruits & Seafood for BOC Credit Cardholders On 02nd, 06th, 09th, 23rd, 27th & 30th December 2026",
+    "kind": "percent",
+    "discountPercent": 25,
+    "bankIds": [
+      "boc"
+    ],
+    "merchantIds": [
+      "cargills-food-city"
+    ],
+    "cardTypes": [
+      "credit"
+    ],
+    "channel": [
+      "in_store"
+    ],
+    "category": "groceries",
+    "validFrom": "2026-12-02",
+    "validUntil": "2026-12-30",
+    "sourceUrl": "https://www.boc.lk/personal-banking/card-offers",
+    "lastVerified": "2026-12-03",
+    "terms": "Imported automatically from the official page. Check it before you buy.",
+    "isSample": false
+  },
+  {
+    "id": "auto-boc-792baccdf2",
+    "merchantId": "boc",
+    "title": "Softlogic Glomark – 25% off",
+    "description": "25% off on Total Bill for BOC Credit Cards & 15% off for Debit Cards On 13th & 27th December 2026 | In-Stores & Online",
+    "kind": "percent",
+    "discountPercent": 25,
+    "bankIds": [
+      "boc"
+    ],
+    "merchantIds": [
+      "softlogic",
+      "glomark"
+    ],
+    "cardTypes": [
+      "credit",
+      "debit"
+    ],
+    "channel": [
+      "online",
+      "in_store"
+    ],
+    "category": "groceries",
+    "validFrom": "2026-12-13",
+    "validUntil": "2026-12-27",
+    "sourceUrl": "https://www.boc.lk/personal-banking/card-offers",
+    "lastVerified": "2026-12-03",
+    "terms": "Imported automatically from the official page. Check it before you buy.",
+    "isSample": false
+  },
+  {
+    "id": "auto-boc-db6909881f",
+    "merchantId": "boc",
+    "title": "Keells – 25% off",
+    "description": "25% off on Fresh Vegetables, Fruits, Seafood & Meat for BOC Credit Cardholders On Thursdays from 03rd to 31st December 2026",
+    "kind": "percent",
+    "discountPercent": 25,
+    "bankIds": [
+      "boc"
+    ],
+    "merchantIds": [
+      "keells"
+    ],
+    "cardTypes": [
+      "credit"
+    ],
+    "days": [
+      "thu"
+    ],
+    "channel": [
+      "in_store"
+    ],
+    "category": "groceries",
+    "validFrom": "2026-12-03",
+    "validUntil": "2026-12-31",
+    "sourceUrl": "https://www.boc.lk/personal-banking/card-offers",
+    "lastVerified": "2026-12-03",
+    "terms": "Imported automatically from the official page. Check it before you buy.",
+    "isSample": false
+  },
+  {
+    "id": "auto-boc-6beb261165",
+    "merchantId": "boc",
+    "title": "Arpico Supermarket – 20% off",
+    "description": "20% off on Total Bill for BOC Credit Cardholders On 08th & 22nd December 2026",
+    "kind": "percent",
+    "discountPercent": 20,
+    "bankIds": [
+      "boc"
+    ],
+    "merchantIds": [
+      "arpico"
+    ],
+    "cardTypes": [
+      "credit"
+    ],
+    "channel": [
+      "in_store"
+    ],
+    "category": "groceries",
+    "validFrom": "2026-12-08",
+    "validUntil": "2026-12-22",
+    "sourceUrl": "https://www.boc.lk/personal-banking/card-offers",
+    "lastVerified": "2026-12-03",
+    "terms": "Imported automatically from the official page. Check it before you buy.",
+    "isSample": false
+  },
+  {
+    "id": "auto-boc-73e4545fb7",
+    "merchantId": "boc",
+    "title": "Spar Supermarket – 20% off",
+    "description": "20% off on Selected Dairy Products for BOC Credit Cardholders On Thursdays until 24th December 2026",
+    "kind": "percent",
+    "discountPercent": 20,
+    "bankIds": [
+      "boc"
+    ],
+    "merchantIds": [
+      "spar"
+    ],
+    "cardTypes": [
+      "credit"
+    ],
+    "days": [
+      "thu"
+    ],
+    "channel": [
+      "in_store"
+    ],
+    "category": "groceries",
+    "validFrom": null,
+    "validUntil": "2026-12-24",
+    "sourceUrl": "https://www.boc.lk/personal-banking/card-offers",
+    "lastVerified": "2026-12-03",
+    "terms": "Imported automatically from the official page. Check it before you buy.",
+    "isSample": false
+  },
+  {
+    "id": "auto-boc-7cbdf0443a",
+    "merchantId": "boc",
+    "title": "Kusum Tyres & Wheel Alignment Centre – 50% off",
+    "description": "Up to 50% off the list price on selected tyre brands for BOC Credit Cardholders Inquiries: 071 066 9333 | 071 031 3616",
+    "kind": "percent",
+    "discountPercent": 50,
+    "bankIds": [
+      "boc"
+    ],
+    "merchantIds": [],
+    "cardTypes": [
+      "credit"
+    ],
+    "channel": [
+      "in_store"
+    ],
+    "category": "other",
+    "validFrom": null,
+    "validUntil": null,
+    "sourceUrl": "https://www.boc.lk/personal-banking/promotions",
+    "lastVerified": "2026-12-03",
+    "terms": "Imported automatically from the official page. Check it before you buy.",
+    "isSample": false
+  },
+  {
+    "id": "auto-boc-564ea39961",
+    "merchantId": "boc",
+    "title": "Experience Korea in style: Exclusive offers on iconic attractions – 30% off",
+    "description": "Up to 30% off for BOC Visa Cardholders Expiration date :",
+    "kind": "percent",
+    "discountPercent": 30,
+    "bankIds": [
+      "boc"
+    ],
+    "merchantIds": [],
+    "channel": [
+      "in_store"
+    ],
+    "category": "other",
+    "validFrom": null,
+    "validUntil": null,
+    "sourceUrl": "https://www.boc.lk/personal-banking/promotions",
+    "lastVerified": "2026-12-03",
+    "terms": "Imported automatically from the official page. Check it before you buy.",
+    "isSample": false
+  },
+  {
+    "id": "auto-boc-8c1ffc4a79",
+    "merchantId": "boc",
+    "title": "Siddhalepa Ayurveda Hospital – 20% off",
+    "description": "20% discount on room rates for in-patients when paying with a BOC credit card Expiration date :",
+    "kind": "percent",
+    "discountPercent": 20,
+    "bankIds": [
+      "boc"
+    ],
+    "merchantIds": [],
+    "cardTypes": [
+      "credit"
+    ],
+    "channel": [
+      "in_store"
+    ],
+    "category": "health",
+    "validFrom": null,
+    "validUntil": null,
+    "sourceUrl": "https://www.boc.lk/personal-banking/promotions",
+    "lastVerified": "2026-12-03",
+    "terms": "Imported automatically from the official page. Check it before you buy.",
+    "isSample": false
+  },
+  {
+    "id": "auto-boc-bf02adbc76",
+    "merchantId": "boc",
+    "title": "Experience Thailand: An Iconic Visa Destination – 30% off",
+    "description": "Up to 30% off for BOC Visa Cardholders Expiration date :",
+    "kind": "percent",
+    "discountPercent": 30,
+    "bankIds": [
+      "boc"
+    ],
+    "merchantIds": [],
+    "channel": [
+      "in_store"
+    ],
+    "category": "other",
+    "validFrom": null,
+    "validUntil": null,
+    "sourceUrl": "https://www.boc.lk/personal-banking/promotions",
+    "lastVerified": "2026-12-03",
+    "terms": "Imported automatically from the official page. Check it before you buy.",
+    "isSample": false
+  },
+  {
+    "id": "auto-seylan-438a4b06e2",
+    "merchantId": "seylan",
+    "title": "End Date – 30% off",
+    "description": "Enjoy 30% off on Total Bill with your Seylan Infinite Credit Card...",
+    "kind": "percent",
+    "discountPercent": 30,
+    "bankIds": [
+      "seylan"
+    ],
+    "merchantIds": [],
+    "cardTypes": [
+      "credit"
+    ],
+    "days": [
+      "sat"
+    ],
+    "channel": [
+      "in_store"
+    ],
+    "category": "groceries",
+    "validFrom": null,
+    "validUntil": null,
+    "sourceUrl": "https://www.seylan.lk/promotions/cards/supermarket",
+    "lastVerified": "2026-12-03",
+    "terms": "Imported automatically from the official page. Check it before you buy.",
+    "isSample": false
+  },
+  {
+    "id": "auto-ntb-3205abac39",
+    "merchantId": "ntb",
+    "title": "Molly Fashion Circle – 10% off",
+    "description": "## 10% Savings",
+    "kind": "percent",
+    "discountPercent": 10,
+    "bankIds": [
+      "ntb"
+    ],
+    "merchantIds": [],
+    "channel": [
+      "in_store"
+    ],
+    "category": "groceries",
+    "validFrom": null,
+    "validUntil": null,
+    "sourceUrl": "https://www.nationstrust.com/promotions/special-rates",
+    "lastVerified": "2026-12-03",
+    "terms": "Imported automatically from the official page. Check it before you buy.",
+    "isSample": false
+  },
+  {
+    "id": "auto-ntb-12991b660e",
+    "merchantId": "ntb",
+    "title": "Food Studio - Arcade Independence Square – 20% off",
+    "description": "## 20% savings",
+    "kind": "percent",
+    "discountPercent": 20,
+    "bankIds": [
+      "ntb"
+    ],
+    "merchantIds": [],
+    "channel": [
+      "in_store"
+    ],
+    "category": "food",
+    "validFrom": null,
+    "validUntil": null,
+    "sourceUrl": "https://www.nationstrust.com/promotions/special-rates-with-mastercard-credit-cards-1-1-1",
+    "lastVerified": "2026-12-03",
+    "terms": "Imported automatically from the official page. Check it before you buy.",
+    "isSample": false
+  },
+  {
+    "id": "auto-amana-bank-05f8f3de02",
+    "merchantId": "amana-bank",
+    "title": "Jezza Fashion – 20% off",
+    "description": "20% Off for Amana Bank Debit Card Holders Min. Bill value LKR 10,000/00 max bill 40,000/00 Contact Numbers/s :",
+    "kind": "percent",
+    "discountPercent": 20,
+    "minSpendLKR": 10000,
+    "bankIds": [
+      "amana-bank"
+    ],
+    "merchantIds": [],
+    "cardTypes": [
+      "debit"
+    ],
+    "channel": [
+      "in_store"
+    ],
+    "category": "fashion",
+    "validFrom": null,
+    "validUntil": null,
+    "sourceUrl": "https://www.amanabank.lk/personal/services/visa-debit-card/offers/",
+    "lastVerified": "2026-12-03",
+    "terms": "Imported automatically from the official page. Check it before you buy.",
+    "isSample": false
+  },
+  {
+    "id": "auto-amana-bank-90c8908e4b",
+    "merchantId": "amana-bank",
+    "title": "Skechers – 55% off",
+    "description": "Up to 55% Off and added savings on selected items for Amana Cards Location/s :",
+    "kind": "percent",
+    "discountPercent": 55,
+    "bankIds": [
+      "amana-bank"
+    ],
+    "merchantIds": [],
+    "channel": [
+      "in_store"
+    ],
+    "category": "other",
+    "validFrom": null,
+    "validUntil": null,
+    "sourceUrl": "https://www.amanabank.lk/personal/services/visa-debit-card/offers/",
+    "lastVerified": "2026-12-03",
+    "terms": "Imported automatically from the official page. Check it before you buy.",
+    "isSample": false
+  },
+  {
+    "id": "auto-amana-bank-34a41593f0",
+    "merchantId": "amana-bank",
+    "title": "Under Armour – 55% off",
+    "description": "Up to 55% Off and added savings on selected items for Amana Cards Location/s :",
+    "kind": "percent",
+    "discountPercent": 55,
+    "bankIds": [
+      "amana-bank"
+    ],
+    "merchantIds": [],
+    "channel": [
+      "in_store"
+    ],
+    "category": "other",
+    "validFrom": null,
+    "validUntil": null,
+    "sourceUrl": "https://www.amanabank.lk/personal/services/visa-debit-card/offers/",
+    "lastVerified": "2026-12-03",
+    "terms": "Imported automatically from the official page. Check it before you buy.",
+    "isSample": false
+  },
+  {
+    "id": "auto-amana-bank-075717015c",
+    "merchantId": "amana-bank",
+    "title": "Titan Watches – 55% off",
+    "description": "Up to 55% Off and added savings on selected items for Amana Debit Cards Location/s :",
+    "kind": "percent",
+    "discountPercent": 55,
+    "bankIds": [
+      "amana-bank"
+    ],
+    "merchantIds": [],
+    "cardTypes": [
+      "debit"
+    ],
+    "channel": [
+      "in_store"
+    ],
+    "category": "other",
+    "validFrom": null,
+    "validUntil": null,
+    "sourceUrl": "https://www.amanabank.lk/personal/services/visa-debit-card/offers/",
+    "lastVerified": "2026-12-03",
+    "terms": "Imported automatically from the official page. Check it before you buy.",
+    "isSample": false
+  },
+  {
+    "id": "auto-amana-bank-a36d02bdb2",
+    "merchantId": "amana-bank",
+    "title": "Miniso – 55% off",
+    "description": "Up to 55% Off and added savings on selected items for Amana Cards Location/s :",
+    "kind": "percent",
+    "discountPercent": 55,
+    "bankIds": [
+      "amana-bank"
+    ],
+    "merchantIds": [],
+    "channel": [
+      "in_store"
+    ],
+    "category": "other",
+    "validFrom": null,
+    "validUntil": null,
+    "sourceUrl": "https://www.amanabank.lk/personal/services/visa-debit-card/offers/",
+    "lastVerified": "2026-12-03",
+    "terms": "Imported automatically from the official page. Check it before you buy.",
+    "isSample": false
+  },
+  {
+    "id": "auto-amana-bank-1c62e94997",
+    "merchantId": "amana-bank",
+    "title": "Stadium – 30% off",
+    "description": "Up to 30% Off and added savings on selected items for Amana Cards Location/s :",
+    "kind": "percent",
+    "discountPercent": 30,
+    "bankIds": [
+      "amana-bank"
+    ],
+    "merchantIds": [],
+    "channel": [
+      "in_store"
+    ],
+    "category": "other",
+    "validFrom": null,
+    "validUntil": null,
+    "sourceUrl": "https://www.amanabank.lk/personal/services/visa-debit-card/offers/",
+    "lastVerified": "2026-12-03",
+    "terms": "Imported automatically from the official page. Check it before you buy.",
+    "isSample": false
+  },
+  {
+    "id": "auto-amana-bank-4029b1c8c1",
+    "merchantId": "amana-bank",
+    "title": "Titan – 55% off",
+    "description": "55% Off on the total bill for Amana bank cardholders. Location/s :",
+    "kind": "percent",
+    "discountPercent": 55,
+    "bankIds": [
+      "amana-bank"
+    ],
+    "merchantIds": [],
+    "channel": [
+      "in_store"
+    ],
+    "category": "other",
+    "validFrom": null,
+    "validUntil": null,
+    "sourceUrl": "https://www.amanabank.lk/personal/services/visa-debit-card/offers/",
+    "lastVerified": "2026-12-03",
+    "terms": "Imported automatically from the official page. Check it before you buy.",
+    "isSample": false
+  },
+  {
+    "id": "auto-amana-bank-11e9828cf9",
+    "merchantId": "amana-bank",
+    "title": "Molly Fashion – 10% off",
+    "description": "10% discount on the Bill for Amana bank debit card holders. Contact Numbers/s :",
+    "kind": "percent",
+    "discountPercent": 10,
+    "bankIds": [
+      "amana-bank"
+    ],
+    "merchantIds": [],
+    "cardTypes": [
+      "debit"
+    ],
+    "channel": [
+      "in_store"
+    ],
+    "category": "fashion",
+    "validFrom": null,
+    "validUntil": null,
+    "sourceUrl": "https://www.amanabank.lk/personal/services/visa-debit-card/offers/",
+    "lastVerified": "2026-12-03",
+    "terms": "Imported automatically from the official page. Check it before you buy.",
+    "isSample": false
+  },
+  {
+    "id": "auto-amana-bank-a12c682dec",
+    "merchantId": "amana-bank",
+    "title": "Thirteen Thirtyone – 25% off",
+    "description": "25% OFF FOR AMANA BANK DEBIT CARDS Location/s :",
+    "kind": "percent",
+    "discountPercent": 25,
+    "bankIds": [
+      "amana-bank"
+    ],
+    "merchantIds": [],
+    "cardTypes": [
+      "debit"
+    ],
+    "channel": [
+      "in_store"
+    ],
+    "category": "other",
+    "validFrom": null,
+    "validUntil": null,
+    "sourceUrl": "https://www.amanabank.lk/personal/services/visa-debit-card/offers/",
+    "lastVerified": "2026-12-03",
+    "terms": "Imported automatically from the official page. Check it before you buy.",
+    "isSample": false
+  },
+  {
+    "id": "auto-amana-bank-d54143ac91",
+    "merchantId": "amana-bank",
+    "title": "Spring & Summer – 15% off",
+    "description": "15% OFF on the Bill for Amana Bank Debit Card Holders. Online Code - SSAB15",
+    "kind": "percent",
+    "discountPercent": 15,
+    "bankIds": [
+      "amana-bank"
+    ],
+    "merchantIds": [],
+    "cardTypes": [
+      "debit"
+    ],
+    "channel": [
+      "online"
+    ],
+    "category": "other",
+    "validFrom": null,
+    "validUntil": null,
+    "sourceUrl": "https://www.amanabank.lk/personal/services/visa-debit-card/offers/",
+    "lastVerified": "2026-12-03",
+    "terms": "Imported automatically from the official page. Check it before you buy.",
+    "isSample": false
+  },
+  {
+    "id": "auto-amana-bank-239cb9316e",
+    "merchantId": "amana-bank",
+    "title": "Brands Warehouse LK (pvt) ltd – 20% off",
+    "description": "20% OFF on THE TOTAL BILL for Amana bank Debit card holders Contact Numbers/s :",
+    "kind": "percent",
+    "discountPercent": 20,
+    "bankIds": [
+      "amana-bank"
+    ],
+    "merchantIds": [],
+    "cardTypes": [
+      "debit"
+    ],
+    "channel": [
+      "in_store"
+    ],
+    "category": "other",
+    "validFrom": null,
+    "validUntil": null,
+    "sourceUrl": "https://www.amanabank.lk/personal/services/visa-debit-card/offers/",
+    "lastVerified": "2026-12-03",
+    "terms": "Imported automatically from the official page. Check it before you buy.",
+    "isSample": false
+  },
+  {
+    "id": "auto-amana-bank-5ac0e696d3",
+    "merchantId": "amana-bank",
+    "title": "Velona – 15% off",
+    "description": "15% Off on the bill for Amana Bank Debit card holders (Debit Cards Maximum bill value of LKR 50,000.) Contact Numbers/s :",
+    "kind": "percent",
+    "discountPercent": 15,
+    "bankIds": [
+      "amana-bank"
+    ],
+    "merchantIds": [],
+    "cardTypes": [
+      "debit"
+    ],
+    "channel": [
+      "in_store"
+    ],
+    "category": "other",
+    "validFrom": null,
+    "validUntil": null,
+    "sourceUrl": "https://www.amanabank.lk/personal/services/visa-debit-card/offers/",
+    "lastVerified": "2026-12-03",
+    "terms": "Imported automatically from the official page. Check it before you buy.",
+    "isSample": false
+  },
+  {
+    "id": "auto-amana-bank-c8343bb9d7",
+    "merchantId": "amana-bank",
+    "title": "Club Hotel Dolphin – 15% off",
+    "description": "The 15% discount is applicable across all meal plans – BB, HB and FB. Contact Numbers/s :",
+    "kind": "percent",
+    "discountPercent": 15,
+    "bankIds": [
+      "amana-bank"
+    ],
+    "merchantIds": [],
+    "channel": [
+      "in_store"
+    ],
+    "category": "travel",
+    "validFrom": null,
+    "validUntil": null,
+    "sourceUrl": "https://www.amanabank.lk/personal/services/visa-debit-card/offers/",
+    "lastVerified": "2026-12-03",
+    "terms": "Imported automatically from the official page. Check it before you buy.",
+    "isSample": false
+  },
+  {
+    "id": "auto-amana-bank-f203e24d24",
+    "merchantId": "amana-bank",
+    "title": "Dickwella Resort & Spa – 15% off",
+    "description": "The 15% discount is applicable across all meal plans – BB, HB and FB. Contact Numbers/s :",
+    "kind": "percent",
+    "discountPercent": 15,
+    "bankIds": [
+      "amana-bank"
+    ],
+    "merchantIds": [],
+    "channel": [
+      "in_store"
+    ],
+    "category": "travel",
+    "validFrom": null,
+    "validUntil": null,
+    "sourceUrl": "https://www.amanabank.lk/personal/services/visa-debit-card/offers/",
+    "lastVerified": "2026-12-03",
+    "terms": "Imported automatically from the official page. Check it before you buy.",
+    "isSample": false
+  },
+  {
+    "id": "auto-amana-bank-b99935bd67",
+    "merchantId": "amana-bank",
+    "title": "Occidental Eden Beruwala – 15% off",
+    "description": "The 15% discount is applicable across all meal plans – BB, HB and FB. Contact Numbers/s :",
+    "kind": "percent",
+    "discountPercent": 15,
+    "bankIds": [
+      "amana-bank"
+    ],
+    "merchantIds": [],
+    "channel": [
+      "in_store"
+    ],
+    "category": "other",
+    "validFrom": null,
+    "validUntil": null,
+    "sourceUrl": "https://www.amanabank.lk/personal/services/visa-debit-card/offers/",
+    "lastVerified": "2026-12-03",
+    "terms": "Imported automatically from the official page. Check it before you buy.",
+    "isSample": false
+  },
+  {
+    "id": "auto-amana-bank-c0a2d2bd62",
+    "merchantId": "amana-bank",
+    "title": "Hotel Sigiriya – 15% off",
+    "description": "The 15% discount is applicable across all meal plans – BB, HB and FB. Contact Numbers/s :",
+    "kind": "percent",
+    "discountPercent": 15,
+    "bankIds": [
+      "amana-bank"
+    ],
+    "merchantIds": [],
+    "channel": [
+      "in_store"
+    ],
+    "category": "travel",
+    "validFrom": null,
+    "validUntil": null,
+    "sourceUrl": "https://www.amanabank.lk/personal/services/visa-debit-card/offers/",
+    "lastVerified": "2026-12-03",
+    "terms": "Imported automatically from the official page. Check it before you buy.",
+    "isSample": false
+  },
+  {
+    "id": "auto-amana-bank-af8f6abea9",
+    "merchantId": "amana-bank",
+    "title": "Occidental Paradise Dambulla – 15% off",
+    "description": "The 15% discount is applicable across all meal plans – BB, HB and FB. Contact Numbers/s :",
+    "kind": "percent",
+    "discountPercent": 15,
+    "bankIds": [
+      "amana-bank"
+    ],
+    "merchantIds": [],
+    "channel": [
+      "in_store"
+    ],
+    "category": "other",
+    "validFrom": null,
+    "validUntil": null,
+    "sourceUrl": "https://www.amanabank.lk/personal/services/visa-debit-card/offers/",
+    "lastVerified": "2026-12-03",
+    "terms": "Imported automatically from the official page. Check it before you buy.",
+    "isSample": false
+  },
+  {
+    "id": "auto-amana-bank-c10ac1eb9b",
+    "merchantId": "amana-bank",
+    "title": "Newburgh Ella – 15% off",
+    "description": "The 15% discount is applicable across all meal plans – BB, HB and FB. Contact Numbers/s :",
+    "kind": "percent",
+    "discountPercent": 15,
+    "bankIds": [
+      "amana-bank"
+    ],
+    "merchantIds": [],
+    "channel": [
+      "in_store"
+    ],
+    "category": "other",
+    "validFrom": null,
+    "validUntil": null,
+    "sourceUrl": "https://www.amanabank.lk/personal/services/visa-debit-card/offers/",
+    "lastVerified": "2026-12-03",
+    "terms": "Imported automatically from the official page. Check it before you buy.",
+    "isSample": false
+  },
+  {
+    "id": "auto-amana-bank-3204d095b7",
+    "merchantId": "amana-bank",
+    "title": "Nirmani Dress Point – 10% off",
+    "description": "10% Off for Amana Bank Card Holders. Contact Numbers/s :",
+    "kind": "percent",
+    "discountPercent": 10,
+    "bankIds": [
+      "amana-bank"
+    ],
+    "merchantIds": [],
+    "channel": [
+      "in_store"
+    ],
+    "category": "other",
+    "validFrom": null,
+    "validUntil": null,
+    "sourceUrl": "https://www.amanabank.lk/personal/services/visa-debit-card/offers/",
+    "lastVerified": "2026-12-03",
+    "terms": "Imported automatically from the official page. Check it before you buy.",
+    "isSample": false
+  },
+  {
+    "id": "auto-amana-bank-3d7b49c50e",
+    "merchantId": "amana-bank",
+    "title": "Sirasa Garments – 15% off",
+    "description": "15% OFF for Amana Bank Debit Card Holders Contact Numbers/s :",
+    "kind": "percent",
+    "discountPercent": 15,
+    "bankIds": [
+      "amana-bank"
+    ],
+    "merchantIds": [],
+    "cardTypes": [
+      "debit"
+    ],
+    "channel": [
+      "in_store"
+    ],
+    "category": "other",
+    "validFrom": null,
+    "validUntil": null,
+    "sourceUrl": "https://www.amanabank.lk/personal/services/visa-debit-card/offers/",
+    "lastVerified": "2026-12-03",
+    "terms": "Imported automatically from the official page. Check it before you buy.",
+    "isSample": false
+  },
+  {
+    "id": "auto-amana-bank-4cfdef44ef",
+    "merchantId": "amana-bank",
+    "title": "Sona Mandhir – 20% off",
+    "description": "20% Off on the total bill for Amana Bank Debit Card Holders Contact Numbers/s :",
+    "kind": "percent",
+    "discountPercent": 20,
+    "bankIds": [
+      "amana-bank"
+    ],
+    "merchantIds": [],
+    "cardTypes": [
+      "debit"
+    ],
+    "channel": [
+      "in_store"
+    ],
+    "category": "other",
+    "validFrom": null,
+    "validUntil": null,
+    "sourceUrl": "https://www.amanabank.lk/personal/services/visa-debit-card/offers/",
+    "lastVerified": "2026-12-03",
+    "terms": "Imported automatically from the official page. Check it before you buy.",
+    "isSample": false
+  },
+  {
+    "id": "auto-amana-bank-33a9f905b2",
+    "merchantId": "amana-bank",
+    "title": "Cool Kidz – 25% off",
+    "description": "25% OFF ON THE TOTAL BILL FOR AMANA BANK CARD HOLDERS. Contact Numbers/s :",
+    "kind": "percent",
+    "discountPercent": 25,
+    "bankIds": [
+      "amana-bank"
+    ],
+    "merchantIds": [],
+    "channel": [
+      "in_store"
+    ],
+    "category": "other",
+    "validFrom": null,
+    "validUntil": null,
+    "sourceUrl": "https://www.amanabank.lk/personal/services/visa-debit-card/offers/",
+    "lastVerified": "2026-12-03",
+    "terms": "Imported automatically from the official page. Check it before you buy.",
+    "isSample": false
+  },
+  {
+    "id": "auto-amana-bank-3b3e54e17f",
+    "merchantId": "amana-bank",
+    "title": "Junior Warehouse – 20% off",
+    "description": "20% Off on the Bill for Amana Bank Debit Card Holders. Contact Numbers/s :",
+    "kind": "percent",
+    "discountPercent": 20,
+    "bankIds": [
+      "amana-bank"
+    ],
+    "merchantIds": [],
+    "cardTypes": [
+      "debit"
+    ],
+    "channel": [
+      "in_store"
+    ],
+    "category": "other",
+    "validFrom": null,
+    "validUntil": null,
+    "sourceUrl": "https://www.amanabank.lk/personal/services/visa-debit-card/offers/",
+    "lastVerified": "2026-12-03",
+    "terms": "Imported automatically from the official page. Check it before you buy.",
+    "isSample": false
+  },
+  {
+    "id": "auto-amana-bank-883804ff98",
+    "merchantId": "amana-bank",
+    "title": "Indian Summer Restaurant – 15% off",
+    "description": "15% discount on the Bill. (Max Bill Rs50,000/00) Contact Numbers/s :",
+    "kind": "percent",
+    "discountPercent": 15,
+    "bankIds": [
+      "amana-bank"
+    ],
+    "merchantIds": [],
+    "channel": [
+      "in_store"
+    ],
+    "category": "food",
+    "validFrom": null,
+    "validUntil": null,
+    "sourceUrl": "https://www.amanabank.lk/personal/services/visa-debit-card/offers/",
+    "lastVerified": "2026-12-03",
+    "terms": "Imported automatically from the official page. Check it before you buy.",
+    "isSample": false
+  },
+  {
+    "id": "auto-amana-bank-2061649b91",
+    "merchantId": "amana-bank",
+    "title": "Thai Fusion – 15% off",
+    "description": "15% discount on the Bill. (Max Bill Rs50,000/00) Contact Numbers/s :",
+    "kind": "percent",
+    "discountPercent": 15,
+    "bankIds": [
+      "amana-bank"
+    ],
+    "merchantIds": [],
+    "channel": [
+      "in_store"
+    ],
+    "category": "other",
+    "validFrom": null,
+    "validUntil": null,
+    "sourceUrl": "https://www.amanabank.lk/personal/services/visa-debit-card/offers/",
+    "lastVerified": "2026-12-03",
+    "terms": "Imported automatically from the official page. Check it before you buy.",
+    "isSample": false
+  },
+  {
+    "id": "auto-ntb-4071dd9334",
+    "merchantId": "ntb",
+    "title": "U.S. Polo Assn – 15% off",
+    "description": "## Up to 15% Savings",
+    "kind": "percent",
+    "discountPercent": 15,
+    "bankIds": [
+      "ntb"
+    ],
+    "merchantIds": [],
+    "cardTypes": [
+      "credit"
+    ],
+    "channel": [
+      "in_store"
+    ],
+    "category": "other",
+    "validFrom": null,
+    "validUntil": null,
+    "sourceUrl": "https://www.nationstrust.com/promotions/special-tour-offer",
+    "lastVerified": "2026-12-03",
+    "terms": "Imported automatically from the official page. Check it before you buy.",
+    "isSample": false
+  },
+  {
+    "id": "auto-standard-chartered-de060f1af9",
+    "merchantId": "standard-chartered",
+    "title": "Bio-xin Cosmeceuticals – 10% off",
+    "description": "10% off on total bill online & offline.",
+    "kind": "percent",
+    "discountPercent": 10,
+    "bankIds": [
+      "standard-chartered"
+    ],
+    "merchantIds": [],
+    "channel": [
+      "online"
+    ],
+    "category": "other",
+    "validFrom": null,
+    "validUntil": null,
+    "sourceUrl": "https://www.sc.com/bd/promotions/instabuy-and-discount-offer/beauty-care/",
     "lastVerified": "2026-12-03",
     "terms": "Imported automatically from the official page. Check it before you buy.",
     "isSample": false

@@ -821,7 +821,7 @@ describe("sitemaps", () => {
 
 describe("fourth preview feedback", () => {
   it("card products, headlines with percentages and navigation words aren't names", () => {
-    for (const bad of ["Rewards Visa Signature Credit Card", "Cathay Mastercard", "Menu", "100% Cashback on PickMe Pass Monthly Subscription"]) {
+    for (const bad of ["Rewards Visa Signature Credit Card", "Cathay Mastercard", "Menu", "100% Cashback on PickMe Pass Monthly Subscription", "Highlight Links", "Downloads & Notices", "Earn", "Savings Promotion"]) {
       expect(isNotAName(bad), bad).toBe(true);
     }
     expect(isNotAName("Bio-xin Cosmeceuticals")).toBe(false);

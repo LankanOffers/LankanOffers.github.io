@@ -188,7 +188,7 @@ const MAX_OFFERS_PER_PAGE = 25;
  * Bump when the rules change, so pages read with older rules are read again
  * (otherwise unchanged pages keep the offers the old rules produced).
  */
-export const RULES_ID = "rules@3";
+export const RULES_ID = "rules@4";
 
 const PRICE = /(?:Rs\.?|LKR|US\$|USD)\s?\d[\d,]*(?:\.\d+)?/gi;
 
@@ -242,7 +242,8 @@ export function isNotAName(name: string): boolean {
     // Card products and their benefits ("Rewards Visa Signature Credit Card"), not shop offers.
     /\b(?:credit|debit|prepaid)\s+cards?\b|\bmastercard\b|\bvisa\s+(?:signature|infinite|platinum|gold|classic|card)\b|\bamex\b|\bamerican\s+express\b|\bcards?$/i.test(name) ||
     // Navigation words.
-    /^(?:menu|home|navigation|main\s+menu|back|next|previous|close|search)$/i.test(name.trim())
+    /^(?:menu|home|navigation|main\s+menu|back|next|previous|close|search|earn|save|redeem|highlights?(?:\s+links)?|downloads?(?:\s+(?:&|and)\s+notices)?|notices|quick\s+links|useful\s+links)$/i.test(name.trim()) ||
+    /\b(?:savings|deposit)\s+promotions?\b/i.test(name)
   );
 }
 
