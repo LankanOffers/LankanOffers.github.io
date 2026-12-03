@@ -16,8 +16,13 @@
 name: Autonomous update
 
 on:
+  # GitHub often starts scheduled runs late or skips them, so the timer fires twice an hour
+  # and the "due" check below lets a run through only when the last good update is
+  # 2h45m old or more: the site still updates about every 3 hours, and skipped slots
+  # no longer leave it stale.
   schedule:
-    - cron: "23 */3 * * *" # every 3 hours (minute 23 avoids the top-of-hour rush)
+    - cron: "23 * * * *"
+    - cron: "52 * * * *"
   # Read newly listed offer pages straight away instead of waiting for the schedule.
   push:
     branches: [main]
@@ -31,14 +36,42 @@ permissions:
   pages: write
   id-token: write
   models: read # free GitHub Models access for the workflow's GITHUB_TOKEN
-
-concurrency:
-  group: pages
-  cancel-in-progress: false
+  actions: read # to see when the last update succeeded
 
 jobs:
-  update:
+  # A scheduled run goes ahead only if the last successful update is old enough
+  # (REFRESH_EVERY_MINUTES, default 165). Pushes and manual runs always go ahead.
+  due:
     if: ${{ vars.AUTO_UPDATE != 'false' }}
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    outputs:
+      run: ${{ steps.check.outputs.run }}
+    steps:
+      - id: check
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          EVERY: ${{ vars.REFRESH_EVERY_MINUTES || '165' }}
+        run: |
+          if [ "${{ github.event_name }}" != "schedule" ]; then echo "run=true" >> "$GITHUB_OUTPUT"; exit 0; fi
+          # The newest run whose "update" job actually ran and succeeded (skipped runs don't count).
+          last=""
+          for id in $(gh api "repos/${{ github.repository }}/actions/workflows/update.yml/runs?status=success&per_page=30" --jq '.workflow_runs[].id' || true); do
+            started="$(gh api "repos/${{ github.repository }}/actions/runs/$id/jobs" \
+              --jq '[.jobs[] | select(.name == "update" and .conclusion == "success") | .started_at][0] // ""' || true)"
+            if [ -n "$started" ]; then last="$started"; break; fi
+          done
+          if [ -z "$last" ]; then echo "No earlier successful update; running."; echo "run=true" >> "$GITHUB_OUTPUT"; exit 0; fi
+          age=$(( ( $(date -u +%s) - $(date -u -d "$last" +%s) ) / 60 ))
+          echo "Last successful update started $age minutes ago (run every $EVERY)."
+          if [ "$age" -ge "$EVERY" ]; then echo "run=true" >> "$GITHUB_OUTPUT"; else echo "run=false" >> "$GITHUB_OUTPUT"; fi
+
+  update:
+    needs: due
+    if: ${{ needs.due.outputs.run == 'true' }}
+    concurrency:
+      group: pages
+      cancel-in-progress: false
     runs-on: ubuntu-latest
     timeout-minutes: 90
     env:
@@ -126,6 +159,9 @@ jobs:
   deploy:
     needs: update
     runs-on: ubuntu-latest
+    concurrency:
+      group: pages-deploy
+      cancel-in-progress: false
     environment:
       name: github-pages
       url: ${{ steps.deployment.outputs.page_url }}

@@ -184,13 +184,13 @@ function detect(line: string): Detected | null {
   return null;
 }
 
-const MAX_OFFERS_PER_PAGE = 25;
+const MAX_OFFERS_PER_PAGE = 120; // bank listings (HNB, Sampath) carry 50+ real offers
 
 /**
  * Bump when the rules change, so pages read with older rules are read again
  * (otherwise unchanged pages keep the offers the old rules produced).
  */
-export const RULES_ID = "rules@5";
+export const RULES_ID = "rules@6";
 
 const PRICE = /(?:Rs\.?|LKR|US\$|USD)\s?\d[\d,]*(?:\.\d+)?/gi;
 
@@ -237,6 +237,13 @@ export function isNotAName(name: string): boolean {
     CATEGORY_NAME.test(name.trim()) ||
     /,\s*sri\s+lanka\.?$/i.test(name) ||
     /^colombo\s*0?\d{1,2}$/i.test(name.trim()) || // postal districts ("Colombo 07")
+    // Fragments cut from a sentence: unbalanced brackets ("Weekday Discounts (Sun", "Filters)").
+    (name.match(/\(/g) ?? []).length !== (name.match(/\)/g) ?? []).length ||
+    // A list of towns ("Wattala, Galle, Kotte, Kandy") is where, not who.
+    /^(?:\p{Lu}\p{Ll}+,\s*){2,}(?:and\s+)?\p{Lu}\p{Ll}+$/u.test(name.trim()) ||
+    /^(?:weekdays?|weekends?|repairs?|services?|sitewide)$/i.test(name.trim()) ||
+    /^(?:anything|everything)\b/i.test(name.trim()) ||
+    /\b(?:sitewide|minute\s+deals?)\b/i.test(name) ||
     /\b(?:cash\s+advances?|balance\s+transfers?|loans?|leasing|fixed\s+deposits?|accounts?|payments?|annual\s+fees?|joining\s+fees?|card\s+fees?|remittances?|banking|cash\s+recycler|machines?|installment\s+plans?|instalment\s+plans?)\b/i.test(name) ||
     /\bcard\s+(?:offers?|promotions?)\b/i.test(name) ||
     /\b(?:reservations?|inquir(?:y|ies)|enquir(?:y|ies)|hotline|call\s+us|contact|tel|phone|whatsapp)\b/i.test(name) ||
@@ -317,7 +324,8 @@ function headlineOffer(heading: string, after: string[], merchant: Merchant, mer
   const at = /\bat\s+([^,;|]+?)\s*$/i.exec(text);
   if (!at) return null;
   const name = cleanName(at[1]!);
-  if (name.length < 3 || isNotAName(name) || isGenericHeading(name)) return null;
+  // "New Jayalalitha Jewellers" is a shop; "New Offers" is not (isGenericHeading rejects both).
+  if (name.length < 3 || isNotAName(name) || (isGenericHeading(name) && !/^New\s+\p{Lu}\p{Ll}+\s+\p{Lu}/u.test(name))) return null;
   const title = shorten(composeTitle(name, found), 80);
   if (!isGoodTitle(title)) return null;
   const extra = after.filter((l) => !detect(l) && l.length < 120).map((l) => l.replace(/^##\s*/, ""));

@@ -28,6 +28,14 @@ const LOAD_MORE = /^\s*(?:load|show)\s+more\b|^\s*see\s+more\s+(?:offers|promoti
 
 async function settle(page: Page) {
   await page.waitForLoadState("networkidle", { timeout: 10_000 }).catch(() => {});
+  // Lists that fill in after the network goes quiet: wait until the text stops growing.
+  let last = -1;
+  for (let i = 0; i < 20; i++) {
+    const size = await page.evaluate(() => document.body?.innerText.length ?? 0).catch(() => last);
+    if (size === last) return;
+    last = size;
+    await page.waitForTimeout(750);
+  }
 }
 
 async function scrollToEnd(page: Page) {

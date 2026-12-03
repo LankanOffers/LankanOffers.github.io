@@ -350,7 +350,21 @@ export async function refreshOfficialPages(ctx: AdapterContext, options: Officia
     const current = best.get(key);
     if (!current || detail(o) > detail(current)) best.set(key, o);
   }
-  const unique = offers.filter((o) => best.get(sameOffer(o)) === o);
+  const exact = offers.filter((o) => best.get(sameOffer(o)) === o);
+  // A listing card often names the shop more briefly than its own page ("Laugfs Supermarkets" vs
+  // "Laugfs Supermarkets (Pvt) Limited", "Mzion Hotel" vs "Mzion Hotel Weligama"): the same offer.
+  const value = (o: Offer) => [o.merchantId, o.kind, o.discountPercent ?? "", o.discountAmountLKR ?? "", o.emiMonths ?? ""].join("|");
+  const unique = exact.filter(
+    (o) =>
+      !exact.some((other) => {
+        if (other === o || value(other) !== value(o)) return false;
+        const a = offerName(o.title);
+        const b = offerName(other.title);
+        if (a.length < 4 || b.length < 4 || !(a === b || a.startsWith(`${b} `) || b.startsWith(`${a} `))) return false;
+        // Keep the more detailed copy; on a tie, the one seen first.
+        return detail(other) > detail(o) || (detail(other) === detail(o) && exact.indexOf(other) < exact.indexOf(o));
+      }),
+  );
 
   return {
     offers: [...new Map(unique.map((o) => [o.id, o])).values()],
@@ -372,4 +386,14 @@ export function createOfficialPagesAdapter(options: OfficialPagesOptions = {}): 
     enabled: true,
     fetchOffers: (ctx) => refreshOfficialPages(ctx, options),
   };
+}
+
+/** "Laugfs Supermarkets (Pvt) Limited – 20% off" → "laugfs supermarkets". */
+export function offerName(title: string): string {
+  return title
+    .split(" – ")[0]!
+    .toLowerCase()
+    .replace(/\((?:pvt|private)\)|\b(?:pvt|private|ltd|limited|plc|inc|co|company|group(?:\s+of\s+companies)?)\b\.?/g, " ")
+    .replace(/[^\p{L}\p{N}]+/gu, " ")
+    .trim();
 }

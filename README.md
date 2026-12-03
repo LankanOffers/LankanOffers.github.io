@@ -219,7 +219,9 @@ field.
 ## Keeping data fresh (autonomous updates)
 
 The site **updates itself every 3 hours** with no human step
-(`.github/workflows/update.yml`):
+(`.github/workflows/update.yml`). GitHub often starts scheduled runs late or skips them, so
+the workflow is woken twice an hour and a quick check lets it through only when the last
+successful update is 2h45m old or more. A skipped slot never leaves the site stale for long.
 
 1. It reads the offer and promotion pages linked from each merchant's and bank's
    **official website** and turns them into offers. This is **free**: it uses GitHub Models
