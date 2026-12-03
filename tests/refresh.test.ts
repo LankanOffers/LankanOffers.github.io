@@ -832,3 +832,28 @@ describe("fourth preview feedback", () => {
     expect(matchMerchantId("Softlogic", merchants, "shop")).toBe("softlogic");
   });
 });
+
+describe("rendered bank listings (rules@5)", () => {
+  const ms = merchants as unknown as Merchant[];
+  const bank = ms.find((m) => m.type === "bank")!;
+  it("reads offers stated in headlines with ISO dates", () => {
+    const text = "## Up to 12 months 0% installments at Ashadi Jewellers\n## Valid Until 2026-12-31";
+    const offers = extractWithRules({ merchant: bank, text, today: "2026-12-03" } as never, ms);
+    expect(offers).toHaveLength(1);
+    expect(offers[0]!.title).toMatch(/^Ashadi Jewellers/);
+    expect(offers[0]!.validUntil).toBe("2026-12-31");
+  });
+  it("reads card layout: value, name, eligibility", () => {
+    const text = "Hotels\n20% Discount\nOceanfront Condos\nFor all Sampath Credit Cards";
+    const offers = extractWithRules({ merchant: bank, text, today: "2026-12-03" } as never, ms);
+    expect(offers.map((o) => o.title)).toContain("Oceanfront Condos – 20% off");
+  });
+  it("does not use repeated identical dates as a range", () => {
+    const text = "## Valid Until 2026-12-31\nValid until 31/12/2026\n## Grand Hotel – 25% off";
+    expect(dateRange(text, "2026-12-03").validFrom).toBeNull();
+  });
+  it("rejects machines and plans as merchant names", () => {
+    expect(isNotAName("Cash Recycler Machine")).toBe(true);
+    expect(isNotAName("Easy Cash Installment Plan")).toBe(true);
+  });
+});

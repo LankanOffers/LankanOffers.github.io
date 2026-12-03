@@ -49,6 +49,7 @@ export function findDates(text: string, today: string): string[] {
   const found: { index: number; date: string }[] = [];
   const year = Number(today.slice(0, 4));
   const patterns: [RegExp, (m: RegExpMatchArray) => string | null][] = [
+    [/\b(\d{4})-(\d{2})-(\d{2})\b/g, (m) => iso(Number(m[1]), Number(m[2]), Number(m[3]))],
     [/\b(\d{1,2})[/.-](\d{1,2})[/.-](\d{4}|\d{2})\b/g, (m) => iso(Number(m[3]), Number(m[2]), Number(m[1]))],
     [new RegExp(`\\b(\\d{1,2})(?:st|nd|rd|th)?\\s+(?:of\\s+)?${MONTH}[,.]?\\s+(\\d{4})\\b`, "gi"), (m) => iso(Number(m[3]), MONTHS[m[2]!.slice(0, 3).toLowerCase()]!, Number(m[1]))],
     [new RegExp(`\\b${MONTH}\\s+(\\d{1,2})(?:st|nd|rd|th)?,?\\s+(\\d{4})\\b`, "gi"), (m) => iso(Number(m[3]), MONTHS[m[1]!.slice(0, 3).toLowerCase()]!, Number(m[2]))],
@@ -93,7 +94,8 @@ const FROM_BEFORE = /(?:\bfrom|\bstarting|\bstarts?|\bcommencing|\beffective)\W*
 
 /** Start and end of an offer from the dates in its text. */
 export function dateRange(text: string, today: string): { validFrom: string | null; validUntil: string | null; count: number } {
-  const dates = findDatesWithIndex(text, today);
+  const all = findDatesWithIndex(text, today);
+  const dates = all.filter((d, i) => all.findIndex((x) => x.date === d.date) === i);
   if (dates.length === 0) return { validFrom: null, validUntil: null, count: 0 };
   if (dates.length >= 2) {
     const sorted = [...dates].sort((a, b) => a.date.localeCompare(b.date));
@@ -188,7 +190,7 @@ const MAX_OFFERS_PER_PAGE = 25;
  * Bump when the rules change, so pages read with older rules are read again
  * (otherwise unchanged pages keep the offers the old rules produced).
  */
-export const RULES_ID = "rules@4";
+export const RULES_ID = "rules@5";
 
 const PRICE = /(?:Rs\.?|LKR|US\$|USD)\s?\d[\d,]*(?:\.\d+)?/gi;
 
@@ -234,7 +236,8 @@ export function isNotAName(name: string): boolean {
   return (
     CATEGORY_NAME.test(name.trim()) ||
     /,\s*sri\s+lanka\.?$/i.test(name) ||
-    /\b(?:cash\s+advances?|balance\s+transfers?|loans?|leasing|fixed\s+deposits?|accounts?|payments?|annual\s+fees?|joining\s+fees?|card\s+fees?|remittances?)\b/i.test(name) ||
+    /\b(?:cash\s+advances?|balance\s+transfers?|loans?|leasing|fixed\s+deposits?|accounts?|payments?|annual\s+fees?|joining\s+fees?|card\s+fees?|remittances?|banking|cash\s+recycler|machines?|installment\s+plans?|instalment\s+plans?)\b/i.test(name) ||
+    /\bcard\s+(?:offers?|promotions?)\b/i.test(name) ||
     /\b(?:reservations?|inquir(?:y|ies)|enquir(?:y|ies)|hotline|call\s+us|contact|tel|phone|whatsapp)\b/i.test(name) ||
     (name.match(/\d/g) ?? []).length >= 5 ||
     // A percentage in the name means it is a headline, not the name of a shop or place.
@@ -243,7 +246,9 @@ export function isNotAName(name: string): boolean {
     /\b(?:credit|debit|prepaid)\s+cards?\b|\bmastercard\b|\bvisa\s+(?:signature|infinite|platinum|gold|classic|card)\b|\bamex\b|\bamerican\s+express\b|\bcards?$/i.test(name) ||
     // Navigation words.
     /^(?:menu|home|navigation|main\s+menu|back|next|previous|close|search|earn|save|redeem|highlights?(?:\s+links)?|downloads?(?:\s+(?:&|and)\s+notices)?|notices|quick\s+links|useful\s+links)$/i.test(name.trim()) ||
-    /\b(?:savings|deposit)\s+promotions?\b/i.test(name)
+    /\b(?:savings|deposit)\s+promotions?\b/i.test(name) ||
+    // Field labels on offer pages ("Eligible Card Categories", "Promotion Period", "Partner", "Location").
+    /^(?:partner|location|address|promotion\s+(?:period|details)|offer\s+(?:period|details)|validity|valid\s+period|eligible\s+cards?(?:\s+categories)?|card\s+categories|reservations?(?:\s+(?:numbers?|email))?|discount\s+breakdown|what\s+is\s+it\??|how\s+to\s+(?:redeem|avail)|who\s+can\s+apply|eligibility)$/i.test(name.trim())
   );
 }
 
@@ -262,6 +267,8 @@ export function isGenericHeading(name: string): boolean {
 /** Looks like the name of a shop, hotel or brand ("Singer Mega", "Hotel Galadari"), not a sentence or a price. */
 export function isNameLike(raw: string): boolean {
   const name = cleanName(raw);
+  // A shop's web address is a fine name ("www.buyabans.com").
+  if (/^(?:www\.)?[a-z0-9-]+(?:\.[a-z0-9-]+)*\.(?:com|lk|net|org)$/i.test(name)) return true;
   if (name.length < 3 || name.length > 60) return false;
   if (/[.!?]$/.test(raw.trim()) || /:/.test(name) || /^\d|^(?:LKR|Rs|US\$)/i.test(name)) return false;
   if (findDates(name, "2026-01-01").length > 0 || detect(name)) return false;
@@ -298,6 +305,45 @@ function composeTitle(name: string, found: Detected): string {
   return name.toLowerCase().includes(value.split(" ")[0]!.toLowerCase()) ? name : `${name} – ${value}`;
 }
 
+/** "For all Sampath Mastercard…", "Valid for HNB Credit Cards", "Cardholders…". */
+const ELIGIBILITY = /^(?:for\s+(?:all|selected|sampath|hnb|the)\b|valid\s+(?:for|on|with)\b|exclusive(?:ly)?\s+for\b|.*\bcard\s?(?:holders?|members?)\b)/i;
+
+/** An offer stated entirely in a heading: "Up to 50% off … at Ashadi Jewellers" (+ "Valid Until 2026-12-31"). */
+function headlineOffer(heading: string, after: string[], merchant: Merchant, merchants: readonly Merchant[], today: string): ExtractedOffer | null {
+  const text = heading.replace(/^##\s*/, "");
+  const found = detect(text);
+  if (!found) return null;
+  const at = /\bat\s+([^,;|]+?)\s*$/i.exec(text);
+  if (!at) return null;
+  const name = cleanName(at[1]!);
+  if (name.length < 3 || isNotAName(name) || isGenericHeading(name)) return null;
+  const title = shorten(composeTitle(name, found), 80);
+  if (!isGoodTitle(title)) return null;
+  const extra = after.filter((l) => !detect(l) && l.length < 120).map((l) => l.replace(/^##\s*/, ""));
+  const block = [text, ...extra].join(" ");
+  const { validFrom, validUntil } = dateRange(block, today);
+  return {
+    title,
+    description: shorten(text, 280),
+    kind: found.kind,
+    discountPercent: found.percent,
+    discountAmountLKR: found.amount,
+    emiMonths: found.months,
+    minSpendLKR: toNumber(MIN_SPEND.exec(block)?.[1]),
+    maxDiscountLKR: toNumber(CAP.exec(block)?.[1]),
+    banks: [],
+    merchants: merchant.type === "bank" ? findMentions(name, merchants, "shop").map((id) => merchants.find((m) => m.id === id)!.name) : [],
+    cardTypes: [/credit/i.test(block) ? "credit" : null, /debit/i.test(block) ? "debit" : null].filter(Boolean) as ("credit" | "debit")[],
+    days: findDays(block),
+    channel: [],
+    category: guessCategory(`${name} ${block}`, merchant),
+    validFrom,
+    validUntil,
+    terms: null,
+    evidence: heading,
+  };
+}
+
 export function extractWithRules({ merchant, text, today }: PageInput, merchants: readonly Merchant[]): ExtractedOffer[] {
   const lines = text.split("\n").map((l) => l.trim()).filter(Boolean);
   if (looksLikeProductList(lines)) return [];
@@ -308,9 +354,21 @@ export function extractWithRules({ merchant, text, today }: PageInput, merchants
 
   for (let i = 0; i < lines.length && offers.length < MAX_OFFERS_PER_PAGE; i++) {
     const line = lines[i]!;
-    if (line.length > 400 || line.startsWith("## ")) continue; // long legal text / headings themselves
+    if (line.length > 400) continue; // long legal text
+    // Headlines that carry the whole offer: "## Up to 12 months 0% installments at Abdeen Jewellers".
+    if (line.startsWith("## ")) {
+      const headline = headlineOffer(line, lines.slice(i + 1, i + 3), merchant, merchants, today);
+      if (headline && !keys.has(headline.title.toLowerCase())) {
+        keys.add(headline.title.toLowerCase());
+        offers.push(headline);
+      }
+      continue;
+    }
     // A value badge on its own ("25% OFF*"): the offer's own line follows.
-    if (/^\s*(?:up\s?to\s+)?\d+(?:\.\d+)?\s?%\s*(?:off|cash\s?back|discount)?\s*\*?\s*$/i.test(line)) continue;
+    // (Except in the card layout, where the badge is followed by the name and who it's for.)
+    const cardLayout =
+      !!lines[i + 1] && !lines[i + 1]!.startsWith("## ") && isNameLike(lines[i + 1]!) && ELIGIBILITY.test(lines[i + 2] ?? "") && !detect(lines[i + 2] ?? "");
+    if (!cardLayout && /^\s*(?:up\s?to\s+)?\d+(?:\.\d+)?\s?%\s*(?:off|cash\s?back|discount)?\s*\*?\s*$/i.test(line)) continue;
     const found = detect(line);
     if (!found) continue;
 
@@ -328,8 +386,13 @@ export function extractWithRules({ merchant, text, today }: PageInput, merchants
     const prev = lines[i - 1];
     let name: string | null = null;
     const isPublisher = (n: string) => findMentions(n, [merchant], merchant.type === "bank" ? "bank" : "shop").length > 0 && n.split(" ").length <= 2;
-    if (prev && !detect(prev) && isNameLike(prev) && !isPublisher(cleanName(prev))) {
+    const next1 = lines[i + 1];
+    const next2 = lines[i + 2] ?? "";
+    if (prev && !detect(prev) && isNameLike(prev) && !isPublisher(cleanName(prev)) && !ELIGIBILITY.test(prev)) {
       name = cleanName(prev);
+    } else if (next1 && !next1.startsWith("## ") && !detect(next1) && isNameLike(next1) && !isPublisher(cleanName(next1)) && ELIGIBILITY.test(next2) && !detect(next2)) {
+      // Card layout: value, then name, then who it's for ("20% Discount / Burger King / For all Sampath…").
+      name = cleanName(next1);
     } else if (section >= 0 && i - section <= 12 && !usedSections.has(section)) {
       const heading = cleanName(lines[section]!);
       if (heading.length >= 3 && !isGenericHeading(heading) && !detect(heading) && !isPublisher(heading)) name = heading;
@@ -405,16 +468,25 @@ export function extractWithRules({ merchant, text, today }: PageInput, merchants
  * listing). `chrome` holds lines also found on the listing page (navigation, footer),
  * which are ignored. Returns at most one offer.
  */
+/** Lines of `page` without the leading and trailing lines it shares, in order, with `listing`. */
+export function stripSharedFrame(page: readonly string[], listing: readonly string[]): string[] {
+  let start = 0;
+  while (start < page.length && start < listing.length && page[start] === listing[start]) start++;
+  let end = 0;
+  while (end < page.length - start && end < listing.length - start && page[page.length - 1 - end] === listing[listing.length - 1 - end]) end++;
+  return page.slice(start, page.length - end);
+}
+
 export function extractDetailWithRules(
   { merchant, text, today }: PageInput,
   merchants: readonly Merchant[],
-  chrome: ReadonlySet<string>,
+  chrome: ReadonlySet<string> | readonly string[],
 ): ExtractedOffer[] {
-  const lines = text
-    .split("\n")
-    .map((l) => l.trim())
-    // Headings stay even if the listing shows them too: the offer's own title is usually on both pages.
-    .filter((l) => l && (l.startsWith("## ") || !chrome.has(l)));
+  const all = text.split("\n").map((l) => l.trim()).filter(Boolean);
+  // Given the listing page's lines in order: drop only the start and end both pages share (menus,
+  // footer). Lines repeated elsewhere (the listing's card for this very offer) stay.
+  // Given a set: drop every shared line except headings.
+  const lines = Array.isArray(chrome) ? stripSharedFrame(all, chrome as readonly string[]) : all.filter((l) => l.startsWith("## ") || !(chrome as ReadonlySet<string>).has(l));
   if (lines.length === 0 || looksLikeProductList(lines)) return [];
 
   const index = lines.findIndex((l) => l.length <= 400 && detect(l) !== null);
@@ -427,7 +499,17 @@ export function extractDetailWithRules(
   // The offer's own title is the nearest good heading above its discount line (not, say, a
   // "Related promotions" box further down the page).
   const above = lines.slice(0, index).reverse();
+  // A labelled field names the shop best: "Partner" / "Merchant: Ashadi Jewellers".
+  const labelled = (() => {
+    for (let i = 0; i < lines.length - 1; i++) {
+      const inline = /^(?:partner|merchant|outlet|hotel|restaurant)\s*:\s*(.{3,60})$/i.exec(lines[i]!);
+      if (inline) return inline[1]!;
+      if (/^(?:##\s*)?(?:partner|merchant)\s*:?$/i.test(lines[i]!) && isNameLike(lines[i + 1]!)) return lines[i + 1]!;
+    }
+    return undefined;
+  })();
   const name =
+    (labelled && !isPublisher(cleanName(labelled)) ? labelled : undefined) ??
     above.filter((l) => l.startsWith("## ")).map(cleanName).find(goodHeading) ??
     above.find((l) => isNameLike(l) && !isPublisher(cleanName(l)));
   if (!name) return [];
@@ -439,7 +521,8 @@ export function extractDetailWithRules(
   const { validFrom, validUntil, count: dateCount } = dateRange(window, today);
   const dates = { length: dateCount };
 
-  const banks = findMentions(context, merchants, "bank");
+  // On a bank's own page its own cards are the offer; card names ("American Express") must not add another bank.
+  const banks = merchant.type === "bank" ? [] : findMentions(context, merchants, "bank");
   const shops = merchant.type === "bank" ? findMentions(title, merchants, "shop") : [];
   const cardTypes = [/credit\s+cards?/i.test(window) ? "credit" : null, /debit\s+cards?/i.test(window) ? "debit" : null].filter(Boolean) as ("credit" | "debit")[];
   const channel = [
