@@ -3135,5 +3135,116 @@
     "lastVerified": "2026-12-03",
     "terms": "Imported automatically from the official page. Check it before you buy.",
     "isSample": false
+  },
+  {
+    "id": "auto-sampath-b3adaff848",
+    "merchantId": "sampath",
+    "title": "Eligible Card Categories – 30% off",
+    "description": "Up to 30% Discount - Valid till 20th December 2026",
+    "kind": "percent",
+    "discountPercent": 30,
+    "bankIds": [
+      "sampath",
+      "ntb"
+    ],
+    "merchantIds": [],
+    "cardTypes": [
+      "credit"
+    ],
+    "channel": [
+      "in_store"
+    ],
+    "category": "other",
+    "validFrom": "2026-12-20",
+    "validUntil": "2026-12-31",
+    "sourceUrl": "https://www.sampath.lk/sampath-cards/credit-card-offer/3792",
+    "lastVerified": "2026-12-03",
+    "terms": "Imported automatically from the official page. Check it before you buy.",
+    "isSample": false
+  },
+  {
+    "id": "auto-sampath-441b3fdade",
+    "merchantId": "sampath",
+    "title": "Eligible Card Categories – 40% off",
+    "description": "40% Discount on all room categories (from rack rate)",
+    "kind": "percent",
+    "discountPercent": 40,
+    "bankIds": [
+      "sampath",
+      "ntb"
+    ],
+    "merchantIds": [],
+    "cardTypes": [
+      "credit",
+      "debit"
+    ],
+    "days": [
+      "sat",
+      "sun",
+      "thu",
+      "fri"
+    ],
+    "channel": [
+      "in_store"
+    ],
+    "category": "travel",
+    "validFrom": "2026-12-31",
+    "validUntil": "2026-12-31",
+    "sourceUrl": "https://www.sampath.lk/sampath-cards/credit-card-offer/3791",
+    "lastVerified": "2026-12-03",
+    "terms": "Imported automatically from the official page. Check it before you buy.",
+    "isSample": false
+  },
+  {
+    "id": "auto-sampath-dd68407b6c",
+    "merchantId": "sampath",
+    "title": "Eligible Card Categories – 25% off",
+    "description": "12. Nithijaya Sarees & Clothing - The discount will be applicable as 25% off on sarees and 15% off on clothing items.",
+    "kind": "percent",
+    "discountPercent": 25,
+    "minSpendLKR": 15000,
+    "bankIds": [
+      "sampath"
+    ],
+    "merchantIds": [],
+    "cardTypes": [
+      "credit",
+      "debit"
+    ],
+    "channel": [
+      "in_store"
+    ],
+    "category": "fashion",
+    "validFrom": null,
+    "validUntil": null,
+    "sourceUrl": "https://www.sampath.lk/sampath-cards/credit-card-offer/3728",
+    "lastVerified": "2026-12-03",
+    "terms": "Imported automatically from the official page. Check it before you buy.",
+    "isSample": false
+  },
+  {
+    "id": "auto-hnb-f280859daa",
+    "merchantId": "hnb",
+    "title": "What is it? – 75% off",
+    "description": "You can obtain and ECIP facility for up to 75% of your card limit (subject to the available balance on your Credit Card).",
+    "kind": "percent",
+    "discountPercent": 75,
+    "bankIds": [
+      "hnb"
+    ],
+    "merchantIds": [],
+    "cardTypes": [
+      "credit"
+    ],
+    "channel": [
+      "in_store"
+    ],
+    "category": "other",
+    "validFrom": null,
+    "validUntil": null,
+    "sourceUrl": "https://www.hnb.lk/personal/cards/value-added-services/easy-cash-installment-plan",
+    "lastVerified": "2026-12-03",
+    "terms": "Imported automatically from the official page. Check it before you buy.",
+    "isSample": false
   }
 ]

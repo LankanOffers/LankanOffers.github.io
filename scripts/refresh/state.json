@@ -113,22 +113,22 @@
     },
     "https://hameedia.com/collections/adidas-clearance-sale": {
       "merchantId": "hameedia",
-      "hash": "c3683e4eee",
+      "hash": "99bdca911a",
       "extractor": "rules@4"
     },
     "https://hameedia.com/collections/nestle-staff-special-offer": {
       "merchantId": "hameedia",
-      "hash": "17c5e8db6c",
+      "hash": "f229e239d5",
       "extractor": "rules@4"
     },
     "https://hameedia.com/pages/offers": {
       "merchantId": "hameedia",
-      "hash": "d67f6783be",
+      "hash": "b97de9a879",
       "extractor": "rules@4"
     },
     "https://kellyfelder.com/collections/sale": {
       "merchantId": "kelly-felder",
-      "hash": "b4d59beb7d",
+      "hash": "d2fc5cd432",
       "extractor": "rules@4"
     },
     "https://myarpico.com/index.php": {
@@ -178,12 +178,12 @@
     },
     "https://www.amanabank.lk/personal/services/visa-debit-card/offers/": {
       "merchantId": "amana-bank",
-      "hash": "b1e1a7ee8c",
+      "hash": "462176a08d",
       "extractor": "rules@4"
     },
     "https://www.amanabank.lk/personal/services/visa-debit-card/offers/clothing-and-retail.html": {
       "merchantId": "amana-bank",
-      "hash": "1e5ee6f9dd",
+      "hash": "8ff1a52780",
       "extractor": "rules@4"
     },
     "https://www.amanabank.lk/personal/services/visa-debit-card/offers/dining.html": {
@@ -436,6 +436,51 @@
       "hash": "5f2c10c14c",
       "extractor": "rules@4"
     },
+    "https://www.hnb.lk/card-promotion": {
+      "merchantId": "hnb",
+      "hash": "e1d775b9c9",
+      "extractor": "rules@4"
+    },
+    "https://www.hnb.lk/personal/cards/value-added-services/easy-cash-installment-plan": {
+      "merchantId": "hnb",
+      "hash": "17014a930e",
+      "extractor": "rules@4"
+    },
+    "https://www.hnb.lk/wholesale-banking/custodian-services": {
+      "merchantId": "hnb",
+      "hash": "57a01b42e4",
+      "extractor": "rules@4"
+    },
+    "https://www.hnb.lk/wholesale-banking/emerging-corporates": {
+      "merchantId": "hnb",
+      "hash": "8a088d346c",
+      "extractor": "rules@4"
+    },
+    "https://www.hnb.lk/wholesale-banking/invest-in-sriLanka": {
+      "merchantId": "hnb",
+      "hash": "35ec10fff1",
+      "extractor": "rules@4"
+    },
+    "https://www.hnb.lk/wholesale-banking/islamic-banking": {
+      "merchantId": "hnb",
+      "hash": "0e980beb6f",
+      "extractor": "rules@4"
+    },
+    "https://www.hnb.lk/wholesale-banking/project-finance": {
+      "merchantId": "hnb",
+      "hash": "f64fc9bde9",
+      "extractor": "rules@4"
+    },
+    "https://www.hnb.lk/wholesale-banking/trade-services": {
+      "merchantId": "hnb",
+      "hash": "572c46ceef",
+      "extractor": "rules@4"
+    },
+    "https://www.hnb.lk/wholesale-banking/transaction-banking": {
+      "merchantId": "hnb",
+      "hash": "e0b04b5852",
+      "extractor": "rules@4"
+    },
     "https://www.kapruka.com/online/christmas": {
       "merchantId": "kapruka",
       "hash": "53644a11f9",
@@ -459,7 +504,7 @@
     "https://www.kapruka.com/online/promotions/price/bags": {
       "merchantId": "kapruka",
       "hash": "c6a126df29",
-      "extractor": "rules@2"
+      "extractor": "rules@4"
     },
     "https://www.kapruka.com/online/promotions/price/bath_and_skincare": {
       "merchantId": "kapruka",
@@ -489,12 +534,12 @@
     "https://www.kapruka.com/online/promotions/price/education_and_textbooks": {
       "merchantId": "kapruka",
       "hash": "27f56ffa21",
-      "extractor": "rules@3"
+      "extractor": "rules@4"
     },
     "https://www.kapruka.com/online/promotions/price/fitness-and-_personal_care": {
       "merchantId": "kapruka",
       "hash": "50371e3cba",
-      "extractor": "rules@2"
+      "extractor": "rules@4"
     },
     "https://www.kapruka.com/online/promotions/price/gift_sets": {
       "merchantId": "kapruka",
@@ -519,7 +564,7 @@
     "https://www.kapruka.com/online/promotions/price/hot_wheels_and_toy_vehicles": {
       "merchantId": "kapruka",
       "hash": "a0eef57e1b",
-      "extractor": "rules@3"
+      "extractor": "rules@4"
     },
     "https://www.kapruka.com/online/promotions/price/kitchen_and_dining": {
       "merchantId": "kapruka",
@@ -718,97 +763,97 @@
     },
     "https://www.ndbbank.com/cards/card-offers": {
       "merchantId": "ndb",
-      "hash": "4bb6bc62e0",
+      "hash": "2c3888fd59",
       "extractor": "rules@4"
     },
     "https://www.ndbbank.com/cards/card-offers/automobile": {
       "merchantId": "ndb",
-      "hash": "d58c3e9d36",
+      "hash": "5bfd4fa875",
       "extractor": "rules@4"
     },
     "https://www.ndbbank.com/cards/card-offers/clothing-accessories": {
       "merchantId": "ndb",
-      "hash": "338a7abb5e",
+      "hash": "f4a59abe87",
       "extractor": "rules@4"
     },
     "https://www.ndbbank.com/cards/card-offers/education": {
       "merchantId": "ndb",
-      "hash": "b4bb4e01dc",
+      "hash": "611d7301a3",
       "extractor": "rules@4"
     },
     "https://www.ndbbank.com/cards/card-offers/hospital-healthcare": {
       "merchantId": "ndb",
-      "hash": "2b897d4128",
+      "hash": "48ec94ef38",
       "extractor": "rules@4"
     },
     "https://www.ndbbank.com/cards/card-offers/hotels-villas": {
       "merchantId": "ndb",
-      "hash": "3626abac5b",
+      "hash": "63bfe93d2e",
       "extractor": "rules@4"
     },
     "https://www.ndbbank.com/cards/card-offers/jewellery-watches": {
       "merchantId": "ndb",
-      "hash": "216fe32df9",
+      "hash": "f14ef5cf97",
       "extractor": "rules@4"
     },
     "https://www.ndbbank.com/cards/card-offers/marino-mall-card-promotion": {
       "merchantId": "ndb",
-      "hash": "f4f7a90cc7",
-      "extractor": "rules@4"
-    },
-    "https://www.ndbbank.com/cards/card-offers/offer-details/10593": {
-      "merchantId": "ndb",
-      "hash": "e6369b2050",
+      "hash": "4a111b7136",
       "extractor": "rules@4"
     },
     "https://www.ndbbank.com/cards/card-offers/online-stores": {
       "merchantId": "ndb",
-      "hash": "44cd7faf25",
+      "hash": "c81d5048c2",
       "extractor": "rules@4"
     },
     "https://www.ndbbank.com/cards/card-offers/other-offers": {
       "merchantId": "ndb",
-      "hash": "1fe3a096c5",
+      "hash": "25409e35e4",
       "extractor": "rules@4"
     },
     "https://www.ndbbank.com/cards/card-offers/privilege-weekend": {
       "merchantId": "ndb",
-      "hash": "34566335e7",
+      "hash": "f6a46f8236",
       "extractor": "rules@4"
     },
     "https://www.ndbbank.com/cards/card-offers/restaurants-pubs": {
       "merchantId": "ndb",
-      "hash": "594fe2f5a6",
+      "hash": "363afa1aad",
       "extractor": "rules@4"
     },
     "https://www.ndbbank.com/cards/card-offers/seasonal-offers-booklet": {
       "merchantId": "ndb",
-      "hash": "8f5d19b823",
+      "hash": "de769ea01c",
       "extractor": "rules@4"
     },
     "https://www.ndbbank.com/cards/card-offers/solar-housing-construction": {
       "merchantId": "ndb",
-      "hash": "0481eaa0d1",
+      "hash": "d6692fa3a3",
       "extractor": "rules@4"
     },
     "https://www.ndbbank.com/cards/card-offers/special-ipp-promotions": {
       "merchantId": "ndb",
-      "hash": "9735f066d8",
+      "hash": "c35c7acb32",
+      "extractor": "rules@4"
+    },
+    "https://www.ndbbank.com/cards/card-offers/supermarkets": {
+      "merchantId": "ndb",
+      "hash": "12f275d947",
       "extractor": "rules@4"
     },
     "https://www.ndbbank.com/cards/card-offers/travel-transport": {
       "merchantId": "ndb",
-      "hash": "ccac56a738",
+      "hash": "7db7f76877",
       "extractor": "rules@4"
     },
     "https://www.ndbbank.com/cards/card-offers/visa-offers": {
       "merchantId": "ndb",
-      "hash": "4c0c07033e",
+      "hash": "c16c289ade",
       "extractor": "rules@4"
     },
     "https://www.ndbbank.com/cards/card-offers/wellness-beautycare": {
       "merchantId": "ndb",
-      "hash": "ae138c7691",
+      "hash": "0b1f180264",
       "extractor": "rules@4"
     },
     "https://www.ndbbank.com/private-banking": {
@@ -823,12 +868,12 @@
     },
     "https://www.ndbbank.com/si/cards/card-offers": {
       "merchantId": "ndb",
-      "hash": "60c53b49d2",
+      "hash": "2f710c4f95",
       "extractor": "rules@4"
     },
     "https://www.ndbbank.com/ta/cards/card-offers": {
       "merchantId": "ndb",
-      "hash": "95e27be852",
+      "hash": "3c5b1b001b",
       "extractor": "rules@4"
     },
     "https://www.ndbbank.com/wholesale-banking/chinese-business-desk": {
@@ -909,6 +954,136 @@
     "https://www.sampath.lk/sampath-cards/credit-card-offer": {
       "merchantId": "sampath",
       "hash": "0a47d0e288",
+      "extractor": "rules@4"
+    },
+    "https://www.sampath.lk/sampath-cards/credit-card-offer?firstTab=hotels": {
+      "merchantId": "sampath",
+      "hash": "18e6b44047",
+      "extractor": "rules@4"
+    },
+    "https://www.sampath.lk/sampath-cards/credit-card-offer/3695": {
+      "merchantId": "sampath",
+      "hash": "82cd68450c",
+      "extractor": "rules@4"
+    },
+    "https://www.sampath.lk/sampath-cards/credit-card-offer/3720": {
+      "merchantId": "sampath",
+      "hash": "7afbe8a06b",
+      "extractor": "rules@4"
+    },
+    "https://www.sampath.lk/sampath-cards/credit-card-offer/3721": {
+      "merchantId": "sampath",
+      "hash": "68075ab21b",
+      "extractor": "rules@4"
+    },
+    "https://www.sampath.lk/sampath-cards/credit-card-offer/3728": {
+      "merchantId": "sampath",
+      "hash": "602cae7b9f",
+      "extractor": "rules@4"
+    },
+    "https://www.sampath.lk/sampath-cards/credit-card-offer/3731": {
+      "merchantId": "sampath",
+      "hash": "9747ae14ba",
+      "extractor": "rules@4"
+    },
+    "https://www.sampath.lk/sampath-cards/credit-card-offer/3737": {
+      "merchantId": "sampath",
+      "hash": "7f969bb172",
+      "extractor": "rules@4"
+    },
+    "https://www.sampath.lk/sampath-cards/credit-card-offer/3740": {
+      "merchantId": "sampath",
+      "hash": "da050310c9",
+      "extractor": "rules@4"
+    },
+    "https://www.sampath.lk/sampath-cards/credit-card-offer/3743": {
+      "merchantId": "sampath",
+      "hash": "5a41ec1a2e",
+      "extractor": "rules@4"
+    },
+    "https://www.sampath.lk/sampath-cards/credit-card-offer/3746": {
+      "merchantId": "sampath",
+      "hash": "059fa02617",
+      "extractor": "rules@4"
+    },
+    "https://www.sampath.lk/sampath-cards/credit-card-offer/3749": {
+      "merchantId": "sampath",
+      "hash": "373da77b43",
+      "extractor": "rules@4"
+    },
+    "https://www.sampath.lk/sampath-cards/credit-card-offer/3752": {
+      "merchantId": "sampath",
+      "hash": "6d6db62870",
+      "extractor": "rules@4"
+    },
+    "https://www.sampath.lk/sampath-cards/credit-card-offer/3790": {
+      "merchantId": "sampath",
+      "hash": "d0732d5722",
+      "extractor": "rules@4"
+    },
+    "https://www.sampath.lk/sampath-cards/credit-card-offer/3791": {
+      "merchantId": "sampath",
+      "hash": "a70e869d97",
+      "extractor": "rules@4"
+    },
+    "https://www.sampath.lk/sampath-cards/credit-card-offer/3792": {
+      "merchantId": "sampath",
+      "hash": "4397db0b67",
+      "extractor": "rules@4"
+    },
+    "https://www.sampath.lk/sampath-cards/credit-card-offer/3793": {
+      "merchantId": "sampath",
+      "hash": "d15d82e75e",
+      "extractor": "rules@4"
+    },
+    "https://www.sampath.lk/sampath-cards/credit-card-offer/3814": {
+      "merchantId": "sampath",
+      "hash": "df5c9ad1ff",
+      "extractor": "rules@4"
+    },
+    "https://www.sampath.lk/sampath-cards/credit-card-offer/3817": {
+      "merchantId": "sampath",
+      "hash": "b26c956ebd",
+      "extractor": "rules@4"
+    },
+    "https://www.sampath.lk/sampath-cards/credit-card-offer/3820": {
+      "merchantId": "sampath",
+      "hash": "9a1f250a9e",
+      "extractor": "rules@4"
+    },
+    "https://www.sampath.lk/sampath-cards/credit-card-offer/3821": {
+      "merchantId": "sampath",
+      "hash": "101977da21",
+      "extractor": "rules@4"
+    },
+    "https://www.sampath.lk/sampath-cards/credit-card-offer/3822": {
+      "merchantId": "sampath",
+      "hash": "fc28a1859a",
+      "extractor": "rules@4"
+    },
+    "https://www.sampath.lk/sampath-cards/credit-card-offer/3829": {
+      "merchantId": "sampath",
+      "hash": "828f047b43",
+      "extractor": "rules@4"
+    },
+    "https://www.sampath.lk/sampath-cards/credit-card-offer/3832": {
+      "merchantId": "sampath",
+      "hash": "910f13070c",
+      "extractor": "rules@4"
+    },
+    "https://www.sampath.lk/sampath-cards/credit-card-offer/3835": {
+      "merchantId": "sampath",
+      "hash": "417458efab",
+      "extractor": "rules@4"
+    },
+    "https://www.sampath.lk/sampath-cards/credit-card-offer/3838": {
+      "merchantId": "sampath",
+      "hash": "3a8db95c0c",
+      "extractor": "rules@4"
+    },
+    "https://www.sampath.lk/sampath-cards/credit-card-offer/3839": {
+      "merchantId": "sampath",
+      "hash": "35c80886d8",
       "extractor": "rules@4"
     },
     "https://www.sc.com/bd/credit-cards/platinum-visa-mastercard/": {
@@ -1113,7 +1288,7 @@
     },
     "https://www.singersl.com/products?availability=-%401&offers=-%402090%402091%402097%402119&order_by=popular": {
       "merchantId": "singer",
-      "hash": "88c8ce70c4",
+      "hash": "e8b13fd431",
       "extractor": "rules@4"
     },
     "https://www.ubereats.com/promo": {
@@ -1123,7 +1298,7 @@
     },
     "https://www.unionb.com/credit-cards-offers/": {
       "merchantId": "union-bank",
-      "hash": "a95a07fc87",
+      "hash": "02cc1aa16d",
       "extractor": "rules@4"
     },
     "https://www.unionb.com/debit-card-offers/": {
@@ -1133,107 +1308,112 @@
     },
     "https://www.unionb.com/offer-category/e-commerce/": {
       "merchantId": "union-bank",
-      "hash": "c4c3b67ae9",
+      "hash": "f7fd91b929",
       "extractor": "rules@4"
     },
     "https://www.unionb.com/offer-category/health-wellness/": {
       "merchantId": "union-bank",
-      "hash": "e726c3c10d",
+      "hash": "9a3a072af1",
       "extractor": "rules@4"
     },
     "https://www.unionb.com/offer-category/household-electronics/": {
       "merchantId": "union-bank",
-      "hash": "b019cfd53b",
+      "hash": "35beb5b7c4",
       "extractor": "rules@4"
     },
     "https://www.unionb.com/offer-category/instalment-plans/": {
       "merchantId": "union-bank",
-      "hash": "3a135bdb09",
+      "hash": "61dfc8fa90",
       "extractor": "rules@4"
     },
     "https://www.unionb.com/offer-category/jewellery-watches/": {
       "merchantId": "union-bank",
-      "hash": "aab40cde42",
+      "hash": "4ff8ce3640",
       "extractor": "rules@4"
     },
     "https://www.unionb.com/offer-category/solar-offers/": {
       "merchantId": "union-bank",
-      "hash": "9e2c74ffb0",
+      "hash": "e1a79972ab",
       "extractor": "rules@4"
     },
     "https://www.unionb.com/offer-category/ub-supper-offer/": {
       "merchantId": "union-bank",
-      "hash": "67eb79ccca",
+      "hash": "2f196ab53b",
       "extractor": "rules@4"
     },
     "https://www.unionb.com/offer-category/union-bank-elite-circle-offers/": {
       "merchantId": "union-bank",
-      "hash": "6d94c1c3c8",
+      "hash": "edccf869f1",
       "extractor": "rules@4"
     },
     "https://www.unionb.com/offer-category/visa-offers/": {
       "merchantId": "union-bank",
-      "hash": "9681ccf115",
+      "hash": "a69536d07d",
       "extractor": "rules@4"
     },
     "https://www.unionb.com/offer/0-autocare-accessories/": {
       "merchantId": "union-bank",
-      "hash": "daa43b8ab9",
+      "hash": "c35cde01af",
       "extractor": "rules@4"
     },
     "https://www.unionb.com/offer/0-gadgets-home-appliances/": {
       "merchantId": "union-bank",
-      "hash": "0c65c5f3b6",
+      "hash": "56dcb58060",
       "extractor": "rules@4"
     },
     "https://www.unionb.com/offer/0-travel-leisure/": {
       "merchantId": "union-bank",
-      "hash": "ebcea8711a",
+      "hash": "b5ba98bbab",
       "extractor": "rules@4"
     },
     "https://www.unionb.com/offer/32176/": {
       "merchantId": "union-bank",
-      "hash": "ccf03461f9",
+      "hash": "e4c23198ac",
       "extractor": "rules@4"
     },
     "https://www.unionb.com/offer/cargills-mondays/": {
       "merchantId": "union-bank",
-      "hash": "6f2ffe404f",
+      "hash": "e0df5da3c5",
       "extractor": "rules@4"
     },
     "https://www.unionb.com/offer/keells-fridays/": {
       "merchantId": "union-bank",
-      "hash": "6c356d9f66",
+      "hash": "d2c1268409",
       "extractor": "rules@4"
     },
     "https://www.unionb.com/offer/taj-samudra-colombo-ports-of-call/": {
       "merchantId": "union-bank",
-      "hash": "062935a4f4",
+      "hash": "299f2a4d7c",
       "extractor": "rules@4"
     },
     "https://www.unionb.com/offer/taj-samudra-colombo-yumi/": {
       "merchantId": "union-bank",
-      "hash": "289e3091b8",
+      "hash": "c350baf400",
       "extractor": "rules@4"
     },
     "https://www.unionb.com/offer/taj-samudra-golden-dragon/": {
       "merchantId": "union-bank",
-      "hash": "db9c735b5c",
+      "hash": "95b4a70e47",
       "extractor": "rules@4"
     },
     "https://www.unionb.com/offer/taj-samudra-navaratna/": {
       "merchantId": "union-bank",
-      "hash": "625d55de1c",
+      "hash": "e0862253af",
       "extractor": "rules@4"
     },
     "https://www.unionb.com/si/credit-cards-offers-sinhala/": {
       "merchantId": "union-bank",
-      "hash": "5435381a5f",
+      "hash": "45c8b28e75",
       "extractor": "rules@4"
     },
     "https://www.unionb.com/si/visa-debit-card-offers-sinhala/": {
       "merchantId": "union-bank",
       "hash": "ebab5b56fa",
+      "extractor": "rules@4"
+    },
+    "https://www.unionb.com/ta/credit-cards-offers-tamil/": {
+      "merchantId": "union-bank",
+      "hash": "47eafface7",
       "extractor": "rules@4"
     },
     "https://www.unionb.com/ta/visa-debit-card-offers-tamil/": {
