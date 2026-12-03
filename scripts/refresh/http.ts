@@ -18,7 +18,7 @@ const robotsCache = new Map<string, string[]>();
 
 const sleep = (ms: number) => new Promise((resolve) => setTimeout(resolve, ms));
 
-async function rateLimit(host: string) {
+export async function rateLimit(host: string) {
   const last = lastRequestAt.get(host) ?? 0;
   const wait = last + MIN_DELAY_MS - Date.now();
   if (wait > 0) await sleep(wait);
@@ -60,7 +60,7 @@ async function timedFetch(url: URL | string, accept: string): Promise<Response> 
   });
 }
 
-async function isAllowed(url: URL): Promise<boolean> {
+export async function isAllowed(url: URL): Promise<boolean> {
   let rules = robotsCache.get(url.origin);
   if (!rules) {
     await rateLimit(url.host);

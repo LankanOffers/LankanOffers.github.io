@@ -55,6 +55,7 @@ const entrySchema = z.strictObject({
   merchantId: z.string().regex(/^[a-z0-9]+(?:-[a-z0-9]+)*$/).optional(),
   label: z.string().trim().min(1).max(60).optional(),
   enabled: z.boolean().default(true),
+  render: z.boolean().optional(),
   notes: z.string().trim().max(300).optional(),
 });
 
@@ -100,6 +101,7 @@ export function validateOfferUrls(raw: unknown, merchants: readonly Merchant[]):
       merchantId,
       enabled: entry.enabled,
       ...(entry.label && { label: entry.label }),
+      ...(entry.render && { render: true }),
       ...(entry.notes && { notes: entry.notes }),
     });
   });

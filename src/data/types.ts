@@ -96,6 +96,8 @@ export interface OfferUrl {
   label?: string;
   /** false = keep the entry but don't read it. */
   enabled: boolean;
+  /** Open the page in a headless browser (for pages that only show offers after JavaScript runs). */
+  render?: boolean;
   notes?: string;
 }
 

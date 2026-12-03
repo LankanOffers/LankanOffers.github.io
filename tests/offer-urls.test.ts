@@ -217,3 +217,48 @@ describe("site helpers (src/lib/sources)", () => {
     expect(shortUrl("not a url")).toBe("not a url");
   });
 });
+
+describe("pages that need a headless browser", () => {
+  it("renders listed pages marked render, and the offer pages found on them; other pages use plain fetches", async () => {
+    const rendered: string[] = [];
+    const fetched: string[] = [];
+    const listing = `<div>## Card Offers</div><a href="/sampath-cards/credit-card-offer/321">Hill Resort</a>${"<p>Terms and conditions apply to all card offers.</p>".repeat(4)}`;
+    const detail = `<div>## Hill Resort Kandy</div><div>Enjoy 30% off on room rates with Sampath Credit Cards until 31/01/2027</div>${"<p>Terms and conditions apply to all card offers.</p>".repeat(4)}`;
+    const renderer = {
+      render: async (url: string) => {
+        rendered.push(url);
+        return { url, contentType: "text/html", body: url.endsWith("/321") ? detail : listing };
+      },
+      close: async () => {},
+    };
+    const fetchPage = async (url: string) => {
+      fetched.push(url);
+      return { url, contentType: "text/html", body: "<p>Nothing here</p>" };
+    };
+    const sampathBank = merchants.find((m) => m.id === "sampath") as Merchant;
+    const result = await refreshOfficialPages(
+      {
+        merchants: [sampathBank],
+        existing: [],
+        state: emptyState(),
+        today: TODAY,
+        log: () => {},
+        offerUrls: [{ url: "https://www.sampath.lk/sampath-cards/credit-card-offer?firstTab=hotels", merchantId: "sampath", enabled: true, render: true }],
+      },
+      { ai: null, fetchPage, renderer, sources: { maxPagesPerSource: 3, disabled: [] } },
+    );
+    expect(rendered).toEqual([
+      "https://www.sampath.lk/sampath-cards/credit-card-offer?firstTab=hotels",
+      "https://www.sampath.lk/sampath-cards/credit-card-offer/321",
+    ]);
+    // The homepage search (and its sitemap fallback) still use plain fetches.
+    expect(fetched).toEqual(["https://www.sampath.lk", "https://www.sampath.lk/robots.txt", "https://www.sampath.lk/sitemap.xml"]);
+    expect(result.offers.map((o) => o.title)).toEqual(["Hill Resort Kandy – 30% off"]);
+  });
+
+  it("validates the render flag", () => {
+    expect(validateOfferUrls({ urls: [{ url: "https://www.hnb.lk/card-promotion", render: true }] }, merchants)).toEqual([
+      { url: "https://www.hnb.lk/card-promotion", merchantId: "hnb", enabled: true, render: true },
+    ]);
+  });
+});

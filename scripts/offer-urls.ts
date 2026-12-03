@@ -1,13 +1,14 @@
 /**
  * Manage src/data/offer-urls.json from the command line.
  *
- *   npm run url:add -- <url> [--merchant <id>] [--label "Card offers"] [--notes "..."] [--disabled]
+ *   npm run url:add -- <url> [--merchant <id>] [--label "Card offers"] [--notes "..."] [--disabled] [--render]
  *       Adds a page to the list (validated: https, known merchant, no duplicates).
  *
- *   npm run url:check -- <url> [--merchant <id>]
+ *   npm run url:check -- <url> [--merchant <id>] [--render]
  *       Fetches the page now and shows which offers would be shown on the site and
  *       which would be rejected, without changing anything. Uses the built-in rules,
- *       or AI when GITHUB_TOKEN (GitHub Models) or ANTHROPIC_API_KEY is set.
+ *       or AI when GITHUB_TOKEN (GitHub Models) or ANTHROPIC_API_KEY is set. --render opens
+ *       the page in a headless browser, for pages that only show offers after JavaScript runs.
  *
  *   npm run url:list
  *       Lists the configured URLs with their last check result.
@@ -23,6 +24,7 @@ import { chooseAiExtractor } from "./refresh/adapters/official-pages";
 import { acceptExtracted } from "./refresh/extract";
 import { htmlToText } from "./refresh/html";
 import { politeFetch } from "./refresh/http";
+import { createRenderer } from "./refresh/render";
 import { extractWithRules } from "./refresh/rules";
 
 const FILE = fileURLToPath(new URL("../src/data/offer-urls.json", import.meta.url));
@@ -35,6 +37,7 @@ export interface AddOptions {
   label?: string;
   notes?: string;
   enabled?: boolean;
+  render?: boolean;
 }
 
 /** Pure: returns the updated file object, or throws DataValidationError with a clear message. */
@@ -53,6 +56,7 @@ export function addOfferUrl(file: { $comment?: string; urls: unknown[] }, option
     ...(inferMerchantId(url, merchants) !== merchantId && { merchantId }),
     ...(options.label && { label: options.label }),
     ...(options.enabled === false && { enabled: false }),
+    ...(options.render && { render: true }),
     ...(options.notes && { notes: options.notes }),
   };
   const next = { ...file, urls: [...file.urls, entry] };
@@ -68,7 +72,7 @@ function parseArgs(argv: string[]) {
     if (arg.startsWith("--")) {
       const key = arg.slice(2);
       const value = argv[i + 1];
-      if (value !== undefined && !value.startsWith("--") && key !== "disabled") {
+      if (value !== undefined && !value.startsWith("--") && key !== "disabled" && key !== "render") {
         flags[key] = value;
         i++;
       } else flags[key] = true;
@@ -95,6 +99,7 @@ async function add(argv: string[]) {
       label: typeof flags.label === "string" ? flags.label : undefined,
       notes: typeof flags.notes === "string" ? flags.notes : undefined,
       enabled: flags.disabled ? false : true,
+      render: Boolean(flags.render),
     },
     merchants,
   );
@@ -118,8 +123,17 @@ async function check(argv: string[]) {
   if (!merchant) throw new DataValidationError([`Can't tell which merchant ${url} belongs to. Add --merchant <id>.`]);
   const today = colomboDate(new Date());
 
-  console.log(`Checking ${url} for ${merchant.name}…`);
-  const page = await politeFetch(url);
+  console.log(`Checking ${url} for ${merchant.name}${flags.render ? " (headless browser)" : ""}…`);
+  let page;
+  if (flags.render) {
+    const renderer = await createRenderer((l) => console.log(l));
+    if (!renderer) throw new DataValidationError(["--render needs Playwright's Chromium: npx playwright install chromium"]);
+    try {
+      page = await renderer.render(url);
+    } finally {
+      await renderer.close();
+    }
+  } else page = await politeFetch(url);
   const text = htmlToText(page.body);
   console.log(`Fetched ${page.url} (${page.contentType || "unknown type"}, ${text.length.toLocaleString("en-US")} characters of text).`);
   if (text.length < 200) {
