@@ -2870,5 +2870,270 @@
     "lastVerified": "2026-12-03",
     "terms": "Imported automatically from the official page. Check it before you buy.",
     "isSample": false
+  },
+  {
+    "id": "auto-peoples-bank-3e291dda24",
+    "merchantId": "peoples-bank",
+    "title": "Information – 20% off",
+    "description": "www.crazyjets.com – 20% off – Credit",
+    "kind": "percent",
+    "discountPercent": 20,
+    "bankIds": [
+      "peoples-bank"
+    ],
+    "merchantIds": [],
+    "channel": [
+      "in_store"
+    ],
+    "category": "electronics",
+    "validFrom": null,
+    "validUntil": "2026-12-31",
+    "sourceUrl": "https://www.peoplesbank.lk/promotion/www-crazyjets-com-25-off-credit/",
+    "lastVerified": "2026-12-03",
+    "terms": "Imported automatically from the official page. Check it before you buy.",
+    "isSample": false
+  },
+  {
+    "id": "auto-union-bank-1ad2ee9946",
+    "merchantId": "union-bank",
+    "title": "Glomark – Softlogic Supermarkets – 30% off",
+    "description": "30% off on Fresh 8th, 22nd November & 6th, 20th December 2026",
+    "kind": "percent",
+    "discountPercent": 30,
+    "bankIds": [
+      "union-bank"
+    ],
+    "merchantIds": [
+      "softlogic",
+      "glomark"
+    ],
+    "channel": [
+      "in_store"
+    ],
+    "category": "groceries",
+    "validFrom": "2026-11-22",
+    "validUntil": "2026-12-20",
+    "sourceUrl": "https://www.unionb.com/credit-cards-offers/",
+    "lastVerified": "2026-12-03",
+    "terms": "Imported automatically from the official page. Check it before you buy.",
+    "isSample": false
+  },
+  {
+    "id": "auto-union-bank-9c3e201bda",
+    "merchantId": "union-bank",
+    "title": "Keells – 25% off",
+    "description": "25% off on fresh Every Friday until 25th December 2026",
+    "kind": "percent",
+    "discountPercent": 25,
+    "bankIds": [
+      "union-bank"
+    ],
+    "merchantIds": [
+      "keells"
+    ],
+    "days": [
+      "fri"
+    ],
+    "channel": [
+      "in_store"
+    ],
+    "category": "groceries",
+    "validFrom": null,
+    "validUntil": "2026-12-25",
+    "sourceUrl": "https://www.unionb.com/credit-cards-offers/",
+    "lastVerified": "2026-12-03",
+    "terms": "Imported automatically from the official page. Check it before you buy.",
+    "isSample": false
+  },
+  {
+    "id": "auto-union-bank-926e9e9700",
+    "merchantId": "union-bank",
+    "title": "Glomark – 30% off",
+    "description": "30% Off on the Total Bill 29th November & 27th December 2026",
+    "kind": "percent",
+    "discountPercent": 30,
+    "bankIds": [
+      "union-bank"
+    ],
+    "merchantIds": [
+      "glomark"
+    ],
+    "channel": [
+      "in_store"
+    ],
+    "category": "groceries",
+    "validFrom": "2026-11-29",
+    "validUntil": "2026-12-27",
+    "sourceUrl": "https://www.unionb.com/credit-cards-offers/",
+    "lastVerified": "2026-12-03",
+    "terms": "Imported automatically from the official page. Check it before you buy.",
+    "isSample": false
+  },
+  {
+    "id": "auto-union-bank-65c8152848",
+    "merchantId": "union-bank",
+    "title": "Telesonic Lanka – 0% instalments",
+    "description": "Rs. 40,000 off with 0% EMI Until 31st December 2026",
+    "kind": "other",
+    "bankIds": [
+      "union-bank"
+    ],
+    "merchantIds": [],
+    "channel": [
+      "in_store"
+    ],
+    "category": "other",
+    "validFrom": null,
+    "validUntil": "2026-12-31",
+    "sourceUrl": "https://www.unionb.com/credit-cards-offers/",
+    "lastVerified": "2026-12-03",
+    "terms": "Imported automatically from the official page. Check it before you buy.",
+    "isSample": false
+  },
+  {
+    "id": "auto-union-bank-480192e73e",
+    "merchantId": "union-bank",
+    "title": "Maalu Maalu Resort & Spa, Passekudah – 60% off",
+    "description": "## Flash Sale – 60% off on FB/HB Rates",
+    "kind": "percent",
+    "discountPercent": 60,
+    "bankIds": [
+      "union-bank"
+    ],
+    "merchantIds": [],
+    "channel": [
+      "in_store"
+    ],
+    "category": "travel",
+    "validFrom": null,
+    "validUntil": null,
+    "sourceUrl": "https://www.unionb.com/si/visa-debit-card-offers-sinhala/",
+    "lastVerified": "2026-12-03",
+    "terms": "Imported automatically from the official page. Check it before you buy.",
+    "isSample": false
+  },
+  {
+    "id": "auto-standard-chartered-cbd2ec48da",
+    "merchantId": "standard-chartered",
+    "title": "Apply Now – 10% cashback",
+    "description": "10% Cash back",
+    "kind": "cashback",
+    "discountPercent": 10,
+    "bankIds": [
+      "standard-chartered"
+    ],
+    "merchantIds": [],
+    "cardTypes": [
+      "credit"
+    ],
+    "channel": [
+      "in_store"
+    ],
+    "category": "food",
+    "validFrom": null,
+    "validUntil": null,
+    "sourceUrl": "https://www.sc.com/bd/credit-cards/visa-signature/",
+    "lastVerified": "2026-12-03",
+    "terms": "Imported automatically from the official page. Check it before you buy.",
+    "isSample": false
+  },
+  {
+    "id": "auto-standard-chartered-c7dd19016c",
+    "merchantId": "standard-chartered",
+    "title": "Foreign Exchange Time Deposit – 5% cashback",
+    "description": "Up to 5% Cashback",
+    "kind": "cashback",
+    "discountPercent": 5,
+    "bankIds": [
+      "standard-chartered"
+    ],
+    "merchantIds": [],
+    "cardTypes": [
+      "credit"
+    ],
+    "channel": [
+      "in_store"
+    ],
+    "category": "other",
+    "validFrom": null,
+    "validUntil": null,
+    "sourceUrl": "https://www.sc.com/hk/promotions/credit-cards/new-reward-redemption/",
+    "lastVerified": "2026-12-03",
+    "terms": "Imported automatically from the official page. Check it before you buy.",
+    "isSample": false
+  },
+  {
+    "id": "auto-union-bank-38ed0767c3",
+    "merchantId": "union-bank",
+    "title": "Mallika Hemachandra – 0% instalments up to 24 months",
+    "description": "Up to 40% off & up to 24 months 0% Instalments",
+    "kind": "emi",
+    "emiMonths": 24,
+    "bankIds": [
+      "union-bank"
+    ],
+    "merchantIds": [],
+    "cardTypes": [
+      "credit"
+    ],
+    "channel": [
+      "in_store"
+    ],
+    "category": "fashion",
+    "validFrom": "2026-11-15",
+    "validUntil": "2026-12-31",
+    "sourceUrl": "https://www.unionb.com/offer-category/jewellery-watches/",
+    "lastVerified": "2026-12-03",
+    "terms": "Imported automatically from the official page. Check it before you buy.",
+    "isSample": false
+  },
+  {
+    "id": "auto-union-bank-38669ca564",
+    "merchantId": "union-bank",
+    "title": "Singhagiri – 0% instalments up to 24 months",
+    "description": "Up to 24 months 0% installments at Singhagiri",
+    "kind": "emi",
+    "emiMonths": 24,
+    "bankIds": [
+      "union-bank"
+    ],
+    "merchantIds": [],
+    "channel": [
+      "in_store"
+    ],
+    "category": "electronics",
+    "validFrom": "2026-11-01",
+    "validUntil": "2026-12-31",
+    "sourceUrl": "https://www.unionb.com/offer-category/household-electronics/",
+    "lastVerified": "2026-12-03",
+    "terms": "Imported automatically from the official page. Check it before you buy.",
+    "isSample": false
+  },
+  {
+    "id": "auto-union-bank-16789f8f9b",
+    "merchantId": "union-bank",
+    "title": "Softlogic, Softlogic Max & mysoftlogic.lk – 25% off",
+    "description": "Up to 25% off",
+    "kind": "percent",
+    "discountPercent": 25,
+    "bankIds": [
+      "union-bank"
+    ],
+    "merchantIds": [
+      "softlogic"
+    ],
+    "cardTypes": [
+      "credit"
+    ],
+    "channel": [
+      "in_store"
+    ],
+    "category": "other",
+    "validFrom": "2026-11-01",
+    "validUntil": "2026-12-31",
+    "sourceUrl": "https://www.unionb.com/offer-category/e-commerce/",
+    "lastVerified": "2026-12-03",
+    "terms": "Imported automatically from the official page. Check it before you buy.",
+    "isSample": false
   }
 ]
