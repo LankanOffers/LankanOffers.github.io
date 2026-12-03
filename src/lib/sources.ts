@@ -9,6 +9,15 @@ export interface SourceRow {
   notes?: string;
   enabled: boolean;
   status?: SourceStatus;
+  /** Offer pages found on this listing page (their offers count towards it). */
+  children?: string[];
+}
+
+function childrenOf(url: string, status: Record<string, SourceStatus>): string[] {
+  const finalUrl = status[url]?.finalUrl;
+  return Object.entries(status)
+    .filter(([, s]) => s.via !== undefined && (s.via === url || s.via === finalUrl))
+    .map(([child]) => child);
 }
 
 /** "https://www.sampath.lk/card-offers/" → "sampath.lk/card-offers" */
@@ -23,13 +32,13 @@ export function shortUrl(url: string): string {
 }
 
 export function rowsFromListed(listed: readonly OfferUrl[], status: Record<string, SourceStatus>): SourceRow[] {
-  return listed.map((entry) => ({ ...entry, status: status[entry.url] }));
+  return listed.map((entry) => ({ ...entry, status: status[entry.url], children: childrenOf(entry.url, status) }));
 }
 
 export function rowsFromDiscovered(status: Record<string, SourceStatus>, merchantId?: string): SourceRow[] {
   return Object.entries(status)
-    .filter(([, s]) => s.origin === "discovered" && (!merchantId || s.merchantId === merchantId))
-    .map(([url, s]) => ({ url, merchantId: s.merchantId, enabled: true, status: s }));
+    .filter(([, s]) => s.origin === "discovered" && !s.via && (!merchantId || s.merchantId === merchantId))
+    .map(([url, s]) => ({ url, merchantId: s.merchantId, enabled: true, status: s, children: childrenOf(url, status) }));
 }
 
 /** Listed pages for a merchant, then automatically found ones not already listed. */
@@ -39,8 +48,8 @@ export function rowsForMerchant(merchantId: string, listed: readonly OfferUrl[],
 }
 
 /** Current (not expired) offers that came from this page. */
-export function offersFromRow(row: Pick<SourceRow, "url" | "status">, offers: readonly Offer[], today: string): Offer[] {
-  const urls = new Set([row.url, row.status?.finalUrl].filter(Boolean));
+export function offersFromRow(row: Pick<SourceRow, "url" | "status" | "children">, offers: readonly Offer[], today: string): Offer[] {
+  const urls = new Set([row.url, row.status?.finalUrl, ...(row.children ?? [])].filter(Boolean));
   return offers.filter((o) => urls.has(o.sourceUrl) && offerStatus(o, today) !== "expired");
 }
 

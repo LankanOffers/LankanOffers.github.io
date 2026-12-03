@@ -68,7 +68,7 @@ export function SourceList({
             </a>
             <p className="text-xs text-ink-muted">
               {row.status ? t("sources.lastChecked", { date: formatDate(row.status.checkedOn) }) : t("sources.notChecked")}
-              {row.status?.extractor && ` · ${row.status.extractor === "rules" ? t("sources.viaRules") : t("sources.viaAi")}`}
+              {row.status?.extractor && ` · ${row.status.extractor.startsWith("rules") ? t("sources.viaRules") : t("sources.viaAi")}`}
               {row.status?.finalUrl && <span className="block break-all">{t("sources.redirectsTo", { url: shortUrl(row.status.finalUrl) })}</span>}
             </p>
             {row.status?.message && <p className="text-xs text-ink-muted">{row.status.message}</p>}

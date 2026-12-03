@@ -3,12 +3,20 @@ import { fileURLToPath } from "node:url";
 import { z } from "zod";
 import type { Offer } from "../../../src/data/types";
 import { normalizeUrl } from "../../../src/data/sources";
-import { discoverPromoPages } from "../discover";
+import {
+  discoverOfferDetailLinks,
+  discoverPromoPages,
+  isSameSite,
+  parseSitemap,
+  parseSitemapDirectives,
+  pickChildSitemaps,
+  promoPagesFromSitemap,
+} from "../discover";
 import { acceptExtracted, createClaudeExtractor, shortHash, type Extractor } from "../extract";
 import { createGitHubModelsExtractor, GitHubModelsError } from "../github-models";
 import { extractLinks, htmlToText } from "../html";
 import { politeFetch, type FetchedPage } from "../http";
-import { extractWithRules } from "../rules";
+import { extractDetailWithRules, extractWithRules, RULES_ID } from "../rules";
 import type { AdapterContext, AdapterResult, OfferAdapter, PageReport } from "../types";
 
 /**
@@ -30,6 +38,10 @@ const SourcesSchema = z.object({
   maxPagesPerSource: z.number().int().min(1).max(10).default(3),
   /** Merchants whose homepage is not searched for offer pages (listed URLs are still read). */
   disabled: z.array(z.string()).default([]),
+  /** Individual offer pages followed from listing pages, per merchant per run. */
+  maxDetailPages: z.number().int().min(0).max(60).default(25),
+  /** Sites read at the same time. */
+  concurrency: z.number().int().min(1).max(16).default(6),
 });
 export type SourcesConfig = z.infer<typeof SourcesSchema>;
 
@@ -42,7 +54,7 @@ export async function loadSources(path = SOURCES_FILE): Promise<SourcesConfig> {
 /** Pages with less text than this are probably rendered by JavaScript; nothing to read. */
 const MIN_TEXT_CHARS = 200;
 
-export type ExtractorName = "claude" | "github-models" | "rules";
+export type ExtractorName = "claude" | "github-models" | typeof RULES_ID;
 
 export interface AiExtractor {
   name: Exclude<ExtractorName, "rules">;
@@ -52,6 +64,12 @@ export interface AiExtractor {
 }
 
 const RANK: Record<string, number> = { rules: 0, "github-models": 1, claude: 1 };
+const rankOf = (name: string | undefined) => RANK[(name ?? "rules").split("@")[0]!] ?? 0;
+/** Pages read with an older version of the rules are read again. */
+const isOutdated = (name: string | undefined) => (name ?? "rules").startsWith("rules") && name !== RULES_ID;
+/** Errors that mean AI won't work for the rest of this run (quota, permission, configuration). */
+const FATAL_AI_STATUS = [401, 403, 404, 413, 429];
+const MAX_AI_FAILURES = 3;
 
 /** Picks the AI extractor from the environment (REFRESH_EXTRACTOR=auto|claude|github-models|rules). */
 export function chooseAiExtractor(env: Record<string, string | undefined> = process.env, log: (line: string) => void = () => {}): AiExtractor | null {
@@ -74,16 +92,53 @@ export function chooseAiExtractor(env: Record<string, string | undefined> = proc
   return null;
 }
 
+/** Offer pages listed in a site's sitemap (declared in robots.txt, or /sitemap.xml). Never throws. */
+async function sitemapPromoPages(
+  homepage: string,
+  fetchPage: (url: string) => Promise<FetchedPage>,
+  max: number,
+  log: (line: string) => void,
+  name: string,
+): Promise<string[]> {
+  const origin = new URL(homepage).origin;
+  const read = async (url: string) => {
+    try {
+      return (await fetchPage(url)).body;
+    } catch {
+      return null;
+    }
+  };
+  const robots = await read(`${origin}/robots.txt`);
+  const roots = robots ? parseSitemapDirectives(robots) : [];
+  if (roots.length === 0) roots.push(`${origin}/sitemap.xml`);
+  const urls: string[] = [];
+  for (const root of roots.slice(0, 3)) {
+    const xml = await read(root);
+    if (!xml) continue;
+    const parsed = parseSitemap(xml);
+    if (!parsed.index) urls.push(...parsed.urls);
+    else
+      for (const child of pickChildSitemaps(parsed.urls, 4)) {
+        const childXml = await read(child);
+        if (childXml) urls.push(...parseSitemap(childXml).urls);
+      }
+  }
+  const found = promoPagesFromSitemap(urls, homepage, max);
+  if (found.length > 0) log(`- ${name}: ${found.length} offer page(s) found in the sitemap`);
+  return found;
+}
+
 export interface OfficialPagesOptions {
   /** Pass null to force rules only; leave undefined to choose from the environment. */
   ai?: AiExtractor | null;
   fetchPage?: (url: string) => Promise<FetchedPage>;
-  sources?: SourcesConfig;
+  /** Settings; missing fields get their defaults. */
+  sources?: z.input<typeof SourcesSchema>;
 }
 
 export async function refreshOfficialPages(ctx: AdapterContext, options: OfficialPagesOptions = {}): Promise<AdapterResult> {
   const { merchants, state, today, log } = ctx;
-  const sources = options.sources ?? (await loadSources());
+  const sources = options.sources ? SourcesSchema.parse(options.sources) : await loadSources();
   const fetchPage = options.fetchPage ?? ((url: string) => politeFetch(url));
   const ai = options.ai === undefined ? chooseAiExtractor(process.env, log) : options.ai;
   log(`Extraction: ${ai ? `${ai.name} (up to ${ai.budget} pages this run), then built-in rules` : "built-in rules (free, no AI)"}`);
@@ -97,6 +152,7 @@ export async function refreshOfficialPages(ctx: AdapterContext, options: Officia
   const fullyChecked = new Map<string, Set<string>>();
   let aiCalls = 0;
   let aiDisabled = ai === null;
+  let aiFailures = 0;
   let rejected = 0;
 
   const reports: PageReport[] = [];
@@ -108,7 +164,7 @@ export async function refreshOfficialPages(ctx: AdapterContext, options: Officia
   const existingCount = (url: string, finalUrl: string) =>
     ctx.existing.filter((o) => o.id.startsWith("auto-") && (o.sourceUrl === url || o.sourceUrl === finalUrl)).length;
 
-  for (const merchant of merchants) {
+  const processMerchant = async (merchant: (typeof merchants)[number]): Promise<void> => {
     const listed = listedByMerchant.get(merchant.id) ?? [];
     const pages = new Map<string, "listed" | "discovered">(listed.map((url) => [url, "listed"]));
     let homepageLoaded = true;
@@ -122,6 +178,13 @@ export async function refreshOfficialPages(ctx: AdapterContext, options: Officia
           const key = normalizeUrl(url);
           if (!pages.has(key)) pages.set(key, "discovered");
         }
+        // Homepages built with JavaScript show no links; the site's own sitemap still lists its pages.
+        if (pages.size === listed.length) {
+          for (const url of await sitemapPromoPages(home.url, fetchPage, sources.maxPagesPerSource, log, merchant.name)) {
+            const key = normalizeUrl(url);
+            if (!pages.has(key)) pages.set(key, "discovered");
+          }
+        }
       } catch (error) {
         log(`- ${merchant.name}: homepage not readable (${(error as Error).message})`);
         homepageLoaded = false;
@@ -129,14 +192,25 @@ export async function refreshOfficialPages(ctx: AdapterContext, options: Officia
     }
     if (pages.size === 0) {
       if (homepageLoaded) log(`- ${merchant.name}: no offer pages found`);
-      continue;
+      return;
     }
 
     const seen = new Set<string>();
     let allLoaded = homepageLoaded;
-    for (const [pageUrl, origin] of pages) {
+    interface QueuedPage {
+      url: string;
+      origin: "listed" | "discovered";
+      /** For an offer's own page: the listing page it was linked from, and that page's lines (site chrome). */
+      via?: string;
+      chrome?: ReadonlySet<string>;
+    }
+    const queue: QueuedPage[] = [...pages].map(([url, origin]) => ({ url, origin }));
+    const queued = new Set(queue.map((q) => q.url));
+    let detailCount = 0;
+    for (let qi = 0; qi < queue.length; qi++) {
+      const { url: pageUrl, origin, via, chrome } = queue[qi]!;
       const report = (result: PageReport["result"], extra: Partial<PageReport> = {}) =>
-        reports.push({ url: pageUrl, merchantId: merchant.id, origin, result, offers: 0, ...extra });
+        reports.push({ url: pageUrl, merchantId: merchant.id, origin, result, offers: 0, ...(via && { via }), ...extra });
       let page: FetchedPage;
       try {
         page = await fetchPage(pageUrl);
@@ -160,11 +234,28 @@ export async function refreshOfficialPages(ctx: AdapterContext, options: Officia
         report("no-text", { finalUrl, message: "The page has almost no text without JavaScript, so offers can't be read from it." });
         continue;
       }
+      if (process.env.REFRESH_DUMP_TEXT === "1") {
+        const links = extractLinks(page.body, page.url)
+          .filter((l) => isSameSite(l.url, merchant.website))
+          .map((l) => `${l.url} | ${l.text}`);
+        log(`<<<PAGE ${page.url}\n${text.slice(-40_000)}\n<<<LINKS\n${[...new Set(links)].join("\n")}\n>>>PAGE`);
+      }
+      // Listing pages: queue the individual offer pages they link to.
+      if (!via && sources.maxDetailPages > 0) {
+        const lines = new Set(text.split("\n").map((l) => l.trim()).filter(Boolean));
+        for (const detail of discoverOfferDetailLinks(extractLinks(page.body, page.url), page.url, sources.maxDetailPages)) {
+          const key = normalizeUrl(detail);
+          if (queued.has(key) || detailCount >= sources.maxDetailPages) continue;
+          queued.add(key);
+          detailCount++;
+          queue.push({ url: key, origin: "discovered", via: pageUrl, chrome: lines });
+        }
+      }
       const hash = shortHash(text);
       const canUseAi = !aiDisabled && ai !== null && aiCalls < ai.budget;
-      const target: ExtractorName = canUseAi ? ai!.name : "rules";
+      const target: ExtractorName = canUseAi ? ai!.name : RULES_ID;
       const previous = state.pages[page.url];
-      if (previous?.hash === hash && (RANK[previous.extractor ?? "rules"] ?? 0) >= RANK[target]!) {
+      if (previous?.hash === hash && !isOutdated(previous.extractor) && rankOf(previous.extractor) >= rankOf(target)) {
         confirmed.add(page.url);
         log(`- ${merchant.name}: ${page.url} unchanged`);
         report("unchanged", { finalUrl, extractor: previous.extractor, offers: existingCount(pageUrl, page.url) });
@@ -172,21 +263,27 @@ export async function refreshOfficialPages(ctx: AdapterContext, options: Officia
       }
 
       const input = { merchant, url: page.url, text, today };
-      let used: ExtractorName = "rules";
+      let used: ExtractorName = RULES_ID;
       let extracted;
       if (canUseAi) {
         aiCalls++;
         try {
           extracted = await ai!.extract(input);
           used = ai!.name;
+          aiFailures = 0;
         } catch (error) {
           const status = error instanceof GitHubModelsError ? error.status : undefined;
+          aiFailures++;
           log(`    ${ai!.name} failed for ${page.url} (${(error as Error).message}); using built-in rules`);
-          // Quota, permission or configuration problems won't fix themselves within this run.
-          if (status === undefined || [401, 403, 404, 413, 429].includes(status)) aiDisabled = true;
+          // Quota, permission or configuration problems won't fix themselves within this run;
+          // other errors (a bad answer for one page) only stop AI after repeated failures.
+          if ((status !== undefined && FATAL_AI_STATUS.includes(status)) || aiFailures >= MAX_AI_FAILURES) {
+            aiDisabled = true;
+            log(`    ${ai!.name} switched off for the rest of this run`);
+          }
         }
       }
-      extracted ??= extractWithRules(input, merchants);
+      extracted ??= chrome ? extractDetailWithRules(input, merchants, chrome) : extractWithRules(input, merchants);
 
       let kept = 0;
       for (const raw of extracted) {
@@ -205,7 +302,14 @@ export async function refreshOfficialPages(ctx: AdapterContext, options: Officia
       report(kept > 0 ? "ok" : "no-offers", { finalUrl, extractor: used, offers: kept });
     }
     if (allLoaded) fullyChecked.set(merchant.id, seen);
-  }
+  };
+
+  // Different sites are read in parallel; requests to the same site stay at least 2 s apart.
+  const queueOfMerchants = [...merchants];
+  const workers = Array.from({ length: Math.min(sources.concurrency, queueOfMerchants.length) }, async () => {
+    for (let next = queueOfMerchants.shift(); next; next = queueOfMerchants.shift()) await processMerchant(next);
+  });
+  await Promise.all(workers);
 
   // Forget hashes of pages no longer linked, so they are re-read if they come back.
   for (const [url, entry] of Object.entries(state.pages)) {
@@ -215,8 +319,21 @@ export async function refreshOfficialPages(ctx: AdapterContext, options: Officia
 
   log(`AI calls: ${aiCalls}. Offers kept: ${offers.length}. Rejected by verification: ${rejected}.`);
 
+  // The same offer is often listed on several of a site's pages (a card on a listing and its own
+  // page); keep it once, preferring the copy with more detail (dates).
+  const sameOffer = (o: Offer) =>
+    [o.merchantId, o.title.toLowerCase(), o.kind, o.discountPercent ?? "", o.discountAmountLKR ?? "", o.emiMonths ?? ""].join("|");
+  const detail = (o: Offer) => (o.validUntil ? 2 : 0) + (o.validFrom ? 1 : 0) + (o.minSpendLKR ? 1 : 0);
+  const best = new Map<string, Offer>();
+  for (const o of offers) {
+    const key = sameOffer(o);
+    const current = best.get(key);
+    if (!current || detail(o) > detail(current)) best.set(key, o);
+  }
+  const unique = offers.filter((o) => best.get(sameOffer(o)) === o);
+
   return {
-    offers: [...new Map(offers.map((o) => [o.id, o])).values()],
+    offers: [...new Map(unique.map((o) => [o.id, o])).values()],
     replaces: (offer) => {
       if (!offer.id.startsWith("auto-")) return false;
       if (reprocessed.has(offer.sourceUrl)) return true;

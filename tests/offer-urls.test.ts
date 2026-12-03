@@ -8,6 +8,7 @@ import { addOfferUrl } from "../scripts/offer-urls";
 import { refreshOfficialPages } from "../scripts/refresh/adapters/official-pages";
 import { buildSourceStatus } from "../scripts/refresh/run";
 import { emptyState } from "../scripts/refresh/state";
+import { RULES_ID } from "../scripts/refresh/rules";
 import { makeOffer } from "./fixtures";
 
 const merchants = validateData(merchantsJson, []).merchants;
@@ -147,7 +148,7 @@ ${"More details about our card promotions and terms apply. ".repeat(5)}`;
     );
     expect(result.offers.filter((o) => o.sourceUrl === "https://deals.example.lk/sampath").length).toBe(2);
     const byUrl = Object.fromEntries((result.reports ?? []).map((r) => [r.url, r]));
-    expect(byUrl["https://deals.example.lk/sampath"]).toMatchObject({ origin: "listed", result: "ok", offers: 2, extractor: "rules" });
+    expect(byUrl["https://deals.example.lk/sampath"]).toMatchObject({ origin: "listed", result: "ok", offers: 2, extractor: RULES_ID });
     expect(byUrl["https://www.sampath.lk/old"]).toMatchObject({ result: "ok", finalUrl: "https://www.sampath.lk/new" });
     expect(byUrl["https://www.sampath.lk/blocked"]).toMatchObject({ result: "blocked" });
     expect(byUrl["https://www.sampath.lk/moved"]).toMatchObject({ result: "no-text" });

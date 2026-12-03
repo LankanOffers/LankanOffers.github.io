@@ -34,7 +34,7 @@ function RepoLink({ path, children }: { path: string; children: ReactNode }) {
   );
 }
 
-export function AboutView() {
+export function AboutView({ hasSampleOffers = false }: { hasSampleOffers?: boolean }) {
   const { t } = useApp();
   return (
     <div className="mx-auto max-w-3xl space-y-5 pt-6 sm:pt-10">
@@ -44,7 +44,7 @@ export function AboutView() {
       </Block>
       <Block title={t("about.disclaimerTitle")}>
         <p>{t("about.disclaimer")}</p>
-        <p className="rounded-xl bg-warning-soft p-3 text-sm font-medium text-warning">{t("about.sample")}</p>
+        {hasSampleOffers && <p className="rounded-xl bg-warning-soft p-3 text-sm font-medium text-warning">{t("about.sample")}</p>}
       </Block>
       <Block title={t("about.autoTitle")}>
         <p>{t("about.auto")}</p>

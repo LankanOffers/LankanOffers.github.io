@@ -23,7 +23,7 @@ on:
     branches: [main]
     paths:
       - src/data/offer-urls.json
-      - scripts/refresh/sources.json
+      - scripts/refresh/** # a change to how pages are read takes effect straight away
   workflow_dispatch:
 
 permissions:
@@ -40,7 +40,7 @@ jobs:
   update:
     if: ${{ vars.AUTO_UPDATE != 'false' }}
     runs-on: ubuntu-latest
-    timeout-minutes: 45
+    timeout-minutes: 90
     env:
       BRANCH: ${{ github.event.repository.default_branch }}
     steps:

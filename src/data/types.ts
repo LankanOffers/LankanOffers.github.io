@@ -115,4 +115,6 @@ export interface SourceStatus {
   /** Final URL after redirects, when different. */
   finalUrl?: string;
   message?: string;
+  /** For an offer's own page: the listing page it was found on. */
+  via?: string;
 }

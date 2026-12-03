@@ -94,7 +94,7 @@
     "id": "cargills-food-city",
     "name": "Cargills Food City",
     "type": "supermarket",
-    "website": "https://www.cargillsonline.com",
+    "website": "https://www.cargillsceylon.com",
     "categories": [
       "groceries"
     ]
@@ -251,6 +251,286 @@
     "website": "https://www.lolcfinance.com",
     "categories": [
       "cards"
+    ]
+  },
+  {
+    "id": "amana-bank",
+    "name": "Amana Bank",
+    "type": "bank",
+    "website": "https://www.amanabank.lk",
+    "categories": [
+      "cards"
+    ]
+  },
+  {
+    "id": "bank-of-china",
+    "name": "Bank of China",
+    "type": "bank",
+    "website": "https://www.bankofchina.com/lk/",
+    "categories": [
+      "cards"
+    ]
+  },
+  {
+    "id": "mcb-bank",
+    "name": "MCB Bank",
+    "type": "bank",
+    "website": "https://www.mcb.com.lk",
+    "categories": [
+      "cards"
+    ]
+  },
+  {
+    "id": "ndb",
+    "name": "National Development Bank",
+    "type": "bank",
+    "website": "https://www.ndbbank.com",
+    "categories": [
+      "cards"
+    ]
+  },
+  {
+    "id": "pan-asia-bank",
+    "name": "Pan Asia Bank",
+    "type": "bank",
+    "website": "https://www.pabc.com",
+    "categories": [
+      "cards"
+    ]
+  },
+  {
+    "id": "standard-chartered",
+    "name": "Standard Chartered",
+    "type": "bank",
+    "website": "https://www.sc.com/lk/",
+    "categories": [
+      "cards"
+    ]
+  },
+  {
+    "id": "hsbc",
+    "name": "HSBC",
+    "type": "bank",
+    "website": "https://www.hsbc.lk",
+    "categories": [
+      "cards"
+    ]
+  },
+  {
+    "id": "union-bank",
+    "name": "Union Bank",
+    "type": "bank",
+    "website": "https://www.unionb.com",
+    "categories": [
+      "cards"
+    ]
+  },
+  {
+    "id": "nsb",
+    "name": "National Savings Bank",
+    "type": "bank",
+    "website": "https://www.nsb.lk",
+    "categories": [
+      "cards"
+    ]
+  },
+  {
+    "id": "hdfc-bank",
+    "name": "HDFC Bank",
+    "type": "bank",
+    "website": "https://www.hdfc.lk",
+    "categories": [
+      "cards"
+    ]
+  },
+  {
+    "id": "spar",
+    "name": "SPAR Sri Lanka",
+    "type": "supermarket",
+    "website": "https://www.spar2u.lk",
+    "categories": [
+      "groceries"
+    ]
+  },
+  {
+    "id": "nolimit",
+    "name": "NOLIMIT",
+    "type": "retail",
+    "website": "https://www.nolimit.lk",
+    "categories": [
+      "fashion"
+    ]
+  },
+  {
+    "id": "fashion-bug",
+    "name": "Fashion Bug",
+    "type": "retail",
+    "website": "https://www.fashionbug.lk",
+    "categories": [
+      "fashion"
+    ]
+  },
+  {
+    "id": "cool-planet",
+    "name": "Cool Planet",
+    "type": "retail",
+    "website": "https://www.coolplanet.lk",
+    "categories": [
+      "fashion"
+    ]
+  },
+  {
+    "id": "barefoot",
+    "name": "Barefoot",
+    "type": "retail",
+    "website": "https://www.barefootceylon.com",
+    "categories": [
+      "fashion",
+      "home"
+    ]
+  },
+  {
+    "id": "hameedia",
+    "name": "Hameedia",
+    "type": "retail",
+    "website": "https://www.hameedia.com",
+    "categories": [
+      "fashion"
+    ]
+  },
+  {
+    "id": "kelly-felder",
+    "name": "Kelly Felder",
+    "type": "retail",
+    "website": "https://kellyfelder.com",
+    "categories": [
+      "fashion"
+    ]
+  },
+  {
+    "id": "amante",
+    "name": "amanté",
+    "type": "retail",
+    "website": "https://amante.lk",
+    "categories": [
+      "fashion"
+    ]
+  },
+  {
+    "id": "ministry-of-brands",
+    "name": "Ministry of Brands",
+    "type": "retail",
+    "website": "https://www.ministryofbrands.com",
+    "categories": [
+      "fashion"
+    ]
+  },
+  {
+    "id": "dilmah",
+    "name": "Dilmah",
+    "type": "food",
+    "website": "https://www.dilmah.com",
+    "categories": [
+      "food"
+    ]
+  },
+  {
+    "id": "lion-brewery",
+    "name": "Lion Brewery",
+    "type": "food",
+    "website": "https://www.lionbeer.com",
+    "categories": [
+      "food"
+    ]
+  },
+  {
+    "id": "elephant-house",
+    "name": "Elephant House",
+    "type": "food",
+    "website": "https://www.elephanthouse.lk",
+    "categories": [
+      "food"
+    ]
+  },
+  {
+    "id": "maliban",
+    "name": "Maliban",
+    "type": "food",
+    "website": "https://www.maliban.com",
+    "categories": [
+      "food"
+    ]
+  },
+  {
+    "id": "nestle-lanka",
+    "name": "Nestlé Lanka",
+    "type": "food",
+    "website": "https://www.nestle.lk",
+    "categories": [
+      "food"
+    ]
+  },
+  {
+    "id": "wendys",
+    "name": "Wendy's",
+    "type": "food",
+    "website": "https://www.wendys.lk",
+    "categories": [
+      "food"
+    ]
+  },
+  {
+    "id": "barista",
+    "name": "Barista",
+    "type": "food",
+    "website": "https://www.barista.lk",
+    "categories": [
+      "food"
+    ]
+  },
+  {
+    "id": "ministry-of-crab",
+    "name": "Ministry of Crab",
+    "type": "food",
+    "website": "https://www.ministryofcrab.com",
+    "categories": [
+      "food"
+    ]
+  },
+  {
+    "id": "dialog",
+    "name": "Dialog",
+    "type": "retail",
+    "website": "https://www.dialog.lk",
+    "categories": [
+      "telecom"
+    ]
+  },
+  {
+    "id": "slt-mobitel",
+    "name": "SLT-Mobitel",
+    "type": "retail",
+    "website": "https://www.mobitel.lk",
+    "categories": [
+      "telecom"
+    ]
+  },
+  {
+    "id": "hutch",
+    "name": "Hutch",
+    "type": "retail",
+    "website": "https://www.hutch.lk",
+    "categories": [
+      "telecom"
+    ]
+  },
+  {
+    "id": "airtel",
+    "name": "Airtel",
+    "type": "retail",
+    "website": "https://www.airtel.lk",
+    "categories": [
+      "telecom"
     ]
   }
 ]

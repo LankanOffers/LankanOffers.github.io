@@ -20,7 +20,8 @@
     "refresh": "tsx scripts/refresh/run.ts",
     "url:add": "tsx scripts/offer-urls.ts add",
     "url:check": "tsx scripts/offer-urls.ts check",
-    "url:list": "tsx scripts/offer-urls.ts list"
+    "url:list": "tsx scripts/offer-urls.ts list",
+    "refresh:report": "tsx scripts/refresh/report.ts"
   },
   "dependencies": {
     "next": "^15.5.29",

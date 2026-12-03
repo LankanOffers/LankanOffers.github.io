@@ -1,0 +1,89 @@
+# Runs the full offer refresh against the real websites for a pull request that
+# changes how pages are read, and prints every offer it would publish. Nothing is
+# committed or deployed: it's a preview for reviewing extraction changes.
+name: Refresh preview
+
+on:
+  pull_request:
+    paths:
+      - scripts/refresh/**
+      - src/data/**
+      - .github/workflows/refresh-preview.yml
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  models: read
+
+concurrency:
+  group: refresh-preview-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  preview:
+    # Fork PRs get no GitHub Models access; skip them.
+    if: ${{ github.event_name != 'pull_request' || github.event.pull_request.head.repo.full_name == github.repository }}
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version-file: .nvmrc
+          cache: npm
+
+      - run: npm ci
+
+      - name: Check GitHub Models access
+        continue-on-error: true
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          body='{"model":"openai/gpt-4.1-mini","messages":[{"role":"user","content":"Reply with the word hi"}],"max_tokens":5}'
+          probe() {
+            echo "== $1"
+            curl -sS -o /tmp/probe.out -w "status=%{http_code} type=%{content_type} redirect=%{redirect_url}\n" "${@:2}" || true
+            head -c 300 /tmp/probe.out; echo
+          }
+          probe "POST models.github.ai (vnd accept)" -X POST https://models.github.ai/inference/chat/completions \
+            -H "Authorization: Bearer $GITHUB_TOKEN" -H "Accept: application/vnd.github+json" -H "X-GitHub-Api-Version: 2022-11-28" -H "Content-Type: application/json" -d "$body"
+          probe "POST models.github.ai (json accept)" -X POST https://models.github.ai/inference/chat/completions \
+            -H "Authorization: Bearer $GITHUB_TOKEN" -H "Accept: application/json" -H "Content-Type: application/json" -d "$body"
+          probe "GET models.github.ai catalog" https://models.github.ai/catalog/models -H "Authorization: Bearer $GITHUB_TOKEN" -H "Accept: application/vnd.github+json"
+          probe "POST models.inference.ai.azure.com (legacy)" -X POST https://models.inference.ai.azure.com/chat/completions \
+            -H "Authorization: Bearer $GITHUB_TOKEN" -H "Content-Type: application/json" -d '{"model":"gpt-4o-mini","messages":[{"role":"user","content":"Reply with the word hi"}],"max_tokens":5}'
+
+      - name: Refresh from the real websites (not committed)
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          REFRESH_EXTRACTOR: ${{ vars.REFRESH_EXTRACTOR }}
+          GITHUB_MODELS_MODEL: ${{ vars.GITHUB_MODELS_MODEL }}
+          REFRESH_MAX_MODEL_CALLS: ${{ vars.REFRESH_MAX_MODEL_CALLS }}
+          REFRESH_CONTACT_URL: ${{ github.server_url }}/${{ github.repository }}
+          # Print each page's text into the log so extraction can be reviewed and tuned.
+          REFRESH_DUMP_TEXT: "1"
+        run: npm run refresh
+
+      - name: Report what would be published
+        if: always()
+        run: npm run refresh:report
+
+      - name: Check the result is valid
+        run: npm run validate
+
+      - name: Print the data files (for copying a reviewed result into the pull request)
+        run: |
+          for f in src/data/offers.json src/data/source-status.json scripts/refresh/state.json; do
+            echo "<<<FILE $f"; cat "$f"; echo ">>>FILE"
+          done
+
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: refresh-preview
+          path: |
+            src/data/offers.json
+            src/data/source-status.json
+            scripts/refresh/state.json
+          retention-days: 7

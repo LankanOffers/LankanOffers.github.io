@@ -84,7 +84,7 @@ export interface FetchedPage {
   body: string;
 }
 
-export async function politeFetch(input: string, accept = "text/html,application/xhtml+xml,application/json"): Promise<FetchedPage> {
+export async function politeFetch(input: string, accept = "text/html,application/xhtml+xml,application/xml,text/xml;q=0.9,application/json;q=0.8"): Promise<FetchedPage> {
   const url = new URL(input);
   if (url.protocol !== "https:") throw new Error(`Refusing non-https URL: ${input}`);
   if (!(await isAllowed(url))) throw new Error(`robots.txt disallows ${url.pathname} on ${url.host}`);

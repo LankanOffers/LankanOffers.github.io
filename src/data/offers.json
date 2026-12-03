@@ -1,2789 +1,9 @@
 [
   {
-    "id": "daraz-1111-mega-sale-2026",
-    "merchantId": "daraz",
-    "title": "Sample: 11.11 mega sale, up to 60% off selected items",
-    "description": "Example of a one-day 11.11 online sale with deep discounts on selected electronics, fashion and home items.",
-    "kind": "percent",
-    "discountPercent": 60,
-    "bankIds": [],
-    "merchantIds": [],
-    "channel": [
-      "online",
-      "app"
-    ],
-    "category": "electronics",
-    "validFrom": "2026-11-11",
-    "validUntil": "2026-11-11",
-    "sourceUrl": "https://www.daraz.lk",
-    "lastVerified": "2026-11-28",
-    "terms": "Illustrative example only, not real offer terms. Check the official page for the actual conditions, eligible cards and exclusions.",
-    "isSample": true
-  },
-  {
-    "id": "daraz-black-friday-2026",
-    "merchantId": "daraz",
-    "title": "Sample: Black Friday flash deals",
-    "description": "Example of time-limited Black Friday flash deals on selected products in the app.",
-    "kind": "percent",
-    "discountPercent": 50,
-    "bankIds": [],
-    "merchantIds": [],
-    "channel": [
-      "online",
-      "app"
-    ],
-    "category": "electronics",
-    "validFrom": "2026-11-27",
-    "validUntil": "2026-11-30",
-    "sourceUrl": "https://www.daraz.lk",
-    "lastVerified": "2026-11-28",
-    "terms": "Illustrative example only, not real offer terms. Check the official page for the actual conditions, eligible cards and exclusions.",
-    "isSample": true
-  },
-  {
-    "id": "daraz-christmas-free-delivery-2026",
-    "merchantId": "daraz",
-    "title": "Sample: Free delivery on Christmas gift orders",
-    "description": "Example: free standard delivery on eligible orders above a minimum spend during the Christmas season.",
-    "kind": "free_delivery",
-    "minSpendLKR": 2500,
-    "bankIds": [],
-    "merchantIds": [],
-    "channel": [
-      "online",
-      "app"
-    ],
-    "category": "gifts",
-    "validFrom": "2026-12-01",
-    "validUntil": "2026-12-25",
-    "sourceUrl": "https://www.daraz.lk",
-    "lastVerified": "2026-11-28",
-    "terms": "Illustrative example only, not real offer terms. Check the official page for the actual conditions, eligible cards and exclusions.",
-    "isSample": true,
-    "featured": true
-  },
-  {
-    "id": "daraz-hnb-card-12-12-2026",
-    "merchantId": "daraz",
-    "title": "Sample: 12.12 sale with extra off on HNB cards",
-    "description": "Example: extra percentage off for HNB credit card payments during the 12.12 online sale.",
-    "kind": "percent",
-    "discountPercent": 15,
-    "minSpendLKR": 10000,
-    "maxDiscountLKR": 5000,
-    "bankIds": [
-      "hnb"
-    ],
-    "merchantIds": [],
-    "cardTypes": [
-      "credit"
-    ],
-    "channel": [
-      "online",
-      "app"
-    ],
-    "category": "electronics",
-    "validFrom": "2026-12-12",
-    "validUntil": "2026-12-12",
-    "sourceUrl": "https://www.daraz.lk",
-    "lastVerified": "2026-11-28",
-    "terms": "Illustrative example only, not real offer terms. Check the official page for the actual conditions, eligible cards and exclusions.",
-    "isSample": true
-  },
-  {
-    "id": "daraz-cashback-wallet-2026-12",
-    "merchantId": "daraz",
-    "title": "Sample: Cashback to wallet on first app order",
-    "description": "Example: a percentage of your first app order returned as wallet credit, up to a cap.",
-    "kind": "cashback",
-    "discountPercent": 10,
-    "maxDiscountLKR": 1000,
-    "bankIds": [],
-    "merchantIds": [],
-    "channel": [
-      "app"
-    ],
-    "category": "electronics",
-    "validFrom": "2026-11-15",
-    "validUntil": "2027-01-31",
-    "sourceUrl": "https://www.daraz.lk",
-    "lastVerified": "2026-11-28",
-    "terms": "Illustrative example only, not real offer terms. Check the official page for the actual conditions, eligible cards and exclusions.",
-    "isSample": true
-  },
-  {
-    "id": "abans-emi-phones-2026-12",
-    "merchantId": "abans",
-    "title": "Sample: 0% EMI on smartphones, up to 12 months",
-    "description": "Example: 0% instalment plans on selected smartphones with participating credit cards.",
-    "kind": "emi",
-    "emiMonths": 12,
-    "minSpendLKR": 30000,
-    "bankIds": [
-      "boc",
-      "peoples-bank",
-      "seylan"
-    ],
-    "merchantIds": [],
-    "cardTypes": [
-      "credit"
-    ],
-    "channel": [
-      "in_store",
-      "online"
-    ],
-    "category": "electronics",
-    "validFrom": "2026-11-15",
-    "validUntil": "2027-01-31",
-    "sourceUrl": "https://buyabans.com",
-    "lastVerified": "2026-11-28",
-    "terms": "Illustrative example only, not real offer terms. Check the official page for the actual conditions, eligible cards and exclusions.",
-    "isSample": true
-  },
-  {
-    "id": "abans-black-friday-2026",
-    "merchantId": "abans",
-    "title": "Sample: Black Friday online deals",
-    "description": "Example of Black Friday discounts on selected appliances bought online.",
-    "kind": "percent",
-    "discountPercent": 25,
-    "bankIds": [],
-    "merchantIds": [],
-    "channel": [
-      "online"
-    ],
-    "category": "appliances",
-    "validFrom": "2026-11-27",
-    "validUntil": "2026-11-29",
-    "sourceUrl": "https://buyabans.com",
-    "lastVerified": "2026-11-27",
-    "terms": "Illustrative example only, not real offer terms. Check the official page for the actual conditions, eligible cards and exclusions.",
-    "isSample": true
-  },
-  {
-    "id": "abans-ac-free-installation-2026",
-    "merchantId": "abans",
-    "title": "Sample: Free installation on air conditioners",
-    "description": "Example: standard installation included with selected air conditioner purchases.",
-    "kind": "other",
-    "bankIds": [],
-    "merchantIds": [],
-    "channel": [
-      "in_store",
-      "online"
-    ],
-    "category": "appliances",
-    "validFrom": "2026-11-15",
-    "validUntil": "2027-03-31",
-    "sourceUrl": "https://buyabans.com",
-    "lastVerified": "2026-11-28",
-    "terms": "Illustrative example only, not real offer terms. Check the official page for the actual conditions, eligible cards and exclusions.",
-    "isSample": true
-  },
-  {
-    "id": "abans-flat-laptop-2026-12",
-    "merchantId": "abans",
-    "title": "Sample: LKR 10,000 off selected laptops",
-    "description": "Example: flat discount on selected laptop models while stocks last.",
-    "kind": "flat",
-    "discountAmountLKR": 10000,
-    "bankIds": [],
-    "merchantIds": [],
-    "channel": [
-      "in_store",
-      "online"
-    ],
-    "category": "electronics",
-    "validFrom": "2026-11-15",
-    "validUntil": "2026-12-08",
-    "sourceUrl": "https://buyabans.com",
-    "lastVerified": "2026-11-10",
-    "terms": "Illustrative example only, not real offer terms. Check the official page for the actual conditions, eligible cards and exclusions.",
-    "isSample": true
-  },
-  {
-    "id": "softlogic-emi-36-2026",
-    "merchantId": "softlogic",
-    "title": "Sample: 0% instalments up to 36 months",
-    "description": "Example: long-term 0% instalment plans on selected big-ticket electronics with participating cards.",
-    "kind": "emi",
-    "emiMonths": 36,
-    "minSpendLKR": 100000,
-    "bankIds": [
-      "combank",
-      "dfcc",
-      "ntb"
-    ],
-    "merchantIds": [],
-    "cardTypes": [
-      "credit"
-    ],
-    "channel": [
-      "in_store",
-      "online"
-    ],
-    "category": "electronics",
-    "validFrom": "2026-11-15",
-    "validUntil": "2027-03-31",
-    "sourceUrl": "https://www.softlogic.lk",
-    "lastVerified": "2026-11-28",
-    "terms": "Illustrative example only, not real offer terms. Check the official page for the actual conditions, eligible cards and exclusions.",
-    "isSample": true
-  },
-  {
-    "id": "softlogic-christmas-2026",
-    "merchantId": "softlogic",
-    "title": "Sample: Christmas gifts on electronics purchases",
-    "description": "Example: free accessory with selected phones, tablets and audio products over the season.",
-    "kind": "bundle",
-    "bankIds": [],
-    "merchantIds": [],
-    "channel": [
-      "in_store",
-      "online"
-    ],
-    "category": "electronics",
-    "validFrom": "2026-11-15",
-    "validUntil": "2026-12-26",
-    "sourceUrl": "https://www.softlogic.lk",
-    "lastVerified": "2026-11-28",
-    "terms": "Illustrative example only, not real offer terms. Check the official page for the actual conditions, eligible cards and exclusions.",
-    "isSample": true
-  },
-  {
-    "id": "softlogic-percent-audio-2026",
-    "merchantId": "softlogic",
-    "title": "Sample: 15% off audio and headphones",
-    "description": "Example: percentage discount on selected speakers and headphones.",
-    "kind": "percent",
-    "discountPercent": 15,
-    "bankIds": [],
-    "merchantIds": [],
-    "channel": [
-      "in_store",
-      "online"
-    ],
-    "category": "electronics",
-    "validFrom": "2026-11-15",
-    "validUntil": "2026-12-15",
-    "sourceUrl": "https://www.softlogic.lk",
-    "lastVerified": "2026-11-28",
-    "terms": "Illustrative example only, not real offer terms. Check the official page for the actual conditions, eligible cards and exclusions.",
-    "isSample": true
-  },
-  {
-    "id": "odel-christmas-fashion-2026",
-    "merchantId": "odel",
-    "title": "Sample: Christmas fashion sale, up to 40% off",
-    "description": "Example of a seasonal clothing and accessories sale across stores and online.",
-    "kind": "percent",
-    "discountPercent": 40,
-    "bankIds": [],
-    "merchantIds": [],
-    "channel": [
-      "in_store",
-      "online"
-    ],
-    "category": "fashion",
-    "validFrom": "2026-11-15",
-    "validUntil": "2026-12-31",
-    "sourceUrl": "https://www.odel.lk",
-    "lastVerified": "2026-11-28",
-    "terms": "Illustrative example only, not real offer terms. Check the official page for the actual conditions, eligible cards and exclusions.",
-    "isSample": true,
-    "featured": true
-  },
-  {
-    "id": "odel-ntb-amex-2026-12",
-    "merchantId": "odel",
-    "title": "Sample: 20% off on Nations Trust American Express cards",
-    "description": "Example: card discount on fashion purchases on selected days.",
-    "kind": "percent",
-    "discountPercent": 20,
-    "bankIds": [
-      "ntb"
-    ],
-    "merchantIds": [],
-    "cardTypes": [
-      "credit"
-    ],
-    "days": [
-      "fri",
-      "sat",
-      "sun"
-    ],
-    "channel": [
-      "in_store",
-      "online"
-    ],
-    "category": "fashion",
-    "validFrom": "2026-11-15",
-    "validUntil": "2027-01-31",
-    "sourceUrl": "https://www.odel.lk",
-    "lastVerified": "2026-11-28",
-    "terms": "Illustrative example only, not real offer terms. Check the official page for the actual conditions, eligible cards and exclusions.",
-    "isSample": true
-  },
-  {
-    "id": "odel-buy2get1-2026-12",
-    "merchantId": "odel",
-    "title": "Sample: Buy 2 get 1 free on basics",
-    "description": "Example: buy any two eligible basic tees or socks and get a third free.",
-    "kind": "bogo",
-    "bankIds": [],
-    "merchantIds": [],
-    "channel": [
-      "in_store"
-    ],
-    "category": "fashion",
-    "validFrom": "2026-11-15",
-    "validUntil": "2026-12-20",
-    "sourceUrl": "https://www.odel.lk",
-    "lastVerified": "2026-11-28",
-    "terms": "Illustrative example only, not real offer terms. Check the official page for the actual conditions, eligible cards and exclusions.",
-    "isSample": true
-  },
-  {
-    "id": "odel-vesak-2027",
-    "merchantId": "odel",
-    "title": "Sample: Vesak season home décor offer",
-    "description": "Example of a seasonal discount on lanterns and home décor around Vesak.",
-    "kind": "percent",
-    "discountPercent": 10,
-    "bankIds": [],
-    "merchantIds": [],
-    "channel": [
-      "in_store",
-      "online"
-    ],
-    "category": "home",
-    "validFrom": "2027-05-10",
-    "validUntil": "2027-05-25",
-    "sourceUrl": "https://www.odel.lk",
-    "lastVerified": "2026-11-28",
-    "terms": "Illustrative example only, not real offer terms. Check the official page for the actual conditions, eligible cards and exclusions.",
-    "isSample": true
-  },
-  {
-    "id": "kapruka-christmas-cakes-2026",
-    "merchantId": "kapruka",
-    "title": "Sample: Christmas cake delivery islandwide",
-    "description": "Example: discounted Christmas cakes with delivery included on selected items.",
-    "kind": "free_delivery",
-    "bankIds": [],
-    "merchantIds": [],
-    "channel": [
-      "online"
-    ],
-    "category": "gifts",
-    "validFrom": "2026-11-15",
-    "validUntil": "2026-12-24",
-    "sourceUrl": "https://www.kapruka.com",
-    "lastVerified": "2026-11-28",
-    "terms": "Illustrative example only, not real offer terms. Check the official page for the actual conditions, eligible cards and exclusions.",
-    "isSample": true,
-    "featured": true
-  },
-  {
-    "id": "kapruka-flat-gifts-2026-12",
-    "merchantId": "kapruka",
-    "title": "Sample: LKR 500 off gift orders above LKR 7,500",
-    "description": "Example: flat discount on gift hampers and flowers above a minimum order value.",
-    "kind": "flat",
-    "discountAmountLKR": 500,
-    "minSpendLKR": 7500,
-    "bankIds": [],
-    "merchantIds": [],
-    "channel": [
-      "online"
-    ],
-    "category": "gifts",
-    "validFrom": "2026-11-15",
-    "validUntil": "2026-12-31",
-    "sourceUrl": "https://www.kapruka.com",
-    "lastVerified": "2026-11-28",
-    "terms": "Illustrative example only, not real offer terms. Check the official page for the actual conditions, eligible cards and exclusions.",
-    "isSample": true
-  },
-  {
-    "id": "kapruka-sampath-card-2026",
-    "merchantId": "kapruka",
-    "title": "Sample: 10% off with Sampath cards",
-    "description": "Example: card discount on online gift orders, up to a maximum discount per transaction.",
-    "kind": "percent",
-    "discountPercent": 10,
-    "maxDiscountLKR": 3000,
-    "bankIds": [
-      "sampath"
-    ],
-    "merchantIds": [],
-    "cardTypes": [
-      "credit",
-      "debit"
-    ],
-    "channel": [
-      "online"
-    ],
-    "category": "gifts",
-    "validFrom": "2026-11-15",
-    "validUntil": "2027-01-31",
-    "sourceUrl": "https://www.kapruka.com",
-    "lastVerified": "2026-11-28",
-    "terms": "Illustrative example only, not real offer terms. Check the official page for the actual conditions, eligible cards and exclusions.",
-    "isSample": true
-  },
-  {
-    "id": "kapruka-groceries-weekend-2026",
-    "merchantId": "kapruka",
-    "title": "Sample: Weekend grocery delivery deal",
-    "description": "Example: free delivery on grocery orders placed on weekends.",
-    "kind": "free_delivery",
-    "minSpendLKR": 5000,
-    "bankIds": [],
-    "merchantIds": [],
-    "days": [
-      "sat",
-      "sun"
-    ],
-    "channel": [
-      "online"
-    ],
-    "category": "groceries",
-    "validFrom": "2026-11-15",
-    "validUntil": "2027-02-28",
-    "sourceUrl": "https://www.kapruka.com",
-    "lastVerified": "2026-11-12",
-    "terms": "Illustrative example only, not real offer terms. Check the official page for the actual conditions, eligible cards and exclusions.",
-    "isSample": true
-  },
-  {
-    "id": "mydeal-daily-deals-2026-12",
-    "merchantId": "mydeal",
-    "title": "Sample: Daily deals, up to 50% off",
-    "description": "Example of rotating daily discounts on gadgets and home items.",
-    "kind": "percent",
-    "discountPercent": 50,
-    "bankIds": [],
-    "merchantIds": [],
-    "channel": [
-      "online"
-    ],
-    "category": "home",
-    "validFrom": "2026-11-15",
-    "validUntil": null,
-    "sourceUrl": "https://www.mydeal.lk",
-    "lastVerified": "2026-11-28",
-    "terms": "Illustrative example only, not real offer terms. Check the official page for the actual conditions, eligible cards and exclusions.",
-    "isSample": true
-  },
-  {
-    "id": "mydeal-flat-first-order-2026",
-    "merchantId": "mydeal",
-    "title": "Sample: LKR 300 off your first order",
-    "description": "Example: welcome discount for new customers above a minimum spend.",
-    "kind": "flat",
-    "discountAmountLKR": 300,
-    "minSpendLKR": 3000,
-    "bankIds": [],
-    "merchantIds": [],
-    "channel": [
-      "online"
-    ],
-    "category": "electronics",
-    "validFrom": null,
-    "validUntil": null,
-    "sourceUrl": "https://www.mydeal.lk",
-    "lastVerified": "2026-11-28",
-    "terms": "Illustrative example only, not real offer terms. Check the official page for the actual conditions, eligible cards and exclusions.",
-    "isSample": true
-  },
-  {
-    "id": "mydeal-1111-2026",
-    "merchantId": "mydeal",
-    "title": "Sample: 11.11 storewide discount",
-    "description": "Example of a one-day 11.11 storewide sale.",
-    "kind": "percent",
-    "discountPercent": 11,
-    "bankIds": [],
-    "merchantIds": [],
-    "channel": [
-      "online"
-    ],
-    "category": "electronics",
-    "validFrom": "2026-11-11",
-    "validUntil": "2026-11-11",
-    "sourceUrl": "https://www.mydeal.lk",
-    "lastVerified": "2026-11-11",
-    "terms": "Illustrative example only, not real offer terms. Check the official page for the actual conditions, eligible cards and exclusions.",
-    "isSample": true
-  },
-  {
-    "id": "lassana-christmas-flowers-2026",
-    "merchantId": "lassana",
-    "title": "Sample: Christmas flowers and hampers, free delivery in Colombo",
-    "description": "Example: free delivery within Colombo city limits for Christmas orders.",
-    "kind": "free_delivery",
-    "bankIds": [],
-    "merchantIds": [],
-    "channel": [
-      "online"
-    ],
-    "category": "flowers",
-    "validFrom": "2026-11-15",
-    "validUntil": "2026-12-25",
-    "sourceUrl": "https://www.lassana.com",
-    "lastVerified": "2026-11-28",
-    "terms": "Illustrative example only, not real offer terms. Check the official page for the actual conditions, eligible cards and exclusions.",
-    "isSample": true
-  },
-  {
-    "id": "lassana-combank-2026-12",
-    "merchantId": "lassana",
-    "title": "Sample: 15% off with Commercial Bank cards",
-    "description": "Example: card discount on flowers and gifts ordered online.",
-    "kind": "percent",
-    "discountPercent": 15,
-    "maxDiscountLKR": 2500,
-    "bankIds": [
-      "combank"
-    ],
-    "merchantIds": [],
-    "cardTypes": [
-      "credit"
-    ],
-    "channel": [
-      "online"
-    ],
-    "category": "gifts",
-    "validFrom": "2026-11-15",
-    "validUntil": "2027-01-15",
-    "sourceUrl": "https://www.lassana.com",
-    "lastVerified": "2026-11-28",
-    "terms": "Illustrative example only, not real offer terms. Check the official page for the actual conditions, eligible cards and exclusions.",
-    "isSample": true
-  },
-  {
-    "id": "lassana-new-year-2027",
-    "merchantId": "lassana",
-    "title": "Sample: New Year cake bundle",
-    "description": "Example of a cake and flowers bundle at a reduced price for the New Year.",
-    "kind": "bundle",
-    "bankIds": [],
-    "merchantIds": [],
-    "channel": [
-      "online"
-    ],
-    "category": "gifts",
-    "validFrom": "2026-12-26",
-    "validUntil": "2027-01-02",
-    "sourceUrl": "https://www.lassana.com",
-    "lastVerified": "2026-11-28",
-    "terms": "Illustrative example only, not real offer terms. Check the official page for the actual conditions, eligible cards and exclusions.",
-    "isSample": true
-  },
-  {
-    "id": "keells-sampath-weekend-2026-12",
-    "merchantId": "keells",
-    "title": "Sample: Weekend grocery savings with Sampath cards",
-    "description": "Example: percentage off weekend grocery bills paid with Sampath credit cards, up to a cap.",
-    "kind": "percent",
-    "discountPercent": 15,
-    "minSpendLKR": 5000,
-    "maxDiscountLKR": 2500,
-    "bankIds": [
-      "sampath"
-    ],
-    "merchantIds": [],
-    "cardTypes": [
-      "credit"
-    ],
-    "days": [
-      "sat",
-      "sun"
-    ],
-    "channel": [
-      "in_store",
-      "online"
-    ],
-    "category": "groceries",
-    "validFrom": "2026-11-15",
-    "validUntil": "2027-01-31",
-    "sourceUrl": "https://www.keellssuper.com",
-    "lastVerified": "2026-11-28",
-    "terms": "Illustrative example only, not real offer terms. Check the official page for the actual conditions, eligible cards and exclusions.",
-    "isSample": true,
-    "featured": true
-  },
-  {
-    "id": "keells-nexus-cashback-2026",
-    "merchantId": "keells",
-    "title": "Sample: Loyalty points boost on fresh produce",
-    "description": "Example: extra loyalty points on fresh fruit and vegetables.",
-    "kind": "cashback",
-    "discountPercent": 5,
-    "bankIds": [],
-    "merchantIds": [],
-    "channel": [
-      "in_store",
-      "online"
-    ],
-    "category": "groceries",
-    "validFrom": "2026-11-15",
-    "validUntil": "2026-12-31",
-    "sourceUrl": "https://www.keellssuper.com",
-    "lastVerified": "2026-11-28",
-    "terms": "Illustrative example only, not real offer terms. Check the official page for the actual conditions, eligible cards and exclusions.",
-    "isSample": true
-  },
-  {
-    "id": "keells-online-free-delivery-2026",
-    "merchantId": "keells",
-    "title": "Sample: Free delivery on online orders above LKR 6,000",
-    "description": "Example: free home delivery on online grocery orders above a minimum spend.",
-    "kind": "free_delivery",
-    "minSpendLKR": 6000,
-    "bankIds": [],
-    "merchantIds": [],
-    "channel": [
-      "online",
-      "app"
-    ],
-    "category": "groceries",
-    "validFrom": "2026-11-15",
-    "validUntil": "2027-02-28",
-    "sourceUrl": "https://www.keellssuper.com",
-    "lastVerified": "2026-11-28",
-    "terms": "Illustrative example only, not real offer terms. Check the official page for the actual conditions, eligible cards and exclusions.",
-    "isSample": true
-  },
-  {
-    "id": "keells-christmas-bundle-2026",
-    "merchantId": "keells",
-    "title": "Sample: Christmas baking bundle",
-    "description": "Example: bundle of baking essentials at a reduced combined price.",
-    "kind": "bundle",
-    "bankIds": [],
-    "merchantIds": [],
-    "channel": [
-      "in_store",
-      "online"
-    ],
-    "category": "groceries",
-    "validFrom": "2026-11-15",
-    "validUntil": "2026-12-25",
-    "sourceUrl": "https://www.keellssuper.com",
-    "lastVerified": "2026-11-28",
-    "terms": "Illustrative example only, not real offer terms. Check the official page for the actual conditions, eligible cards and exclusions.",
-    "isSample": true
-  },
-  {
-    "id": "cargills-food-city-combank-wednesday-2026",
-    "merchantId": "cargills-food-city",
-    "title": "Sample: Wednesday savings with Commercial Bank cards",
-    "description": "Example: mid-week grocery discount with Commercial Bank credit and debit cards.",
-    "kind": "percent",
-    "discountPercent": 10,
-    "minSpendLKR": 4000,
-    "maxDiscountLKR": 2000,
-    "bankIds": [
-      "combank"
-    ],
-    "merchantIds": [],
-    "cardTypes": [
-      "credit",
-      "debit"
-    ],
-    "days": [
-      "wed"
-    ],
-    "channel": [
-      "in_store",
-      "online"
-    ],
-    "category": "groceries",
-    "validFrom": "2026-11-15",
-    "validUntil": "2027-01-31",
-    "sourceUrl": "https://www.cargillsonline.com",
-    "lastVerified": "2026-11-28",
-    "terms": "Illustrative example only, not real offer terms. Check the official page for the actual conditions, eligible cards and exclusions.",
-    "isSample": true
-  },
-  {
-    "id": "cargills-food-city-cargills-bank-2026",
-    "merchantId": "cargills-food-city",
-    "title": "Sample: Extra savings with Cargills Bank cards",
-    "description": "Example: card discount on grocery bills at outlets and online.",
-    "kind": "percent",
-    "discountPercent": 12,
-    "maxDiscountLKR": 3000,
-    "bankIds": [
-      "cargills-bank"
-    ],
-    "merchantIds": [],
-    "cardTypes": [
-      "credit",
-      "debit"
-    ],
-    "channel": [
-      "in_store",
-      "online"
-    ],
-    "category": "groceries",
-    "validFrom": "2026-11-15",
-    "validUntil": "2027-03-31",
-    "sourceUrl": "https://www.cargillsonline.com",
-    "lastVerified": "2026-11-28",
-    "terms": "Illustrative example only, not real offer terms. Check the official page for the actual conditions, eligible cards and exclusions.",
-    "isSample": true
-  },
-  {
-    "id": "cargills-food-city-bogo-snacks-2026-12",
-    "merchantId": "cargills-food-city",
-    "title": "Sample: Buy 1 get 1 on selected snacks",
-    "description": "Example: buy one, get one free on selected snack brands while stocks last.",
-    "kind": "bogo",
-    "bankIds": [],
-    "merchantIds": [],
-    "channel": [
-      "in_store",
-      "online"
-    ],
-    "category": "groceries",
-    "validFrom": "2026-11-15",
-    "validUntil": "2026-12-07",
-    "sourceUrl": "https://www.cargillsonline.com",
-    "lastVerified": "2026-11-28",
-    "terms": "Illustrative example only, not real offer terms. Check the official page for the actual conditions, eligible cards and exclusions.",
-    "isSample": true
-  },
-  {
-    "id": "cargills-food-city-online-flat-2026",
-    "merchantId": "cargills-food-city",
-    "title": "Sample: LKR 750 off first online order",
-    "description": "Example: welcome discount on the first online grocery order above a minimum spend.",
-    "kind": "flat",
-    "discountAmountLKR": 750,
-    "minSpendLKR": 7500,
-    "bankIds": [],
-    "merchantIds": [],
-    "channel": [
-      "online"
-    ],
-    "category": "groceries",
-    "validFrom": null,
-    "validUntil": null,
-    "sourceUrl": "https://www.cargillsonline.com",
-    "lastVerified": "2026-11-05",
-    "terms": "Illustrative example only, not real offer terms. Check the official page for the actual conditions, eligible cards and exclusions.",
-    "isSample": true
-  },
-  {
-    "id": "glomark-hnb-friday-2026",
-    "merchantId": "glomark",
-    "title": "Sample: Friday grocery offer with HNB cards",
-    "description": "Example: Friday-only discount on groceries with HNB credit cards.",
-    "kind": "percent",
-    "discountPercent": 15,
-    "minSpendLKR": 5000,
-    "maxDiscountLKR": 3000,
-    "bankIds": [
-      "hnb"
-    ],
-    "merchantIds": [],
-    "cardTypes": [
-      "credit"
-    ],
-    "days": [
-      "fri"
-    ],
-    "channel": [
-      "in_store",
-      "online"
-    ],
-    "category": "groceries",
-    "validFrom": "2026-11-15",
-    "validUntil": "2027-01-31",
-    "sourceUrl": "https://glomark.lk",
-    "lastVerified": "2026-11-28",
-    "terms": "Illustrative example only, not real offer terms. Check the official page for the actual conditions, eligible cards and exclusions.",
-    "isSample": true
-  },
-  {
-    "id": "glomark-fresh-tuesday-2026",
-    "merchantId": "glomark",
-    "title": "Sample: Fresh Tuesday, 20% off fruit and veg",
-    "description": "Example: weekly fresh produce discount.",
-    "kind": "percent",
-    "discountPercent": 20,
-    "bankIds": [],
-    "merchantIds": [],
-    "days": [
-      "tue"
-    ],
-    "channel": [
-      "in_store",
-      "online"
-    ],
-    "category": "groceries",
-    "validFrom": "2026-11-15",
-    "validUntil": "2027-03-31",
-    "sourceUrl": "https://glomark.lk",
-    "lastVerified": "2026-11-28",
-    "terms": "Illustrative example only, not real offer terms. Check the official page for the actual conditions, eligible cards and exclusions.",
-    "isSample": true
-  },
-  {
-    "id": "glomark-christmas-hamper-2026",
-    "merchantId": "glomark",
-    "title": "Sample: Christmas hamper deals",
-    "description": "Example: ready-made Christmas hampers at a reduced price.",
-    "kind": "bundle",
-    "bankIds": [],
-    "merchantIds": [],
-    "channel": [
-      "in_store",
-      "online"
-    ],
-    "category": "gifts",
-    "validFrom": "2026-11-15",
-    "validUntil": "2026-12-24",
-    "sourceUrl": "https://glomark.lk",
-    "lastVerified": "2026-11-28",
-    "terms": "Illustrative example only, not real offer terms. Check the official page for the actual conditions, eligible cards and exclusions.",
-    "isSample": true
-  },
-  {
-    "id": "arpico-dfcc-weekend-2026",
-    "merchantId": "arpico",
-    "title": "Sample: Weekend shopping with DFCC cards",
-    "description": "Example: weekend discount on groceries and household items with DFCC cards.",
-    "kind": "percent",
-    "discountPercent": 10,
-    "maxDiscountLKR": 2500,
-    "bankIds": [
-      "dfcc"
-    ],
-    "merchantIds": [],
-    "cardTypes": [
-      "credit",
-      "debit"
-    ],
-    "days": [
-      "sat",
-      "sun"
-    ],
-    "channel": [
-      "in_store",
-      "online"
-    ],
-    "category": "groceries",
-    "validFrom": "2026-11-15",
-    "validUntil": "2027-01-31",
-    "sourceUrl": "https://www.arpicosupercentre.com",
-    "lastVerified": "2026-11-28",
-    "terms": "Illustrative example only, not real offer terms. Check the official page for the actual conditions, eligible cards and exclusions.",
-    "isSample": true
-  },
-  {
-    "id": "arpico-home-flat-2026",
-    "merchantId": "arpico",
-    "title": "Sample: LKR 1,000 off household items above LKR 10,000",
-    "description": "Example: flat discount on home and kitchen items above a minimum bill.",
-    "kind": "flat",
-    "discountAmountLKR": 1000,
-    "minSpendLKR": 10000,
-    "bankIds": [],
-    "merchantIds": [],
-    "channel": [
-      "in_store",
-      "online"
-    ],
-    "category": "home",
-    "validFrom": "2026-11-15",
-    "validUntil": "2026-12-31",
-    "sourceUrl": "https://www.arpicosupercentre.com",
-    "lastVerified": "2026-11-28",
-    "terms": "Illustrative example only, not real offer terms. Check the official page for the actual conditions, eligible cards and exclusions.",
-    "isSample": true
-  },
-  {
-    "id": "arpico-black-friday-2026",
-    "merchantId": "arpico",
-    "title": "Sample: Black Friday household sale",
-    "description": "Example of a weekend Black Friday sale on household goods.",
-    "kind": "percent",
-    "discountPercent": 30,
-    "bankIds": [],
-    "merchantIds": [],
-    "channel": [
-      "in_store",
-      "online"
-    ],
-    "category": "home",
-    "validFrom": "2026-11-27",
-    "validUntil": "2026-11-30",
-    "sourceUrl": "https://www.arpicosupercentre.com",
-    "lastVerified": "2026-11-28",
-    "terms": "Illustrative example only, not real offer terms. Check the official page for the actual conditions, eligible cards and exclusions.",
-    "isSample": true
-  },
-  {
-    "id": "arpico-avurudu-2027",
-    "merchantId": "arpico",
-    "title": "Sample: Avurudu essentials bundle",
-    "description": "Example: New Year essentials (rice, oil, sugar, kavum ingredients) bundled at a lower price.",
-    "kind": "bundle",
-    "bankIds": [],
-    "merchantIds": [],
-    "channel": [
-      "in_store",
-      "online"
-    ],
-    "category": "groceries",
-    "validFrom": "2027-04-01",
-    "validUntil": "2027-04-16",
-    "sourceUrl": "https://www.arpicosupercentre.com",
-    "lastVerified": "2026-11-28",
-    "terms": "Illustrative example only, not real offer terms. Check the official page for the actual conditions, eligible cards and exclusions.",
-    "isSample": true
-  },
-  {
-    "id": "laugfs-supermarket-peoples-bank-2026",
-    "merchantId": "laugfs-supermarket",
-    "title": "Sample: Grocery savings with People's Bank cards",
-    "description": "Example: card discount on groceries on selected days.",
-    "kind": "percent",
-    "discountPercent": 10,
-    "maxDiscountLKR": 2000,
-    "bankIds": [
-      "peoples-bank"
-    ],
-    "merchantIds": [],
-    "cardTypes": [
-      "credit"
-    ],
-    "days": [
-      "mon",
-      "thu"
-    ],
-    "channel": [
-      "in_store",
-      "online"
-    ],
-    "category": "groceries",
-    "validFrom": "2026-11-15",
-    "validUntil": "2027-02-28",
-    "sourceUrl": "https://www.laugfs.lk",
-    "lastVerified": "2026-11-28",
-    "terms": "Illustrative example only, not real offer terms. Check the official page for the actual conditions, eligible cards and exclusions.",
-    "isSample": true
-  },
-  {
-    "id": "laugfs-supermarket-cashback-2026",
-    "merchantId": "laugfs-supermarket",
-    "title": "Sample: 5% cashback as loyalty points",
-    "description": "Example: points worth 5% of your bill on selected product ranges.",
-    "kind": "cashback",
-    "discountPercent": 5,
-    "bankIds": [],
-    "merchantIds": [],
-    "channel": [
-      "in_store",
-      "online"
-    ],
-    "category": "groceries",
-    "validFrom": "2026-11-15",
-    "validUntil": "2026-12-31",
-    "sourceUrl": "https://www.laugfs.lk",
-    "lastVerified": "2026-11-14",
-    "terms": "Illustrative example only, not real offer terms. Check the official page for the actual conditions, eligible cards and exclusions.",
-    "isSample": true
-  },
-  {
-    "id": "laugfs-supermarket-bogo-dairy-2026",
-    "merchantId": "laugfs-supermarket",
-    "title": "Sample: Buy 2 get 1 on selected dairy",
-    "description": "Example: multi-buy offer on yoghurt and milk drinks.",
-    "kind": "bogo",
-    "bankIds": [],
-    "merchantIds": [],
-    "channel": [
-      "in_store",
-      "online"
-    ],
-    "category": "groceries",
-    "validFrom": "2026-11-15",
-    "validUntil": "2026-12-05",
-    "sourceUrl": "https://www.laugfs.lk",
-    "lastVerified": "2026-11-28",
-    "terms": "Illustrative example only, not real offer terms. Check the official page for the actual conditions, eligible cards and exclusions.",
-    "isSample": true
-  },
-  {
-    "id": "pickme-food-free-delivery-2026-12",
-    "merchantId": "pickme-food",
-    "title": "Sample: Free delivery on orders above LKR 2,000",
-    "description": "Example: delivery fee waived on orders above a minimum value from selected restaurants.",
-    "kind": "free_delivery",
-    "minSpendLKR": 2000,
-    "bankIds": [],
-    "merchantIds": [],
-    "channel": [
-      "app"
-    ],
-    "category": "food",
-    "validFrom": "2026-11-15",
-    "validUntil": "2026-12-31",
-    "sourceUrl": "https://pickme.lk",
-    "lastVerified": "2026-11-28",
-    "terms": "Illustrative example only, not real offer terms. Check the official page for the actual conditions, eligible cards and exclusions.",
-    "isSample": true,
-    "featured": true
-  },
-  {
-    "id": "pickme-food-ntb-friday-2026",
-    "merchantId": "pickme-food",
-    "title": "Sample: 20% off Friday orders with Nations Trust cards",
-    "description": "Example: Friday food delivery discount with Nations Trust Bank credit cards.",
-    "kind": "percent",
-    "discountPercent": 20,
-    "maxDiscountLKR": 1000,
-    "bankIds": [
-      "ntb"
-    ],
-    "merchantIds": [],
-    "cardTypes": [
-      "credit"
-    ],
-    "days": [
-      "fri"
-    ],
-    "channel": [
-      "app"
-    ],
-    "category": "food",
-    "validFrom": "2026-11-15",
-    "validUntil": "2027-01-31",
-    "sourceUrl": "https://pickme.lk",
-    "lastVerified": "2026-11-28",
-    "terms": "Illustrative example only, not real offer terms. Check the official page for the actual conditions, eligible cards and exclusions.",
-    "isSample": true
-  },
-  {
-    "id": "pickme-food-new-user-2026",
-    "merchantId": "pickme-food",
-    "title": "Sample: LKR 400 off your first food order",
-    "description": "Example: new user discount on the first food delivery order.",
-    "kind": "flat",
-    "discountAmountLKR": 400,
-    "minSpendLKR": 1500,
-    "bankIds": [],
-    "merchantIds": [],
-    "channel": [
-      "app"
-    ],
-    "category": "food",
-    "validFrom": null,
-    "validUntil": null,
-    "sourceUrl": "https://pickme.lk",
-    "lastVerified": "2026-11-28",
-    "terms": "Illustrative example only, not real offer terms. Check the official page for the actual conditions, eligible cards and exclusions.",
-    "isSample": true
-  },
-  {
-    "id": "pickme-food-seylan-weekend-2026",
-    "merchantId": "pickme-food",
-    "title": "Sample: Weekend food deals with Seylan cards",
-    "description": "Example: weekend percentage off with Seylan credit cards.",
-    "kind": "percent",
-    "discountPercent": 15,
-    "maxDiscountLKR": 750,
-    "bankIds": [
-      "seylan"
-    ],
-    "merchantIds": [],
-    "cardTypes": [
-      "credit"
-    ],
-    "days": [
-      "sat",
-      "sun"
-    ],
-    "channel": [
-      "app"
-    ],
-    "category": "food",
-    "validFrom": "2026-11-15",
-    "validUntil": "2026-12-06",
-    "sourceUrl": "https://pickme.lk",
-    "lastVerified": "2026-11-28",
-    "terms": "Illustrative example only, not real offer terms. Check the official page for the actual conditions, eligible cards and exclusions.",
-    "isSample": true
-  },
-  {
-    "id": "uber-eats-free-delivery-2026",
-    "merchantId": "uber-eats",
-    "title": "Sample: Free delivery on selected restaurants",
-    "description": "Example: no delivery fee from restaurants marked in the app.",
-    "kind": "free_delivery",
-    "bankIds": [],
-    "merchantIds": [],
-    "channel": [
-      "app"
-    ],
-    "category": "food",
-    "validFrom": "2026-11-15",
-    "validUntil": "2027-01-15",
-    "sourceUrl": "https://www.ubereats.com",
-    "lastVerified": "2026-11-28",
-    "terms": "Illustrative example only, not real offer terms. Check the official page for the actual conditions, eligible cards and exclusions.",
-    "isSample": true
-  },
-  {
-    "id": "uber-eats-boc-card-2026",
-    "merchantId": "uber-eats",
-    "title": "Sample: 15% off with Bank of Ceylon cards",
-    "description": "Example: card discount on food delivery orders, up to a cap per order.",
-    "kind": "percent",
-    "discountPercent": 15,
-    "maxDiscountLKR": 800,
-    "bankIds": [
-      "boc"
-    ],
-    "merchantIds": [],
-    "cardTypes": [
-      "credit",
-      "debit"
-    ],
-    "channel": [
-      "app"
-    ],
-    "category": "food",
-    "validFrom": "2026-11-15",
-    "validUntil": "2026-12-31",
-    "sourceUrl": "https://www.ubereats.com",
-    "lastVerified": "2026-11-28",
-    "terms": "Illustrative example only, not real offer terms. Check the official page for the actual conditions, eligible cards and exclusions.",
-    "isSample": true
-  },
-  {
-    "id": "uber-eats-bogo-meals-2026",
-    "merchantId": "uber-eats",
-    "title": "Sample: Buy 1 get 1 meals at selected restaurants",
-    "description": "Example: buy-one-get-one deals on selected menu items.",
-    "kind": "bogo",
-    "bankIds": [],
-    "merchantIds": [],
-    "channel": [
-      "app"
-    ],
-    "category": "food",
-    "validFrom": "2026-11-15",
-    "validUntil": "2026-12-15",
-    "sourceUrl": "https://www.ubereats.com",
-    "lastVerified": "2026-11-08",
-    "terms": "Illustrative example only, not real offer terms. Check the official page for the actual conditions, eligible cards and exclusions.",
-    "isSample": true
-  },
-  {
-    "id": "pizza-hut-tuesday-2026",
-    "merchantId": "pizza-hut",
-    "title": "Sample: Tuesday buy 1 get 1 pizza",
-    "description": "Example: buy one large pizza, get one free on Tuesdays.",
-    "kind": "bogo",
-    "bankIds": [],
-    "merchantIds": [],
-    "days": [
-      "tue"
-    ],
-    "channel": [
-      "online",
-      "app",
-      "in_store"
-    ],
-    "category": "food",
-    "validFrom": "2026-11-15",
-    "validUntil": "2027-03-31",
-    "sourceUrl": "https://www.pizzahut.lk",
-    "lastVerified": "2026-11-28",
-    "terms": "Illustrative example only, not real offer terms. Check the official page for the actual conditions, eligible cards and exclusions.",
-    "isSample": true,
-    "featured": true
-  },
-  {
-    "id": "pizza-hut-combank-2026",
-    "merchantId": "pizza-hut",
-    "title": "Sample: 20% off with Commercial Bank credit cards",
-    "description": "Example: dine-in and delivery discount with Commercial Bank credit cards on weekdays.",
-    "kind": "percent",
-    "discountPercent": 20,
-    "bankIds": [
-      "combank"
-    ],
-    "merchantIds": [],
-    "cardTypes": [
-      "credit"
-    ],
-    "days": [
-      "mon",
-      "tue",
-      "wed",
-      "thu"
-    ],
-    "channel": [
-      "online",
-      "app",
-      "in_store"
-    ],
-    "category": "food",
-    "validFrom": "2026-11-15",
-    "validUntil": "2027-01-31",
-    "sourceUrl": "https://www.pizzahut.lk",
-    "lastVerified": "2026-11-28",
-    "terms": "Illustrative example only, not real offer terms. Check the official page for the actual conditions, eligible cards and exclusions.",
-    "isSample": true
-  },
-  {
-    "id": "pizza-hut-family-bundle-2026",
-    "merchantId": "pizza-hut",
-    "title": "Sample: Christmas family meal bundle",
-    "description": "Example: two pizzas, garlic bread and drinks at a bundle price.",
-    "kind": "bundle",
-    "bankIds": [],
-    "merchantIds": [],
-    "channel": [
-      "online",
-      "app",
-      "in_store"
-    ],
-    "category": "food",
-    "validFrom": "2026-11-15",
-    "validUntil": "2026-12-31",
-    "sourceUrl": "https://www.pizzahut.lk",
-    "lastVerified": "2026-11-28",
-    "terms": "Illustrative example only, not real offer terms. Check the official page for the actual conditions, eligible cards and exclusions.",
-    "isSample": true
-  },
-  {
-    "id": "pizza-hut-hnb-weekend-2026",
-    "merchantId": "pizza-hut",
-    "title": "Sample: Weekend savings with HNB cards",
-    "description": "Example: weekend discount with HNB credit cards.",
-    "kind": "percent",
-    "discountPercent": 15,
-    "bankIds": [
-      "hnb"
-    ],
-    "merchantIds": [],
-    "cardTypes": [
-      "credit"
-    ],
-    "days": [
-      "sat",
-      "sun"
-    ],
-    "channel": [
-      "online",
-      "app",
-      "in_store"
-    ],
-    "category": "food",
-    "validFrom": "2026-11-15",
-    "validUntil": "2026-12-08",
-    "sourceUrl": "https://www.pizzahut.lk",
-    "lastVerified": "2026-11-28",
-    "terms": "Illustrative example only, not real offer terms. Check the official page for the actual conditions, eligible cards and exclusions.",
-    "isSample": true
-  },
-  {
-    "id": "kfc-bucket-deal-2026",
-    "merchantId": "kfc",
-    "title": "Sample: Festive bucket deal",
-    "description": "Example: a bucket meal at a festive bundle price.",
-    "kind": "bundle",
-    "bankIds": [],
-    "merchantIds": [],
-    "channel": [
-      "online",
-      "app",
-      "in_store"
-    ],
-    "category": "food",
-    "validFrom": "2026-11-15",
-    "validUntil": "2026-12-31",
-    "sourceUrl": "https://www.kfc.lk",
-    "lastVerified": "2026-11-28",
-    "terms": "Illustrative example only, not real offer terms. Check the official page for the actual conditions, eligible cards and exclusions.",
-    "isSample": true
-  },
-  {
-    "id": "kfc-sampath-2026",
-    "merchantId": "kfc",
-    "title": "Sample: 15% off with Sampath cards on weekdays",
-    "description": "Example: weekday dine-in and takeaway discount with Sampath cards.",
-    "kind": "percent",
-    "discountPercent": 15,
-    "bankIds": [
-      "sampath"
-    ],
-    "merchantIds": [],
-    "cardTypes": [
-      "credit",
-      "debit"
-    ],
-    "days": [
-      "mon",
-      "tue",
-      "wed",
-      "thu",
-      "fri"
-    ],
-    "channel": [
-      "online",
-      "app",
-      "in_store"
-    ],
-    "category": "food",
-    "validFrom": "2026-11-15",
-    "validUntil": "2027-02-28",
-    "sourceUrl": "https://www.kfc.lk",
-    "lastVerified": "2026-11-28",
-    "terms": "Illustrative example only, not real offer terms. Check the official page for the actual conditions, eligible cards and exclusions.",
-    "isSample": true
-  },
-  {
-    "id": "kfc-free-delivery-app-2026",
-    "merchantId": "kfc",
-    "title": "Sample: Free delivery on app orders",
-    "description": "Example: delivery fee waived on app orders above a minimum spend.",
-    "kind": "free_delivery",
-    "minSpendLKR": 2500,
-    "bankIds": [],
-    "merchantIds": [],
-    "channel": [
-      "app"
-    ],
-    "category": "food",
-    "validFrom": "2026-11-15",
-    "validUntil": "2026-12-20",
-    "sourceUrl": "https://www.kfc.lk",
-    "lastVerified": "2026-11-28",
-    "terms": "Illustrative example only, not real offer terms. Check the official page for the actual conditions, eligible cards and exclusions.",
-    "isSample": true
-  },
-  {
-    "id": "sampath-supermarket-weekend-2026",
-    "merchantId": "sampath",
-    "title": "Sample: Weekend supermarket savings",
-    "description": "Example of a card promotion: weekend discount at selected supermarkets with Sampath credit cards.",
-    "kind": "percent",
-    "discountPercent": 15,
-    "minSpendLKR": 5000,
-    "maxDiscountLKR": 2500,
-    "bankIds": [
-      "sampath"
-    ],
-    "merchantIds": [
-      "keells",
-      "glomark"
-    ],
-    "cardTypes": [
-      "credit"
-    ],
-    "days": [
-      "sat",
-      "sun"
-    ],
-    "channel": [
-      "in_store",
-      "online"
-    ],
-    "category": "groceries",
-    "validFrom": "2026-11-15",
-    "validUntil": "2027-01-31",
-    "sourceUrl": "https://www.sampath.lk",
-    "lastVerified": "2026-11-28",
-    "terms": "Illustrative example only, not real offer terms. Check the official page for the actual conditions, eligible cards and exclusions.",
-    "isSample": true,
-    "featured": true
-  },
-  {
-    "id": "sampath-emi-electronics-2026",
-    "merchantId": "sampath",
-    "title": "Sample: 0% instalments at electronics partners",
-    "description": "Example: 0% instalment plans of up to 24 months at selected electronics retailers.",
-    "kind": "emi",
-    "emiMonths": 24,
-    "minSpendLKR": 50000,
-    "bankIds": [
-      "sampath"
-    ],
-    "merchantIds": [
-      "singer",
-      "softlogic"
-    ],
-    "cardTypes": [
-      "credit"
-    ],
-    "channel": [
-      "in_store",
-      "online"
-    ],
-    "category": "electronics",
-    "validFrom": "2026-11-15",
-    "validUntil": "2027-03-31",
-    "sourceUrl": "https://www.sampath.lk",
-    "lastVerified": "2026-11-28",
-    "terms": "Illustrative example only, not real offer terms. Check the official page for the actual conditions, eligible cards and exclusions.",
-    "isSample": true
-  },
-  {
-    "id": "sampath-dining-2026",
-    "merchantId": "sampath",
-    "title": "Sample: Dining offers at partner restaurants",
-    "description": "Example: percentage off food bills at selected restaurants.",
-    "kind": "percent",
-    "discountPercent": 15,
-    "bankIds": [
-      "sampath"
-    ],
-    "merchantIds": [
-      "kfc"
-    ],
-    "cardTypes": [
-      "credit",
-      "debit"
-    ],
-    "channel": [
-      "in_store",
-      "online"
-    ],
-    "category": "food",
-    "validFrom": "2026-11-15",
-    "validUntil": "2027-02-28",
-    "sourceUrl": "https://www.sampath.lk",
-    "lastVerified": "2026-11-28",
-    "terms": "Illustrative example only, not real offer terms. Check the official page for the actual conditions, eligible cards and exclusions.",
-    "isSample": true
-  },
-  {
-    "id": "sampath-online-cashback-2026",
-    "merchantId": "sampath",
-    "title": "Sample: Cashback on online shopping",
-    "description": "Example: cashback on eligible online purchases, up to a monthly cap.",
-    "kind": "cashback",
-    "discountPercent": 5,
-    "maxDiscountLKR": 2000,
-    "bankIds": [
-      "sampath"
-    ],
-    "merchantIds": [
-      "kapruka",
-      "daraz"
-    ],
-    "cardTypes": [
-      "credit"
-    ],
-    "channel": [
-      "online"
-    ],
-    "category": "gifts",
-    "validFrom": "2026-11-15",
-    "validUntil": "2026-12-31",
-    "sourceUrl": "https://www.sampath.lk",
-    "lastVerified": "2026-11-28",
-    "terms": "Illustrative example only, not real offer terms. Check the official page for the actual conditions, eligible cards and exclusions.",
-    "isSample": true
-  },
-  {
-    "id": "combank-wednesday-grocery-2026",
-    "merchantId": "combank",
-    "title": "Sample: Wednesday grocery deals",
-    "description": "Example: mid-week discount at a supermarket partner with Commercial Bank cards.",
-    "kind": "percent",
-    "discountPercent": 10,
-    "maxDiscountLKR": 2000,
-    "bankIds": [
-      "combank"
-    ],
-    "merchantIds": [
-      "cargills-food-city"
-    ],
-    "cardTypes": [
-      "credit",
-      "debit"
-    ],
-    "days": [
-      "wed"
-    ],
-    "channel": [
-      "in_store",
-      "online"
-    ],
-    "category": "groceries",
-    "validFrom": "2026-11-15",
-    "validUntil": "2027-01-31",
-    "sourceUrl": "https://www.combank.lk",
-    "lastVerified": "2026-11-28",
-    "terms": "Illustrative example only, not real offer terms. Check the official page for the actual conditions, eligible cards and exclusions.",
-    "isSample": true
-  },
-  {
-    "id": "combank-pizza-2026",
-    "merchantId": "combank",
-    "title": "Sample: Weekday pizza offer",
-    "description": "Example: weekday discount at a pizza chain with Commercial Bank credit cards.",
-    "kind": "percent",
-    "discountPercent": 20,
-    "bankIds": [
-      "combank"
-    ],
-    "merchantIds": [
-      "pizza-hut"
-    ],
-    "cardTypes": [
-      "credit"
-    ],
-    "days": [
-      "mon",
-      "tue",
-      "wed",
-      "thu"
-    ],
-    "channel": [
-      "in_store",
-      "online"
-    ],
-    "category": "food",
-    "validFrom": "2026-11-15",
-    "validUntil": "2027-01-31",
-    "sourceUrl": "https://www.combank.lk",
-    "lastVerified": "2026-11-28",
-    "terms": "Illustrative example only, not real offer terms. Check the official page for the actual conditions, eligible cards and exclusions.",
-    "isSample": true
-  },
-  {
-    "id": "combank-emi-2026",
-    "merchantId": "combank",
-    "title": "Sample: 0% instalments up to 36 months",
-    "description": "Example: 0% instalment plans at selected electronics and appliance partners.",
-    "kind": "emi",
-    "emiMonths": 36,
-    "minSpendLKR": 100000,
-    "bankIds": [
-      "combank"
-    ],
-    "merchantIds": [
-      "softlogic"
-    ],
-    "cardTypes": [
-      "credit"
-    ],
-    "channel": [
-      "in_store",
-      "online"
-    ],
-    "category": "electronics",
-    "validFrom": "2026-11-15",
-    "validUntil": "2027-03-31",
-    "sourceUrl": "https://www.combank.lk",
-    "lastVerified": "2026-11-28",
-    "terms": "Illustrative example only, not real offer terms. Check the official page for the actual conditions, eligible cards and exclusions.",
-    "isSample": true
-  },
-  {
-    "id": "combank-travel-2026",
-    "merchantId": "combank",
-    "title": "Sample: Travel booking savings",
-    "description": "Example: discount on selected hotel bookings for the holiday season.",
-    "kind": "percent",
-    "discountPercent": 20,
-    "bankIds": [
-      "combank"
-    ],
-    "merchantIds": [],
-    "cardTypes": [
-      "credit"
-    ],
-    "channel": [
-      "online"
-    ],
-    "category": "travel",
-    "validFrom": "2026-11-15",
-    "validUntil": "2027-01-10",
-    "sourceUrl": "https://www.combank.lk",
-    "lastVerified": "2026-11-28",
-    "terms": "Illustrative example only, not real offer terms. Check the official page for the actual conditions, eligible cards and exclusions.",
-    "isSample": true
-  },
-  {
-    "id": "combank-black-friday-2026",
-    "merchantId": "combank",
-    "title": "Sample: Black Friday card offers",
-    "description": "Example: extra Black Friday savings on online purchases.",
-    "kind": "percent",
-    "discountPercent": 25,
-    "bankIds": [
-      "combank"
-    ],
-    "merchantIds": [],
-    "cardTypes": [
-      "credit"
-    ],
-    "channel": [
-      "online"
-    ],
-    "category": "electronics",
-    "validFrom": "2026-11-27",
-    "validUntil": "2026-11-30",
-    "sourceUrl": "https://www.combank.lk",
-    "lastVerified": "2026-11-28",
-    "terms": "Illustrative example only, not real offer terms. Check the official page for the actual conditions, eligible cards and exclusions.",
-    "isSample": true
-  },
-  {
-    "id": "hnb-friday-grocery-2026",
-    "merchantId": "hnb",
-    "title": "Sample: Friday grocery offer",
-    "description": "Example: Friday discount at a supermarket partner with HNB credit cards.",
-    "kind": "percent",
-    "discountPercent": 15,
-    "minSpendLKR": 5000,
-    "maxDiscountLKR": 3000,
-    "bankIds": [
-      "hnb"
-    ],
-    "merchantIds": [
-      "glomark"
-    ],
-    "cardTypes": [
-      "credit"
-    ],
-    "days": [
-      "fri"
-    ],
-    "channel": [
-      "in_store",
-      "online"
-    ],
-    "category": "groceries",
-    "validFrom": "2026-11-15",
-    "validUntil": "2027-01-31",
-    "sourceUrl": "https://www.hnb.lk",
-    "lastVerified": "2026-11-28",
-    "terms": "Illustrative example only, not real offer terms. Check the official page for the actual conditions, eligible cards and exclusions.",
-    "isSample": true
-  },
-  {
-    "id": "hnb-1212-online-2026",
-    "merchantId": "hnb",
-    "title": "Sample: 12.12 online shopping bonus",
-    "description": "Example: extra 12.12 discount on online marketplace orders.",
-    "kind": "percent",
-    "discountPercent": 15,
-    "maxDiscountLKR": 5000,
-    "bankIds": [
-      "hnb"
-    ],
-    "merchantIds": [
-      "daraz"
-    ],
-    "cardTypes": [
-      "credit"
-    ],
-    "channel": [
-      "online",
-      "app"
-    ],
-    "category": "electronics",
-    "validFrom": "2026-12-12",
-    "validUntil": "2026-12-12",
-    "sourceUrl": "https://www.hnb.lk",
-    "lastVerified": "2026-11-28",
-    "terms": "Illustrative example only, not real offer terms. Check the official page for the actual conditions, eligible cards and exclusions.",
-    "isSample": true
-  },
-  {
-    "id": "hnb-emi-2026",
-    "merchantId": "hnb",
-    "title": "Sample: 0% instalments on electronics",
-    "description": "Example: 0% instalments of up to 24 months at selected partners.",
-    "kind": "emi",
-    "emiMonths": 24,
-    "minSpendLKR": 50000,
-    "bankIds": [
-      "hnb"
-    ],
-    "merchantIds": [
-      "singer"
-    ],
-    "cardTypes": [
-      "credit"
-    ],
-    "channel": [
-      "in_store",
-      "online"
-    ],
-    "category": "electronics",
-    "validFrom": "2026-11-15",
-    "validUntil": "2027-02-28",
-    "sourceUrl": "https://www.hnb.lk",
-    "lastVerified": "2026-11-28",
-    "terms": "Illustrative example only, not real offer terms. Check the official page for the actual conditions, eligible cards and exclusions.",
-    "isSample": true
-  },
-  {
-    "id": "hnb-dining-weekend-2026",
-    "merchantId": "hnb",
-    "title": "Sample: Weekend dining",
-    "description": "Example: weekend discount at a pizza chain partner.",
-    "kind": "percent",
-    "discountPercent": 15,
-    "bankIds": [
-      "hnb"
-    ],
-    "merchantIds": [
-      "pizza-hut"
-    ],
-    "cardTypes": [
-      "credit"
-    ],
-    "days": [
-      "sat",
-      "sun"
-    ],
-    "channel": [
-      "in_store",
-      "online"
-    ],
-    "category": "food",
-    "validFrom": "2026-11-15",
-    "validUntil": "2026-12-08",
-    "sourceUrl": "https://www.hnb.lk",
-    "lastVerified": "2026-11-28",
-    "terms": "Illustrative example only, not real offer terms. Check the official page for the actual conditions, eligible cards and exclusions.",
-    "isSample": true
-  },
-  {
-    "id": "boc-food-delivery-2026",
-    "merchantId": "boc",
-    "title": "Sample: Food delivery savings",
-    "description": "Example: percentage off food delivery orders with Bank of Ceylon cards.",
-    "kind": "percent",
-    "discountPercent": 15,
-    "maxDiscountLKR": 800,
-    "bankIds": [
-      "boc"
-    ],
-    "merchantIds": [
-      "uber-eats"
-    ],
-    "cardTypes": [
-      "credit",
-      "debit"
-    ],
-    "channel": [
-      "app"
-    ],
-    "category": "food",
-    "validFrom": "2026-11-15",
-    "validUntil": "2026-12-31",
-    "sourceUrl": "https://www.boc.lk",
-    "lastVerified": "2026-11-28",
-    "terms": "Illustrative example only, not real offer terms. Check the official page for the actual conditions, eligible cards and exclusions.",
-    "isSample": true
-  },
-  {
-    "id": "boc-emi-phones-2026",
-    "merchantId": "boc",
-    "title": "Sample: 0% instalments on smartphones",
-    "description": "Example: 0% instalment plans of up to 12 months on smartphones at a partner.",
-    "kind": "emi",
-    "emiMonths": 12,
-    "minSpendLKR": 30000,
-    "bankIds": [
-      "boc"
-    ],
-    "merchantIds": [
-      "abans"
-    ],
-    "cardTypes": [
-      "credit"
-    ],
-    "channel": [
-      "in_store",
-      "online"
-    ],
-    "category": "electronics",
-    "validFrom": "2026-11-15",
-    "validUntil": "2027-01-31",
-    "sourceUrl": "https://www.boc.lk",
-    "lastVerified": "2026-11-28",
-    "terms": "Illustrative example only, not real offer terms. Check the official page for the actual conditions, eligible cards and exclusions.",
-    "isSample": true
-  },
-  {
-    "id": "boc-christmas-shopping-2026",
-    "merchantId": "boc",
-    "title": "Sample: Christmas shopping offer",
-    "description": "Example: seasonal discount at selected fashion partners.",
-    "kind": "percent",
-    "discountPercent": 10,
-    "bankIds": [
-      "boc"
-    ],
-    "merchantIds": [],
-    "cardTypes": [
-      "credit"
-    ],
-    "channel": [
-      "in_store",
-      "online"
-    ],
-    "category": "fashion",
-    "validFrom": "2026-11-15",
-    "validUntil": "2026-12-31",
-    "sourceUrl": "https://www.boc.lk",
-    "lastVerified": "2026-11-09",
-    "terms": "Illustrative example only, not real offer terms. Check the official page for the actual conditions, eligible cards and exclusions.",
-    "isSample": true
-  },
-  {
-    "id": "ntb-amex-fashion-2026",
-    "merchantId": "ntb",
-    "title": "Sample: American Express fashion weekends",
-    "description": "Example: weekend fashion discount with Nations Trust American Express cards.",
-    "kind": "percent",
-    "discountPercent": 20,
-    "bankIds": [
-      "ntb"
-    ],
-    "merchantIds": [
-      "odel"
-    ],
-    "cardTypes": [
-      "credit"
-    ],
-    "days": [
-      "fri",
-      "sat",
-      "sun"
-    ],
-    "channel": [
-      "in_store",
-      "online"
-    ],
-    "category": "fashion",
-    "validFrom": "2026-11-15",
-    "validUntil": "2027-01-31",
-    "sourceUrl": "https://www.nationstrust.com",
-    "lastVerified": "2026-11-28",
-    "terms": "Illustrative example only, not real offer terms. Check the official page for the actual conditions, eligible cards and exclusions.",
-    "isSample": true,
-    "featured": true
-  },
-  {
-    "id": "ntb-friday-food-2026",
-    "merchantId": "ntb",
-    "title": "Sample: Friday food delivery",
-    "description": "Example: Friday discount on food delivery orders.",
-    "kind": "percent",
-    "discountPercent": 20,
-    "maxDiscountLKR": 1000,
-    "bankIds": [
-      "ntb"
-    ],
-    "merchantIds": [
-      "pickme-food"
-    ],
-    "cardTypes": [
-      "credit"
-    ],
-    "days": [
-      "fri"
-    ],
-    "channel": [
-      "app"
-    ],
-    "category": "food",
-    "validFrom": "2026-11-15",
-    "validUntil": "2027-01-31",
-    "sourceUrl": "https://www.nationstrust.com",
-    "lastVerified": "2026-11-28",
-    "terms": "Illustrative example only, not real offer terms. Check the official page for the actual conditions, eligible cards and exclusions.",
-    "isSample": true
-  },
-  {
-    "id": "ntb-emi-2026",
-    "merchantId": "ntb",
-    "title": "Sample: 0% instalments at electronics partners",
-    "description": "Example: 0% instalment plans of up to 24 months.",
-    "kind": "emi",
-    "emiMonths": 24,
-    "minSpendLKR": 50000,
-    "bankIds": [
-      "ntb"
-    ],
-    "merchantIds": [
-      "singer",
-      "softlogic"
-    ],
-    "cardTypes": [
-      "credit"
-    ],
-    "channel": [
-      "in_store",
-      "online"
-    ],
-    "category": "electronics",
-    "validFrom": "2026-11-15",
-    "validUntil": "2027-03-31",
-    "sourceUrl": "https://www.nationstrust.com",
-    "lastVerified": "2026-11-28",
-    "terms": "Illustrative example only, not real offer terms. Check the official page for the actual conditions, eligible cards and exclusions.",
-    "isSample": true
-  },
-  {
-    "id": "ntb-fuel-cashback-2026",
-    "merchantId": "ntb",
-    "title": "Sample: Cashback on fuel",
-    "description": "Example: cashback on fuel purchases up to a monthly cap.",
-    "kind": "cashback",
-    "discountPercent": 5,
-    "maxDiscountLKR": 1500,
-    "bankIds": [
-      "ntb"
-    ],
-    "merchantIds": [],
-    "cardTypes": [
-      "credit"
-    ],
-    "channel": [
-      "in_store"
-    ],
-    "category": "travel",
-    "validFrom": "2026-11-15",
-    "validUntil": "2026-12-31",
-    "sourceUrl": "https://www.nationstrust.com",
-    "lastVerified": "2026-11-28",
-    "terms": "Illustrative example only, not real offer terms. Check the official page for the actual conditions, eligible cards and exclusions.",
-    "isSample": true
-  },
-  {
-    "id": "dfcc-weekend-supermarket-2026",
-    "merchantId": "dfcc",
-    "title": "Sample: Weekend supermarket offer",
-    "description": "Example: weekend grocery discount at a supermarket partner.",
-    "kind": "percent",
-    "discountPercent": 10,
-    "maxDiscountLKR": 2500,
-    "bankIds": [
-      "dfcc"
-    ],
-    "merchantIds": [
-      "arpico"
-    ],
-    "cardTypes": [
-      "credit",
-      "debit"
-    ],
-    "days": [
-      "sat",
-      "sun"
-    ],
-    "channel": [
-      "in_store",
-      "online"
-    ],
-    "category": "groceries",
-    "validFrom": "2026-11-15",
-    "validUntil": "2027-01-31",
-    "sourceUrl": "https://www.dfcc.lk",
-    "lastVerified": "2026-11-28",
-    "terms": "Illustrative example only, not real offer terms. Check the official page for the actual conditions, eligible cards and exclusions.",
-    "isSample": true
-  },
-  {
-    "id": "dfcc-emi-2026",
-    "merchantId": "dfcc",
-    "title": "Sample: 0% instalments up to 36 months",
-    "description": "Example: long-term 0% instalment plans at an electronics partner.",
-    "kind": "emi",
-    "emiMonths": 36,
-    "minSpendLKR": 100000,
-    "bankIds": [
-      "dfcc"
-    ],
-    "merchantIds": [
-      "softlogic"
-    ],
-    "cardTypes": [
-      "credit"
-    ],
-    "channel": [
-      "in_store",
-      "online"
-    ],
-    "category": "electronics",
-    "validFrom": "2026-11-15",
-    "validUntil": "2027-03-31",
-    "sourceUrl": "https://www.dfcc.lk",
-    "lastVerified": "2026-11-28",
-    "terms": "Illustrative example only, not real offer terms. Check the official page for the actual conditions, eligible cards and exclusions.",
-    "isSample": true
-  },
-  {
-    "id": "dfcc-online-flat-2026",
-    "merchantId": "dfcc",
-    "title": "Sample: LKR 1,000 off online purchases above LKR 10,000",
-    "description": "Example: flat discount on eligible online purchases.",
-    "kind": "flat",
-    "discountAmountLKR": 1000,
-    "minSpendLKR": 10000,
-    "bankIds": [
-      "dfcc"
-    ],
-    "merchantIds": [],
-    "cardTypes": [
-      "credit"
-    ],
-    "channel": [
-      "online"
-    ],
-    "category": "electronics",
-    "validFrom": "2026-11-15",
-    "validUntil": "2026-12-31",
-    "sourceUrl": "https://www.dfcc.lk",
-    "lastVerified": "2026-11-15",
-    "terms": "Illustrative example only, not real offer terms. Check the official page for the actual conditions, eligible cards and exclusions.",
-    "isSample": true
-  },
-  {
-    "id": "auto-singer-b35c382547",
-    "merchantId": "singer",
-    "title": "Rs 289,999",
-    "description": "Rs 299,999 3.33% Off",
-    "kind": "percent",
-    "discountPercent": 3.33,
-    "bankIds": [],
-    "merchantIds": [],
-    "channel": [
-      "in_store"
-    ],
-    "category": "electronics",
-    "validFrom": null,
-    "validUntil": null,
-    "sourceUrl": "https://www.singersl.com/products?availability=-%401&offers=-%402090%402091%402097%402119&order_by=popular",
-    "lastVerified": "2026-12-02",
-    "terms": "Imported automatically from the official page. Check it before you buy.",
-    "isSample": false
-  },
-  {
-    "id": "auto-singer-215ad173d6",
-    "merchantId": "singer",
-    "title": "Rs 219,999",
-    "description": "Rs 229,999 4.35% Off",
-    "kind": "percent",
-    "discountPercent": 4.35,
-    "bankIds": [],
-    "merchantIds": [],
-    "channel": [
-      "in_store"
-    ],
-    "category": "electronics",
-    "validFrom": null,
-    "validUntil": null,
-    "sourceUrl": "https://www.singersl.com/products?availability=-%401&offers=-%402090%402091%402097%402119&order_by=popular",
-    "lastVerified": "2026-12-02",
-    "terms": "Imported automatically from the official page. Check it before you buy.",
-    "isSample": false
-  },
-  {
-    "id": "auto-singer-4c17de12c2",
-    "merchantId": "singer",
-    "title": "Rs 19,999",
-    "description": "Rs 24,999 20.00% Off",
-    "kind": "percent",
-    "discountPercent": 20,
-    "bankIds": [],
-    "merchantIds": [],
-    "channel": [
-      "in_store"
-    ],
-    "category": "electronics",
-    "validFrom": null,
-    "validUntil": null,
-    "sourceUrl": "https://www.singersl.com/products?availability=-%401&offers=-%402090%402091%402097%402119&order_by=popular",
-    "lastVerified": "2026-12-02",
-    "terms": "Imported automatically from the official page. Check it before you buy.",
-    "isSample": false
-  },
-  {
-    "id": "auto-singer-bda5b89242",
-    "merchantId": "singer",
-    "title": "Rs 10,499",
-    "description": "Rs 12,499 16.00% Off",
-    "kind": "percent",
-    "discountPercent": 16,
-    "bankIds": [],
-    "merchantIds": [],
-    "channel": [
-      "in_store"
-    ],
-    "category": "electronics",
-    "validFrom": null,
-    "validUntil": null,
-    "sourceUrl": "https://www.singersl.com/products?availability=-%401&offers=-%402090%402091%402097%402119&order_by=popular",
-    "lastVerified": "2026-12-02",
-    "terms": "Imported automatically from the official page. Check it before you buy.",
-    "isSample": false
-  },
-  {
-    "id": "auto-singer-bdc7f1b090",
-    "merchantId": "singer",
-    "title": "Rs 12,499",
-    "description": "Rs 14,499 13.79% Off",
-    "kind": "percent",
-    "discountPercent": 13.79,
-    "bankIds": [],
-    "merchantIds": [],
-    "channel": [
-      "in_store"
-    ],
-    "category": "electronics",
-    "validFrom": null,
-    "validUntil": null,
-    "sourceUrl": "https://www.singersl.com/products?availability=-%401&offers=-%402090%402091%402097%402119&order_by=popular",
-    "lastVerified": "2026-12-02",
-    "terms": "Imported automatically from the official page. Check it before you buy.",
-    "isSample": false
-  },
-  {
-    "id": "auto-singer-bde79cf30d",
-    "merchantId": "singer",
-    "title": "Rs 9,499",
-    "description": "Rs 10,999 13.64% Off",
-    "kind": "percent",
-    "discountPercent": 13.64,
-    "bankIds": [],
-    "merchantIds": [],
-    "channel": [
-      "in_store"
-    ],
-    "category": "electronics",
-    "validFrom": null,
-    "validUntil": null,
-    "sourceUrl": "https://www.singersl.com/products?availability=-%401&offers=-%402090%402091%402097%402119&order_by=popular",
-    "lastVerified": "2026-12-02",
-    "terms": "Imported automatically from the official page. Check it before you buy.",
-    "isSample": false
-  },
-  {
-    "id": "auto-singer-819be873d5",
-    "merchantId": "singer",
-    "title": "Rs 57,999",
-    "description": "Rs 67,999 14.71% Off",
-    "kind": "percent",
-    "discountPercent": 14.71,
-    "bankIds": [],
-    "merchantIds": [],
-    "channel": [
-      "in_store"
-    ],
-    "category": "electronics",
-    "validFrom": null,
-    "validUntil": null,
-    "sourceUrl": "https://www.singersl.com/products?availability=-%401&offers=-%402090%402091%402097%402119&order_by=popular",
-    "lastVerified": "2026-12-02",
-    "terms": "Imported automatically from the official page. Check it before you buy.",
-    "isSample": false
-  },
-  {
-    "id": "auto-singer-fa349eed08",
-    "merchantId": "singer",
-    "title": "Rs 16,999",
-    "description": "Rs 17,999 5.56% Off",
-    "kind": "percent",
-    "discountPercent": 5.56,
-    "bankIds": [],
-    "merchantIds": [],
-    "channel": [
-      "in_store"
-    ],
-    "category": "electronics",
-    "validFrom": null,
-    "validUntil": null,
-    "sourceUrl": "https://www.singersl.com/products?availability=-%401&offers=-%402090%402091%402097%402119&order_by=popular",
-    "lastVerified": "2026-12-02",
-    "terms": "Imported automatically from the official page. Check it before you buy.",
-    "isSample": false
-  },
-  {
-    "id": "auto-singer-2eecd3ae58",
-    "merchantId": "singer",
-    "title": "Rs 56,999",
-    "description": "Rs 59,999 5.00% Off",
-    "kind": "percent",
-    "discountPercent": 5,
-    "bankIds": [],
-    "merchantIds": [],
-    "channel": [
-      "in_store"
-    ],
-    "category": "electronics",
-    "validFrom": null,
-    "validUntil": null,
-    "sourceUrl": "https://www.singersl.com/products?availability=-%401&offers=-%402090%402091%402097%402119&order_by=popular",
-    "lastVerified": "2026-12-02",
-    "terms": "Imported automatically from the official page. Check it before you buy.",
-    "isSample": false
-  },
-  {
-    "id": "auto-singer-65f8d0be2c",
-    "merchantId": "singer",
-    "title": "Rs 128,699",
-    "description": "Rs 142,999 10% Off",
-    "kind": "percent",
-    "discountPercent": 10,
-    "bankIds": [],
-    "merchantIds": [],
-    "channel": [
-      "in_store"
-    ],
-    "category": "electronics",
-    "validFrom": null,
-    "validUntil": null,
-    "sourceUrl": "https://www.singersl.com/products?availability=-%401&offers=-%402090%402091%402097%402119&order_by=popular",
-    "lastVerified": "2026-12-02",
-    "terms": "Imported automatically from the official page. Check it before you buy.",
-    "isSample": false
-  },
-  {
-    "id": "auto-singer-bd28f539e8",
-    "merchantId": "singer",
-    "title": "Rs 127,799",
-    "description": "Rs 141,999 10% Off",
-    "kind": "percent",
-    "discountPercent": 10,
-    "bankIds": [],
-    "merchantIds": [],
-    "channel": [
-      "in_store"
-    ],
-    "category": "electronics",
-    "validFrom": null,
-    "validUntil": null,
-    "sourceUrl": "https://www.singersl.com/products?availability=-%401&offers=-%402090%402091%402097%402119&order_by=popular",
-    "lastVerified": "2026-12-02",
-    "terms": "Imported automatically from the official page. Check it before you buy.",
-    "isSample": false
-  },
-  {
-    "id": "auto-singer-39d3fed1f0",
-    "merchantId": "singer",
-    "title": "Rs 350,999",
-    "description": "Rs 389,999 10% Off",
-    "kind": "percent",
-    "discountPercent": 10,
-    "bankIds": [],
-    "merchantIds": [],
-    "channel": [
-      "in_store"
-    ],
-    "category": "electronics",
-    "validFrom": null,
-    "validUntil": null,
-    "sourceUrl": "https://www.singersl.com/products?availability=-%401&offers=-%402090%402091%402097%402119&order_by=popular",
-    "lastVerified": "2026-12-02",
-    "terms": "Imported automatically from the official page. Check it before you buy.",
-    "isSample": false
-  },
-  {
-    "id": "auto-singer-75f3fbba0b",
-    "merchantId": "singer",
-    "title": "Rs 61,749",
-    "description": "Rs 64,999 5% Off",
-    "kind": "percent",
-    "discountPercent": 5,
-    "bankIds": [],
-    "merchantIds": [],
-    "channel": [
-      "in_store"
-    ],
-    "category": "electronics",
-    "validFrom": null,
-    "validUntil": null,
-    "sourceUrl": "https://www.singersl.com/products?availability=-%401&offers=-%402090%402091%402097%402119&order_by=popular",
-    "lastVerified": "2026-12-02",
-    "terms": "Imported automatically from the official page. Check it before you buy.",
-    "isSample": false
-  },
-  {
-    "id": "auto-singer-bdd23ce2dc",
-    "merchantId": "singer",
-    "title": "Rs 56,049",
-    "description": "Rs 58,999 5% Off",
-    "kind": "percent",
-    "discountPercent": 5,
-    "bankIds": [],
-    "merchantIds": [],
-    "channel": [
-      "in_store"
-    ],
-    "category": "electronics",
-    "validFrom": null,
-    "validUntil": null,
-    "sourceUrl": "https://www.singersl.com/products?availability=-%401&offers=-%402090%402091%402097%402119&order_by=popular",
-    "lastVerified": "2026-12-02",
-    "terms": "Imported automatically from the official page. Check it before you buy.",
-    "isSample": false
-  },
-  {
-    "id": "auto-singer-d60287760e",
-    "merchantId": "singer",
-    "title": "Rs 339,999",
-    "description": "Rs 409,999 17.07% Off",
-    "kind": "percent",
-    "discountPercent": 17.07,
-    "bankIds": [],
-    "merchantIds": [],
-    "channel": [
-      "in_store"
-    ],
-    "category": "electronics",
-    "validFrom": null,
-    "validUntil": null,
-    "sourceUrl": "https://www.singersl.com/products?availability=-%401&offers=-%402090%402091%402097%402119&order_by=popular",
-    "lastVerified": "2026-12-02",
-    "terms": "Imported automatically from the official page. Check it before you buy.",
-    "isSample": false
-  },
-  {
-    "id": "auto-singer-d4f63ba87f",
-    "merchantId": "singer",
-    "title": "Rs 259,999",
-    "description": "Rs 359,999 27.78% Off",
-    "kind": "percent",
-    "discountPercent": 27.78,
-    "bankIds": [],
-    "merchantIds": [],
-    "channel": [
-      "in_store"
-    ],
-    "category": "electronics",
-    "validFrom": null,
-    "validUntil": null,
-    "sourceUrl": "https://www.singersl.com/products?availability=-%401&offers=-%402090%402091%402097%402119&order_by=popular",
-    "lastVerified": "2026-12-02",
-    "terms": "Imported automatically from the official page. Check it before you buy.",
-    "isSample": false
-  },
-  {
-    "id": "auto-singer-fd0bc4e8cb",
-    "merchantId": "singer",
-    "title": "Rs 259,998",
-    "description": "19.23% Off",
-    "kind": "percent",
-    "discountPercent": 19.23,
-    "bankIds": [],
-    "merchantIds": [],
-    "channel": [
-      "in_store"
-    ],
-    "category": "electronics",
-    "validFrom": null,
-    "validUntil": null,
-    "sourceUrl": "https://www.singersl.com/products/gifts",
-    "lastVerified": "2026-12-02",
-    "terms": "Imported automatically from the official page. Check it before you buy.",
-    "isSample": false
-  },
-  {
-    "id": "auto-singer-09f35b6e39",
-    "merchantId": "singer",
-    "title": "Rs 74,998",
-    "description": "25.33% Off",
-    "kind": "percent",
-    "discountPercent": 25.33,
-    "bankIds": [],
-    "merchantIds": [],
-    "channel": [
-      "in_store"
-    ],
-    "category": "electronics",
-    "validFrom": null,
-    "validUntil": null,
-    "sourceUrl": "https://www.singersl.com/products/gifts",
-    "lastVerified": "2026-12-02",
-    "terms": "Imported automatically from the official page. Check it before you buy.",
-    "isSample": false
-  },
-  {
-    "id": "auto-singer-d4bfc64298",
-    "merchantId": "singer",
-    "title": "Rs 94,998",
-    "description": "15.79% Off",
-    "kind": "percent",
-    "discountPercent": 15.79,
-    "bankIds": [],
-    "merchantIds": [],
-    "channel": [
-      "in_store"
-    ],
-    "category": "electronics",
-    "validFrom": null,
-    "validUntil": null,
-    "sourceUrl": "https://www.singersl.com/products/gifts",
-    "lastVerified": "2026-12-02",
-    "terms": "Imported automatically from the official page. Check it before you buy.",
-    "isSample": false
-  },
-  {
-    "id": "auto-singer-0d089566f1",
-    "merchantId": "singer",
-    "title": "Rs 104,998",
-    "description": "23.81% Off",
-    "kind": "percent",
-    "discountPercent": 23.81,
-    "bankIds": [],
-    "merchantIds": [],
-    "channel": [
-      "in_store"
-    ],
-    "category": "electronics",
-    "validFrom": null,
-    "validUntil": null,
-    "sourceUrl": "https://www.singersl.com/products/gifts",
-    "lastVerified": "2026-12-02",
-    "terms": "Imported automatically from the official page. Check it before you buy.",
-    "isSample": false
-  },
-  {
-    "id": "auto-singer-9eab974a30",
-    "merchantId": "singer",
-    "title": "Rs 119,998",
-    "description": "21.67% Off",
-    "kind": "percent",
-    "discountPercent": 21.67,
-    "bankIds": [],
-    "merchantIds": [],
-    "channel": [
-      "in_store"
-    ],
-    "category": "electronics",
-    "validFrom": null,
-    "validUntil": null,
-    "sourceUrl": "https://www.singersl.com/products/gifts",
-    "lastVerified": "2026-12-02",
-    "terms": "Imported automatically from the official page. Check it before you buy.",
-    "isSample": false
-  },
-  {
-    "id": "auto-singer-bf9129a2fd",
-    "merchantId": "singer",
-    "title": "Rs 124,998",
-    "description": "18.40% Off",
-    "kind": "percent",
-    "discountPercent": 18.4,
-    "bankIds": [],
-    "merchantIds": [],
-    "channel": [
-      "in_store"
-    ],
-    "category": "electronics",
-    "validFrom": null,
-    "validUntil": null,
-    "sourceUrl": "https://www.singersl.com/products/gifts",
-    "lastVerified": "2026-12-02",
-    "terms": "Imported automatically from the official page. Check it before you buy.",
-    "isSample": false
-  },
-  {
-    "id": "auto-singer-49c0ec3ffc",
-    "merchantId": "singer",
-    "title": "Rs 139,998",
-    "description": "16.43% Off",
-    "kind": "percent",
-    "discountPercent": 16.43,
-    "bankIds": [],
-    "merchantIds": [],
-    "channel": [
-      "in_store"
-    ],
-    "category": "electronics",
-    "validFrom": null,
-    "validUntil": null,
-    "sourceUrl": "https://www.singersl.com/products/gifts",
-    "lastVerified": "2026-12-02",
-    "terms": "Imported automatically from the official page. Check it before you buy.",
-    "isSample": false
-  },
-  {
-    "id": "auto-singer-7411ac5f9b",
-    "merchantId": "singer",
-    "title": "Rs 149,998",
-    "description": "22.67% Off",
-    "kind": "percent",
-    "discountPercent": 22.67,
-    "bankIds": [],
-    "merchantIds": [],
-    "channel": [
-      "in_store"
-    ],
-    "category": "electronics",
-    "validFrom": null,
-    "validUntil": null,
-    "sourceUrl": "https://www.singersl.com/products/gifts",
-    "lastVerified": "2026-12-02",
-    "terms": "Imported automatically from the official page. Check it before you buy.",
-    "isSample": false
-  },
-  {
-    "id": "auto-singer-6dc5aeed27",
-    "merchantId": "singer",
-    "title": "Rs 169,998",
-    "description": "17.65% Off",
-    "kind": "percent",
-    "discountPercent": 17.65,
-    "bankIds": [],
-    "merchantIds": [],
-    "channel": [
-      "in_store"
-    ],
-    "category": "electronics",
-    "validFrom": null,
-    "validUntil": null,
-    "sourceUrl": "https://www.singersl.com/products/gifts",
-    "lastVerified": "2026-12-02",
-    "terms": "Imported automatically from the official page. Check it before you buy.",
-    "isSample": false
-  },
-  {
-    "id": "auto-singer-2821a13037",
-    "merchantId": "singer",
-    "title": "Rs 114,998",
-    "description": "24.78% Off",
-    "kind": "percent",
-    "discountPercent": 24.78,
-    "bankIds": [],
-    "merchantIds": [],
-    "channel": [
-      "in_store"
-    ],
-    "category": "electronics",
-    "validFrom": null,
-    "validUntil": null,
-    "sourceUrl": "https://www.singersl.com/products/gifts",
-    "lastVerified": "2026-12-02",
-    "terms": "Imported automatically from the official page. Check it before you buy.",
-    "isSample": false
-  },
-  {
-    "id": "auto-singer-dc415c7d55",
-    "merchantId": "singer",
-    "title": "Rs 74,998",
-    "description": "25.33% Off",
-    "kind": "percent",
-    "discountPercent": 25.33,
-    "bankIds": [],
-    "merchantIds": [],
-    "channel": [
-      "in_store"
-    ],
-    "category": "electronics",
-    "validFrom": null,
-    "validUntil": null,
-    "sourceUrl": "https://www.singersl.com/products/gifts/bundle-offers",
-    "lastVerified": "2026-12-02",
-    "terms": "Imported automatically from the official page. Check it before you buy.",
-    "isSample": false
-  },
-  {
-    "id": "auto-singer-259837d8cc",
-    "merchantId": "singer",
-    "title": "Rs 94,998",
-    "description": "15.79% Off",
-    "kind": "percent",
-    "discountPercent": 15.79,
-    "bankIds": [],
-    "merchantIds": [],
-    "channel": [
-      "in_store"
-    ],
-    "category": "electronics",
-    "validFrom": null,
-    "validUntil": null,
-    "sourceUrl": "https://www.singersl.com/products/gifts/bundle-offers",
-    "lastVerified": "2026-12-02",
-    "terms": "Imported automatically from the official page. Check it before you buy.",
-    "isSample": false
-  },
-  {
-    "id": "auto-singer-bcc6a2b8b4",
-    "merchantId": "singer",
-    "title": "Rs 104,998",
-    "description": "23.81% Off",
-    "kind": "percent",
-    "discountPercent": 23.81,
-    "bankIds": [],
-    "merchantIds": [],
-    "channel": [
-      "in_store"
-    ],
-    "category": "electronics",
-    "validFrom": null,
-    "validUntil": null,
-    "sourceUrl": "https://www.singersl.com/products/gifts/bundle-offers",
-    "lastVerified": "2026-12-02",
-    "terms": "Imported automatically from the official page. Check it before you buy.",
-    "isSample": false
-  },
-  {
-    "id": "auto-singer-df772fd7a2",
-    "merchantId": "singer",
-    "title": "Rs 119,998",
-    "description": "21.67% Off",
-    "kind": "percent",
-    "discountPercent": 21.67,
-    "bankIds": [],
-    "merchantIds": [],
-    "channel": [
-      "in_store"
-    ],
-    "category": "electronics",
-    "validFrom": null,
-    "validUntil": null,
-    "sourceUrl": "https://www.singersl.com/products/gifts/bundle-offers",
-    "lastVerified": "2026-12-02",
-    "terms": "Imported automatically from the official page. Check it before you buy.",
-    "isSample": false
-  },
-  {
-    "id": "auto-singer-688af59293",
-    "merchantId": "singer",
-    "title": "Rs 124,998",
-    "description": "18.40% Off",
-    "kind": "percent",
-    "discountPercent": 18.4,
-    "bankIds": [],
-    "merchantIds": [],
-    "channel": [
-      "in_store"
-    ],
-    "category": "electronics",
-    "validFrom": null,
-    "validUntil": null,
-    "sourceUrl": "https://www.singersl.com/products/gifts/bundle-offers",
-    "lastVerified": "2026-12-02",
-    "terms": "Imported automatically from the official page. Check it before you buy.",
-    "isSample": false
-  },
-  {
-    "id": "auto-singer-1b65874f5b",
-    "merchantId": "singer",
-    "title": "Rs 139,998",
-    "description": "16.43% Off",
-    "kind": "percent",
-    "discountPercent": 16.43,
-    "bankIds": [],
-    "merchantIds": [],
-    "channel": [
-      "in_store"
-    ],
-    "category": "electronics",
-    "validFrom": null,
-    "validUntil": null,
-    "sourceUrl": "https://www.singersl.com/products/gifts/bundle-offers",
-    "lastVerified": "2026-12-02",
-    "terms": "Imported automatically from the official page. Check it before you buy.",
-    "isSample": false
-  },
-  {
-    "id": "auto-singer-f9e199bd1e",
-    "merchantId": "singer",
-    "title": "Rs 149,998",
-    "description": "22.67% Off",
-    "kind": "percent",
-    "discountPercent": 22.67,
-    "bankIds": [],
-    "merchantIds": [],
-    "channel": [
-      "in_store"
-    ],
-    "category": "electronics",
-    "validFrom": null,
-    "validUntil": null,
-    "sourceUrl": "https://www.singersl.com/products/gifts/bundle-offers",
-    "lastVerified": "2026-12-02",
-    "terms": "Imported automatically from the official page. Check it before you buy.",
-    "isSample": false
-  },
-  {
-    "id": "auto-singer-dec9e76680",
-    "merchantId": "singer",
-    "title": "Rs 169,998",
-    "description": "17.65% Off",
-    "kind": "percent",
-    "discountPercent": 17.65,
-    "bankIds": [],
-    "merchantIds": [],
-    "channel": [
-      "in_store"
-    ],
-    "category": "electronics",
-    "validFrom": null,
-    "validUntil": null,
-    "sourceUrl": "https://www.singersl.com/products/gifts/bundle-offers",
-    "lastVerified": "2026-12-02",
-    "terms": "Imported automatically from the official page. Check it before you buy.",
-    "isSample": false
-  },
-  {
-    "id": "auto-singer-a83bb44ef3",
-    "merchantId": "singer",
-    "title": "Rs 259,998",
-    "description": "19.23% Off",
-    "kind": "percent",
-    "discountPercent": 19.23,
-    "bankIds": [],
-    "merchantIds": [],
-    "channel": [
-      "in_store"
-    ],
-    "category": "electronics",
-    "validFrom": null,
-    "validUntil": null,
-    "sourceUrl": "https://www.singersl.com/products/gifts/bundle-offers",
-    "lastVerified": "2026-12-02",
-    "terms": "Imported automatically from the official page. Check it before you buy.",
-    "isSample": false
-  },
-  {
-    "id": "auto-singer-6bc6860117",
-    "merchantId": "singer",
-    "title": "Rs 114,998",
-    "description": "24.78% Off",
-    "kind": "percent",
-    "discountPercent": 24.78,
-    "bankIds": [],
-    "merchantIds": [],
-    "channel": [
-      "in_store"
-    ],
-    "category": "electronics",
-    "validFrom": null,
-    "validUntil": null,
-    "sourceUrl": "https://www.singersl.com/products/gifts/bundle-offers",
-    "lastVerified": "2026-12-02",
-    "terms": "Imported automatically from the official page. Check it before you buy.",
-    "isSample": false
-  },
-  {
-    "id": "auto-peoples-bank-4ac8d643f0",
+    "id": "auto-peoples-bank-14c9453834",
     "merchantId": "peoples-bank",
-    "title": "SriLankan Airlines",
-    "description": "Discount: 20% off on return tickets to Colombo and all SriLankan Airlines direct destinations",
+    "title": "SriLankan Airlines – 20% off",
+    "description": "Discount: 20% off on return tickets to Colombo and all SriLankan Airlines direct destinations Travel Period: 01st Feb 2027 – 15th Nov 2027",
     "kind": "percent",
     "discountPercent": 20,
     "bankIds": [
@@ -2797,125 +17,15 @@
     "validFrom": "2027-02-01",
     "validUntil": "2027-11-15",
     "sourceUrl": "https://www.peoplesbank.lk/promotion-category/travel/",
-    "lastVerified": "2026-12-02",
+    "lastVerified": "2026-12-03",
     "terms": "Imported automatically from the official page. Check it before you buy.",
     "isSample": false
   },
   {
-    "id": "auto-seylan-d71fe439d8",
+    "id": "auto-seylan-8b05ad832f",
     "merchantId": "seylan",
-    "title": "Discount Range",
-    "description": "Up to 80%",
-    "kind": "percent",
-    "discountPercent": 80,
-    "bankIds": [
-      "seylan"
-    ],
-    "merchantIds": [],
-    "channel": [
-      "in_store"
-    ],
-    "category": "other",
-    "validFrom": null,
-    "validUntil": null,
-    "sourceUrl": "https://www.seylan.lk/promotions/cards",
-    "lastVerified": "2026-12-02",
-    "terms": "Imported automatically from the official page. Check it before you buy.",
-    "isSample": false
-  },
-  {
-    "id": "auto-seylan-97ff1e915e",
-    "merchantId": "seylan",
-    "title": "Up to 60%",
-    "description": "Up to 60%",
-    "kind": "percent",
-    "discountPercent": 60,
-    "bankIds": [
-      "seylan"
-    ],
-    "merchantIds": [],
-    "channel": [
-      "in_store"
-    ],
-    "category": "other",
-    "validFrom": null,
-    "validUntil": null,
-    "sourceUrl": "https://www.seylan.lk/promotions/cards",
-    "lastVerified": "2026-12-02",
-    "terms": "Imported automatically from the official page. Check it before you buy.",
-    "isSample": false
-  },
-  {
-    "id": "auto-seylan-ae541b5ead",
-    "merchantId": "seylan",
-    "title": "Up to 40%",
-    "description": "Up to 40%",
-    "kind": "percent",
-    "discountPercent": 40,
-    "bankIds": [
-      "seylan"
-    ],
-    "merchantIds": [],
-    "channel": [
-      "in_store"
-    ],
-    "category": "other",
-    "validFrom": null,
-    "validUntil": null,
-    "sourceUrl": "https://www.seylan.lk/promotions/cards",
-    "lastVerified": "2026-12-02",
-    "terms": "Imported automatically from the official page. Check it before you buy.",
-    "isSample": false
-  },
-  {
-    "id": "auto-seylan-9e93df2c03",
-    "merchantId": "seylan",
-    "title": "Up to 20%",
-    "description": "Up to 20%",
-    "kind": "percent",
-    "discountPercent": 20,
-    "bankIds": [
-      "seylan"
-    ],
-    "merchantIds": [],
-    "channel": [
-      "in_store"
-    ],
-    "category": "other",
-    "validFrom": null,
-    "validUntil": null,
-    "sourceUrl": "https://www.seylan.lk/promotions/cards",
-    "lastVerified": "2026-12-02",
-    "terms": "Imported automatically from the official page. Check it before you buy.",
-    "isSample": false
-  },
-  {
-    "id": "auto-seylan-9c0bea1f31",
-    "merchantId": "seylan",
-    "title": "Up to 10%",
-    "description": "Up to 10% Card Type",
-    "kind": "percent",
-    "discountPercent": 10,
-    "bankIds": [
-      "seylan"
-    ],
-    "merchantIds": [],
-    "channel": [
-      "in_store"
-    ],
-    "category": "other",
-    "validFrom": null,
-    "validUntil": null,
-    "sourceUrl": "https://www.seylan.lk/promotions/cards",
-    "lastVerified": "2026-12-02",
-    "terms": "Imported automatically from the official page. Check it before you buy.",
-    "isSample": false
-  },
-  {
-    "id": "auto-seylan-c039b29e51",
-    "merchantId": "seylan",
-    "title": "slug}}\">GALIS",
-    "description": "20% off for Seylan Credit Cards & 10% Debit Cards...",
+    "title": "Galis – 20% off",
+    "description": "20% off for Seylan Credit Cards & 10% Debit Cards",
     "kind": "percent",
     "discountPercent": 20,
     "bankIds": [
@@ -2933,66 +43,15 @@
     "validFrom": null,
     "validUntil": null,
     "sourceUrl": "https://www.seylan.lk/promotions/cards",
-    "lastVerified": "2026-12-02",
+    "lastVerified": "2026-12-03",
     "terms": "Imported automatically from the official page. Check it before you buy.",
     "isSample": false
   },
   {
-    "id": "auto-seylan-58097597c5",
+    "id": "auto-seylan-c95ece5478",
     "merchantId": "seylan",
-    "title": "slug}}\">DSI OFFER",
-    "description": "Upto 25% off on total bill for Credit Card & 10% off for Debit Cards...",
-    "kind": "percent",
-    "discountPercent": 25,
-    "bankIds": [
-      "seylan"
-    ],
-    "merchantIds": [],
-    "cardTypes": [
-      "credit",
-      "debit"
-    ],
-    "channel": [
-      "in_store"
-    ],
-    "category": "other",
-    "validFrom": null,
-    "validUntil": null,
-    "sourceUrl": "https://www.seylan.lk/promotions/cards",
-    "lastVerified": "2026-12-02",
-    "terms": "Imported automatically from the official page. Check it before you buy.",
-    "isSample": false
-  },
-  {
-    "id": "auto-seylan-5b4702e1ba",
-    "merchantId": "seylan",
-    "title": "slug}}\">Prasad Fashion Square",
-    "description": "Enjoy 20% off with your Seylan Credit & 10% off with Debit Cards...",
-    "kind": "percent",
-    "discountPercent": 20,
-    "bankIds": [
-      "seylan"
-    ],
-    "merchantIds": [],
-    "cardTypes": [
-      "debit"
-    ],
-    "channel": [
-      "in_store"
-    ],
-    "category": "fashion",
-    "validFrom": null,
-    "validUntil": null,
-    "sourceUrl": "https://www.seylan.lk/promotions/cards",
-    "lastVerified": "2026-12-02",
-    "terms": "Imported automatically from the official page. Check it before you buy.",
-    "isSample": false
-  },
-  {
-    "id": "auto-seylan-76ff85d042",
-    "merchantId": "seylan",
-    "title": "slug}}\">Prasad Textiles",
-    "description": "Enjoy 10% off with your Seylan Credit & 10% off for Debit Cards...",
+    "title": "Prasad Textiles – 10% off",
+    "description": "Enjoy 10% off with your Seylan Credit & 10% off for Debit Cards",
     "kind": "percent",
     "discountPercent": 10,
     "bankIds": [
@@ -3009,15 +68,15 @@
     "validFrom": null,
     "validUntil": null,
     "sourceUrl": "https://www.seylan.lk/promotions/cards",
-    "lastVerified": "2026-12-02",
+    "lastVerified": "2026-12-03",
     "terms": "Imported automatically from the official page. Check it before you buy.",
     "isSample": false
   },
   {
-    "id": "auto-seylan-52ccd2502f",
+    "id": "auto-seylan-d3f69de9b3",
     "merchantId": "seylan",
-    "title": "slug}}\">SOFTLOGIC BRANDS",
-    "description": "Upto 30% off for Seylan Credit Cards...",
+    "title": "Softlogic Brands – 30% off",
+    "description": "Upto 30% off for Seylan Credit Cards",
     "kind": "percent",
     "discountPercent": 30,
     "bankIds": [
@@ -3036,15 +95,15 @@
     "validFrom": null,
     "validUntil": null,
     "sourceUrl": "https://www.seylan.lk/promotions/cards",
-    "lastVerified": "2026-12-02",
+    "lastVerified": "2026-12-03",
     "terms": "Imported automatically from the official page. Check it before you buy.",
     "isSample": false
   },
   {
-    "id": "auto-seylan-58ddf0f97e",
+    "id": "auto-seylan-7d90d557de",
     "merchantId": "seylan",
-    "title": "slug}}\">Piyarathna Tex",
-    "description": "Enjoy 20% off with Seylan Credit & 10% off with Debit Cards...",
+    "title": "Piyarathna Tex – 20% off",
+    "description": "Enjoy 20% off with Seylan Credit & 10% off with Debit Cards",
     "kind": "percent",
     "discountPercent": 20,
     "bankIds": [
@@ -3061,15 +120,15 @@
     "validFrom": null,
     "validUntil": null,
     "sourceUrl": "https://www.seylan.lk/promotions/cards",
-    "lastVerified": "2026-12-02",
+    "lastVerified": "2026-12-03",
     "terms": "Imported automatically from the official page. Check it before you buy.",
     "isSample": false
   },
   {
-    "id": "auto-seylan-46528371ca",
+    "id": "auto-seylan-66ad96c06f",
     "merchantId": "seylan",
-    "title": "Jetwing Collection – Premier Cards Offer",
-    "description": "Enjoy up to 40% Off with your Seylan Premier Credit Card.",
+    "title": "Jetwing Collection – Premier Cards Offer – 40% off",
+    "description": "Enjoy up to 40% Off with your Seylan Premier Credit Card. Address:",
     "kind": "percent",
     "discountPercent": 40,
     "bankIds": [
@@ -3086,15 +145,15 @@
     "validFrom": null,
     "validUntil": null,
     "sourceUrl": "https://www.seylan.lk/jetwing-collection-Premier-offer-1",
-    "lastVerified": "2026-12-02",
+    "lastVerified": "2026-12-03",
     "terms": "Imported automatically from the official page. Check it before you buy.",
     "isSample": false
   },
   {
-    "id": "auto-seylan-4eae876e01",
+    "id": "auto-seylan-c4d474b389",
     "merchantId": "seylan",
-    "title": "slug}}\">Joes Resorts",
-    "description": "20% Off with your Seylan Cards...",
+    "title": "Joes Resorts – 20% off",
+    "description": "20% Off with your Seylan Cards",
     "kind": "percent",
     "discountPercent": 20,
     "bankIds": [
@@ -3108,15 +167,15 @@
     "validFrom": null,
     "validUntil": null,
     "sourceUrl": "https://www.seylan.lk/jetwing-collection-Premier-offer-1",
-    "lastVerified": "2026-12-02",
+    "lastVerified": "2026-12-03",
     "terms": "Imported automatically from the official page. Check it before you buy.",
     "isSample": false
   },
   {
-    "id": "auto-seylan-baf5e38631",
+    "id": "auto-seylan-fc90dd1b43",
     "merchantId": "seylan",
-    "title": "slug}}\">TRIO LODGE,HABARANA",
-    "description": "35% Off on Room Rate with your Seylan Cards...",
+    "title": "Trio Lodge, Habarana – 35% off",
+    "description": "35% Off on Room Rate with your Seylan Cards",
     "kind": "percent",
     "discountPercent": 35,
     "bankIds": [
@@ -3130,15 +189,15 @@
     "validFrom": null,
     "validUntil": null,
     "sourceUrl": "https://www.seylan.lk/jetwing-collection-Premier-offer-1",
-    "lastVerified": "2026-12-02",
+    "lastVerified": "2026-12-03",
     "terms": "Imported automatically from the official page. Check it before you buy.",
     "isSample": false
   },
   {
-    "id": "auto-seylan-247bafb65b",
+    "id": "auto-seylan-5870b7b8bd",
     "merchantId": "seylan",
-    "title": "slug}}\">Centauria Resorts",
-    "description": "UP TO 20% OFF WITH YOUR SEYLAN CARDS...",
+    "title": "Centauria Resorts – 20% off",
+    "description": "UP TO 20% OFF WITH YOUR SEYLAN CARDS",
     "kind": "percent",
     "discountPercent": 20,
     "bankIds": [
@@ -3152,15 +211,15 @@
     "validFrom": null,
     "validUntil": null,
     "sourceUrl": "https://www.seylan.lk/jetwing-collection-Premier-offer-1",
-    "lastVerified": "2026-12-02",
+    "lastVerified": "2026-12-03",
     "terms": "Imported automatically from the official page. Check it before you buy.",
     "isSample": false
   },
   {
-    "id": "auto-seylan-4906d2690a",
+    "id": "auto-seylan-72727d7f77",
     "merchantId": "seylan",
-    "title": "slug}}\">ORIENT HOTEL BANDARAWELA",
-    "description": "Up to 25% off on Room Rates with your Seylan Cards...",
+    "title": "Orient Hotel Bandarawela – 25% off",
+    "description": "Up to 25% off on Room Rates with your Seylan Cards",
     "kind": "percent",
     "discountPercent": 25,
     "bankIds": [
@@ -3174,15 +233,15 @@
     "validFrom": null,
     "validUntil": null,
     "sourceUrl": "https://www.seylan.lk/jetwing-collection-Premier-offer-1",
-    "lastVerified": "2026-12-02",
+    "lastVerified": "2026-12-03",
     "terms": "Imported automatically from the official page. Check it before you buy.",
     "isSample": false
   },
   {
-    "id": "auto-seylan-b6d133da4f",
+    "id": "auto-seylan-a908e95684",
     "merchantId": "seylan",
-    "title": "slug}}\">Wattura Resort",
-    "description": "35% off on room rates with your Seylan Credit/Debit Cards...",
+    "title": "Wattura Resort – 35% off",
+    "description": "35% off on room rates with your Seylan Credit/Debit Cards",
     "kind": "percent",
     "discountPercent": 35,
     "bankIds": [
@@ -3190,6 +249,7 @@
     ],
     "merchantIds": [],
     "cardTypes": [
+      "credit",
       "debit"
     ],
     "channel": [
@@ -3199,17 +259,424 @@
     "validFrom": null,
     "validUntil": null,
     "sourceUrl": "https://www.seylan.lk/jetwing-collection-Premier-offer-1",
-    "lastVerified": "2026-12-02",
+    "lastVerified": "2026-12-03",
     "terms": "Imported automatically from the official page. Check it before you buy.",
     "isSample": false
   },
   {
-    "id": "auto-seylan-4905faaad3",
+    "id": "auto-seylan-f799b791a3",
     "merchantId": "seylan",
-    "title": "slug}}\">AMAARA HOTELS",
-    "description": "Up to 40% off or Seylan Credit & Debit Cards...",
+    "title": "Amaara Hotels – 40% off",
+    "description": "Up to 40% off or Seylan Credit & Debit Cards",
     "kind": "percent",
     "discountPercent": 40,
+    "bankIds": [
+      "seylan"
+    ],
+    "merchantIds": [],
+    "cardTypes": [
+      "credit",
+      "debit"
+    ],
+    "channel": [
+      "in_store"
+    ],
+    "category": "travel",
+    "validFrom": null,
+    "validUntil": null,
+    "sourceUrl": "https://www.seylan.lk/jetwing-collection-Premier-offer-1",
+    "lastVerified": "2026-12-03",
+    "terms": "Imported automatically from the official page. Check it before you buy.",
+    "isSample": false
+  },
+  {
+    "id": "auto-seylan-6b4212fcaf",
+    "merchantId": "seylan",
+    "title": "Cinnamon Grand Banquet Offer – 0% instalments",
+    "description": "10% discount on our Wedding Menu +36-Month, 0% Installment Plans for Seylan Credit Cards...",
+    "kind": "other",
+    "bankIds": [
+      "seylan"
+    ],
+    "merchantIds": [],
+    "cardTypes": [
+      "credit",
+      "debit"
+    ],
+    "channel": [
+      "in_store"
+    ],
+    "category": "other",
+    "validFrom": null,
+    "validUntil": null,
+    "sourceUrl": "https://www.seylan.lk/promotions/cards/banquets-events",
+    "lastVerified": "2026-12-03",
+    "terms": "Imported automatically from the official page. Check it before you buy.",
+    "isSample": false
+  },
+  {
+    "id": "auto-seylan-2cff8c26ac",
+    "merchantId": "seylan",
+    "title": "Cinnamon Hotels & Resorts – 15% off",
+    "description": "15% Off for Seylan Credit Cards on Double and Triple occupancy on Full Board Basis for all Cinnamon Sri Lanka Resorts...",
+    "kind": "percent",
+    "discountPercent": 15,
+    "bankIds": [
+      "seylan"
+    ],
+    "merchantIds": [],
+    "cardTypes": [
+      "credit"
+    ],
+    "channel": [
+      "in_store"
+    ],
+    "category": "travel",
+    "validFrom": null,
+    "validUntil": null,
+    "sourceUrl": "https://www.seylan.lk/promotions/cards/cracker-deals",
+    "lastVerified": "2026-12-03",
+    "terms": "Imported automatically from the official page. Check it before you buy.",
+    "isSample": false
+  },
+  {
+    "id": "auto-seylan-6e3df532c9",
+    "merchantId": "seylan",
+    "title": "TEA Avenue – 25% off",
+    "description": "Up to 25% off for Seylan Credit & Debit Cards...",
+    "kind": "percent",
+    "discountPercent": 25,
+    "bankIds": [
+      "seylan"
+    ],
+    "merchantIds": [],
+    "cardTypes": [
+      "credit",
+      "debit"
+    ],
+    "channel": [
+      "in_store"
+    ],
+    "category": "food",
+    "validFrom": null,
+    "validUntil": null,
+    "sourceUrl": "https://www.seylan.lk/promotions/cards/dining",
+    "lastVerified": "2026-12-03",
+    "terms": "Imported automatically from the official page. Check it before you buy.",
+    "isSample": false
+  },
+  {
+    "id": "auto-seylan-25186bae3d",
+    "merchantId": "seylan",
+    "title": "Singer Solar – 0% instalments",
+    "description": "Special Offers + 0% INSTALLMENT PLANS WITH YOUR SEYLAN CREDIT CARDS...",
+    "kind": "other",
+    "bankIds": [
+      "seylan"
+    ],
+    "merchantIds": [
+      "singer"
+    ],
+    "cardTypes": [
+      "credit"
+    ],
+    "channel": [
+      "in_store"
+    ],
+    "category": "other",
+    "validFrom": null,
+    "validUntil": null,
+    "sourceUrl": "https://www.seylan.lk/promotions/cards/solar",
+    "lastVerified": "2026-12-03",
+    "terms": "Imported automatically from the official page. Check it before you buy.",
+    "isSample": false
+  },
+  {
+    "id": "auto-seylan-e82eee8a74",
+    "merchantId": "seylan",
+    "title": "Asiri Hospitals – 0% instalments up to 12 months",
+    "description": "Upto 12 Months, 0% instalment plans with your Seylan Credit Card...",
+    "kind": "emi",
+    "emiMonths": 12,
+    "bankIds": [
+      "seylan"
+    ],
+    "merchantIds": [],
+    "cardTypes": [
+      "credit"
+    ],
+    "channel": [
+      "in_store"
+    ],
+    "category": "health",
+    "validFrom": null,
+    "validUntil": null,
+    "sourceUrl": "https://www.seylan.lk/promotions/cards/health",
+    "lastVerified": "2026-12-03",
+    "terms": "Imported automatically from the official page. Check it before you buy.",
+    "isSample": false
+  },
+  {
+    "id": "auto-seylan-24d43b4e89",
+    "merchantId": "seylan",
+    "title": "Cool Planet – 25% off",
+    "description": "25% off on Total Bill for Credit Cards, 10% off on Total Bill for Debit Cards...",
+    "kind": "percent",
+    "discountPercent": 25,
+    "bankIds": [
+      "seylan"
+    ],
+    "merchantIds": [
+      "cool-planet"
+    ],
+    "cardTypes": [
+      "credit",
+      "debit"
+    ],
+    "channel": [
+      "in_store"
+    ],
+    "category": "other",
+    "validFrom": null,
+    "validUntil": null,
+    "sourceUrl": "https://www.seylan.lk/promotions/cards/style",
+    "lastVerified": "2026-12-03",
+    "terms": "Imported automatically from the official page. Check it before you buy.",
+    "isSample": false
+  },
+  {
+    "id": "auto-seylan-0febffa86c",
+    "merchantId": "seylan",
+    "title": "Softlogic & Softlogic MAX – 25% off",
+    "description": "Up to 25% OFF on Consumer Electronics and Furniture...",
+    "kind": "percent",
+    "discountPercent": 25,
+    "bankIds": [
+      "seylan"
+    ],
+    "merchantIds": [
+      "softlogic"
+    ],
+    "cardTypes": [
+      "credit"
+    ],
+    "channel": [
+      "in_store"
+    ],
+    "category": "electronics",
+    "validFrom": null,
+    "validUntil": null,
+    "sourceUrl": "https://www.seylan.lk/promotions/cards/electronics",
+    "lastVerified": "2026-12-03",
+    "terms": "Imported automatically from the official page. Check it before you buy.",
+    "isSample": false
+  },
+  {
+    "id": "auto-seylan-b7bdbc33a2",
+    "merchantId": "seylan",
+    "title": "Lead EYE Campus Private Limited – 0% instalments up to 36 months",
+    "description": "Special Offers + 0% Instalment plans up to 36 Months with your Seylan Credit Cards....",
+    "kind": "emi",
+    "emiMonths": 36,
+    "bankIds": [
+      "seylan"
+    ],
+    "merchantIds": [],
+    "cardTypes": [
+      "credit"
+    ],
+    "channel": [
+      "in_store"
+    ],
+    "category": "other",
+    "validFrom": null,
+    "validUntil": null,
+    "sourceUrl": "https://www.seylan.lk/promotions/cards/education",
+    "lastVerified": "2026-12-03",
+    "terms": "Imported automatically from the official page. Check it before you buy.",
+    "isSample": false
+  },
+  {
+    "id": "auto-seylan-4edf09784b",
+    "merchantId": "seylan",
+    "title": "St. Anthony’s Homemart – 20% off",
+    "description": "Up to 20% OFF on over 500 selected SKUs across Homeware and Hardware product ranges...",
+    "kind": "percent",
+    "discountPercent": 20,
+    "bankIds": [
+      "seylan"
+    ],
+    "merchantIds": [],
+    "cardTypes": [
+      "credit"
+    ],
+    "channel": [
+      "in_store"
+    ],
+    "category": "other",
+    "validFrom": null,
+    "validUntil": null,
+    "sourceUrl": "https://www.seylan.lk/promotions/cards/lifestyle",
+    "lastVerified": "2026-12-03",
+    "terms": "Imported automatically from the official page. Check it before you buy.",
+    "isSample": false
+  },
+  {
+    "id": "auto-seylan-323d1b14dd",
+    "merchantId": "seylan",
+    "title": "Browns Hotels & Resorts – 15% off",
+    "description": "15% off on Bed & Breakfast, Half Board and Full Board Basis with your Seylan Credit Cards...",
+    "kind": "percent",
+    "discountPercent": 15,
+    "bankIds": [
+      "seylan"
+    ],
+    "merchantIds": [],
+    "cardTypes": [
+      "credit",
+      "debit"
+    ],
+    "channel": [
+      "in_store"
+    ],
+    "category": "travel",
+    "validFrom": null,
+    "validUntil": null,
+    "sourceUrl": "https://www.seylan.lk/promotions/cards/local-travel",
+    "lastVerified": "2026-12-03",
+    "terms": "Imported automatically from the official page. Check it before you buy.",
+    "isSample": false
+  },
+  {
+    "id": "auto-seylan-f77f31f900",
+    "merchantId": "seylan",
+    "title": "Swarnamahal Jewellers – 0% instalments",
+    "description": "30% off from Labour Charge for 22K Yellow Gold Jewelleries. Excluding promotional items, orders and reserves + 0% Installment PLans...",
+    "kind": "other",
+    "bankIds": [
+      "seylan"
+    ],
+    "merchantIds": [],
+    "cardTypes": [
+      "credit"
+    ],
+    "channel": [
+      "online",
+      "in_store"
+    ],
+    "category": "fashion",
+    "validFrom": null,
+    "validUntil": null,
+    "sourceUrl": "https://www.seylan.lk/promotions/cards/jewelry",
+    "lastVerified": "2026-12-03",
+    "terms": "Imported automatically from the official page. Check it before you buy.",
+    "isSample": false
+  },
+  {
+    "id": "auto-seylan-7778917de5",
+    "merchantId": "seylan",
+    "title": "Bavarian Automobiles Engineering (Pvt) Ltd – 0% instalments",
+    "description": "30% off on Lubricant services (BMW,Land Rovers,Porsche,Mini,Jaguar) with 0% Instalment Plans with your Seylan Credit Cards...",
+    "kind": "other",
+    "bankIds": [
+      "seylan"
+    ],
+    "merchantIds": [],
+    "cardTypes": [
+      "credit"
+    ],
+    "channel": [
+      "in_store"
+    ],
+    "category": "electronics",
+    "validFrom": null,
+    "validUntil": null,
+    "sourceUrl": "https://www.seylan.lk/promotions/cards/auto",
+    "lastVerified": "2026-12-03",
+    "terms": "Imported automatically from the official page. Check it before you buy.",
+    "isSample": false
+  },
+  {
+    "id": "auto-seylan-d8a6e5706d",
+    "merchantId": "seylan",
+    "title": "Waxed Colombo – 15% off",
+    "description": "15% discount for Seylan Credit & Debit Cards...",
+    "kind": "percent",
+    "discountPercent": 15,
+    "bankIds": [
+      "seylan"
+    ],
+    "merchantIds": [],
+    "cardTypes": [
+      "credit",
+      "debit"
+    ],
+    "channel": [
+      "in_store"
+    ],
+    "category": "other",
+    "validFrom": null,
+    "validUntil": null,
+    "sourceUrl": "https://www.seylan.lk/promotions/cards/salon-spa",
+    "lastVerified": "2026-12-03",
+    "terms": "Imported automatically from the official page. Check it before you buy.",
+    "isSample": false
+  },
+  {
+    "id": "auto-seylan-a368734ad1",
+    "merchantId": "seylan",
+    "title": "Acorn Travels – 0% instalments",
+    "description": "Special Discounts + 0% Instalment Plans with your Seylan Cards....",
+    "kind": "other",
+    "bankIds": [
+      "seylan"
+    ],
+    "merchantIds": [],
+    "cardTypes": [
+      "credit"
+    ],
+    "channel": [
+      "in_store"
+    ],
+    "category": "travel",
+    "validFrom": null,
+    "validUntil": null,
+    "sourceUrl": "https://www.seylan.lk/promotions/cards/overseas-travel",
+    "lastVerified": "2026-12-03",
+    "terms": "Imported automatically from the official page. Check it before you buy.",
+    "isSample": false
+  },
+  {
+    "id": "auto-seylan-c78c8917e3",
+    "merchantId": "seylan",
+    "title": "Citrus Hotels – 0% instalments",
+    "description": "10% off on banquet events booked during the period with 0% Installment Plans...",
+    "kind": "other",
+    "bankIds": [
+      "seylan"
+    ],
+    "merchantIds": [],
+    "cardTypes": [
+      "credit"
+    ],
+    "channel": [
+      "in_store"
+    ],
+    "category": "travel",
+    "validFrom": null,
+    "validUntil": null,
+    "sourceUrl": "https://www.seylan.lk/promotions/cards/pay-plans",
+    "lastVerified": "2026-12-03",
+    "terms": "Imported automatically from the official page. Check it before you buy.",
+    "isSample": false
+  },
+  {
+    "id": "auto-seylan-b9bdbd3dbe",
+    "merchantId": "seylan",
+    "title": "Vision Care Optical Services – 10% off",
+    "description": "Up to 10% off for Harasara Debit Card...",
+    "kind": "percent",
+    "discountPercent": 10,
     "bankIds": [
       "seylan"
     ],
@@ -3220,162 +687,101 @@
     "channel": [
       "in_store"
     ],
-    "category": "travel",
-    "validFrom": null,
-    "validUntil": null,
-    "sourceUrl": "https://www.seylan.lk/jetwing-collection-Premier-offer-1",
-    "lastVerified": "2026-12-02",
-    "terms": "Imported automatically from the official page. Check it before you buy.",
-    "isSample": false
-  },
-  {
-    "id": "auto-cargills-bank-eb60e32668",
-    "merchantId": "cargills-bank",
-    "title": "36 months Solar Terms and Conditions",
-    "description": "IPP 0% Interest 24 months Terms and Conditions",
-    "kind": "emi",
-    "emiMonths": 24,
-    "bankIds": [
-      "cargills-bank"
-    ],
-    "merchantIds": [],
-    "channel": [
-      "in_store"
-    ],
     "category": "other",
     "validFrom": null,
     "validUntil": null,
-    "sourceUrl": "https://www.cargillsbank.com/products/cargills-bank-cards-promotions/",
-    "lastVerified": "2026-12-02",
+    "sourceUrl": "https://www.seylan.lk/promotions/cards/harasara",
+    "lastVerified": "2026-12-03",
     "terms": "Imported automatically from the official page. Check it before you buy.",
     "isSample": false
   },
   {
-    "id": "auto-cargills-bank-075dc773b9",
-    "merchantId": "cargills-bank",
-    "title": "IPP 0% Interest 12 Months Terms and Conditions",
-    "description": "IPP 0% Interest 12 Months Terms and Conditions Terms and Conditions EMI",
-    "kind": "emi",
-    "emiMonths": 12,
-    "bankIds": [
-      "cargills-bank"
-    ],
-    "merchantIds": [],
-    "channel": [
-      "in_store"
-    ],
-    "category": "other",
-    "validFrom": null,
-    "validUntil": null,
-    "sourceUrl": "https://www.cargillsbank.com/products/cargills-bank-cards-promotions/",
-    "lastVerified": "2026-12-02",
-    "terms": "Imported automatically from the official page. Check it before you buy.",
-    "isSample": false
-  },
-  {
-    "id": "auto-lolc-finance-c4f789e70f",
-    "merchantId": "lolc-finance",
-    "title": "View Deals",
-    "description": "0% EMI - Partner Offers",
-    "kind": "other",
-    "bankIds": [
-      "lolc-finance"
-    ],
-    "merchantIds": [],
-    "channel": [
-      "in_store"
-    ],
-    "category": "other",
-    "validFrom": null,
-    "validUntil": null,
-    "sourceUrl": "https://www.lolcfinance.com/credit-card-offers",
-    "lastVerified": "2026-12-02",
-    "terms": "Imported automatically from the official page. Check it before you buy.",
-    "isSample": false
-  },
-  {
-    "id": "auto-lolc-finance-b2fc2b9bd2",
-    "merchantId": "lolc-finance",
-    "title": "Applicable on purchases made using LOLC Credit Cards.",
-    "description": "Cardholders can enjoy up to 40% off at participating",
-    "kind": "percent",
-    "discountPercent": 40,
-    "bankIds": [
-      "lolc-finance"
-    ],
-    "merchantIds": [
-      "odel"
-    ],
-    "cardTypes": [
-      "credit"
-    ],
-    "channel": [
-      "in_store"
-    ],
-    "category": "other",
-    "validFrom": null,
-    "validUntil": null,
-    "sourceUrl": "https://www.lolcfinance.com/credit-card-offers",
-    "lastVerified": "2026-12-02",
-    "terms": "Imported automatically from the official page. Check it before you buy.",
-    "isSample": false
-  },
-  {
-    "id": "auto-lolc-finance-866c92f120",
-    "merchantId": "lolc-finance",
-    "title": "only.",
-    "description": "Cardholders can enjoy up to 60% discount and an",
-    "kind": "percent",
-    "discountPercent": 60,
-    "bankIds": [
-      "lolc-finance"
-    ],
-    "merchantIds": [],
-    "channel": [
-      "in_store"
-    ],
-    "category": "other",
-    "validFrom": null,
-    "validUntil": null,
-    "sourceUrl": "https://www.lolcfinance.com/credit-card-offers",
-    "lastVerified": "2026-12-02",
-    "terms": "Imported automatically from the official page. Check it before you buy.",
-    "isSample": false
-  },
-  {
-    "id": "auto-lolc-finance-80d6d6344d",
-    "merchantId": "lolc-finance",
-    "title": "additional discount of up to 10% when making payments",
-    "description": "additional discount of up to 10% when making payments using eligible credit cards.",
+    "id": "auto-seylan-1968db3161",
+    "merchantId": "seylan",
+    "title": "The Core 2.0 – 10% off",
+    "description": "10% off on Memberships for Seylan Credit Cards...",
     "kind": "percent",
     "discountPercent": 10,
     "bankIds": [
-      "lolc-finance"
+      "seylan"
     ],
     "merchantIds": [],
     "cardTypes": [
-      "credit"
+      "credit",
+      "debit"
     ],
     "channel": [
       "in_store"
     ],
-    "category": "other",
+    "category": "travel",
     "validFrom": null,
     "validUntil": null,
-    "sourceUrl": "https://www.lolcfinance.com/credit-card-offers",
-    "lastVerified": "2026-12-02",
+    "sourceUrl": "https://www.seylan.lk/promotions/cards/wellness",
+    "lastVerified": "2026-12-03",
     "terms": "Imported automatically from the official page. Check it before you buy.",
     "isSample": false
   },
   {
-    "id": "auto-lolc-finance-1b11f67b27",
-    "merchantId": "lolc-finance",
-    "title": "Applicable for all LOLC Credit Cards.",
-    "description": "Cardholders can enjoy up to 20% additional discount on",
+    "id": "auto-seylan-a477e2af5b",
+    "merchantId": "seylan",
+    "title": "The Kids Warehouse – 20% off",
+    "description": "Up to 20% off on total bill for Credit Cards, 10% off on total bill for Debit Cards...",
     "kind": "percent",
     "discountPercent": 20,
     "bankIds": [
-      "lolc-finance"
+      "seylan"
+    ],
+    "merchantIds": [],
+    "cardTypes": [
+      "credit",
+      "debit"
+    ],
+    "channel": [
+      "in_store"
+    ],
+    "category": "other",
+    "validFrom": null,
+    "validUntil": null,
+    "sourceUrl": "https://www.seylan.lk/promotions/cards/kiddies",
+    "lastVerified": "2026-12-03",
+    "terms": "Imported automatically from the official page. Check it before you buy.",
+    "isSample": false
+  },
+  {
+    "id": "auto-seylan-ffd8ab9b14",
+    "merchantId": "seylan",
+    "title": "Helanka Shoes – 15% off",
+    "description": "Upto 15% off on your Seylan Credit & Debit Cards...",
+    "kind": "percent",
+    "discountPercent": 15,
+    "bankIds": [
+      "seylan"
+    ],
+    "merchantIds": [],
+    "cardTypes": [
+      "credit",
+      "debit"
+    ],
+    "channel": [
+      "in_store"
+    ],
+    "category": "fashion",
+    "validFrom": null,
+    "validUntil": null,
+    "sourceUrl": "https://www.seylan.lk/promotions/cards/shoes-accessories",
+    "lastVerified": "2026-12-03",
+    "terms": "Imported automatically from the official page. Check it before you buy.",
+    "isSample": false
+  },
+  {
+    "id": "auto-seylan-ed9988ae54",
+    "merchantId": "seylan",
+    "title": "Hilton Colombo - High TEA Offer – 10% off",
+    "description": "10% OFF FOR SEYLAN VISA SIGNATURE & WORLD MASTERCARD CARDS...",
+    "kind": "percent",
+    "discountPercent": 10,
+    "bankIds": [
+      "seylan"
     ],
     "merchantIds": [],
     "cardTypes": [
@@ -3384,62 +790,93 @@
     "channel": [
       "in_store"
     ],
-    "category": "other",
+    "category": "groceries",
     "validFrom": null,
     "validUntil": null,
-    "sourceUrl": "https://www.lolcfinance.com/credit-card-offers",
-    "lastVerified": "2026-12-02",
+    "sourceUrl": "https://www.seylan.lk/promotions/cards/special-promotions",
+    "lastVerified": "2026-12-03",
     "terms": "Imported automatically from the official page. Check it before you buy.",
     "isSample": false
   },
   {
-    "id": "auto-lolc-finance-0004de6035",
-    "merchantId": "lolc-finance",
-    "title": "eligible purchases at BigDeals.lk.",
-    "description": "0% instalment plans up to 24 months are available on",
-    "kind": "emi",
-    "emiMonths": 24,
+    "id": "auto-seylan-6f5b6c9b2a",
+    "merchantId": "seylan",
+    "title": "DSI Offer – 25% off",
+    "description": "Upto 25% off on total bill for Credit Card & 10% off for Debit Cards",
+    "kind": "percent",
+    "discountPercent": 25,
     "bankIds": [
-      "lolc-finance"
+      "seylan"
     ],
     "merchantIds": [],
+    "cardTypes": [
+      "credit",
+      "debit"
+    ],
     "channel": [
       "in_store"
     ],
-    "category": "other",
-    "validFrom": null,
-    "validUntil": null,
-    "sourceUrl": "https://www.lolcfinance.com/credit-card-offers",
-    "lastVerified": "2026-12-02",
+    "category": "fashion",
+    "validFrom": "2026-12-26",
+    "validUntil": "2026-12-27",
+    "sourceUrl": "https://www.seylan.lk/promotions/cards/shoes-accessories/dsi-premier",
+    "lastVerified": "2026-12-03",
     "terms": "Imported automatically from the official page. Check it before you buy.",
     "isSample": false
   },
   {
-    "id": "auto-lolc-finance-691e721ea5",
-    "merchantId": "lolc-finance",
-    "title": "Close",
-    "description": "0% EMI - Partner Offers",
+    "id": "auto-seylan-de8dc48f8c",
+    "merchantId": "seylan",
+    "title": "Prasad Fashion Square – 20% off",
+    "description": "Enjoy 20% off with your Seylan Credit & 10% off with Debit Cards",
+    "kind": "percent",
+    "discountPercent": 20,
+    "minSpendLKR": 6000,
+    "bankIds": [
+      "seylan"
+    ],
+    "merchantIds": [],
+    "cardTypes": [
+      "credit",
+      "debit"
+    ],
+    "channel": [
+      "in_store"
+    ],
+    "category": "fashion",
+    "validFrom": "2026-12-24",
+    "validUntil": "2026-12-25",
+    "sourceUrl": "https://www.seylan.lk/promotions/cards/style/prasad-fashion-square",
+    "lastVerified": "2026-12-03",
+    "terms": "Imported automatically from the official page. Check it before you buy.",
+    "isSample": false
+  },
+  {
+    "id": "auto-dfcc-d88fdb9dcf",
+    "merchantId": "dfcc",
+    "title": "Pinnacle – 0% instalments",
+    "description": "0% Easy Payment Plans",
     "kind": "other",
     "bankIds": [
-      "lolc-finance"
+      "dfcc"
     ],
     "merchantIds": [],
     "channel": [
-      "in_store"
+      "online"
     ],
-    "category": "other",
+    "category": "groceries",
     "validFrom": null,
     "validUntil": null,
-    "sourceUrl": "https://www.lolcfinance.com/credit-card-offers",
-    "lastVerified": "2026-12-02",
+    "sourceUrl": "https://www.dfcc.lk/cards/card-offers/credit-card-offers",
+    "lastVerified": "2026-12-03",
     "terms": "Imported automatically from the official page. Check it before you buy.",
     "isSample": false
   },
   {
-    "id": "auto-lolc-finance-4a9e6730c7",
+    "id": "auto-lolc-finance-71208d3b91",
     "merchantId": "lolc-finance",
-    "title": "CrazyJets.com",
-    "description": "0% EMI Up to 24 months",
+    "title": "CrazyJets.com – 0% instalments up to 24 months",
+    "description": "0% EMI Up to 24 months Handling fee applies",
     "kind": "emi",
     "emiMonths": 24,
     "bankIds": [
@@ -3453,37 +890,15 @@
     "validFrom": null,
     "validUntil": null,
     "sourceUrl": "https://www.lolcfinance.com/credit-card-offers",
-    "lastVerified": "2026-12-02",
+    "lastVerified": "2026-12-03",
     "terms": "Imported automatically from the official page. Check it before you buy.",
     "isSample": false
   },
   {
-    "id": "auto-lolc-finance-c9d858949b",
+    "id": "auto-lolc-finance-99098c45ea",
     "merchantId": "lolc-finance",
-    "title": "www.thi.lk",
-    "description": "0% EMI Up to 24 months",
-    "kind": "emi",
-    "emiMonths": 24,
-    "bankIds": [
-      "lolc-finance"
-    ],
-    "merchantIds": [],
-    "channel": [
-      "in_store"
-    ],
-    "category": "other",
-    "validFrom": null,
-    "validUntil": null,
-    "sourceUrl": "https://www.lolcfinance.com/credit-card-offers",
-    "lastVerified": "2026-12-02",
-    "terms": "Imported automatically from the official page. Check it before you buy.",
-    "isSample": false
-  },
-  {
-    "id": "auto-lolc-finance-c0cb51e20d",
-    "merchantId": "lolc-finance",
-    "title": "Singer",
-    "description": "0% EMI Up to 24 months",
+    "title": "Singer – 0% instalments up to 24 months",
+    "description": "0% EMI Up to 24 months Handling fee applies",
     "kind": "emi",
     "emiMonths": 24,
     "bankIds": [
@@ -3499,15 +914,15 @@
     "validFrom": null,
     "validUntil": null,
     "sourceUrl": "https://www.lolcfinance.com/credit-card-offers",
-    "lastVerified": "2026-12-02",
+    "lastVerified": "2026-12-03",
     "terms": "Imported automatically from the official page. Check it before you buy.",
     "isSample": false
   },
   {
-    "id": "auto-lolc-finance-39eca51fa4",
+    "id": "auto-lolc-finance-b8c9815f3a",
     "merchantId": "lolc-finance",
-    "title": "Singer Mega",
-    "description": "0% EMI Up to 24 months",
+    "title": "Singer Mega – 0% instalments up to 24 months",
+    "description": "0% EMI Up to 24 months Handling fee applies",
     "kind": "emi",
     "emiMonths": 24,
     "bankIds": [
@@ -3523,15 +938,15 @@
     "validFrom": null,
     "validUntil": null,
     "sourceUrl": "https://www.lolcfinance.com/credit-card-offers",
-    "lastVerified": "2026-12-02",
+    "lastVerified": "2026-12-03",
     "terms": "Imported automatically from the official page. Check it before you buy.",
     "isSample": false
   },
   {
-    "id": "auto-lolc-finance-f6d1b74492",
+    "id": "auto-lolc-finance-38f7b73b68",
     "merchantId": "lolc-finance",
-    "title": "Singer Homes",
-    "description": "0% EMI Up to 24 months",
+    "title": "Singer Homes – 0% instalments up to 24 months",
+    "description": "0% EMI Up to 24 months Handling fee applies",
     "kind": "emi",
     "emiMonths": 24,
     "bankIds": [
@@ -3547,15 +962,15 @@
     "validFrom": null,
     "validUntil": null,
     "sourceUrl": "https://www.lolcfinance.com/credit-card-offers",
-    "lastVerified": "2026-12-02",
+    "lastVerified": "2026-12-03",
     "terms": "Imported automatically from the official page. Check it before you buy.",
     "isSample": false
   },
   {
-    "id": "auto-lolc-finance-7dc564ac95",
+    "id": "auto-lolc-finance-1e1987feb7",
     "merchantId": "lolc-finance",
-    "title": "Singer.lk",
-    "description": "0% EMI Up to 24 months",
+    "title": "Singer.lk – 0% instalments up to 24 months",
+    "description": "0% EMI Up to 24 months Handling fee applies",
     "kind": "emi",
     "emiMonths": 24,
     "bankIds": [
@@ -3571,37 +986,15 @@
     "validFrom": null,
     "validUntil": null,
     "sourceUrl": "https://www.lolcfinance.com/credit-card-offers",
-    "lastVerified": "2026-12-02",
+    "lastVerified": "2026-12-03",
     "terms": "Imported automatically from the official page. Check it before you buy.",
     "isSample": false
   },
   {
-    "id": "auto-lolc-finance-d822dbe90c",
+    "id": "auto-lolc-finance-a953bf16dc",
     "merchantId": "lolc-finance",
-    "title": "iCanFly.lk",
-    "description": "0% EMI Up to 12 months",
-    "kind": "emi",
-    "emiMonths": 12,
-    "bankIds": [
-      "lolc-finance"
-    ],
-    "merchantIds": [],
-    "channel": [
-      "in_store"
-    ],
-    "category": "other",
-    "validFrom": null,
-    "validUntil": null,
-    "sourceUrl": "https://www.lolcfinance.com/credit-card-offers",
-    "lastVerified": "2026-12-02",
-    "terms": "Imported automatically from the official page. Check it before you buy.",
-    "isSample": false
-  },
-  {
-    "id": "auto-lolc-finance-8ab822b081",
-    "merchantId": "lolc-finance",
-    "title": "Arpico",
-    "description": "0% EMI Up to 24 months",
+    "title": "Arpico – 0% instalments up to 24 months",
+    "description": "0% EMI Up to 24 months Handling fee applies",
     "kind": "emi",
     "emiMonths": 24,
     "bankIds": [
@@ -3617,15 +1010,15 @@
     "validFrom": null,
     "validUntil": null,
     "sourceUrl": "https://www.lolcfinance.com/credit-card-offers",
-    "lastVerified": "2026-12-02",
+    "lastVerified": "2026-12-03",
     "terms": "Imported automatically from the official page. Check it before you buy.",
     "isSample": false
   },
   {
-    "id": "auto-lolc-finance-93d4930265",
+    "id": "auto-lolc-finance-a07febe6ee",
     "merchantId": "lolc-finance",
-    "title": "Supun Super Centre (Pvt) Ltd",
-    "description": "0% EMI Up to 24 months",
+    "title": "Supun Super Centre (Pvt) Ltd – 0% instalments up to 24 months",
+    "description": "0% EMI Up to 24 months Handling fee applies",
     "kind": "emi",
     "emiMonths": 24,
     "bankIds": [
@@ -3639,15 +1032,15 @@
     "validFrom": null,
     "validUntil": null,
     "sourceUrl": "https://www.lolcfinance.com/credit-card-offers",
-    "lastVerified": "2026-12-02",
+    "lastVerified": "2026-12-03",
     "terms": "Imported automatically from the official page. Check it before you buy.",
     "isSample": false
   },
   {
-    "id": "auto-lolc-finance-5694d172f3",
+    "id": "auto-lolc-finance-9313dbed07",
     "merchantId": "lolc-finance",
-    "title": "Anything at Supun",
-    "description": "0% EMI Up to 24 months",
+    "title": "Anything at Supun – 0% instalments up to 24 months",
+    "description": "0% EMI Up to 24 months Handling fee applies",
     "kind": "emi",
     "emiMonths": 24,
     "bankIds": [
@@ -3661,15 +1054,15 @@
     "validFrom": null,
     "validUntil": null,
     "sourceUrl": "https://www.lolcfinance.com/credit-card-offers",
-    "lastVerified": "2026-12-02",
+    "lastVerified": "2026-12-03",
     "terms": "Imported automatically from the official page. Check it before you buy.",
     "isSample": false
   },
   {
-    "id": "auto-lolc-finance-f392ff5ba6",
+    "id": "auto-lolc-finance-b1497f61c2",
     "merchantId": "lolc-finance",
-    "title": "dialog.lk",
-    "description": "0% EMI Up to 30 months",
+    "title": "Toyota Lanka – 0% instalments up to 30 months",
+    "description": "0% EMI Up to 30 months Handling fee applies",
     "kind": "emi",
     "emiMonths": 30,
     "bankIds": [
@@ -3683,37 +1076,15 @@
     "validFrom": null,
     "validUntil": null,
     "sourceUrl": "https://www.lolcfinance.com/credit-card-offers",
-    "lastVerified": "2026-12-02",
+    "lastVerified": "2026-12-03",
     "terms": "Imported automatically from the official page. Check it before you buy.",
     "isSample": false
   },
   {
-    "id": "auto-lolc-finance-7117545075",
+    "id": "auto-lolc-finance-5723438820",
     "merchantId": "lolc-finance",
-    "title": "Toyota Lanka",
-    "description": "0% EMI Up to 30 months",
-    "kind": "emi",
-    "emiMonths": 30,
-    "bankIds": [
-      "lolc-finance"
-    ],
-    "merchantIds": [],
-    "channel": [
-      "in_store"
-    ],
-    "category": "other",
-    "validFrom": null,
-    "validUntil": null,
-    "sourceUrl": "https://www.lolcfinance.com/credit-card-offers",
-    "lastVerified": "2026-12-02",
-    "terms": "Imported automatically from the official page. Check it before you buy.",
-    "isSample": false
-  },
-  {
-    "id": "auto-lolc-finance-9195d17169",
-    "merchantId": "lolc-finance",
-    "title": "Ceylix Electronics",
-    "description": "0% EMI Up to 24 months",
+    "title": "Ceylix Electronics – 0% instalments up to 24 months",
+    "description": "0% EMI Up to 24 months Handling fee applies",
     "kind": "emi",
     "emiMonths": 24,
     "bankIds": [
@@ -3727,15 +1098,15 @@
     "validFrom": null,
     "validUntil": null,
     "sourceUrl": "https://www.lolcfinance.com/credit-card-offers",
-    "lastVerified": "2026-12-02",
+    "lastVerified": "2026-12-03",
     "terms": "Imported automatically from the official page. Check it before you buy.",
     "isSample": false
   },
   {
-    "id": "auto-lolc-finance-712e5c834a",
+    "id": "auto-lolc-finance-12e736a27c",
     "merchantId": "lolc-finance",
-    "title": "Jetwing Journeys",
-    "description": "0% EMI Up to 24 months",
+    "title": "Jetwing Journeys – 0% instalments up to 24 months",
+    "description": "0% EMI Up to 24 months Handling fee applies",
     "kind": "emi",
     "emiMonths": 24,
     "bankIds": [
@@ -3749,15 +1120,15 @@
     "validFrom": null,
     "validUntil": null,
     "sourceUrl": "https://www.lolcfinance.com/credit-card-offers",
-    "lastVerified": "2026-12-02",
+    "lastVerified": "2026-12-03",
     "terms": "Imported automatically from the official page. Check it before you buy.",
     "isSample": false
   },
   {
-    "id": "auto-lolc-finance-7d62170526",
+    "id": "auto-lolc-finance-662a45b5c6",
     "merchantId": "lolc-finance",
-    "title": "Premadasa & Co.,(Jewellers) Pvt Limited",
-    "description": "0% EMI Up to 24 months",
+    "title": "Premadasa & Co., (Jewellers) Pvt Limited – 0% instalments up to 24 months",
+    "description": "0% EMI Up to 24 months Handling fee applies",
     "kind": "emi",
     "emiMonths": 24,
     "bankIds": [
@@ -3771,7 +1142,1732 @@
     "validFrom": null,
     "validUntil": null,
     "sourceUrl": "https://www.lolcfinance.com/credit-card-offers",
-    "lastVerified": "2026-12-02",
+    "lastVerified": "2026-12-03",
+    "terms": "Imported automatically from the official page. Check it before you buy.",
+    "isSample": false
+  },
+  {
+    "id": "auto-lolc-finance-9dcae7f1ef",
+    "merchantId": "lolc-finance",
+    "title": "Siddhalepa Ayurveda Hospital – 0% instalments up to 24 months",
+    "description": "0% EMI Up to 24 months Handling fee applies",
+    "kind": "emi",
+    "emiMonths": 24,
+    "bankIds": [
+      "lolc-finance"
+    ],
+    "merchantIds": [],
+    "channel": [
+      "in_store"
+    ],
+    "category": "health",
+    "validFrom": null,
+    "validUntil": null,
+    "sourceUrl": "https://www.lolcfinance.com/credit-card-offers",
+    "lastVerified": "2026-12-03",
+    "terms": "Imported automatically from the official page. Check it before you buy.",
+    "isSample": false
+  },
+  {
+    "id": "auto-lolc-finance-b919535090",
+    "merchantId": "lolc-finance",
+    "title": "Raja Jewellers – 0% instalments up to 24 months",
+    "description": "0% EMI Up to 24 months Handling fee applies",
+    "kind": "emi",
+    "emiMonths": 24,
+    "bankIds": [
+      "lolc-finance"
+    ],
+    "merchantIds": [],
+    "channel": [
+      "in_store"
+    ],
+    "category": "other",
+    "validFrom": null,
+    "validUntil": null,
+    "sourceUrl": "https://www.lolcfinance.com/credit-card-offers",
+    "lastVerified": "2026-12-03",
+    "terms": "Imported automatically from the official page. Check it before you buy.",
+    "isSample": false
+  },
+  {
+    "id": "auto-lolc-finance-b786cdd21e",
+    "merchantId": "lolc-finance",
+    "title": "Ceylon Furniture – 0% instalments up to 24 months",
+    "description": "0% EMI Up to 24 months Handling fee applies",
+    "kind": "emi",
+    "emiMonths": 24,
+    "bankIds": [
+      "lolc-finance"
+    ],
+    "merchantIds": [],
+    "channel": [
+      "in_store"
+    ],
+    "category": "other",
+    "validFrom": null,
+    "validUntil": null,
+    "sourceUrl": "https://www.lolcfinance.com/credit-card-offers",
+    "lastVerified": "2026-12-03",
+    "terms": "Imported automatically from the official page. Check it before you buy.",
+    "isSample": false
+  },
+  {
+    "id": "auto-lolc-finance-54862e8eca",
+    "merchantId": "lolc-finance",
+    "title": "Toyotsu Lanka – 0% instalments up to 24 months",
+    "description": "0% EMI Up to 24 months Handling fee applies",
+    "kind": "emi",
+    "emiMonths": 24,
+    "bankIds": [
+      "lolc-finance"
+    ],
+    "merchantIds": [],
+    "channel": [
+      "in_store"
+    ],
+    "category": "other",
+    "validFrom": null,
+    "validUntil": null,
+    "sourceUrl": "https://www.lolcfinance.com/credit-card-offers",
+    "lastVerified": "2026-12-03",
+    "terms": "Imported automatically from the official page. Check it before you buy.",
+    "isSample": false
+  },
+  {
+    "id": "auto-lolc-finance-7e58891208",
+    "merchantId": "lolc-finance",
+    "title": "Keells – 0% instalments up to 24 months",
+    "description": "0% EMI Up to 24 months Handling fee applies",
+    "kind": "emi",
+    "emiMonths": 24,
+    "bankIds": [
+      "lolc-finance"
+    ],
+    "merchantIds": [
+      "keells"
+    ],
+    "channel": [
+      "in_store"
+    ],
+    "category": "groceries",
+    "validFrom": null,
+    "validUntil": null,
+    "sourceUrl": "https://www.lolcfinance.com/credit-card-offers",
+    "lastVerified": "2026-12-03",
+    "terms": "Imported automatically from the official page. Check it before you buy.",
+    "isSample": false
+  },
+  {
+    "id": "auto-lolc-finance-1495451196",
+    "merchantId": "lolc-finance",
+    "title": "Wimaladharma & Sons – 0% instalments up to 24 months",
+    "description": "0% EMI Up to 24 months Handling fee applies",
+    "kind": "emi",
+    "emiMonths": 24,
+    "bankIds": [
+      "lolc-finance"
+    ],
+    "merchantIds": [],
+    "channel": [
+      "in_store"
+    ],
+    "category": "other",
+    "validFrom": null,
+    "validUntil": null,
+    "sourceUrl": "https://www.lolcfinance.com/credit-card-offers",
+    "lastVerified": "2026-12-03",
+    "terms": "Imported automatically from the official page. Check it before you buy.",
+    "isSample": false
+  },
+  {
+    "id": "auto-lolc-finance-b08f5c3799",
+    "merchantId": "lolc-finance",
+    "title": "Arpico Furniture – 0% instalments up to 24 months",
+    "description": "0% EMI Up to 24 months Handling fee applies",
+    "kind": "emi",
+    "emiMonths": 24,
+    "bankIds": [
+      "lolc-finance"
+    ],
+    "merchantIds": [
+      "arpico"
+    ],
+    "channel": [
+      "in_store"
+    ],
+    "category": "groceries",
+    "validFrom": null,
+    "validUntil": null,
+    "sourceUrl": "https://www.lolcfinance.com/credit-card-offers",
+    "lastVerified": "2026-12-03",
+    "terms": "Imported automatically from the official page. Check it before you buy.",
+    "isSample": false
+  },
+  {
+    "id": "auto-lolc-finance-93c05f68eb",
+    "merchantId": "lolc-finance",
+    "title": "Swarnamahal – 0% instalments up to 24 months",
+    "description": "0% EMI Up to 24 months Handling fee applies",
+    "kind": "emi",
+    "emiMonths": 24,
+    "bankIds": [
+      "lolc-finance"
+    ],
+    "merchantIds": [],
+    "channel": [
+      "in_store"
+    ],
+    "category": "other",
+    "validFrom": null,
+    "validUntil": null,
+    "sourceUrl": "https://www.lolcfinance.com/credit-card-offers",
+    "lastVerified": "2026-12-03",
+    "terms": "Imported automatically from the official page. Check it before you buy.",
+    "isSample": false
+  },
+  {
+    "id": "auto-lolc-finance-c25f7f6a1e",
+    "merchantId": "lolc-finance",
+    "title": "Uncommon – 0% instalments up to 30 months",
+    "description": "0% EMI Up to 30 months Handling fee applies",
+    "kind": "emi",
+    "emiMonths": 30,
+    "bankIds": [
+      "lolc-finance"
+    ],
+    "merchantIds": [],
+    "channel": [
+      "in_store"
+    ],
+    "category": "other",
+    "validFrom": null,
+    "validUntil": null,
+    "sourceUrl": "https://www.lolcfinance.com/credit-card-offers",
+    "lastVerified": "2026-12-03",
+    "terms": "Imported automatically from the official page. Check it before you buy.",
+    "isSample": false
+  },
+  {
+    "id": "auto-lolc-finance-bdb926b98f",
+    "merchantId": "lolc-finance",
+    "title": "Home & Co – 0% instalments up to 30 months",
+    "description": "0% EMI Up to 30 months Handling fee applies",
+    "kind": "emi",
+    "emiMonths": 30,
+    "bankIds": [
+      "lolc-finance"
+    ],
+    "merchantIds": [],
+    "channel": [
+      "in_store"
+    ],
+    "category": "other",
+    "validFrom": null,
+    "validUntil": null,
+    "sourceUrl": "https://www.lolcfinance.com/credit-card-offers",
+    "lastVerified": "2026-12-03",
+    "terms": "Imported automatically from the official page. Check it before you buy.",
+    "isSample": false
+  },
+  {
+    "id": "auto-lolc-finance-78c95c714a",
+    "merchantId": "lolc-finance",
+    "title": "FOB Degree – 0% instalments up to 24 months",
+    "description": "0% EMI Up to 24 months Handling fee applies",
+    "kind": "emi",
+    "emiMonths": 24,
+    "bankIds": [
+      "lolc-finance"
+    ],
+    "merchantIds": [],
+    "channel": [
+      "in_store"
+    ],
+    "category": "other",
+    "validFrom": null,
+    "validUntil": null,
+    "sourceUrl": "https://www.lolcfinance.com/credit-card-offers",
+    "lastVerified": "2026-12-03",
+    "terms": "Imported automatically from the official page. Check it before you buy.",
+    "isSample": false
+  },
+  {
+    "id": "auto-lolc-finance-9078d68ed6",
+    "merchantId": "lolc-finance",
+    "title": "Metropolitan – 0% instalments up to 30 months",
+    "description": "0% EMI Up to 30 months Handling fee applies",
+    "kind": "emi",
+    "emiMonths": 30,
+    "bankIds": [
+      "lolc-finance"
+    ],
+    "merchantIds": [],
+    "channel": [
+      "in_store"
+    ],
+    "category": "other",
+    "validFrom": null,
+    "validUntil": null,
+    "sourceUrl": "https://www.lolcfinance.com/credit-card-offers",
+    "lastVerified": "2026-12-03",
+    "terms": "Imported automatically from the official page. Check it before you buy.",
+    "isSample": false
+  },
+  {
+    "id": "auto-boc-ddb1bd0349",
+    "merchantId": "boc",
+    "title": "No Ordinary Christmas – 70% off",
+    "description": "Up to 70% OFF with BOC Credit & Debit Cards e-Booklet",
+    "kind": "percent",
+    "discountPercent": 70,
+    "bankIds": [
+      "boc"
+    ],
+    "merchantIds": [],
+    "cardTypes": [
+      "credit",
+      "debit"
+    ],
+    "channel": [
+      "in_store"
+    ],
+    "category": "other",
+    "validFrom": null,
+    "validUntil": null,
+    "sourceUrl": "https://www.boc.lk/personal-banking/card-offers",
+    "lastVerified": "2026-12-03",
+    "terms": "Imported automatically from the official page. Check it before you buy.",
+    "isSample": false
+  },
+  {
+    "id": "auto-boc-22e546f41a",
+    "merchantId": "boc",
+    "title": "Breeze Pasikudah – 42% off",
+    "description": "Up to 42% off for BOC Credit & Debit Cardholders Expiration date :",
+    "kind": "percent",
+    "discountPercent": 42,
+    "bankIds": [
+      "boc"
+    ],
+    "merchantIds": [],
+    "cardTypes": [
+      "credit",
+      "debit"
+    ],
+    "channel": [
+      "in_store"
+    ],
+    "category": "other",
+    "validFrom": null,
+    "validUntil": null,
+    "sourceUrl": "https://www.boc.lk/personal-banking/card-offers",
+    "lastVerified": "2026-12-03",
+    "terms": "Imported automatically from the official page. Check it before you buy.",
+    "isSample": false
+  },
+  {
+    "id": "auto-boc-1bf066ba0d",
+    "merchantId": "boc",
+    "title": "The Swiss Residence – 40% off",
+    "description": "40% off for BOC Credit & Debit Cardholders Expiration date :",
+    "kind": "percent",
+    "discountPercent": 40,
+    "bankIds": [
+      "boc"
+    ],
+    "merchantIds": [],
+    "cardTypes": [
+      "credit",
+      "debit"
+    ],
+    "channel": [
+      "in_store"
+    ],
+    "category": "other",
+    "validFrom": null,
+    "validUntil": null,
+    "sourceUrl": "https://www.boc.lk/personal-banking/card-offers",
+    "lastVerified": "2026-12-03",
+    "terms": "Imported automatically from the official page. Check it before you buy.",
+    "isSample": false
+  },
+  {
+    "id": "auto-boc-fea2414be2",
+    "merchantId": "boc",
+    "title": "Clove Villa – 40% off",
+    "description": "40% off on local resident rates for BOC Credit & Debit Cardholders Expiration date :",
+    "kind": "percent",
+    "discountPercent": 40,
+    "bankIds": [
+      "boc"
+    ],
+    "merchantIds": [],
+    "cardTypes": [
+      "credit",
+      "debit"
+    ],
+    "channel": [
+      "in_store"
+    ],
+    "category": "other",
+    "validFrom": null,
+    "validUntil": null,
+    "sourceUrl": "https://www.boc.lk/personal-banking/card-offers",
+    "lastVerified": "2026-12-03",
+    "terms": "Imported automatically from the official page. Check it before you buy.",
+    "isSample": false
+  },
+  {
+    "id": "auto-boc-d0bd78ab88",
+    "merchantId": "boc",
+    "title": "Anantaya Resort & Spa – 40% off",
+    "description": "Up to 40% off for BOC Credit & Debit Cardholders Expiration date :",
+    "kind": "percent",
+    "discountPercent": 40,
+    "bankIds": [
+      "boc"
+    ],
+    "merchantIds": [],
+    "cardTypes": [
+      "credit",
+      "debit"
+    ],
+    "channel": [
+      "in_store"
+    ],
+    "category": "travel",
+    "validFrom": null,
+    "validUntil": null,
+    "sourceUrl": "https://www.boc.lk/personal-banking/card-offers",
+    "lastVerified": "2026-12-03",
+    "terms": "Imported automatically from the official page. Check it before you buy.",
+    "isSample": false
+  },
+  {
+    "id": "auto-boc-de897b593a",
+    "merchantId": "boc",
+    "title": "Trio Lodge Habarana – 35% off",
+    "description": "35% off for BOC Credit Cardholders Inquiries: 071 137 9105",
+    "kind": "percent",
+    "discountPercent": 35,
+    "bankIds": [
+      "boc"
+    ],
+    "merchantIds": [],
+    "cardTypes": [
+      "credit"
+    ],
+    "channel": [
+      "in_store"
+    ],
+    "category": "other",
+    "validFrom": null,
+    "validUntil": null,
+    "sourceUrl": "https://www.boc.lk/personal-banking/card-offers",
+    "lastVerified": "2026-12-03",
+    "terms": "Imported automatically from the official page. Check it before you buy.",
+    "isSample": false
+  },
+  {
+    "id": "auto-boc-4076ff92ce",
+    "merchantId": "boc",
+    "title": "Sennya Resort – 35% off",
+    "description": "35% off for BOC Credit & Debit Cardholders Reservations : 077 313 8844",
+    "kind": "percent",
+    "discountPercent": 35,
+    "bankIds": [
+      "boc"
+    ],
+    "merchantIds": [],
+    "cardTypes": [
+      "credit",
+      "debit"
+    ],
+    "channel": [
+      "in_store"
+    ],
+    "category": "travel",
+    "validFrom": null,
+    "validUntil": null,
+    "sourceUrl": "https://www.boc.lk/personal-banking/card-offers",
+    "lastVerified": "2026-12-03",
+    "terms": "Imported automatically from the official page. Check it before you buy.",
+    "isSample": false
+  },
+  {
+    "id": "auto-boc-5e4a6ba397",
+    "merchantId": "boc",
+    "title": "The Royal Peak Resort – 35% off",
+    "description": "35% off for BOC Credit & Debit Cardholders Reservations: 071 244 5577",
+    "kind": "percent",
+    "discountPercent": 35,
+    "bankIds": [
+      "boc"
+    ],
+    "merchantIds": [],
+    "cardTypes": [
+      "credit",
+      "debit"
+    ],
+    "channel": [
+      "in_store"
+    ],
+    "category": "travel",
+    "validFrom": null,
+    "validUntil": null,
+    "sourceUrl": "https://www.boc.lk/personal-banking/card-offers",
+    "lastVerified": "2026-12-03",
+    "terms": "Imported automatically from the official page. Check it before you buy.",
+    "isSample": false
+  },
+  {
+    "id": "auto-boc-5421e53f54",
+    "merchantId": "boc",
+    "title": "Lavanga Resort & Spa – 30% off",
+    "description": "30% off suite rooms & 25% off standard rooms for BOC Credit & Debit Cardholders Expiration date :",
+    "kind": "percent",
+    "discountPercent": 30,
+    "bankIds": [
+      "boc"
+    ],
+    "merchantIds": [],
+    "cardTypes": [
+      "credit",
+      "debit"
+    ],
+    "channel": [
+      "in_store"
+    ],
+    "category": "travel",
+    "validFrom": null,
+    "validUntil": null,
+    "sourceUrl": "https://www.boc.lk/personal-banking/card-offers",
+    "lastVerified": "2026-12-03",
+    "terms": "Imported automatically from the official page. Check it before you buy.",
+    "isSample": false
+  },
+  {
+    "id": "auto-boc-8cd12f6575",
+    "merchantId": "boc",
+    "title": "Aprota Villas Whiskey Point – 25% off",
+    "description": "25% off for BOC Credit & Debit Cardholders Inquiries: 077 722 2169",
+    "kind": "percent",
+    "discountPercent": 25,
+    "bankIds": [
+      "boc"
+    ],
+    "merchantIds": [],
+    "cardTypes": [
+      "credit",
+      "debit"
+    ],
+    "channel": [
+      "in_store"
+    ],
+    "category": "other",
+    "validFrom": null,
+    "validUntil": null,
+    "sourceUrl": "https://www.boc.lk/personal-banking/card-offers",
+    "lastVerified": "2026-12-03",
+    "terms": "Imported automatically from the official page. Check it before you buy.",
+    "isSample": false
+  },
+  {
+    "id": "auto-boc-ad2ba65c59",
+    "merchantId": "boc",
+    "title": "Findmyfare – 20% off",
+    "description": "Flat 20% off on base fare to any destination on any airline for BOC Credit & Debit Cardholders Reservation :",
+    "kind": "percent",
+    "discountPercent": 20,
+    "bankIds": [
+      "boc"
+    ],
+    "merchantIds": [],
+    "cardTypes": [
+      "credit",
+      "debit"
+    ],
+    "channel": [
+      "in_store"
+    ],
+    "category": "travel",
+    "validFrom": null,
+    "validUntil": null,
+    "sourceUrl": "https://www.boc.lk/personal-banking/card-offers",
+    "lastVerified": "2026-12-03",
+    "terms": "Imported automatically from the official page. Check it before you buy.",
+    "isSample": false
+  },
+  {
+    "id": "auto-boc-3e876bd31d",
+    "merchantId": "boc",
+    "title": "Centauria Wild Udawalawa – 20% off",
+    "description": "20% off for BOC Credit & Debit Cardholders Expiration date :",
+    "kind": "percent",
+    "discountPercent": 20,
+    "bankIds": [
+      "boc"
+    ],
+    "merchantIds": [],
+    "cardTypes": [
+      "credit",
+      "debit"
+    ],
+    "channel": [
+      "in_store"
+    ],
+    "category": "other",
+    "validFrom": null,
+    "validUntil": null,
+    "sourceUrl": "https://www.boc.lk/personal-banking/card-offers",
+    "lastVerified": "2026-12-03",
+    "terms": "Imported automatically from the official page. Check it before you buy.",
+    "isSample": false
+  },
+  {
+    "id": "auto-boc-d6a102a7f6",
+    "merchantId": "boc",
+    "title": "Uppuveli Beach By DSK – 20% off",
+    "description": "20% off on full board basis for BOC Credit & Debit Cardholders Expiration date :",
+    "kind": "percent",
+    "discountPercent": 20,
+    "bankIds": [
+      "boc"
+    ],
+    "merchantIds": [],
+    "cardTypes": [
+      "credit",
+      "debit"
+    ],
+    "channel": [
+      "in_store"
+    ],
+    "category": "other",
+    "validFrom": null,
+    "validUntil": null,
+    "sourceUrl": "https://www.boc.lk/personal-banking/card-offers",
+    "lastVerified": "2026-12-03",
+    "terms": "Imported automatically from the official page. Check it before you buy.",
+    "isSample": false
+  },
+  {
+    "id": "auto-boc-759f537460",
+    "merchantId": "boc",
+    "title": "Era Beach Thalpe – 20% off",
+    "description": "20% off on full board, half board and bed & breakfast basis for BOC Credit & Debit Cardholders Expiration date :",
+    "kind": "percent",
+    "discountPercent": 20,
+    "bankIds": [
+      "boc"
+    ],
+    "merchantIds": [],
+    "cardTypes": [
+      "credit",
+      "debit"
+    ],
+    "channel": [
+      "in_store"
+    ],
+    "category": "other",
+    "validFrom": null,
+    "validUntil": null,
+    "sourceUrl": "https://www.boc.lk/personal-banking/card-offers",
+    "lastVerified": "2026-12-03",
+    "terms": "Imported automatically from the official page. Check it before you buy.",
+    "isSample": false
+  },
+  {
+    "id": "auto-boc-337e38ec83",
+    "merchantId": "boc",
+    "title": "Joe’s Resort Unawatuna – 20% off",
+    "description": "20% off on full board, half board and bed & breakfast basis for BOC Credit & Debit Cardholders Expiration date :",
+    "kind": "percent",
+    "discountPercent": 20,
+    "bankIds": [
+      "boc"
+    ],
+    "merchantIds": [],
+    "cardTypes": [
+      "credit",
+      "debit"
+    ],
+    "channel": [
+      "in_store"
+    ],
+    "category": "travel",
+    "validFrom": null,
+    "validUntil": null,
+    "sourceUrl": "https://www.boc.lk/personal-banking/card-offers",
+    "lastVerified": "2026-12-03",
+    "terms": "Imported automatically from the official page. Check it before you buy.",
+    "isSample": false
+  },
+  {
+    "id": "auto-boc-8981d09214",
+    "merchantId": "boc",
+    "title": "Lotus Estate Colombo – 20% off",
+    "description": "20% off on full board, half board and bed & breakfast basis for BOC Credit & Debit Cardholders Expiration date :",
+    "kind": "percent",
+    "discountPercent": 20,
+    "bankIds": [
+      "boc"
+    ],
+    "merchantIds": [],
+    "cardTypes": [
+      "credit",
+      "debit"
+    ],
+    "channel": [
+      "in_store"
+    ],
+    "category": "other",
+    "validFrom": null,
+    "validUntil": null,
+    "sourceUrl": "https://www.boc.lk/personal-banking/card-offers",
+    "lastVerified": "2026-12-03",
+    "terms": "Imported automatically from the official page. Check it before you buy.",
+    "isSample": false
+  },
+  {
+    "id": "auto-boc-9089b2ccbd",
+    "merchantId": "boc",
+    "title": "Joe’s Resort Bentota – 20% off",
+    "description": "20% off on full board, half board and bed & breakfast basis for BOC Credit & Debit Cardholders Expiration date :",
+    "kind": "percent",
+    "discountPercent": 20,
+    "bankIds": [
+      "boc"
+    ],
+    "merchantIds": [],
+    "cardTypes": [
+      "credit",
+      "debit"
+    ],
+    "channel": [
+      "in_store"
+    ],
+    "category": "travel",
+    "validFrom": null,
+    "validUntil": null,
+    "sourceUrl": "https://www.boc.lk/personal-banking/card-offers",
+    "lastVerified": "2026-12-03",
+    "terms": "Imported automatically from the official page. Check it before you buy.",
+    "isSample": false
+  },
+  {
+    "id": "auto-boc-0713d30faa",
+    "merchantId": "boc",
+    "title": "Andriyala, Haputale – 20% off",
+    "description": "20% off for BOC Credit & Debit Cardholders Inquiries: 077 077 669",
+    "kind": "percent",
+    "discountPercent": 20,
+    "bankIds": [
+      "boc"
+    ],
+    "merchantIds": [],
+    "cardTypes": [
+      "credit",
+      "debit"
+    ],
+    "channel": [
+      "in_store"
+    ],
+    "category": "other",
+    "validFrom": null,
+    "validUntil": null,
+    "sourceUrl": "https://www.boc.lk/personal-banking/card-offers",
+    "lastVerified": "2026-12-03",
+    "terms": "Imported automatically from the official page. Check it before you buy.",
+    "isSample": false
+  },
+  {
+    "id": "auto-boc-4001c57e68",
+    "merchantId": "boc",
+    "title": "Centauria Lake – 15% off",
+    "description": "15% off for BOC Credit & Debit Cardholders Expiration date :",
+    "kind": "percent",
+    "discountPercent": 15,
+    "bankIds": [
+      "boc"
+    ],
+    "merchantIds": [],
+    "cardTypes": [
+      "credit",
+      "debit"
+    ],
+    "channel": [
+      "in_store"
+    ],
+    "category": "other",
+    "validFrom": null,
+    "validUntil": null,
+    "sourceUrl": "https://www.boc.lk/personal-banking/card-offers",
+    "lastVerified": "2026-12-03",
+    "terms": "Imported automatically from the official page. Check it before you buy.",
+    "isSample": false
+  },
+  {
+    "id": "auto-boc-d842fba1b9",
+    "merchantId": "boc",
+    "title": "Centauria Hill Resort – 15% off",
+    "description": "15% off for BOC Credit & Debit Cardholders Expiration date :",
+    "kind": "percent",
+    "discountPercent": 15,
+    "bankIds": [
+      "boc"
+    ],
+    "merchantIds": [],
+    "cardTypes": [
+      "credit",
+      "debit"
+    ],
+    "channel": [
+      "in_store"
+    ],
+    "category": "travel",
+    "validFrom": null,
+    "validUntil": null,
+    "sourceUrl": "https://www.boc.lk/personal-banking/card-offers",
+    "lastVerified": "2026-12-03",
+    "terms": "Imported automatically from the official page. Check it before you buy.",
+    "isSample": false
+  },
+  {
+    "id": "auto-boc-dd40845a65",
+    "merchantId": "boc",
+    "title": "Cargills Food City – 25% off",
+    "description": "25% off on Fresh Vegetables, Fruits & Seafood for BOC Credit Cardholders On 02nd, 06th, 09th, 23rd, 27th & 30th December 2026",
+    "kind": "percent",
+    "discountPercent": 25,
+    "bankIds": [
+      "boc"
+    ],
+    "merchantIds": [
+      "cargills-food-city"
+    ],
+    "cardTypes": [
+      "credit"
+    ],
+    "channel": [
+      "in_store"
+    ],
+    "category": "groceries",
+    "validFrom": "2026-12-02",
+    "validUntil": "2026-12-30",
+    "sourceUrl": "https://www.boc.lk/personal-banking/card-offers",
+    "lastVerified": "2026-12-03",
+    "terms": "Imported automatically from the official page. Check it before you buy.",
+    "isSample": false
+  },
+  {
+    "id": "auto-boc-792baccdf2",
+    "merchantId": "boc",
+    "title": "Softlogic Glomark – 25% off",
+    "description": "25% off on Total Bill for BOC Credit Cards & 15% off for Debit Cards On 13th & 27th December 2026 | In-Stores & Online",
+    "kind": "percent",
+    "discountPercent": 25,
+    "bankIds": [
+      "boc"
+    ],
+    "merchantIds": [
+      "softlogic",
+      "glomark"
+    ],
+    "cardTypes": [
+      "credit",
+      "debit"
+    ],
+    "channel": [
+      "online",
+      "in_store"
+    ],
+    "category": "groceries",
+    "validFrom": "2026-12-13",
+    "validUntil": "2026-12-27",
+    "sourceUrl": "https://www.boc.lk/personal-banking/card-offers",
+    "lastVerified": "2026-12-03",
+    "terms": "Imported automatically from the official page. Check it before you buy.",
+    "isSample": false
+  },
+  {
+    "id": "auto-boc-db6909881f",
+    "merchantId": "boc",
+    "title": "Keells – 25% off",
+    "description": "25% off on Fresh Vegetables, Fruits, Seafood & Meat for BOC Credit Cardholders On Thursdays from 03rd to 31st December 2026",
+    "kind": "percent",
+    "discountPercent": 25,
+    "bankIds": [
+      "boc"
+    ],
+    "merchantIds": [
+      "keells"
+    ],
+    "cardTypes": [
+      "credit"
+    ],
+    "days": [
+      "thu"
+    ],
+    "channel": [
+      "in_store"
+    ],
+    "category": "groceries",
+    "validFrom": "2026-12-03",
+    "validUntil": "2026-12-31",
+    "sourceUrl": "https://www.boc.lk/personal-banking/card-offers",
+    "lastVerified": "2026-12-03",
+    "terms": "Imported automatically from the official page. Check it before you buy.",
+    "isSample": false
+  },
+  {
+    "id": "auto-boc-6beb261165",
+    "merchantId": "boc",
+    "title": "Arpico Supermarket – 20% off",
+    "description": "20% off on Total Bill for BOC Credit Cardholders On 08th & 22nd December 2026",
+    "kind": "percent",
+    "discountPercent": 20,
+    "bankIds": [
+      "boc"
+    ],
+    "merchantIds": [
+      "arpico"
+    ],
+    "cardTypes": [
+      "credit"
+    ],
+    "channel": [
+      "in_store"
+    ],
+    "category": "groceries",
+    "validFrom": "2026-12-08",
+    "validUntil": "2026-12-22",
+    "sourceUrl": "https://www.boc.lk/personal-banking/card-offers",
+    "lastVerified": "2026-12-03",
+    "terms": "Imported automatically from the official page. Check it before you buy.",
+    "isSample": false
+  },
+  {
+    "id": "auto-boc-73e4545fb7",
+    "merchantId": "boc",
+    "title": "Spar Supermarket – 20% off",
+    "description": "20% off on Selected Dairy Products for BOC Credit Cardholders On Thursdays until 24th December 2026",
+    "kind": "percent",
+    "discountPercent": 20,
+    "bankIds": [
+      "boc"
+    ],
+    "merchantIds": [
+      "spar"
+    ],
+    "cardTypes": [
+      "credit"
+    ],
+    "days": [
+      "thu"
+    ],
+    "channel": [
+      "in_store"
+    ],
+    "category": "groceries",
+    "validFrom": null,
+    "validUntil": "2026-12-24",
+    "sourceUrl": "https://www.boc.lk/personal-banking/card-offers",
+    "lastVerified": "2026-12-03",
+    "terms": "Imported automatically from the official page. Check it before you buy.",
+    "isSample": false
+  },
+  {
+    "id": "auto-boc-7cbdf0443a",
+    "merchantId": "boc",
+    "title": "Kusum Tyres & Wheel Alignment Centre – 50% off",
+    "description": "Up to 50% off the list price on selected tyre brands for BOC Credit Cardholders Inquiries: 071 066 9333 | 071 031 3616",
+    "kind": "percent",
+    "discountPercent": 50,
+    "bankIds": [
+      "boc"
+    ],
+    "merchantIds": [],
+    "cardTypes": [
+      "credit"
+    ],
+    "channel": [
+      "in_store"
+    ],
+    "category": "other",
+    "validFrom": null,
+    "validUntil": null,
+    "sourceUrl": "https://www.boc.lk/personal-banking/promotions",
+    "lastVerified": "2026-12-03",
+    "terms": "Imported automatically from the official page. Check it before you buy.",
+    "isSample": false
+  },
+  {
+    "id": "auto-boc-564ea39961",
+    "merchantId": "boc",
+    "title": "Experience Korea in style: Exclusive offers on iconic attractions – 30% off",
+    "description": "Up to 30% off for BOC Visa Cardholders Expiration date :",
+    "kind": "percent",
+    "discountPercent": 30,
+    "bankIds": [
+      "boc"
+    ],
+    "merchantIds": [],
+    "channel": [
+      "in_store"
+    ],
+    "category": "other",
+    "validFrom": null,
+    "validUntil": null,
+    "sourceUrl": "https://www.boc.lk/personal-banking/promotions",
+    "lastVerified": "2026-12-03",
+    "terms": "Imported automatically from the official page. Check it before you buy.",
+    "isSample": false
+  },
+  {
+    "id": "auto-boc-8c1ffc4a79",
+    "merchantId": "boc",
+    "title": "Siddhalepa Ayurveda Hospital – 20% off",
+    "description": "20% discount on room rates for in-patients when paying with a BOC credit card Expiration date :",
+    "kind": "percent",
+    "discountPercent": 20,
+    "bankIds": [
+      "boc"
+    ],
+    "merchantIds": [],
+    "cardTypes": [
+      "credit"
+    ],
+    "channel": [
+      "in_store"
+    ],
+    "category": "health",
+    "validFrom": null,
+    "validUntil": null,
+    "sourceUrl": "https://www.boc.lk/personal-banking/promotions",
+    "lastVerified": "2026-12-03",
+    "terms": "Imported automatically from the official page. Check it before you buy.",
+    "isSample": false
+  },
+  {
+    "id": "auto-boc-bf02adbc76",
+    "merchantId": "boc",
+    "title": "Experience Thailand: An Iconic Visa Destination – 30% off",
+    "description": "Up to 30% off for BOC Visa Cardholders Expiration date :",
+    "kind": "percent",
+    "discountPercent": 30,
+    "bankIds": [
+      "boc"
+    ],
+    "merchantIds": [],
+    "channel": [
+      "in_store"
+    ],
+    "category": "other",
+    "validFrom": null,
+    "validUntil": null,
+    "sourceUrl": "https://www.boc.lk/personal-banking/promotions",
+    "lastVerified": "2026-12-03",
+    "terms": "Imported automatically from the official page. Check it before you buy.",
+    "isSample": false
+  },
+  {
+    "id": "auto-seylan-438a4b06e2",
+    "merchantId": "seylan",
+    "title": "End Date – 30% off",
+    "description": "Enjoy 30% off on Total Bill with your Seylan Infinite Credit Card...",
+    "kind": "percent",
+    "discountPercent": 30,
+    "bankIds": [
+      "seylan"
+    ],
+    "merchantIds": [],
+    "cardTypes": [
+      "credit"
+    ],
+    "days": [
+      "sat"
+    ],
+    "channel": [
+      "in_store"
+    ],
+    "category": "groceries",
+    "validFrom": null,
+    "validUntil": null,
+    "sourceUrl": "https://www.seylan.lk/promotions/cards/supermarket",
+    "lastVerified": "2026-12-03",
+    "terms": "Imported automatically from the official page. Check it before you buy.",
+    "isSample": false
+  },
+  {
+    "id": "auto-ntb-3205abac39",
+    "merchantId": "ntb",
+    "title": "Molly Fashion Circle – 10% off",
+    "description": "## 10% Savings",
+    "kind": "percent",
+    "discountPercent": 10,
+    "bankIds": [
+      "ntb"
+    ],
+    "merchantIds": [],
+    "channel": [
+      "in_store"
+    ],
+    "category": "groceries",
+    "validFrom": null,
+    "validUntil": null,
+    "sourceUrl": "https://www.nationstrust.com/promotions/special-rates",
+    "lastVerified": "2026-12-03",
+    "terms": "Imported automatically from the official page. Check it before you buy.",
+    "isSample": false
+  },
+  {
+    "id": "auto-ntb-12991b660e",
+    "merchantId": "ntb",
+    "title": "Food Studio - Arcade Independence Square – 20% off",
+    "description": "## 20% savings",
+    "kind": "percent",
+    "discountPercent": 20,
+    "bankIds": [
+      "ntb"
+    ],
+    "merchantIds": [],
+    "channel": [
+      "in_store"
+    ],
+    "category": "food",
+    "validFrom": null,
+    "validUntil": null,
+    "sourceUrl": "https://www.nationstrust.com/promotions/special-rates-with-mastercard-credit-cards-1-1-1",
+    "lastVerified": "2026-12-03",
+    "terms": "Imported automatically from the official page. Check it before you buy.",
+    "isSample": false
+  },
+  {
+    "id": "auto-amana-bank-05f8f3de02",
+    "merchantId": "amana-bank",
+    "title": "Jezza Fashion – 20% off",
+    "description": "20% Off for Amana Bank Debit Card Holders Min. Bill value LKR 10,000/00 max bill 40,000/00 Contact Numbers/s :",
+    "kind": "percent",
+    "discountPercent": 20,
+    "minSpendLKR": 10000,
+    "bankIds": [
+      "amana-bank"
+    ],
+    "merchantIds": [],
+    "cardTypes": [
+      "debit"
+    ],
+    "channel": [
+      "in_store"
+    ],
+    "category": "fashion",
+    "validFrom": null,
+    "validUntil": null,
+    "sourceUrl": "https://www.amanabank.lk/personal/services/visa-debit-card/offers/",
+    "lastVerified": "2026-12-03",
+    "terms": "Imported automatically from the official page. Check it before you buy.",
+    "isSample": false
+  },
+  {
+    "id": "auto-amana-bank-90c8908e4b",
+    "merchantId": "amana-bank",
+    "title": "Skechers – 55% off",
+    "description": "Up to 55% Off and added savings on selected items for Amana Cards Location/s :",
+    "kind": "percent",
+    "discountPercent": 55,
+    "bankIds": [
+      "amana-bank"
+    ],
+    "merchantIds": [],
+    "channel": [
+      "in_store"
+    ],
+    "category": "other",
+    "validFrom": null,
+    "validUntil": null,
+    "sourceUrl": "https://www.amanabank.lk/personal/services/visa-debit-card/offers/",
+    "lastVerified": "2026-12-03",
+    "terms": "Imported automatically from the official page. Check it before you buy.",
+    "isSample": false
+  },
+  {
+    "id": "auto-amana-bank-34a41593f0",
+    "merchantId": "amana-bank",
+    "title": "Under Armour – 55% off",
+    "description": "Up to 55% Off and added savings on selected items for Amana Cards Location/s :",
+    "kind": "percent",
+    "discountPercent": 55,
+    "bankIds": [
+      "amana-bank"
+    ],
+    "merchantIds": [],
+    "channel": [
+      "in_store"
+    ],
+    "category": "other",
+    "validFrom": null,
+    "validUntil": null,
+    "sourceUrl": "https://www.amanabank.lk/personal/services/visa-debit-card/offers/",
+    "lastVerified": "2026-12-03",
+    "terms": "Imported automatically from the official page. Check it before you buy.",
+    "isSample": false
+  },
+  {
+    "id": "auto-amana-bank-075717015c",
+    "merchantId": "amana-bank",
+    "title": "Titan Watches – 55% off",
+    "description": "Up to 55% Off and added savings on selected items for Amana Debit Cards Location/s :",
+    "kind": "percent",
+    "discountPercent": 55,
+    "bankIds": [
+      "amana-bank"
+    ],
+    "merchantIds": [],
+    "cardTypes": [
+      "debit"
+    ],
+    "channel": [
+      "in_store"
+    ],
+    "category": "other",
+    "validFrom": null,
+    "validUntil": null,
+    "sourceUrl": "https://www.amanabank.lk/personal/services/visa-debit-card/offers/",
+    "lastVerified": "2026-12-03",
+    "terms": "Imported automatically from the official page. Check it before you buy.",
+    "isSample": false
+  },
+  {
+    "id": "auto-amana-bank-a36d02bdb2",
+    "merchantId": "amana-bank",
+    "title": "Miniso – 55% off",
+    "description": "Up to 55% Off and added savings on selected items for Amana Cards Location/s :",
+    "kind": "percent",
+    "discountPercent": 55,
+    "bankIds": [
+      "amana-bank"
+    ],
+    "merchantIds": [],
+    "channel": [
+      "in_store"
+    ],
+    "category": "other",
+    "validFrom": null,
+    "validUntil": null,
+    "sourceUrl": "https://www.amanabank.lk/personal/services/visa-debit-card/offers/",
+    "lastVerified": "2026-12-03",
+    "terms": "Imported automatically from the official page. Check it before you buy.",
+    "isSample": false
+  },
+  {
+    "id": "auto-amana-bank-1c62e94997",
+    "merchantId": "amana-bank",
+    "title": "Stadium – 30% off",
+    "description": "Up to 30% Off and added savings on selected items for Amana Cards Location/s :",
+    "kind": "percent",
+    "discountPercent": 30,
+    "bankIds": [
+      "amana-bank"
+    ],
+    "merchantIds": [],
+    "channel": [
+      "in_store"
+    ],
+    "category": "other",
+    "validFrom": null,
+    "validUntil": null,
+    "sourceUrl": "https://www.amanabank.lk/personal/services/visa-debit-card/offers/",
+    "lastVerified": "2026-12-03",
+    "terms": "Imported automatically from the official page. Check it before you buy.",
+    "isSample": false
+  },
+  {
+    "id": "auto-amana-bank-4029b1c8c1",
+    "merchantId": "amana-bank",
+    "title": "Titan – 55% off",
+    "description": "55% Off on the total bill for Amana bank cardholders. Location/s :",
+    "kind": "percent",
+    "discountPercent": 55,
+    "bankIds": [
+      "amana-bank"
+    ],
+    "merchantIds": [],
+    "channel": [
+      "in_store"
+    ],
+    "category": "other",
+    "validFrom": null,
+    "validUntil": null,
+    "sourceUrl": "https://www.amanabank.lk/personal/services/visa-debit-card/offers/",
+    "lastVerified": "2026-12-03",
+    "terms": "Imported automatically from the official page. Check it before you buy.",
+    "isSample": false
+  },
+  {
+    "id": "auto-amana-bank-11e9828cf9",
+    "merchantId": "amana-bank",
+    "title": "Molly Fashion – 10% off",
+    "description": "10% discount on the Bill for Amana bank debit card holders. Contact Numbers/s :",
+    "kind": "percent",
+    "discountPercent": 10,
+    "bankIds": [
+      "amana-bank"
+    ],
+    "merchantIds": [],
+    "cardTypes": [
+      "debit"
+    ],
+    "channel": [
+      "in_store"
+    ],
+    "category": "fashion",
+    "validFrom": null,
+    "validUntil": null,
+    "sourceUrl": "https://www.amanabank.lk/personal/services/visa-debit-card/offers/",
+    "lastVerified": "2026-12-03",
+    "terms": "Imported automatically from the official page. Check it before you buy.",
+    "isSample": false
+  },
+  {
+    "id": "auto-amana-bank-a12c682dec",
+    "merchantId": "amana-bank",
+    "title": "Thirteen Thirtyone – 25% off",
+    "description": "25% OFF FOR AMANA BANK DEBIT CARDS Location/s :",
+    "kind": "percent",
+    "discountPercent": 25,
+    "bankIds": [
+      "amana-bank"
+    ],
+    "merchantIds": [],
+    "cardTypes": [
+      "debit"
+    ],
+    "channel": [
+      "in_store"
+    ],
+    "category": "other",
+    "validFrom": null,
+    "validUntil": null,
+    "sourceUrl": "https://www.amanabank.lk/personal/services/visa-debit-card/offers/",
+    "lastVerified": "2026-12-03",
+    "terms": "Imported automatically from the official page. Check it before you buy.",
+    "isSample": false
+  },
+  {
+    "id": "auto-amana-bank-d54143ac91",
+    "merchantId": "amana-bank",
+    "title": "Spring & Summer – 15% off",
+    "description": "15% OFF on the Bill for Amana Bank Debit Card Holders. Online Code - SSAB15",
+    "kind": "percent",
+    "discountPercent": 15,
+    "bankIds": [
+      "amana-bank"
+    ],
+    "merchantIds": [],
+    "cardTypes": [
+      "debit"
+    ],
+    "channel": [
+      "online"
+    ],
+    "category": "other",
+    "validFrom": null,
+    "validUntil": null,
+    "sourceUrl": "https://www.amanabank.lk/personal/services/visa-debit-card/offers/",
+    "lastVerified": "2026-12-03",
+    "terms": "Imported automatically from the official page. Check it before you buy.",
+    "isSample": false
+  },
+  {
+    "id": "auto-amana-bank-239cb9316e",
+    "merchantId": "amana-bank",
+    "title": "Brands Warehouse LK (pvt) ltd – 20% off",
+    "description": "20% OFF on THE TOTAL BILL for Amana bank Debit card holders Contact Numbers/s :",
+    "kind": "percent",
+    "discountPercent": 20,
+    "bankIds": [
+      "amana-bank"
+    ],
+    "merchantIds": [],
+    "cardTypes": [
+      "debit"
+    ],
+    "channel": [
+      "in_store"
+    ],
+    "category": "other",
+    "validFrom": null,
+    "validUntil": null,
+    "sourceUrl": "https://www.amanabank.lk/personal/services/visa-debit-card/offers/",
+    "lastVerified": "2026-12-03",
+    "terms": "Imported automatically from the official page. Check it before you buy.",
+    "isSample": false
+  },
+  {
+    "id": "auto-amana-bank-5ac0e696d3",
+    "merchantId": "amana-bank",
+    "title": "Velona – 15% off",
+    "description": "15% Off on the bill for Amana Bank Debit card holders (Debit Cards Maximum bill value of LKR 50,000.) Contact Numbers/s :",
+    "kind": "percent",
+    "discountPercent": 15,
+    "bankIds": [
+      "amana-bank"
+    ],
+    "merchantIds": [],
+    "cardTypes": [
+      "debit"
+    ],
+    "channel": [
+      "in_store"
+    ],
+    "category": "other",
+    "validFrom": null,
+    "validUntil": null,
+    "sourceUrl": "https://www.amanabank.lk/personal/services/visa-debit-card/offers/",
+    "lastVerified": "2026-12-03",
+    "terms": "Imported automatically from the official page. Check it before you buy.",
+    "isSample": false
+  },
+  {
+    "id": "auto-amana-bank-c8343bb9d7",
+    "merchantId": "amana-bank",
+    "title": "Club Hotel Dolphin – 15% off",
+    "description": "The 15% discount is applicable across all meal plans – BB, HB and FB. Contact Numbers/s :",
+    "kind": "percent",
+    "discountPercent": 15,
+    "bankIds": [
+      "amana-bank"
+    ],
+    "merchantIds": [],
+    "channel": [
+      "in_store"
+    ],
+    "category": "travel",
+    "validFrom": null,
+    "validUntil": null,
+    "sourceUrl": "https://www.amanabank.lk/personal/services/visa-debit-card/offers/",
+    "lastVerified": "2026-12-03",
+    "terms": "Imported automatically from the official page. Check it before you buy.",
+    "isSample": false
+  },
+  {
+    "id": "auto-amana-bank-f203e24d24",
+    "merchantId": "amana-bank",
+    "title": "Dickwella Resort & Spa – 15% off",
+    "description": "The 15% discount is applicable across all meal plans – BB, HB and FB. Contact Numbers/s :",
+    "kind": "percent",
+    "discountPercent": 15,
+    "bankIds": [
+      "amana-bank"
+    ],
+    "merchantIds": [],
+    "channel": [
+      "in_store"
+    ],
+    "category": "travel",
+    "validFrom": null,
+    "validUntil": null,
+    "sourceUrl": "https://www.amanabank.lk/personal/services/visa-debit-card/offers/",
+    "lastVerified": "2026-12-03",
+    "terms": "Imported automatically from the official page. Check it before you buy.",
+    "isSample": false
+  },
+  {
+    "id": "auto-amana-bank-b99935bd67",
+    "merchantId": "amana-bank",
+    "title": "Occidental Eden Beruwala – 15% off",
+    "description": "The 15% discount is applicable across all meal plans – BB, HB and FB. Contact Numbers/s :",
+    "kind": "percent",
+    "discountPercent": 15,
+    "bankIds": [
+      "amana-bank"
+    ],
+    "merchantIds": [],
+    "channel": [
+      "in_store"
+    ],
+    "category": "other",
+    "validFrom": null,
+    "validUntil": null,
+    "sourceUrl": "https://www.amanabank.lk/personal/services/visa-debit-card/offers/",
+    "lastVerified": "2026-12-03",
+    "terms": "Imported automatically from the official page. Check it before you buy.",
+    "isSample": false
+  },
+  {
+    "id": "auto-amana-bank-c0a2d2bd62",
+    "merchantId": "amana-bank",
+    "title": "Hotel Sigiriya – 15% off",
+    "description": "The 15% discount is applicable across all meal plans – BB, HB and FB. Contact Numbers/s :",
+    "kind": "percent",
+    "discountPercent": 15,
+    "bankIds": [
+      "amana-bank"
+    ],
+    "merchantIds": [],
+    "channel": [
+      "in_store"
+    ],
+    "category": "travel",
+    "validFrom": null,
+    "validUntil": null,
+    "sourceUrl": "https://www.amanabank.lk/personal/services/visa-debit-card/offers/",
+    "lastVerified": "2026-12-03",
+    "terms": "Imported automatically from the official page. Check it before you buy.",
+    "isSample": false
+  },
+  {
+    "id": "auto-amana-bank-af8f6abea9",
+    "merchantId": "amana-bank",
+    "title": "Occidental Paradise Dambulla – 15% off",
+    "description": "The 15% discount is applicable across all meal plans – BB, HB and FB. Contact Numbers/s :",
+    "kind": "percent",
+    "discountPercent": 15,
+    "bankIds": [
+      "amana-bank"
+    ],
+    "merchantIds": [],
+    "channel": [
+      "in_store"
+    ],
+    "category": "other",
+    "validFrom": null,
+    "validUntil": null,
+    "sourceUrl": "https://www.amanabank.lk/personal/services/visa-debit-card/offers/",
+    "lastVerified": "2026-12-03",
+    "terms": "Imported automatically from the official page. Check it before you buy.",
+    "isSample": false
+  },
+  {
+    "id": "auto-amana-bank-c10ac1eb9b",
+    "merchantId": "amana-bank",
+    "title": "Newburgh Ella – 15% off",
+    "description": "The 15% discount is applicable across all meal plans – BB, HB and FB. Contact Numbers/s :",
+    "kind": "percent",
+    "discountPercent": 15,
+    "bankIds": [
+      "amana-bank"
+    ],
+    "merchantIds": [],
+    "channel": [
+      "in_store"
+    ],
+    "category": "other",
+    "validFrom": null,
+    "validUntil": null,
+    "sourceUrl": "https://www.amanabank.lk/personal/services/visa-debit-card/offers/",
+    "lastVerified": "2026-12-03",
+    "terms": "Imported automatically from the official page. Check it before you buy.",
+    "isSample": false
+  },
+  {
+    "id": "auto-amana-bank-3204d095b7",
+    "merchantId": "amana-bank",
+    "title": "Nirmani Dress Point – 10% off",
+    "description": "10% Off for Amana Bank Card Holders. Contact Numbers/s :",
+    "kind": "percent",
+    "discountPercent": 10,
+    "bankIds": [
+      "amana-bank"
+    ],
+    "merchantIds": [],
+    "channel": [
+      "in_store"
+    ],
+    "category": "other",
+    "validFrom": null,
+    "validUntil": null,
+    "sourceUrl": "https://www.amanabank.lk/personal/services/visa-debit-card/offers/",
+    "lastVerified": "2026-12-03",
+    "terms": "Imported automatically from the official page. Check it before you buy.",
+    "isSample": false
+  },
+  {
+    "id": "auto-amana-bank-3d7b49c50e",
+    "merchantId": "amana-bank",
+    "title": "Sirasa Garments – 15% off",
+    "description": "15% OFF for Amana Bank Debit Card Holders Contact Numbers/s :",
+    "kind": "percent",
+    "discountPercent": 15,
+    "bankIds": [
+      "amana-bank"
+    ],
+    "merchantIds": [],
+    "cardTypes": [
+      "debit"
+    ],
+    "channel": [
+      "in_store"
+    ],
+    "category": "other",
+    "validFrom": null,
+    "validUntil": null,
+    "sourceUrl": "https://www.amanabank.lk/personal/services/visa-debit-card/offers/",
+    "lastVerified": "2026-12-03",
+    "terms": "Imported automatically from the official page. Check it before you buy.",
+    "isSample": false
+  },
+  {
+    "id": "auto-amana-bank-4cfdef44ef",
+    "merchantId": "amana-bank",
+    "title": "Sona Mandhir – 20% off",
+    "description": "20% Off on the total bill for Amana Bank Debit Card Holders Contact Numbers/s :",
+    "kind": "percent",
+    "discountPercent": 20,
+    "bankIds": [
+      "amana-bank"
+    ],
+    "merchantIds": [],
+    "cardTypes": [
+      "debit"
+    ],
+    "channel": [
+      "in_store"
+    ],
+    "category": "other",
+    "validFrom": null,
+    "validUntil": null,
+    "sourceUrl": "https://www.amanabank.lk/personal/services/visa-debit-card/offers/",
+    "lastVerified": "2026-12-03",
+    "terms": "Imported automatically from the official page. Check it before you buy.",
+    "isSample": false
+  },
+  {
+    "id": "auto-amana-bank-33a9f905b2",
+    "merchantId": "amana-bank",
+    "title": "Cool Kidz – 25% off",
+    "description": "25% OFF ON THE TOTAL BILL FOR AMANA BANK CARD HOLDERS. Contact Numbers/s :",
+    "kind": "percent",
+    "discountPercent": 25,
+    "bankIds": [
+      "amana-bank"
+    ],
+    "merchantIds": [],
+    "channel": [
+      "in_store"
+    ],
+    "category": "other",
+    "validFrom": null,
+    "validUntil": null,
+    "sourceUrl": "https://www.amanabank.lk/personal/services/visa-debit-card/offers/",
+    "lastVerified": "2026-12-03",
+    "terms": "Imported automatically from the official page. Check it before you buy.",
+    "isSample": false
+  },
+  {
+    "id": "auto-amana-bank-3b3e54e17f",
+    "merchantId": "amana-bank",
+    "title": "Junior Warehouse – 20% off",
+    "description": "20% Off on the Bill for Amana Bank Debit Card Holders. Contact Numbers/s :",
+    "kind": "percent",
+    "discountPercent": 20,
+    "bankIds": [
+      "amana-bank"
+    ],
+    "merchantIds": [],
+    "cardTypes": [
+      "debit"
+    ],
+    "channel": [
+      "in_store"
+    ],
+    "category": "other",
+    "validFrom": null,
+    "validUntil": null,
+    "sourceUrl": "https://www.amanabank.lk/personal/services/visa-debit-card/offers/",
+    "lastVerified": "2026-12-03",
+    "terms": "Imported automatically from the official page. Check it before you buy.",
+    "isSample": false
+  },
+  {
+    "id": "auto-amana-bank-883804ff98",
+    "merchantId": "amana-bank",
+    "title": "Indian Summer Restaurant – 15% off",
+    "description": "15% discount on the Bill. (Max Bill Rs50,000/00) Contact Numbers/s :",
+    "kind": "percent",
+    "discountPercent": 15,
+    "bankIds": [
+      "amana-bank"
+    ],
+    "merchantIds": [],
+    "channel": [
+      "in_store"
+    ],
+    "category": "food",
+    "validFrom": null,
+    "validUntil": null,
+    "sourceUrl": "https://www.amanabank.lk/personal/services/visa-debit-card/offers/",
+    "lastVerified": "2026-12-03",
+    "terms": "Imported automatically from the official page. Check it before you buy.",
+    "isSample": false
+  },
+  {
+    "id": "auto-amana-bank-2061649b91",
+    "merchantId": "amana-bank",
+    "title": "Thai Fusion – 15% off",
+    "description": "15% discount on the Bill. (Max Bill Rs50,000/00) Contact Numbers/s :",
+    "kind": "percent",
+    "discountPercent": 15,
+    "bankIds": [
+      "amana-bank"
+    ],
+    "merchantIds": [],
+    "channel": [
+      "in_store"
+    ],
+    "category": "other",
+    "validFrom": null,
+    "validUntil": null,
+    "sourceUrl": "https://www.amanabank.lk/personal/services/visa-debit-card/offers/",
+    "lastVerified": "2026-12-03",
+    "terms": "Imported automatically from the official page. Check it before you buy.",
+    "isSample": false
+  },
+  {
+    "id": "auto-ntb-4071dd9334",
+    "merchantId": "ntb",
+    "title": "U.S. Polo Assn – 15% off",
+    "description": "## Up to 15% Savings",
+    "kind": "percent",
+    "discountPercent": 15,
+    "bankIds": [
+      "ntb"
+    ],
+    "merchantIds": [],
+    "cardTypes": [
+      "credit"
+    ],
+    "channel": [
+      "in_store"
+    ],
+    "category": "other",
+    "validFrom": null,
+    "validUntil": null,
+    "sourceUrl": "https://www.nationstrust.com/promotions/special-tour-offer",
+    "lastVerified": "2026-12-03",
+    "terms": "Imported automatically from the official page. Check it before you buy.",
+    "isSample": false
+  },
+  {
+    "id": "auto-standard-chartered-de060f1af9",
+    "merchantId": "standard-chartered",
+    "title": "Bio-xin Cosmeceuticals – 10% off",
+    "description": "10% off on total bill online & offline.",
+    "kind": "percent",
+    "discountPercent": 10,
+    "bankIds": [
+      "standard-chartered"
+    ],
+    "merchantIds": [],
+    "channel": [
+      "online"
+    ],
+    "category": "other",
+    "validFrom": null,
+    "validUntil": null,
+    "sourceUrl": "https://www.sc.com/bd/promotions/instabuy-and-discount-offer/beauty-care/",
+    "lastVerified": "2026-12-03",
     "terms": "Imported automatically from the official page. Check it before you buy.",
     "isSample": false
   }
