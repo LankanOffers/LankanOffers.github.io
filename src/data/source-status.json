@@ -3,7 +3,7 @@
     "https://amante.lk/collections/bras-1": {
       "merchantId": "amante",
       "origin": "discovered",
-      "result": "no-offers",
+      "result": "unchanged",
       "offers": 0,
       "extractor": "rules@7",
       "checkedOn": "2026-12-05"
@@ -361,7 +361,7 @@
       "origin": "discovered",
       "result": "error",
       "offers": 0,
-      "message": "The operation was aborted due to timeout",
+      "message": "https://fullrburgers.lk/fullrs-menu/fullr-may-promos-revamped-rrice-1920x1080 answered 406",
       "checkedOn": "2026-12-05"
     },
     "https://fullrburgers.lk/fullrs-menu/promo-fb-website-july-aw-1": {
@@ -701,7 +701,7 @@
     "https://thalappakatti.com/promo-codes": {
       "merchantId": "thalappakatti-restaurant",
       "origin": "discovered",
-      "result": "no-offers",
+      "result": "unchanged",
       "offers": 0,
       "extractor": "rules@7",
       "checkedOn": "2026-12-05"
@@ -709,7 +709,7 @@
     "https://thalappakatti.com/wallet": {
       "merchantId": "thalappakatti-restaurant",
       "origin": "discovered",
-      "result": "no-offers",
+      "result": "unchanged",
       "offers": 0,
       "extractor": "rules@7",
       "checkedOn": "2026-12-05"
@@ -2078,28 +2078,28 @@
     "https://www.kapruka.com/online/promotions/price/bath_and_skincare": {
       "merchantId": "kapruka",
       "origin": "discovered",
+      "result": "blocked",
+      "offers": 0,
+      "via": "https://www.kapruka.com/online/promotions",
+      "message": "www.kapruka.com answered 429. Stopping: do not try to bypass access controls.",
+      "checkedOn": "2026-12-05"
+    },
+    "https://www.kapruka.com/online/promotions/price/bedding_and_nursery": {
+      "merchantId": "kapruka",
+      "origin": "discovered",
       "result": "unchanged",
       "offers": 0,
       "via": "https://www.kapruka.com/online/promotions",
       "extractor": "rules@7",
       "checkedOn": "2026-12-05"
     },
-    "https://www.kapruka.com/online/promotions/price/bedding_and_nursery": {
-      "merchantId": "kapruka",
-      "origin": "discovered",
-      "result": "blocked",
-      "offers": 0,
-      "via": "https://www.kapruka.com/online/promotions",
-      "message": "www.kapruka.com answered 429. Stopping: do not try to bypass access controls.",
-      "checkedOn": "2026-12-05"
-    },
     "https://www.kapruka.com/online/promotions/price/bedroom": {
       "merchantId": "kapruka",
       "origin": "discovered",
-      "result": "blocked",
+      "result": "unchanged",
       "offers": 0,
       "via": "https://www.kapruka.com/online/promotions",
-      "message": "www.kapruka.com answered 429. Stopping: do not try to bypass access controls.",
+      "extractor": "rules@7",
       "checkedOn": "2026-12-05"
     },
     "https://www.kapruka.com/online/promotions/price/building_blocks_and_lego_sets": {
@@ -2123,10 +2123,10 @@
     "https://www.kapruka.com/online/promotions/price/education_and_textbooks": {
       "merchantId": "kapruka",
       "origin": "discovered",
-      "result": "blocked",
+      "result": "unchanged",
       "offers": 0,
       "via": "https://www.kapruka.com/online/promotions",
-      "message": "www.kapruka.com answered 429. Stopping: do not try to bypass access controls.",
+      "extractor": "rules@7",
       "checkedOn": "2026-12-05"
     },
     "https://www.kapruka.com/online/promotions/price/fitness-and-_personal_care": {
@@ -2204,10 +2204,10 @@
     "https://www.kapruka.com/online/promotions/price/lighting": {
       "merchantId": "kapruka",
       "origin": "discovered",
-      "result": "blocked",
+      "result": "unchanged",
       "offers": 0,
       "via": "https://www.kapruka.com/online/promotions",
-      "message": "www.kapruka.com answered 429. Stopping: do not try to bypass access controls.",
+      "extractor": "rules@7",
       "checkedOn": "2026-12-05"
     },
     "https://www.kapruka.com/online/promotions/price/medical_care_and_aid": {
@@ -5039,19 +5039,19 @@
     "https://www.unionb.com/offer-category/health-wellness": {
       "merchantId": "union-bank",
       "origin": "discovered",
-      "result": "error",
+      "result": "unchanged",
       "offers": 0,
       "via": "https://www.unionb.com/credit-cards-offers",
-      "message": "fetch failed",
+      "extractor": "rules@7",
       "checkedOn": "2026-12-05"
     },
     "https://www.unionb.com/offer-category/household-electronics": {
       "merchantId": "union-bank",
       "origin": "discovered",
-      "result": "error",
-      "offers": 0,
+      "result": "unchanged",
+      "offers": 1,
       "via": "https://www.unionb.com/credit-cards-offers",
-      "message": "fetch failed",
+      "extractor": "rules@7",
       "checkedOn": "2026-12-05"
     },
     "https://www.unionb.com/offer-category/instalment-plans": {
@@ -5273,10 +5273,10 @@
     "https://www.unionb.com/offer/urban-kids-studio": {
       "merchantId": "union-bank",
       "origin": "discovered",
-      "result": "unchanged",
+      "result": "error",
       "offers": 0,
       "via": "https://www.unionb.com/credit-cards-offers",
-      "extractor": "rules@7",
+      "message": "fetch failed",
       "checkedOn": "2026-12-05"
     },
     "https://www.unionb.com/personal-banking/credit-cards-offers": {

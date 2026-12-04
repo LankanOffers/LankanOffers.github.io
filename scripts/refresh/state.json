@@ -208,12 +208,12 @@
     },
     "https://hameedia.com/collections/adidas-clearance-sale": {
       "merchantId": "hameedia",
-      "hash": "1c2a9782ad",
+      "hash": "111b4c7334",
       "extractor": "rules@7"
     },
     "https://hameedia.com/pages/offers": {
       "merchantId": "hameedia",
-      "hash": "7ffcd527ba",
+      "hash": "5312fd701a",
       "extractor": "rules@7"
     },
     "https://hikkaduwa.citrusleisure.com/": {
@@ -228,7 +228,7 @@
     },
     "https://kellyfelder.com/collections/sale": {
       "merchantId": "kelly-felder",
-      "hash": "e7b2d3d179",
+      "hash": "585c43e2e0",
       "extractor": "rules@7"
     },
     "https://lavivente.lk/sale-products/": {
@@ -268,12 +268,12 @@
     },
     "https://mecolombo.com/special-offers-me-colombo/": {
       "merchantId": "me-colombo",
-      "hash": "cbfc6eb6d0",
+      "hash": "370f69e2cb",
       "extractor": "rules@7"
     },
     "https://mecolombo.com/special-offers/": {
       "merchantId": "me-colombo",
-      "hash": "40989d7647",
+      "hash": "0161f94643",
       "extractor": "rules@7"
     },
     "https://myarpico.com/index.php": {
@@ -1658,7 +1658,7 @@
     },
     "https://www.sampath.lk/sampath-cards/credit-card-offer?firstTab=hotels": {
       "merchantId": "sampath",
-      "hash": "82536cfb84",
+      "hash": "40bb73ba3c",
       "extractor": "rules@7"
     },
     "https://www.sampath.lk/sampath-cards/credit-card-offer/1439": {
