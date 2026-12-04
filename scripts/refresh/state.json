@@ -98,17 +98,17 @@
     },
     "https://hameedia.com/collections/adidas-clearance-sale": {
       "merchantId": "hameedia",
-      "hash": "1c2a9782ad",
+      "hash": "31383e91d8",
       "extractor": "rules@6"
     },
     "https://hameedia.com/pages/offers": {
       "merchantId": "hameedia",
-      "hash": "3f66eb57bf",
+      "hash": "980a771903",
       "extractor": "rules@6"
     },
     "https://kellyfelder.com/collections/sale": {
       "merchantId": "kelly-felder",
-      "hash": "0ecddcbd97",
+      "hash": "06bbe664af",
       "extractor": "rules@6"
     },
     "https://myarpico.com/index.php": {
@@ -204,67 +204,67 @@
     "https://www.boc.lk/personal-banking/card-offers": {
       "merchantId": "boc",
       "hash": "e181a98c19",
-      "extractor": "rules@3"
+      "extractor": "rules@6"
     },
     "https://www.boc.lk/personal-banking/card-offers/automobile": {
       "merchantId": "boc",
       "hash": "08ecd924e4",
-      "extractor": "rules@3"
+      "extractor": "rules@6"
     },
     "https://www.boc.lk/personal-banking/card-offers/dining": {
       "merchantId": "boc",
       "hash": "4fc0776e6a",
-      "extractor": "rules@3"
+      "extractor": "rules@6"
     },
     "https://www.boc.lk/personal-banking/card-offers/health-beauty": {
       "merchantId": "boc",
       "hash": "f5b2c41e0c",
-      "extractor": "rules@3"
+      "extractor": "rules@6"
     },
     "https://www.boc.lk/personal-banking/card-offers/lifestyle": {
       "merchantId": "boc",
       "hash": "02756a6c32",
-      "extractor": "rules@3"
+      "extractor": "rules@6"
     },
     "https://www.boc.lk/personal-banking/card-offers/online": {
       "merchantId": "boc",
       "hash": "619e7fe1d1",
-      "extractor": "rules@3"
+      "extractor": "rules@6"
     },
     "https://www.boc.lk/personal-banking/card-offers/supermarkets": {
       "merchantId": "boc",
       "hash": "63b75caa7b",
-      "extractor": "rules@3"
+      "extractor": "rules@6"
     },
     "https://www.boc.lk/personal-banking/card-offers/travel-and-leisure": {
       "merchantId": "boc",
       "hash": "a978a911d4",
-      "extractor": "rules@3"
+      "extractor": "rules@6"
     },
     "https://www.boc.lk/personal-banking/card-offers/visa-offers": {
       "merchantId": "boc",
       "hash": "af20c71f21",
-      "extractor": "rules@3"
+      "extractor": "rules@6"
     },
     "https://www.boc.lk/personal-banking/card-offers/zero-plans": {
       "merchantId": "boc",
       "hash": "b19b100ae8",
-      "extractor": "rules@3"
+      "extractor": "rules@6"
     },
     "https://www.boc.lk/personal-banking/promotions": {
       "merchantId": "boc",
       "hash": "49ad05d842",
-      "extractor": "rules@3"
+      "extractor": "rules@6"
     },
     "https://www.boc.lk/personal-banking/promotions/special": {
       "merchantId": "boc",
       "hash": "83ccdae3d4",
-      "extractor": "rules@3"
+      "extractor": "rules@6"
     },
     "https://www.boc.lk/personal-banking/promotions/special/nanajaya": {
       "merchantId": "boc",
       "hash": "9b45037e0a",
-      "extractor": "rules@3"
+      "extractor": "rules@6"
     },
     "https://www.cargillsbank.com/christmas-offers-2026/": {
       "merchantId": "cargills-bank",
@@ -613,133 +613,133 @@
     },
     "https://www.nationstrust.com/promotions": {
       "merchantId": "ntb",
-      "hash": "0bd7c84f81",
-      "extractor": "rules@3"
+      "hash": "8cace20443",
+      "extractor": "rules@6"
     },
     "https://www.nationstrust.com/promotions/10-off-with-mastercard-credit-cards-13": {
       "merchantId": "ntb",
-      "hash": "5133c18a83",
-      "extractor": "rules@3"
+      "hash": "c62c825451",
+      "extractor": "rules@6"
     },
     "https://www.nationstrust.com/promotions/15-off-for-credit-cards-and-10-for-debit-cards": {
       "merchantId": "ntb",
-      "hash": "06cb479b18",
-      "extractor": "rules@3"
+      "hash": "a0315544d8",
+      "extractor": "rules@6"
     },
     "https://www.nationstrust.com/promotions/15-off-with-mastercard-credit-cards-13": {
       "merchantId": "ntb",
-      "hash": "fbe0fb40ba",
-      "extractor": "rules@3"
+      "hash": "d39d348689",
+      "extractor": "rules@6"
     },
     "https://www.nationstrust.com/promotions/15-off-with-mastercard-credit-cards-14": {
       "merchantId": "ntb",
-      "hash": "6123bc84aa",
-      "extractor": "rules@3"
+      "hash": "145ebd5e03",
+      "extractor": "rules@6"
     },
     "https://www.nationstrust.com/promotions/15-off-with-mastercard-credit-cards-3-1": {
       "merchantId": "ntb",
-      "hash": "5dbe24f41a",
-      "extractor": "rules@3"
+      "hash": "fb64b5aec7",
+      "extractor": "rules@6"
     },
     "https://www.nationstrust.com/promotions/15-off-with-mastercard-credit-debit-cards": {
       "merchantId": "ntb",
-      "hash": "e3fe9f4361",
-      "extractor": "rules@3"
+      "hash": "271ca04553",
+      "extractor": "rules@6"
     },
     "https://www.nationstrust.com/promotions/15-off-with-mastercard-credit-debit-cards-1": {
       "merchantId": "ntb",
-      "hash": "e92d51e4d1",
-      "extractor": "rules@3"
+      "hash": "e094235504",
+      "extractor": "rules@6"
     },
     "https://www.nationstrust.com/promotions/20-off-with-mastercard-credit-cards-23-1": {
       "merchantId": "ntb",
-      "hash": "11f44c72d1",
-      "extractor": "rules@3"
+      "hash": "76e0b9e7b0",
+      "extractor": "rules@6"
     },
     "https://www.nationstrust.com/promotions/20-off-with-mastercard-credit-cards-24-1": {
       "merchantId": "ntb",
-      "hash": "8bbba6ffb7",
-      "extractor": "rules@3"
+      "hash": "a7ec298b37",
+      "extractor": "rules@6"
     },
     "https://www.nationstrust.com/promotions/20-off-with-mastercard-credit-cards-25-1": {
       "merchantId": "ntb",
-      "hash": "f2e1d75fbf",
-      "extractor": "rules@3"
+      "hash": "71240843a1",
+      "extractor": "rules@6"
     },
     "https://www.nationstrust.com/promotions/20-off-with-mastercard-credit-cards-26-1": {
       "merchantId": "ntb",
-      "hash": "64ba2d92b1",
-      "extractor": "rules@3"
+      "hash": "e38de73f71",
+      "extractor": "rules@6"
     },
     "https://www.nationstrust.com/promotions/20-off-with-mastercard-credit-cards-27-1": {
       "merchantId": "ntb",
-      "hash": "a5165d97cf",
-      "extractor": "rules@3"
+      "hash": "1fa18c0c60",
+      "extractor": "rules@6"
     },
     "https://www.nationstrust.com/promotions/20-off-with-mastercard-credit-cards-52": {
       "merchantId": "ntb",
-      "hash": "3e5cf79c50",
-      "extractor": "rules@3"
+      "hash": "9c999a580e",
+      "extractor": "rules@6"
     },
     "https://www.nationstrust.com/promotions/20-off-with-mastercard-credit-debit-cards-2": {
       "merchantId": "ntb",
-      "hash": "364a1508f2",
-      "extractor": "rules@3"
+      "hash": "52fc516274",
+      "extractor": "rules@6"
     },
     "https://www.nationstrust.com/promotions/25-off-with-mastercard-credit-cards-2-1": {
       "merchantId": "ntb",
-      "hash": "83108b61a4",
-      "extractor": "rules@3"
+      "hash": "8a52e414ca",
+      "extractor": "rules@6"
     },
     "https://www.nationstrust.com/promotions/25-off-with-mastercard-credit-debit-cards-4-1": {
       "merchantId": "ntb",
-      "hash": "7f3bc9f61a",
-      "extractor": "rules@3"
+      "hash": "d76521eb8c",
+      "extractor": "rules@6"
     },
     "https://www.nationstrust.com/promotions/30-off-with-mastercard-credit-debit-cards-3-1": {
       "merchantId": "ntb",
-      "hash": "3b04bee3e9",
-      "extractor": "rules@3"
+      "hash": "48ba002a0f",
+      "extractor": "rules@6"
     },
     "https://www.nationstrust.com/promotions/40-off-with-mastercard-credit-debit-cards-1-1": {
       "merchantId": "ntb",
-      "hash": "08f3d8f42c",
-      "extractor": "rules@3"
+      "hash": "d63fcb477c",
+      "extractor": "rules@6"
     },
     "https://www.nationstrust.com/promotions/enjoy-installment-plans-at-a-range-of-merchant-partners-9": {
       "merchantId": "ntb",
-      "hash": "acfad3850b",
-      "extractor": "rules@3"
+      "hash": "a34e5879b8",
+      "extractor": "rules@6"
     },
     "https://www.nationstrust.com/promotions/enjoy-up-to-50-off-with-mastercard-credit-cards": {
       "merchantId": "ntb",
-      "hash": "4a0d6824a1",
-      "extractor": "rules@3"
+      "hash": "2c7a583993",
+      "extractor": "rules@6"
     },
     "https://www.nationstrust.com/promotions/special-rates": {
       "merchantId": "ntb",
-      "hash": "405a07a871",
-      "extractor": "rules@3"
+      "hash": "20aeef8e57",
+      "extractor": "rules@6"
     },
     "https://www.nationstrust.com/promotions/special-rates-with-mastercard-credit-cards-1-1-1": {
       "merchantId": "ntb",
-      "hash": "e7d4a8131d",
-      "extractor": "rules@3"
+      "hash": "0f6d1d86b2",
+      "extractor": "rules@6"
     },
     "https://www.nationstrust.com/promotions/special-tour-offer": {
       "merchantId": "ntb",
-      "hash": "e17d381c97",
-      "extractor": "rules@3"
+      "hash": "d2b6f7d9e0",
+      "extractor": "rules@6"
     },
     "https://www.nationstrust.com/promotions/up-to-15-off-with-mastercard-credit-cards-2": {
       "merchantId": "ntb",
-      "hash": "c9ef5e6c99",
-      "extractor": "rules@3"
+      "hash": "3641a08db4",
+      "extractor": "rules@6"
     },
     "https://www.nationstrust.com/promotions/up-to-35-off-with-mastercard-credit-cards-1": {
       "merchantId": "ntb",
-      "hash": "c64350bbb5",
-      "extractor": "rules@3"
+      "hash": "b5f1823aec",
+      "extractor": "rules@6"
     },
     "https://www.ndbbank.com/cards/card-offers": {
       "merchantId": "ndb",
@@ -938,7 +938,7 @@
     },
     "https://www.sampath.lk/sampath-cards/credit-card-offer?firstTab=hotels": {
       "merchantId": "sampath",
-      "hash": "40bb73ba3c",
+      "hash": "3af80474bf",
       "extractor": "rules@6"
     },
     "https://www.sampath.lk/sampath-cards/credit-card-offer/1439": {
