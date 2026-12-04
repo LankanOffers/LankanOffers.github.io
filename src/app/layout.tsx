@@ -19,7 +19,7 @@ const sinhala = Noto_Sans_Sinhala({ subsets: ["sinhala"], display: "swap", varia
 const tamil = Noto_Sans_Tamil({ subsets: ["tamil"], display: "swap", variable: "--font-tamil", preload: false });
 
 const description =
-  "Find and compare current deals, discounts and bank card promotions from Sri Lankan retailers, supermarkets, food delivery apps and banks.";
+  "Find and compare current deals, discounts and bank card promotions from Sri Lankan retailers, supermarkets, restaurants, hotels and banks.";
 
 export const metadata: Metadata = {
   title: { default: "Lanka Offers: deals & card promotions in Sri Lanka", template: "%s · Lanka Offers" },

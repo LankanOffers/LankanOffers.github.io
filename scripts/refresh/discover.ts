@@ -14,7 +14,7 @@ const POSITIVE: [RegExp, number][] = [
   [/privileges?|rewards?|cashback|instal+ments?|\bemi\b/i, 2],
 ];
 
-const NEGATIVE = /login|log-in|sign[-_ ]?(in|up)|register|account|cart|checkout|basket|wishlist|careers?|jobs|vacanc|investor|annual[-_ ]report|privacy|cookie|terms|faq|contact/i;
+const NEGATIVE = /login|log-in|sign[-_ ]?(in|up)|register|account|cart|checkout|basket|wishlist|careers?|jobs|vacanc|investor|annual[-_ ]report|privacy|cookie|terms|faq|contact|expired|past[-_ ]?(?:promotions|offers|deals)/i;
 /** Product catalogues and unfilled page templates ({{…}}) are never offer pages. */
 const NOT_OFFER_PAGE = /\/(?:products?|product-?details|productdetails|items?|category|categories|cart|search)(?:\/|$)|\{\{|\}\}|%7B%7B/i;
 /** Banking product pages (accounts, deposits, loans…) aren't card or shop promotions. */

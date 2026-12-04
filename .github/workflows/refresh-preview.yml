@@ -39,20 +39,6 @@ jobs:
       - name: Install headless Chromium
         run: npx playwright install --with-deps chromium
 
-      # Look at sites that may be added as sources (text, links and pictures as a visitor sees them).
-      - name: Probe candidate sites
-        continue-on-error: true
-        run: >-
-          npx tsx scripts/refresh/probe.ts
-          https://www.mypromo.lk/sitemap/promotions
-          https://www.mypromo.lk/sitemap/profiles
-          https://www.mypromo.lk/sampathbank/promotion/25721/20-off-pickme-food-on-tuesdays-with-sampath-cards
-          https://www.mypromo.lk/superfashion/promotion/25720/up-to-30-off-at-super-fashion-with-selected-bank-cards
-          https://www.mypromo.lk/crystal-jade/promotion/24387/30-off-every-monday-at-crystal-jade-hong-kong-kitchen
-          https://www.mypromo.lk/sampathbank
-          https://www.mypromo.lk/promotions
-          https://www.mypromo.lk/terms
-
       - name: Check GitHub Models access
         continue-on-error: true
         env:

@@ -894,3 +894,21 @@ describe("de-duplication across runs", () => {
     expect(out.offers.map((o) => o.id).sort()).toEqual(["auto-sampath-aaa", "auto-sampath-ccc"]);
   });
 });
+
+describe("pages and names that are never offers", () => {
+  it("skips expired-promotions pages and 'Homepage' as an offer name", async () => {
+    const { discoverPromoPages } = await import("../scripts/refresh/discover");
+    const home = "https://shop.lk/";
+    expect(
+      discoverPromoPages(
+        [
+          { url: "https://shop.lk/promotions/", text: "Promotions" },
+          { url: "https://shop.lk/expired-promotions/", text: "Expired promotions" },
+          { url: "https://shop.lk/past-offers", text: "Past offers" },
+        ],
+        home,
+        5,
+      ),
+    ).toEqual(["https://shop.lk/promotions"]);
+  });
+});

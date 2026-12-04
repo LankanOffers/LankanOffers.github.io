@@ -25,7 +25,9 @@ scripts/refresh/
 ├─ html.ts                    # HTML → text, links
 ├─ http.ts                    # politeFetch(): User-Agent, robots.txt, ≥ 2 s between requests
 ├─ state.ts / state.json      # page content hashes (unchanged pages are not re-read)
-└─ sources.json               # homepage search settings (pages per site, disabled sites)
+├─ sources.json               # homepage search settings (pages per site, disabled sites)
+├─ probe.ts                   # look at a candidate site: robots.txt, text, links, pictures
+└─ mypromo-businesses.ts      # businesses promoting on mypromo.lk, with their official websites
 
 src/data/offer-urls.json      # the pages you list for reading (npm run url:add)
 src/data/source-status.json   # written each run: outcome per page (shown on /sources/)
@@ -138,6 +140,15 @@ site shows it on the **Offer sources** page (`/sources/`) and on merchant and ba
 - Pages built entirely with JavaScript have almost no text in their HTML and are skipped.
   List another page that shows the same offers in `src/data/offer-urls.json`, or ask the merchant for a feed.
 - Only facts are stored: no logos, images or copied marketing text.
+
+## Finding more merchants
+
+`npx tsx scripts/refresh/mypromo-businesses.ts` lists the businesses and banks that currently
+have promotions on mypromo.lk, with the official website each one's profile links to. It is a
+discovery aid only: mypromo.lk's terms forbid reproducing its content, so nothing is imported
+from it. Official websites from that list are added to `src/data/merchants.json` after review,
+and their offers are read from those websites like any other merchant's. Businesses without an
+own website (only Facebook or Instagram) and global hotel-group sites are left out.
 
 ## Running it yourself
 

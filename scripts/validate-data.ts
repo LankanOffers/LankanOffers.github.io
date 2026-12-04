@@ -33,8 +33,8 @@ async function main() {
   const today = colomboDate(new Date());
   const byId = new Map(merchants.map((m) => [m.id, m]));
 
-  const merchantsPerType: Record<MerchantType, number> = { retail: 0, supermarket: 0, food: 0, bank: 0 };
-  const offersPerType: Record<MerchantType, number> = { retail: 0, supermarket: 0, food: 0, bank: 0 };
+  const merchantsPerType: Record<MerchantType, number> = { retail: 0, supermarket: 0, food: 0, travel: 0, bank: 0 };
+  const offersPerType: Record<MerchantType, number> = { retail: 0, supermarket: 0, food: 0, travel: 0, bank: 0 };
   for (const m of merchants) merchantsPerType[m.type]++;
   for (const o of offers) {
     const type = byId.get(o.merchantId)?.type;
