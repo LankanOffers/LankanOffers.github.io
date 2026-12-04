@@ -995,16 +995,6 @@
     ]
   },
   {
-    "id": "ozo-hotels",
-    "name": "OZO Hotels",
-    "type": "travel",
-    "website": "https://www.ozohotels.com",
-    "categories": [
-      "hotels",
-      "travel"
-    ]
-  },
-  {
     "id": "super-fashion",
     "name": "Super fashion",
     "type": "retail",
