@@ -39,6 +39,11 @@ jobs:
       - name: Install headless Chromium
         run: npx playwright install --with-deps chromium
 
+      # Look at sites that may be added as sources (text, links and pictures as a visitor sees them).
+      - name: Probe candidate sites
+        continue-on-error: true
+        run: npx tsx scripts/refresh/probe.ts https://www.mypromo.lk/
+
       - name: Check GitHub Models access
         continue-on-error: true
         env:
