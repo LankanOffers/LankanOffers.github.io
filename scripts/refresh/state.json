@@ -98,22 +98,22 @@
     },
     "https://hameedia.com/collections/adidas-clearance-sale": {
       "merchantId": "hameedia",
-      "hash": "31383e91d8",
+      "hash": "e87f4062ad",
       "extractor": "rules@6"
     },
     "https://hameedia.com/pages/offers": {
       "merchantId": "hameedia",
-      "hash": "980a771903",
+      "hash": "48298eec1b",
       "extractor": "rules@6"
     },
     "https://kellyfelder.com/collections/sale": {
       "merchantId": "kelly-felder",
-      "hash": "06bbe664af",
+      "hash": "6fcc0eed1b",
       "extractor": "rules@6"
     },
     "https://myarpico.com/index.php": {
       "merchantId": "arpico",
-      "hash": "142bc54877",
+      "hash": "feda5f54e1",
       "extractor": "rules@6"
     },
     "https://pages.daraz.lk/wow/gcp/daraz/channel/lk/nuj22/app-installation?scm=1003.4.icms-zebra-100024412-2878660.OTHER_6041601824_2528272": {
@@ -883,7 +883,7 @@
     },
     "https://www.nolimit.lk/collections/offers": {
       "merchantId": "nolimit",
-      "hash": "80bacac975",
+      "hash": "6bde2fd910",
       "extractor": "rules@6"
     },
     "https://www.nolimit.lk/promotions": {
@@ -938,7 +938,7 @@
     },
     "https://www.sampath.lk/sampath-cards/credit-card-offer?firstTab=hotels": {
       "merchantId": "sampath",
-      "hash": "3af80474bf",
+      "hash": "c98a672c59",
       "extractor": "rules@6"
     },
     "https://www.sampath.lk/sampath-cards/credit-card-offer/1439": {
@@ -1853,12 +1853,12 @@
     },
     "https://www.singersl.com/products?availability=-%401&brands=-&category=-&lastChange=availability&offers=-%402091&page=1&search=&order_by=popular": {
       "merchantId": "singer",
-      "hash": "f223f01eaa",
+      "hash": "c0fae883a2",
       "extractor": "rules@6"
     },
     "https://www.singersl.com/products?availability=-%401&offers=-%402090%402091%402097%402119&order_by=popular": {
       "merchantId": "singer",
-      "hash": "187e7b078f",
+      "hash": "48cb6e133a",
       "extractor": "rules@6"
     },
     "https://www.sltmobitel.lk/personal/mobitel-rewards": {
