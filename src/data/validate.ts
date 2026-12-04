@@ -60,6 +60,7 @@ const offerSchema = z.strictObject({
   validFrom: isoDate.nullable(),
   validUntil: isoDate.nullable(),
   sourceUrl: httpsUrl,
+  imageUrl: httpsUrl.optional(),
   lastVerified: isoDate,
   terms: z.string().trim().min(1).max(1000).optional(),
   isSample: z.boolean(),

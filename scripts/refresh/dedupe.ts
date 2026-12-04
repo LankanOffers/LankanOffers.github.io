@@ -41,5 +41,14 @@ export function dedupeOffers<T extends Offer>(offers: readonly T[]): T[] {
       if (beaten) drop.add(o);
     }
   }
-  return offers.filter((o) => !drop.has(o));
+  // The kept copy takes a dropped copy's picture if it has none (listing cards often show one).
+  const pictureFor = new Map<T, string>();
+  for (const dropped of drop) {
+    if (!dropped.imageUrl) continue;
+    const group = groups.get(value(dropped))!;
+    const name = offerName(dropped.title);
+    const keeper = group.find((o) => !drop.has(o) && !o.imageUrl && (() => { const b = offerName(o.title); return name === b || name.startsWith(`${b} `) || b.startsWith(`${name} `); })());
+    if (keeper && !pictureFor.has(keeper)) pictureFor.set(keeper, dropped.imageUrl);
+  }
+  return offers.filter((o) => !drop.has(o)).map((o) => (pictureFor.has(o) ? { ...o, imageUrl: pictureFor.get(o)! } : o));
 }

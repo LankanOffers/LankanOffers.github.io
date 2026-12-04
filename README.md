@@ -187,6 +187,7 @@ A complete offer looks like this:
   "validFrom": "2026-12-01",
   "validUntil": "2027-01-31",
   "sourceUrl": "https://www.keellssuper.com",
+  "imageUrl": "https://www.keellssuper.com/media/offer.jpg",
   "lastVerified": "2026-12-02",
   "terms": "Copy the key conditions from the official page in your own words.",
   "isSample": false,

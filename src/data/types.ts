@@ -62,6 +62,8 @@ export interface Offer {
   validUntil: string | null;
   /** official verification page, https only */
   sourceUrl: string;
+  /** the offer's picture on that page (https), if it has one; shown from the publisher's site */
+  imageUrl?: string;
   /** ISO date */
   lastVerified: string;
   terms?: string;

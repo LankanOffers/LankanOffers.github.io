@@ -1,5 +1,6 @@
 import { readFile } from "node:fs/promises";
 import { dedupeOffers } from "../dedupe";
+import { imagesForOffers, pageWithImages } from "../images";
 import { fileURLToPath } from "node:url";
 import { z } from "zod";
 import type { Offer } from "../../../src/data/types";
@@ -303,11 +304,21 @@ export async function refreshOfficialPages(ctx: AdapterContext, options: Officia
       extracted ??= chrome ? extractDetailWithRules(input, merchants, chrome) : extractWithRules(input, merchants);
 
       let kept = 0;
-      for (const raw of extracted) {
+      let withPictures = 0;
+      // Each offer's picture: the one on its card (listings) or the page's own (offer pages).
+      const pictures = imagesForOffers(
+        extracted.map((raw) => raw.evidence ?? ""),
+        pageWithImages(page.body, page.url),
+        chrome,
+        extracted.map((raw) => raw.title),
+      );
+      for (const [index, raw] of extracted.entries()) {
         const { offer, reason } = acceptExtracted(raw, { merchant, merchants, pageUrl: page.url, pageText: text, today });
         if (offer) {
-          offers.push(offer);
+          const imageUrl = pictures[index];
+          offers.push(imageUrl ? { ...offer, imageUrl } : offer);
           kept++;
+          if (imageUrl) withPictures++;
         } else {
           rejected++;
           log(`    rejected "${raw.title.slice(0, 60)}": ${reason}`);
@@ -315,7 +326,7 @@ export async function refreshOfficialPages(ctx: AdapterContext, options: Officia
       }
       reprocessed.add(page.url);
       state.pages[page.url] = { merchantId: merchant.id, hash, extractor: used };
-      log(`- ${merchant.name}: ${page.url} read with ${used} → ${kept} offer(s) kept of ${extracted.length} found`);
+      log(`- ${merchant.name}: ${page.url} read with ${used} → ${kept} offer(s) kept of ${extracted.length} found, ${withPictures} with a picture`);
       report(kept > 0 ? "ok" : "no-offers", { finalUrl, extractor: used, offers: kept });
     }
     if (allLoaded) fullyChecked.set(merchant.id, seen);

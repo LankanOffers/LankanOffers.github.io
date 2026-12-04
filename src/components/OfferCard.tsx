@@ -10,6 +10,7 @@ import { useShare } from "@/hooks/useShare";
 import { useApp } from "./AppProvider";
 import { ClockIcon, ExternalIcon, HeartIcon, ShareIcon } from "./Icons";
 import { MonogramAvatar } from "./MonogramAvatar";
+import { OfferImage } from "./OfferImage";
 import { OfferBadges } from "./OfferBadges";
 import { ValueBadge } from "./ValueBadge";
 
@@ -44,6 +45,7 @@ export const OfferCard = memo(function OfferCard({
         expired ? "opacity-70 grayscale" : ""
       }`}
     >
+      {offer.imageUrl && <OfferImage src={offer.imageUrl} className="-mx-4 -mt-4 aspect-[2/1] rounded-t-2xl" />}
       <div className="flex items-start gap-3">
         <MonogramAvatar id={offer.merchantId} name={publisher?.name ?? offer.merchantId} />
         <div className="min-w-0 flex-1">
