@@ -11,6 +11,21 @@
       "hash": "07526fbf50",
       "extractor": "rules@7"
     },
+    "https://bata.lk/bata-promo/": {
+      "merchantId": "bata-sri-lanka",
+      "hash": "91619a2f1d",
+      "extractor": "rules@7"
+    },
+    "https://bata.lk/men-sale/": {
+      "merchantId": "bata-sri-lanka",
+      "hash": "583126ea57",
+      "extractor": "rules@7"
+    },
+    "https://bata.lk/women-sale/": {
+      "merchantId": "bata-sri-lanka",
+      "hash": "e103929b3b",
+      "extractor": "rules@7"
+    },
     "https://buyabans.com/todays-offer": {
       "merchantId": "abans",
       "hash": "0d1851cb9d",
@@ -39,6 +54,26 @@
     "https://buyabans.com/todays-offer/price-rush": {
       "merchantId": "abans",
       "hash": "3e5ce92579",
+      "extractor": "rules@7"
+    },
+    "https://cibshoppingcentre.lk/expired-promotions/2025/tiny-trends-clearance-sale/": {
+      "merchantId": "cib-shopping-centre",
+      "hash": "74a35dcf95",
+      "extractor": "rules@7"
+    },
+    "https://cibshoppingcentre.lk/promotions/": {
+      "merchantId": "cib-shopping-centre",
+      "hash": "5f9a41725d",
+      "extractor": "rules@7"
+    },
+    "https://cibshoppingcentre.lk/promotions/2026/curtains-0-interest-instalment-offer/": {
+      "merchantId": "cib-shopping-centre",
+      "hash": "26bc008e12",
+      "extractor": "rules@7"
+    },
+    "https://cibshoppingcentre.lk/promotions/2026/shishyadara-thilinapath/": {
+      "merchantId": "cib-shopping-centre",
+      "hash": "d676409bb1",
       "extractor": "rules@7"
     },
     "https://coolplanet.lk/collections/loli-tees-value-deal-1-for-rs-1-290-2-for-rs-2-290": {
@@ -76,6 +111,36 @@
       "hash": "dfacbedf19",
       "extractor": "rules@7"
     },
+    "https://diliganz.com/offer/": {
+      "merchantId": "diliganz",
+      "hash": "3e2e660a6f",
+      "extractor": "rules@7"
+    },
+    "https://elegantsmockers.com/collections/childrens-day-offers": {
+      "merchantId": "elegant-smockers",
+      "hash": "4b5d43d844",
+      "extractor": "rules@7"
+    },
+    "https://elegantsmockers.com/collections/discount-valid-products": {
+      "merchantId": "elegant-smockers",
+      "hash": "d2edba29be",
+      "extractor": "rules@7"
+    },
+    "https://elegantsmockers.com/collections/sale": {
+      "merchantId": "elegant-smockers",
+      "hash": "3b9fa66737",
+      "extractor": "rules@7"
+    },
+    "https://emerald.lk/collections/sale": {
+      "merchantId": "emerald-sri-lanka",
+      "hash": "2249926fa6",
+      "extractor": "rules@7"
+    },
+    "https://exclusivelines.lk/pages/sales-and-promos1": {
+      "merchantId": "exclusive-lines",
+      "hash": "6ae80157a5",
+      "extractor": "rules@7"
+    },
     "https://fashionbug.lk/collections/sale": {
       "merchantId": "fashion-bug",
       "hash": "6ab8dc4734",
@@ -84,6 +149,51 @@
     "https://fashionbug.lk/pages/corporate-sale-1": {
       "merchantId": "fashion-bug",
       "hash": "682ac3b215",
+      "extractor": "rules@7"
+    },
+    "https://gallefacehotel.com/promotion/book-early-stay-more-save-more/": {
+      "merchantId": "galle-face-hotel",
+      "hash": "c4b14f2eba",
+      "extractor": "rules@7"
+    },
+    "https://gallefacehotel.com/promotion/cellar-noir-dining-experience-at-1864-limited-edition/": {
+      "merchantId": "galle-face-hotel",
+      "hash": "5823ddc472",
+      "extractor": "rules@7"
+    },
+    "https://gallefacehotel.com/promotion/executive-business-lunch-at-1864-limited-edition/": {
+      "merchantId": "galle-face-hotel",
+      "hash": "4bf39b8900",
+      "extractor": "rules@7"
+    },
+    "https://gallefacehotel.com/promotion/firebeach-sunset-dinner-for-two/": {
+      "merchantId": "galle-face-hotel",
+      "hash": "a726a32a97",
+      "extractor": "rules@7"
+    },
+    "https://gallefacehotel.com/promotion/flight-crew-offer/": {
+      "merchantId": "galle-face-hotel",
+      "hash": "616a14f6a4",
+      "extractor": "rules@7"
+    },
+    "https://gallefacehotel.com/promotion/local-getaway-offer/": {
+      "merchantId": "galle-face-hotel",
+      "hash": "64a0ecd357",
+      "extractor": "rules@7"
+    },
+    "https://gallefacehotel.com/promotion/sangria-sundown-at-firebeach/": {
+      "merchantId": "galle-face-hotel",
+      "hash": "4ee2a87033",
+      "extractor": "rules@7"
+    },
+    "https://gallefacehotel.com/promotion/seaside-romance-dinner-experience-at-king-of-the-mambo/": {
+      "merchantId": "galle-face-hotel",
+      "hash": "54d97894f7",
+      "extractor": "rules@7"
+    },
+    "https://gallefacehotel.com/promotions/": {
+      "merchantId": "galle-face-hotel",
+      "hash": "8872741318",
       "extractor": "rules@7"
     },
     "https://glomark.lk/deal-page": {
@@ -98,12 +208,22 @@
     },
     "https://hameedia.com/collections/adidas-clearance-sale": {
       "merchantId": "hameedia",
-      "hash": "111b4c7334",
+      "hash": "690ca5f8d9",
       "extractor": "rules@7"
     },
     "https://hameedia.com/pages/offers": {
       "merchantId": "hameedia",
-      "hash": "afacfcb5c8",
+      "hash": "980a771903",
+      "extractor": "rules@7"
+    },
+    "https://hikkaduwa.citrusleisure.com/": {
+      "merchantId": "citrus-hotels",
+      "hash": "6432ca6036",
+      "extractor": "rules@7"
+    },
+    "https://idealz.lk/": {
+      "merchantId": "idealz-lanka",
+      "hash": "3870ab197d",
       "extractor": "rules@7"
     },
     "https://kellyfelder.com/collections/sale": {
@@ -111,9 +231,64 @@
       "hash": "14cbfd8904",
       "extractor": "rules@7"
     },
+    "https://marinebaycolombo.com/offers": {
+      "merchantId": "marine-bay-colombo",
+      "hash": "daed6522fd",
+      "extractor": "rules@7"
+    },
+    "https://marinebaycolombo.com/offers/christmas-day-special": {
+      "merchantId": "marine-bay-colombo",
+      "hash": "d90280ecad",
+      "extractor": "rules@7"
+    },
+    "https://marinebaycolombo.com/offers/christmas-eve-high-tea-1": {
+      "merchantId": "marine-bay-colombo",
+      "hash": "48ccb85012",
+      "extractor": "rules@7"
+    },
+    "https://marinebaycolombo.com/offers/cof-sea-cafe-happy-hour": {
+      "merchantId": "marine-bay-colombo",
+      "hash": "6beca91053",
+      "extractor": "rules@7"
+    },
+    "https://marinebaycolombo.com/offers/new-years-eve-dinner": {
+      "merchantId": "marine-bay-colombo",
+      "hash": "1c407bb11a",
+      "extractor": "rules@7"
+    },
+    "https://marinebaycolombo.com/offers/weekend-high-tea-buffet": {
+      "merchantId": "marine-bay-colombo",
+      "hash": "ffd65be558",
+      "extractor": "rules@7"
+    },
+    "https://mecolombo.com/special-offers-me-colombo/": {
+      "merchantId": "me-colombo",
+      "hash": "370f69e2cb",
+      "extractor": "rules@7"
+    },
+    "https://mecolombo.com/special-offers/": {
+      "merchantId": "me-colombo",
+      "hash": "ff0884a41e",
+      "extractor": "rules@7"
+    },
     "https://myarpico.com/index.php": {
       "merchantId": "arpico",
       "hash": "31d42b30fd",
+      "extractor": "rules@7"
+    },
+    "https://nilsonline.lk/collections/sale": {
+      "merchantId": "nils-store",
+      "hash": "88cfc618bc",
+      "extractor": "rules@7"
+    },
+    "https://nilsonline.lk/collections/sale-dresses": {
+      "merchantId": "nils-store",
+      "hash": "35c8e87b86",
+      "extractor": "rules@7"
+    },
+    "https://nilsonline.lk/collections/sale-tops": {
+      "merchantId": "nils-store",
+      "hash": "09a312f4ec",
       "extractor": "rules@7"
     },
     "https://pages.daraz.lk/wow/gcp/daraz/channel/lk/nuj22/app-installation?scm=1003.4.icms-zebra-100024412-2878660.OTHER_6041601824_2528272": {
@@ -126,6 +301,11 @@
       "hash": "2077df3748",
       "extractor": "rules@7"
     },
+    "https://pantherastyles.com/collections/clearance-sale": {
+      "merchantId": "panthera-styles",
+      "hash": "48d5ee61af",
+      "extractor": "rules@7"
+    },
     "https://spar2u.lk/collections/exclusive-deals": {
       "merchantId": "spar",
       "hash": "26e7d3e1f2",
@@ -133,12 +313,67 @@
     },
     "https://spar2u.lk/collections/offers-promotions": {
       "merchantId": "spar",
-      "hash": "20418d29f7",
+      "hash": "35f670a65e",
       "extractor": "rules@7"
     },
     "https://spar2u.lk/collections/weekly-freshline-promotion": {
       "merchantId": "spar",
       "hash": "60de9d527c",
+      "extractor": "rules@7"
+    },
+    "https://springandsummer.lk/collections/sale": {
+      "merchantId": "spring-summer",
+      "hash": "bcc5e208ae",
+      "extractor": "rules@7"
+    },
+    "https://springandsummer.lk/pages/promotions": {
+      "merchantId": "spring-summer",
+      "hash": "cfc9e9728e",
+      "extractor": "rules@7"
+    },
+    "https://steuart.citrusleisure.com/": {
+      "merchantId": "citrus-hotels",
+      "hash": "9d507c7107",
+      "extractor": "rules@7"
+    },
+    "https://thalappakatti.com/promo-codes": {
+      "merchantId": "thalappakatti-restaurant",
+      "hash": "2b158e8ebe",
+      "extractor": "rules@7"
+    },
+    "https://thalappakatti.com/wallet": {
+      "merchantId": "thalappakatti-restaurant",
+      "hash": "00146ccadf",
+      "extractor": "rules@7"
+    },
+    "https://thecommonscolombo.com/promotions": {
+      "merchantId": "the-commons-coffee-house",
+      "hash": "704a1f735d",
+      "extractor": "rules@7"
+    },
+    "https://thethinnai.com/offers/": {
+      "merchantId": "the-thinnai",
+      "hash": "cc871d5e9b",
+      "extractor": "rules@7"
+    },
+    "https://upalis.com/promotions/": {
+      "merchantId": "upalis-by-nawaloka",
+      "hash": "205236f17e",
+      "extractor": "rules@7"
+    },
+    "https://waskaduwa.citrusleisure.com/": {
+      "merchantId": "citrus-hotels",
+      "hash": "c44fc91b5c",
+      "extractor": "rules@7"
+    },
+    "https://waskaduwa.citrusleisure.com/dining/aqua-peel/": {
+      "merchantId": "citrus-hotels",
+      "hash": "aa92b967d0",
+      "extractor": "rules@7"
+    },
+    "https://wimaladharmaandsons.lk/collections/special-deals": {
+      "merchantId": "wimaladharma-sons",
+      "hash": "18a076fbd8",
       "extractor": "rules@7"
     },
     "https://www.airtel.lk/airtel-airpay-first-telco-to-offer-direct-carrier-billing-for-google-play-store-in-sri-lanka-since-2017/": {
@@ -201,75 +436,110 @@
       "hash": "f9f70eb489",
       "extractor": "rules@7"
     },
+    "https://www.anantaya.lk/chilaw/special-offers.html": {
+      "merchantId": "anantaya-resort-spa-chilaw",
+      "hash": "2cbb0d35f3",
+      "extractor": "rules@7"
+    },
+    "https://www.anantaya.lk/passikudah/special-offers.html": {
+      "merchantId": "anantaya-resort-spa-chilaw",
+      "hash": "26bb60f57d",
+      "extractor": "rules@7"
+    },
+    "https://www.anantaya.lk/special-offers.html": {
+      "merchantId": "anantaya-resort-spa-chilaw",
+      "hash": "76f7c171b6",
+      "extractor": "rules@7"
+    },
+    "https://www.aviratefashion.com/collections/june-big-sale": {
+      "merchantId": "avirate",
+      "hash": "8bc968caa0",
+      "extractor": "rules@7"
+    },
+    "https://www.aviratefashion.com/collections/sale": {
+      "merchantId": "avirate",
+      "hash": "e6ee78906e",
+      "extractor": "rules@7"
+    },
+    "https://www.aviratefashion.com/collections/september-big-sale": {
+      "merchantId": "avirate",
+      "hash": "d28248ac55",
+      "extractor": "rules@7"
+    },
+    "https://www.bloomingbreakfast.com/offers.html": {
+      "merchantId": "blooming-breakfast",
+      "hash": "2463e16f81",
+      "extractor": "rules@7"
+    },
     "https://www.boc.lk/personal-banking/card-offers": {
       "merchantId": "boc",
-      "hash": "942e964fdb",
-      "extractor": "rules@6"
+      "hash": "5bddfbbfd7",
+      "extractor": "rules@7"
     },
     "https://www.boc.lk/personal-banking/card-offers/automobile": {
       "merchantId": "boc",
       "hash": "08ecd924e4",
-      "extractor": "rules@6"
+      "extractor": "rules@7"
     },
     "https://www.boc.lk/personal-banking/card-offers/dining": {
       "merchantId": "boc",
       "hash": "4fc0776e6a",
-      "extractor": "rules@6"
+      "extractor": "rules@7"
     },
     "https://www.boc.lk/personal-banking/card-offers/health-beauty": {
       "merchantId": "boc",
       "hash": "f5b2c41e0c",
-      "extractor": "rules@6"
+      "extractor": "rules@7"
     },
     "https://www.boc.lk/personal-banking/card-offers/lifestyle": {
       "merchantId": "boc",
       "hash": "02756a6c32",
-      "extractor": "rules@6"
+      "extractor": "rules@7"
     },
     "https://www.boc.lk/personal-banking/card-offers/mastercard-offers": {
       "merchantId": "boc",
-      "hash": "dfb2dbe7d4",
-      "extractor": "rules@6"
+      "hash": "e7aa13df7c",
+      "extractor": "rules@7"
     },
     "https://www.boc.lk/personal-banking/card-offers/online": {
       "merchantId": "boc",
       "hash": "619e7fe1d1",
-      "extractor": "rules@6"
+      "extractor": "rules@7"
     },
     "https://www.boc.lk/personal-banking/card-offers/supermarkets": {
       "merchantId": "boc",
       "hash": "63b75caa7b",
-      "extractor": "rules@6"
+      "extractor": "rules@7"
     },
     "https://www.boc.lk/personal-banking/card-offers/travel-and-leisure": {
       "merchantId": "boc",
-      "hash": "a978a911d4",
-      "extractor": "rules@6"
+      "hash": "ebdd78f6d9",
+      "extractor": "rules@7"
     },
     "https://www.boc.lk/personal-banking/card-offers/visa-offers": {
       "merchantId": "boc",
       "hash": "af20c71f21",
-      "extractor": "rules@6"
+      "extractor": "rules@7"
     },
     "https://www.boc.lk/personal-banking/card-offers/zero-plans": {
       "merchantId": "boc",
       "hash": "b19b100ae8",
-      "extractor": "rules@6"
+      "extractor": "rules@7"
     },
     "https://www.boc.lk/personal-banking/promotions": {
       "merchantId": "boc",
       "hash": "49ad05d842",
-      "extractor": "rules@6"
+      "extractor": "rules@7"
     },
     "https://www.boc.lk/personal-banking/promotions/special": {
       "merchantId": "boc",
       "hash": "83ccdae3d4",
-      "extractor": "rules@6"
+      "extractor": "rules@7"
     },
     "https://www.boc.lk/personal-banking/promotions/special/nanajaya": {
       "merchantId": "boc",
       "hash": "9b45037e0a",
-      "extractor": "rules@6"
+      "extractor": "rules@7"
     },
     "https://www.cargillsbank.com/christmas-offers-2026/": {
       "merchantId": "cargills-bank",
@@ -294,6 +564,21 @@
     "https://www.cargillsbank.com/ta/product_type/card-offers/": {
       "merchantId": "cargills-bank",
       "hash": "4865142c0c",
+      "extractor": "rules@7"
+    },
+    "https://www.chinesedragoncafe.com/pages/promotions": {
+      "merchantId": "chinese-dragon-cafe",
+      "hash": "e29b2e0ec0",
+      "extractor": "rules@7"
+    },
+    "https://www.colombocourthotel.com/eat-drink/": {
+      "merchantId": "colombo-court-hotel-spa",
+      "hash": "22ed21b381",
+      "extractor": "rules@7"
+    },
+    "https://www.colombocourthotel.com/stay/": {
+      "merchantId": "colombo-court-hotel-spa",
+      "hash": "82ecb35794",
       "extractor": "rules@7"
     },
     "https://www.dfcc.lk/cards/card-offers": {
@@ -366,9 +651,214 @@
       "hash": "ba4934a557",
       "extractor": "rules@7"
     },
+    "https://www.dlounge.lk/on-sale-products/": {
+      "merchantId": "d-lounge-cafe-restaurant",
+      "hash": "ebf65d6db5",
+      "extractor": "rules@7"
+    },
+    "https://www.ekko.style/collections/all-sale-offers": {
+      "merchantId": "ekko",
+      "hash": "c9a721ee8f",
+      "extractor": "rules@7"
+    },
+    "https://www.ekko.style/collections/mens-wear-on-sale": {
+      "merchantId": "ekko",
+      "hash": "87ef893875",
+      "extractor": "rules@7"
+    },
+    "https://www.ekko.style/collections/womens-wear-on-sale": {
+      "merchantId": "ekko",
+      "hash": "f342791622",
+      "extractor": "rules@7"
+    },
+    "https://www.ekko.style/pages/black-friday": {
+      "merchantId": "ekko",
+      "hash": "3812cbc6af",
+      "extractor": "rules@7"
+    },
+    "https://www.ekko.style/pages/wholesale-inquiries": {
+      "merchantId": "ekko",
+      "hash": "83968bb5a2",
+      "extractor": "rules@7"
+    },
     "https://www.elephanthouse.lk/corporate/ccs-sri-lanka/employee-rewards.html": {
       "merchantId": "elephant-house",
       "hash": "36c00deb13",
+      "extractor": "rules@7"
+    },
+    "https://www.fairwaycolombo.com/fr/offers-promotions/": {
+      "merchantId": "fairway-colombo",
+      "hash": "e65c02884f",
+      "extractor": "rules@7"
+    },
+    "https://www.fairwaycolombo.com/offers/": {
+      "merchantId": "fairway-colombo",
+      "hash": "cc2468997d",
+      "extractor": "rules@7"
+    },
+    "https://www.fairwaycolombo.com/offers/bed-breakfast-flexible/": {
+      "merchantId": "fairway-colombo",
+      "hash": "a7504972d6",
+      "extractor": "rules@7"
+    },
+    "https://www.fairwaycolombo.com/offers/bed-breakfast-non-refundable-1/": {
+      "merchantId": "fairway-colombo",
+      "hash": "3b44e3b6ef",
+      "extractor": "rules@7"
+    },
+    "https://www.fairwaycolombo.com/offers/bed-breakfast-non-refundable/": {
+      "merchantId": "fairway-colombo",
+      "hash": "906636e177",
+      "extractor": "rules@7"
+    },
+    "https://www.fairwaycolombo.com/offers/first-minute-offer-breakfast-included-15/": {
+      "merchantId": "fairway-colombo",
+      "hash": "7104a235e5",
+      "extractor": "rules@7"
+    },
+    "https://www.fairwaycolombo.com/offers/first-minute-offer-no-meals-included-20/": {
+      "merchantId": "fairway-colombo",
+      "hash": "c78bb06556",
+      "extractor": "rules@7"
+    },
+    "https://www.fairwaycolombo.com/offers/last-minute-offer-breakfast-included-30/": {
+      "merchantId": "fairway-colombo",
+      "hash": "bf15ec8009",
+      "extractor": "rules@7"
+    },
+    "https://www.fairwaycolombo.com/offers/last-minute-offer-no-meals-included-20/": {
+      "merchantId": "fairway-colombo",
+      "hash": "cc50a313e2",
+      "extractor": "rules@7"
+    },
+    "https://www.fairwaycolombo.com/offers/non-refundable/": {
+      "merchantId": "fairway-colombo",
+      "hash": "1601e04f9b",
+      "extractor": "rules@7"
+    },
+    "https://www.fairwaycolombo.com/offers/test-pg/": {
+      "merchantId": "fairway-colombo",
+      "hash": "fa150d0e1d",
+      "extractor": "rules@7"
+    },
+    "https://www.fairwaycolombo.com/pl/oferty-i-promocje/": {
+      "merchantId": "fairway-colombo",
+      "hash": "ae40a2ec19",
+      "extractor": "rules@7"
+    },
+    "https://www.goldisands.com/special_offers.html": {
+      "merchantId": "goldi-sands-hotel",
+      "hash": "6ef3863c66",
+      "extractor": "rules@7"
+    },
+    "https://www.grandeeza.com/": {
+      "merchantId": "grandeeza",
+      "hash": "158fbb97c9",
+      "extractor": "rules@7"
+    },
+    "https://www.grandeeza.com/about-us/": {
+      "merchantId": "grandeeza",
+      "hash": "205acd8cf3",
+      "extractor": "rules@7"
+    },
+    "https://www.grandeeza.com/activities/": {
+      "merchantId": "grandeeza",
+      "hash": "07f37689fe",
+      "extractor": "rules@7"
+    },
+    "https://www.grandeeza.com/corporate-functions/": {
+      "merchantId": "grandeeza",
+      "hash": "598452da91",
+      "extractor": "rules@7"
+    },
+    "https://www.grandeeza.com/deluxe-room/": {
+      "merchantId": "grandeeza",
+      "hash": "8053423881",
+      "extractor": "rules@7"
+    },
+    "https://www.grandeeza.com/dining/": {
+      "merchantId": "grandeeza",
+      "hash": "a6322fbd05",
+      "extractor": "rules@7"
+    },
+    "https://www.grandeeza.com/events/": {
+      "merchantId": "grandeeza",
+      "hash": "5ba794f163",
+      "extractor": "rules@7"
+    },
+    "https://www.grandeeza.com/executive/": {
+      "merchantId": "grandeeza",
+      "hash": "2775b6c5b4",
+      "extractor": "rules@7"
+    },
+    "https://www.grandeeza.com/location/": {
+      "merchantId": "grandeeza",
+      "hash": "33f227d370",
+      "extractor": "rules@7"
+    },
+    "https://www.grandeeza.com/offers/": {
+      "merchantId": "grandeeza",
+      "hash": "191b77ffa9",
+      "extractor": "rules@7"
+    },
+    "https://www.grandeeza.com/pastry-shop/": {
+      "merchantId": "grandeeza",
+      "hash": "a95ea1f9fa",
+      "extractor": "rules@7"
+    },
+    "https://www.grandeeza.com/rooms/": {
+      "merchantId": "grandeeza",
+      "hash": "4d16b85084",
+      "extractor": "rules@7"
+    },
+    "https://www.grandeeza.com/sea-food-club/": {
+      "merchantId": "grandeeza",
+      "hash": "4996442bc9",
+      "extractor": "rules@7"
+    },
+    "https://www.grandeeza.com/standard-room/": {
+      "merchantId": "grandeeza",
+      "hash": "fb26b90bee",
+      "extractor": "rules@7"
+    },
+    "https://www.grandeeza.com/superior-lagoon-room/": {
+      "merchantId": "grandeeza",
+      "hash": "eccd6d9c88",
+      "extractor": "rules@7"
+    },
+    "https://www.grandeeza.com/venues/": {
+      "merchantId": "grandeeza",
+      "hash": "ca6e72040a",
+      "extractor": "rules@7"
+    },
+    "https://www.grandeeza.com/wedding-menus-main/": {
+      "merchantId": "grandeeza",
+      "hash": "60abd177bb",
+      "extractor": "rules@7"
+    },
+    "https://www.grandeeza.com/weddings/": {
+      "merchantId": "grandeeza",
+      "hash": "2e226f38fc",
+      "extractor": "rules@7"
+    },
+    "https://www.harpospizzas.com/deal.html": {
+      "merchantId": "harpos-pizza",
+      "hash": "ab9d65894d",
+      "extractor": "rules@7"
+    },
+    "https://www.hayleystravels.com/deal/0-12-month-installment-facility-ntb/": {
+      "merchantId": "hayleys-travels",
+      "hash": "715088c7df",
+      "extractor": "rules@7"
+    },
+    "https://www.hayleystravels.com/deal/0-installment-plan-hatton-national-bank/": {
+      "merchantId": "hayleys-travels",
+      "hash": "9341277ed6",
+      "extractor": "rules@7"
+    },
+    "https://www.hayleystravels.com/deal/0-installment-plans-2/": {
+      "merchantId": "hayleys-travels",
+      "hash": "e23fd6ab01",
       "extractor": "rules@7"
     },
     "https://www.hdfc.lk/about/newsroom/news-and-events/a-step-towards-promoting-urban-agriculture-by-hdfc-bank-2": {
@@ -466,6 +956,71 @@
       "hash": "e0b04b5852",
       "extractor": "rules@7"
     },
+    "https://www.jetwinghotels.com/special-offers/": {
+      "merchantId": "jetwing-hotels",
+      "hash": "588e8af96e",
+      "extractor": "rules@7"
+    },
+    "https://www.jetwinghotels.com/special-offers/book-direct-offer-jetwing-broomfield-bungalow/": {
+      "merchantId": "jetwing-hotels",
+      "hash": "8e039702f7",
+      "extractor": "rules@7"
+    },
+    "https://www.jetwinghotels.com/special-offers/book-direct-offer-jetwing-hoffmann-bungalow/": {
+      "merchantId": "jetwing-hotels",
+      "hash": "53fe1798cc",
+      "extractor": "rules@7"
+    },
+    "https://www.jetwinghotels.com/special-offers/book-direct-offer-jetwing-kandy-gallery/": {
+      "merchantId": "jetwing-hotels",
+      "hash": "2a3f125359",
+      "extractor": "rules@7"
+    },
+    "https://www.jetwinghotels.com/special-offers/book-direct-offer-jetwing-lighthouse/": {
+      "merchantId": "jetwing-hotels",
+      "hash": "ce433a31c7",
+      "extractor": "rules@7"
+    },
+    "https://www.jetwinghotels.com/special-offers/book-direct-offer-jetwing-oatlands-bungalow/": {
+      "merchantId": "jetwing-hotels",
+      "hash": "4f2be7787c",
+      "extractor": "rules@7"
+    },
+    "https://www.jetwinghotels.com/special-offers/book-direct-offer-jetwing-saman-villas/": {
+      "merchantId": "jetwing-hotels",
+      "hash": "99502a720f",
+      "extractor": "rules@7"
+    },
+    "https://www.jetwinghotels.com/special-offers/book-direct-offer-jetwing-surf-safari/": {
+      "merchantId": "jetwing-hotels",
+      "hash": "fa04d67164",
+      "extractor": "rules@7"
+    },
+    "https://www.jetwinghotels.com/special-offers/book-direct-offer-jetwing-warwick-gardens/": {
+      "merchantId": "jetwing-hotels",
+      "hash": "f68a238358",
+      "extractor": "rules@7"
+    },
+    "https://www.jetwinghotels.com/special-offers/early-bird-offer/": {
+      "merchantId": "jetwing-hotels",
+      "hash": "f6a0b9da32",
+      "extractor": "rules@7"
+    },
+    "https://www.jetwinghotels.com/special-offers/golden-week-exclusive-at-jetwing-lagoon-wellness/": {
+      "merchantId": "jetwing-hotels",
+      "hash": "1dd8339f71",
+      "extractor": "rules@7"
+    },
+    "https://www.jetwinghotels.com/special-offers/jetwing-luxury-reserves-resident-offer/": {
+      "merchantId": "jetwing-hotels",
+      "hash": "af0664b509",
+      "extractor": "rules@7"
+    },
+    "https://www.jetwinghotels.com/special-offers/jetwing-premium-hotels-room-rush/": {
+      "merchantId": "jetwing-hotels",
+      "hash": "c386f18d80",
+      "extractor": "rules@7"
+    },
     "https://www.kapruka.com/online/christmas": {
       "merchantId": "kapruka",
       "hash": "070bd04c71",
@@ -473,7 +1028,7 @@
     },
     "https://www.kapruka.com/online/promotions": {
       "merchantId": "kapruka",
-      "hash": "c08ef728d6",
+      "hash": "3f9ab009d7",
       "extractor": "rules@7"
     },
     "https://www.kapruka.com/online/promotions/price/action_figures_and_playsets": {
@@ -611,140 +1166,285 @@
       "hash": "a147747e4b",
       "extractor": "rules@7"
     },
+    "https://www.koslanda.com/offers/": {
+      "merchantId": "living-heritage-koslanda",
+      "hash": "49f0399d5f",
+      "extractor": "rules@7"
+    },
+    "https://www.leathercollection.lk/collections/special-offers": {
+      "merchantId": "leather-collection",
+      "hash": "c057e72e4e",
+      "extractor": "rules@7"
+    },
+    "https://www.leathercollection.lk/collections/special-offers/accessories": {
+      "merchantId": "leather-collection",
+      "hash": "4960141a29",
+      "extractor": "rules@7"
+    },
+    "https://www.leathercollection.lk/collections/special-offers/all-bags": {
+      "merchantId": "leather-collection",
+      "hash": "160a6625c4",
+      "extractor": "rules@7"
+    },
+    "https://www.leathercollection.lk/collections/special-offers/all-footwear": {
+      "merchantId": "leather-collection",
+      "hash": "f9f8e99a06",
+      "extractor": "rules@7"
+    },
+    "https://www.leathercollection.lk/collections/special-offers/backpacks": {
+      "merchantId": "leather-collection",
+      "hash": "a62553c754",
+      "extractor": "rules@7"
+    },
+    "https://www.leathercollection.lk/collections/special-offers/crossbody-bags": {
+      "merchantId": "leather-collection",
+      "hash": "012c99bda5",
+      "extractor": "rules@7"
+    },
+    "https://www.leathercollection.lk/collections/special-offers/featured": {
+      "merchantId": "leather-collection",
+      "hash": "184f3bc019",
+      "extractor": "rules@7"
+    },
+    "https://www.leathercollection.lk/collections/special-offers/flats": {
+      "merchantId": "leather-collection",
+      "hash": "497b03e629",
+      "extractor": "rules@7"
+    },
+    "https://www.leathercollection.lk/collections/special-offers/footwear": {
+      "merchantId": "leather-collection",
+      "hash": "0e1194b444",
+      "extractor": "rules@7"
+    },
+    "https://www.leathercollection.lk/collections/special-offers/for-her": {
+      "merchantId": "leather-collection",
+      "hash": "9055cc58fd",
+      "extractor": "rules@7"
+    },
+    "https://www.leathercollection.lk/collections/special-offers/heels": {
+      "merchantId": "leather-collection",
+      "hash": "91a97762a9",
+      "extractor": "rules@7"
+    },
+    "https://www.leathercollection.lk/collections/special-offers/hidesign": {
+      "merchantId": "leather-collection",
+      "hash": "53cade6419",
+      "extractor": "rules@7"
+    },
+    "https://www.leathercollection.lk/collections/special-offers/images": {
+      "merchantId": "leather-collection",
+      "hash": "c895cefeff",
+      "extractor": "rules@7"
+    },
+    "https://www.leathercollection.lk/collections/special-offers/kolhapuri": {
+      "merchantId": "leather-collection",
+      "hash": "afeabfe1a9",
+      "extractor": "rules@7"
+    },
+    "https://www.leathercollection.lk/collections/special-offers/leather-collection": {
+      "merchantId": "leather-collection",
+      "hash": "5457f10fd4",
+      "extractor": "rules@7"
+    },
+    "https://www.leathercollection.lk/collections/special-offers/new-in": {
+      "merchantId": "leather-collection",
+      "hash": "537ecdcb3d",
+      "extractor": "rules@7"
+    },
+    "https://www.leathercollection.lk/collections/special-offers/pencil-cases": {
+      "merchantId": "leather-collection",
+      "hash": "4960141a29",
+      "extractor": "rules@7"
+    },
+    "https://www.leathercollection.lk/collections/special-offers/pouch": {
+      "merchantId": "leather-collection",
+      "hash": "4960141a29",
+      "extractor": "rules@7"
+    },
+    "https://www.leathercollection.lk/collections/special-offers/shop-all-bags": {
+      "merchantId": "leather-collection",
+      "hash": "160a6625c4",
+      "extractor": "rules@7"
+    },
+    "https://www.leathercollection.lk/collections/special-offers/side-bags": {
+      "merchantId": "leather-collection",
+      "hash": "9549eaad6c",
+      "extractor": "rules@7"
+    },
+    "https://www.leathercollection.lk/collections/special-offers/structured-bags": {
+      "merchantId": "leather-collection",
+      "hash": "9caae8bdef",
+      "extractor": "rules@7"
+    },
+    "https://www.leathercollection.lk/collections/special-offers/wallets": {
+      "merchantId": "leather-collection",
+      "hash": "389817b42d",
+      "extractor": "rules@7"
+    },
+    "https://www.leathercollection.lk/collections/special-offers/wallets-for-her": {
+      "merchantId": "leather-collection",
+      "hash": "389817b42d",
+      "extractor": "rules@7"
+    },
+    "https://www.leathercollection.lk/collections/special-offers/wedges": {
+      "merchantId": "leather-collection",
+      "hash": "03049b7859",
+      "extractor": "rules@7"
+    },
     "https://www.lolcfinance.com/credit-card-offers": {
       "merchantId": "lolc-finance",
       "hash": "20acf53635",
       "extractor": "rules@7"
     },
+    "https://www.mackinnonstravels.com/offers/fly-with-cathay-pacific/": {
+      "merchantId": "mackinnons-travels",
+      "hash": "02af047f40",
+      "extractor": "rules@7"
+    },
+    "https://www.mackinnonstravels.com/offers/jetstar-promo-upto-30-off-on-bundle-fees/": {
+      "merchantId": "mackinnons-travels",
+      "hash": "624094f8fb",
+      "extractor": "rules@7"
+    },
+    "https://www.mackinnonstravels.com/offers/jetstar-promo-upto-50-off/": {
+      "merchantId": "mackinnons-travels",
+      "hash": "4df581be36",
+      "extractor": "rules@7"
+    },
+    "https://www.mapakadavillage.lk/offers/": {
+      "merchantId": "mapakada-village",
+      "hash": "53a829b7b5",
+      "extractor": "rules@7"
+    },
     "https://www.nationstrust.com/promotions": {
       "merchantId": "ntb",
-      "hash": "8cace20443",
-      "extractor": "rules@6"
+      "hash": "e4f55dde24",
+      "extractor": "rules@7"
     },
     "https://www.nationstrust.com/promotions/10-off-with-mastercard-credit-cards-13": {
       "merchantId": "ntb",
-      "hash": "c6b74eb490",
-      "extractor": "rules@6"
+      "hash": "459c50af5f",
+      "extractor": "rules@7"
     },
     "https://www.nationstrust.com/promotions/15-off-for-credit-cards-and-10-for-debit-cards": {
       "merchantId": "ntb",
-      "hash": "4e1eb2b9b0",
-      "extractor": "rules@6"
+      "hash": "a607492787",
+      "extractor": "rules@7"
     },
     "https://www.nationstrust.com/promotions/15-off-with-mastercard-credit-cards-13": {
       "merchantId": "ntb",
-      "hash": "4c167dd092",
-      "extractor": "rules@6"
+      "hash": "7210aefcc9",
+      "extractor": "rules@7"
     },
     "https://www.nationstrust.com/promotions/15-off-with-mastercard-credit-cards-14": {
       "merchantId": "ntb",
-      "hash": "ce8462193c",
-      "extractor": "rules@6"
+      "hash": "e0d09152fd",
+      "extractor": "rules@7"
     },
     "https://www.nationstrust.com/promotions/15-off-with-mastercard-credit-cards-3-1": {
       "merchantId": "ntb",
-      "hash": "4857768ae9",
-      "extractor": "rules@6"
+      "hash": "0edac665cb",
+      "extractor": "rules@7"
     },
     "https://www.nationstrust.com/promotions/15-off-with-mastercard-credit-debit-cards": {
       "merchantId": "ntb",
-      "hash": "f27e4902c4",
-      "extractor": "rules@6"
+      "hash": "ce2596dc4b",
+      "extractor": "rules@7"
     },
     "https://www.nationstrust.com/promotions/15-off-with-mastercard-credit-debit-cards-1": {
       "merchantId": "ntb",
-      "hash": "dd1a602f7e",
-      "extractor": "rules@6"
+      "hash": "d1f6416541",
+      "extractor": "rules@7"
     },
     "https://www.nationstrust.com/promotions/20-off-with-mastercard-credit-cards-23-1": {
       "merchantId": "ntb",
-      "hash": "1adb5ba632",
-      "extractor": "rules@6"
+      "hash": "2c06f7ff89",
+      "extractor": "rules@7"
     },
     "https://www.nationstrust.com/promotions/20-off-with-mastercard-credit-cards-24-1": {
       "merchantId": "ntb",
-      "hash": "54d29ee076",
-      "extractor": "rules@6"
+      "hash": "d36e0184cf",
+      "extractor": "rules@7"
     },
     "https://www.nationstrust.com/promotions/20-off-with-mastercard-credit-cards-25-1": {
       "merchantId": "ntb",
-      "hash": "41fff0a32d",
-      "extractor": "rules@6"
+      "hash": "c8af29dd21",
+      "extractor": "rules@7"
     },
     "https://www.nationstrust.com/promotions/20-off-with-mastercard-credit-cards-26-1": {
       "merchantId": "ntb",
-      "hash": "b876fb9644",
-      "extractor": "rules@6"
+      "hash": "1227aee979",
+      "extractor": "rules@7"
     },
     "https://www.nationstrust.com/promotions/20-off-with-mastercard-credit-cards-27-1": {
       "merchantId": "ntb",
-      "hash": "8863e4e9a4",
-      "extractor": "rules@6"
+      "hash": "a7e4a54799",
+      "extractor": "rules@7"
     },
     "https://www.nationstrust.com/promotions/20-off-with-mastercard-credit-cards-52": {
       "merchantId": "ntb",
-      "hash": "d752958ea7",
-      "extractor": "rules@6"
+      "hash": "454ba61cec",
+      "extractor": "rules@7"
     },
     "https://www.nationstrust.com/promotions/20-off-with-mastercard-credit-debit-cards-2": {
       "merchantId": "ntb",
-      "hash": "b06c3aae55",
-      "extractor": "rules@6"
+      "hash": "514f369aed",
+      "extractor": "rules@7"
     },
     "https://www.nationstrust.com/promotions/25-off-with-mastercard-credit-cards-2-1": {
       "merchantId": "ntb",
-      "hash": "47fef2e82d",
-      "extractor": "rules@6"
+      "hash": "e428357704",
+      "extractor": "rules@7"
     },
     "https://www.nationstrust.com/promotions/25-off-with-mastercard-credit-debit-cards-4-1": {
       "merchantId": "ntb",
-      "hash": "5c1b358ecf",
-      "extractor": "rules@6"
+      "hash": "881050bdb2",
+      "extractor": "rules@7"
+    },
+    "https://www.nationstrust.com/promotions/30-off-with-mastercard-credit-cards-10-1": {
+      "merchantId": "ntb",
+      "hash": "d3c934baa6",
+      "extractor": "rules@7"
     },
     "https://www.nationstrust.com/promotions/30-off-with-mastercard-credit-debit-cards-3-1": {
       "merchantId": "ntb",
-      "hash": "0941d07f21",
-      "extractor": "rules@6"
+      "hash": "16ba73e6f5",
+      "extractor": "rules@7"
     },
     "https://www.nationstrust.com/promotions/40-off-with-mastercard-credit-debit-cards-1-1": {
       "merchantId": "ntb",
-      "hash": "5fc761b9eb",
-      "extractor": "rules@6"
+      "hash": "321aa54998",
+      "extractor": "rules@7"
     },
     "https://www.nationstrust.com/promotions/enjoy-installment-plans-at-a-range-of-merchant-partners-9": {
       "merchantId": "ntb",
-      "hash": "50dab85354",
-      "extractor": "rules@6"
+      "hash": "e05438a4d6",
+      "extractor": "rules@7"
     },
     "https://www.nationstrust.com/promotions/enjoy-up-to-50-off-with-mastercard-credit-cards": {
       "merchantId": "ntb",
-      "hash": "6ff414af60",
-      "extractor": "rules@6"
+      "hash": "b5e8cb83b6",
+      "extractor": "rules@7"
     },
     "https://www.nationstrust.com/promotions/special-rates": {
       "merchantId": "ntb",
-      "hash": "7268d46612",
-      "extractor": "rules@6"
+      "hash": "26a7b16211",
+      "extractor": "rules@7"
     },
     "https://www.nationstrust.com/promotions/special-rates-with-mastercard-credit-cards-1-1-1": {
       "merchantId": "ntb",
-      "hash": "25c8cee9d9",
-      "extractor": "rules@6"
-    },
-    "https://www.nationstrust.com/promotions/special-tour-offer": {
-      "merchantId": "ntb",
-      "hash": "ef1b1bc38e",
-      "extractor": "rules@6"
+      "hash": "ac6690b6a6",
+      "extractor": "rules@7"
     },
     "https://www.nationstrust.com/promotions/up-to-15-off-with-mastercard-credit-cards-2": {
       "merchantId": "ntb",
-      "hash": "783a4cb993",
-      "extractor": "rules@6"
+      "hash": "a1cd71ec81",
+      "extractor": "rules@7"
     },
     "https://www.nationstrust.com/promotions/up-to-35-off-with-mastercard-credit-cards-1": {
       "merchantId": "ntb",
-      "hash": "b96165797b",
-      "extractor": "rules@6"
+      "hash": "4ee31821d0",
+      "extractor": "rules@7"
     },
     "https://www.ndbbank.com/cards/card-offers": {
       "merchantId": "ndb",
@@ -783,7 +1483,7 @@
     },
     "https://www.ndbbank.com/cards/card-offers/marino-mall-card-promotion": {
       "merchantId": "ndb",
-      "hash": "37f74d03f8",
+      "hash": "5548ea2b6e",
       "extractor": "rules@7"
     },
     "https://www.ndbbank.com/cards/card-offers/online-stores": {
@@ -894,6 +1594,11 @@
     "https://www.nolimit.lk/promotions": {
       "merchantId": "nolimit",
       "hash": "06b4047525",
+      "extractor": "rules@7"
+    },
+    "https://www.pearlgrand.lk/offers/": {
+      "merchantId": "pearl-grand-by-rathna",
+      "hash": "9b32dca4ba",
       "extractor": "rules@7"
     },
     "https://www.peoplesbank.lk/promotion-category/travel/": {
@@ -1716,6 +2421,11 @@
       "hash": "2c5e49f41e",
       "extractor": "rules@7"
     },
+    "https://www.seethawakaregency.com/offers.php": {
+      "merchantId": "seethawaka-regency",
+      "hash": "aebfd339dd",
+      "extractor": "rules@7"
+    },
     "https://www.seylan.lk/jetwing-collection-Premier-offer-1": {
       "merchantId": "seylan",
       "hash": "1bacc4662f",
@@ -1858,17 +2568,47 @@
     },
     "https://www.singersl.com/products?availability=-%401&brands=-&category=-&lastChange=availability&offers=-%402091&page=1&search=&order_by=popular": {
       "merchantId": "singer",
-      "hash": "01d6685e1f",
+      "hash": "cdbd3ecdd2",
       "extractor": "rules@7"
     },
     "https://www.singersl.com/products?availability=-%401&offers=-%402090%402091%402097%402119&order_by=popular": {
       "merchantId": "singer",
-      "hash": "7c0120fd16",
+      "hash": "d92cd3fe25",
       "extractor": "rules@7"
     },
     "https://www.sltmobitel.lk/personal/mobitel-rewards": {
       "merchantId": "slt-mobitel",
       "hash": "f7559947d0",
+      "extractor": "rules@7"
+    },
+    "https://www.tangerinehotels.com/specialoffers/": {
+      "merchantId": "tangerine-hotels",
+      "hash": "7f770f00d4",
+      "extractor": "rules@7"
+    },
+    "https://www.thegoldencrownhotel.com/offers/": {
+      "merchantId": "the-golden-crown-hotel",
+      "hash": "3642db4889",
+      "extractor": "rules@7"
+    },
+    "https://www.thegoldencrownhotel.com/offers/srilankan-residents-rate.html": {
+      "merchantId": "the-golden-crown-hotel",
+      "hash": "a18adcd899",
+      "extractor": "rules@7"
+    },
+    "https://www.thegoldencrownhotel.com/offers/stay-a-little-longer.html": {
+      "merchantId": "the-golden-crown-hotel",
+      "hash": "bf0cc56d48",
+      "extractor": "rules@7"
+    },
+    "https://www.thegoldencrownhotel.com/offers/sweeten-your-stay-offer.html": {
+      "merchantId": "the-golden-crown-hotel",
+      "hash": "780945caf0",
+      "extractor": "rules@7"
+    },
+    "https://www.toyota.lk/promotions/": {
+      "merchantId": "toyota-lanka",
+      "hash": "51b83bd5c2",
       "extractor": "rules@7"
     },
     "https://www.ubereats.com/promo": {
@@ -2019,6 +2759,21 @@
     "https://www.unionb.com/ta/visa-debit-card-offers-tamil/": {
       "merchantId": "union-bank",
       "hash": "ddb7665d9c",
+      "extractor": "rules@7"
+    },
+    "https://www.unitedmotors.lk/parts-services/after-sales-services": {
+      "merchantId": "united-motors-lanka-plc",
+      "hash": "bfa562d895",
+      "extractor": "rules@7"
+    },
+    "https://www.unitedmotors.lk/promotions": {
+      "merchantId": "united-motors-lanka-plc",
+      "hash": "474bf60e6a",
+      "extractor": "rules@7"
+    },
+    "https://www.watersedge.lk/promos-and-events/": {
+      "merchantId": "waters-edge",
+      "hash": "6007244289",
       "extractor": "rules@7"
     }
   }
