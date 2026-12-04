@@ -3,7 +3,7 @@
   "pages": {
     "https://amante.lk/collections/bras-1": {
       "merchantId": "amante",
-      "hash": "b03c853821",
+      "hash": "a5ecb77be4",
       "extractor": "rules@7"
     },
     "https://amante.lk/collections/sale-1": {
@@ -208,12 +208,12 @@
     },
     "https://hameedia.com/collections/adidas-clearance-sale": {
       "merchantId": "hameedia",
-      "hash": "31383e91d8",
+      "hash": "1c2a9782ad",
       "extractor": "rules@7"
     },
     "https://hameedia.com/pages/offers": {
       "merchantId": "hameedia",
-      "hash": "64439c867a",
+      "hash": "7ffcd527ba",
       "extractor": "rules@7"
     },
     "https://hikkaduwa.citrusleisure.com/": {
@@ -228,7 +228,7 @@
     },
     "https://kellyfelder.com/collections/sale": {
       "merchantId": "kelly-felder",
-      "hash": "b85939e4ef",
+      "hash": "e7b2d3d179",
       "extractor": "rules@7"
     },
     "https://lavivente.lk/sale-products/": {
@@ -268,12 +268,12 @@
     },
     "https://mecolombo.com/special-offers-me-colombo/": {
       "merchantId": "me-colombo",
-      "hash": "5788f46b60",
+      "hash": "cbfc6eb6d0",
       "extractor": "rules@7"
     },
     "https://mecolombo.com/special-offers/": {
       "merchantId": "me-colombo",
-      "hash": "f9985eb705",
+      "hash": "40989d7647",
       "extractor": "rules@7"
     },
     "https://myarpico.com/index.php": {
@@ -343,12 +343,12 @@
     },
     "https://thalappakatti.com/promo-codes": {
       "merchantId": "thalappakatti-restaurant",
-      "hash": "23c77f933b",
+      "hash": "04ac55b2cf",
       "extractor": "rules@7"
     },
     "https://thalappakatti.com/wallet": {
       "merchantId": "thalappakatti-restaurant",
-      "hash": "61cfb5c9a6",
+      "hash": "5df07eee0e",
       "extractor": "rules@7"
     },
     "https://thecommonscolombo.com/promotions": {
@@ -1658,7 +1658,7 @@
     },
     "https://www.sampath.lk/sampath-cards/credit-card-offer?firstTab=hotels": {
       "merchantId": "sampath",
-      "hash": "40bb73ba3c",
+      "hash": "82536cfb84",
       "extractor": "rules@7"
     },
     "https://www.sampath.lk/sampath-cards/credit-card-offer/1439": {
