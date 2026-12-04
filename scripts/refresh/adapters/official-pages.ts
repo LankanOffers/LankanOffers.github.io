@@ -310,6 +310,7 @@ export async function refreshOfficialPages(ctx: AdapterContext, options: Officia
         extracted.map((raw) => raw.evidence ?? ""),
         pageWithImages(page.body, page.url),
         chrome,
+        extracted.map((raw) => raw.title),
       );
       for (const [index, raw] of extracted.entries()) {
         const { offer, reason } = acceptExtracted(raw, { merchant, merchants, pageUrl: page.url, pageText: text, today });

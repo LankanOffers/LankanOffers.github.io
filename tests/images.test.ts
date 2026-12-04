@@ -48,3 +48,39 @@ describe("offer pictures", () => {
     expect(imagesForOffers(["20% off"], bare, frame)).toEqual(["https://www.bank.lk/media/share.jpg"]);
   });
 });
+
+describe("offer pictures named after merchants", () => {
+  it("never gives one merchant's named picture to another merchant's offer", () => {
+    const html = `
+      <div><img src="/offers/thilakma.jpg"></div>
+      <p>Thilakma 20% off</p><p>Dress Line 25% off</p><p>Orchid Plaza 15% off</p>
+      <div><img src="/offers/ekoh/safari-tissa.jpg"></div><p>Hotel Suisse 25% off</p>
+      <div><img src="/offers/orichid.jpg"></div><p>Dress Line 5% off</p>
+      <div><img src="/offers/gitano-collection.jpg"></div><p>Gitano 0% instalments</p>
+      <div><img src="/uploads/blob_409ec1594e_6554c8ab53.jpg"></div><p>Barnhouse 20% off</p>`;
+    const page = pageWithImages(html, BASE);
+    const evidences = ["Thilakma 20% off", "Dress Line 25% off", "Orchid Plaza 15% off", "Hotel Suisse 25% off", "Gitano 0% instalments", "Barnhouse 20% off"];
+    const names = ["Thilakma – 20% off", "Dress Line – 25% off", "Orchid Plaza – 15% off", "Hotel Suisse – 25% off", "Gitano Collection – 0%", "The Barnhouse – 20% off"];
+    const result = imagesForOffers(evidences, page, undefined, names);
+    expect(result[0]).toBe("https://www.bank.lk/offers/thilakma.jpg");
+    expect(result[1]).toBeNull(); // Dress Line never gets thilakma.jpg
+    expect(result[3]).toBeNull(); // safari-tissa.jpg isn't Hotel Suisse's
+    expect(result[4]).toBe("https://www.bank.lk/offers/gitano-collection.jpg");
+    expect(result[5]).toBe("https://www.bank.lk/uploads/blob_409ec1594e_6554c8ab53.jpg");
+  });
+
+  it("accepts a typo in the file name", () => {
+    const page = pageWithImages(`<div><img src="/offers/orichid.jpg"><p>Orchid Plaza 25% off</p></div>`, BASE);
+    expect(imagesForOffers(["Orchid Plaza 25% off"], page, undefined, ["Orchid Plaza – 25% off"])).toEqual(["https://www.bank.lk/offers/orichid.jpg"]);
+  });
+
+  it("keeps a shared picture only for the merchant it is named after", () => {
+    const card = (name: string) => `<div><img src="/offers/araliya-green-hill.jpg"><p>${name}</p></div>`;
+    const html = card("Araliya Red 35% off") + card("Araliya Green Hill 30% off");
+    const page = pageWithImages(html, BASE);
+    expect(imagesForOffers(["Araliya Red 35% off", "Araliya Green Hill 30% off"], page, undefined, ["Araliya Red – 35% off", "Araliya Green Hill – 30% off"])).toEqual([
+      null,
+      "https://www.bank.lk/offers/araliya-green-hill.jpg",
+    ]);
+  });
+});

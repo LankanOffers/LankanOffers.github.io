@@ -109,6 +109,7 @@ export function imagesForOffers(
   evidences: readonly string[],
   page: { entries: readonly PageEntry[]; shareImage: string | null },
   frame?: readonly string[],
+  names?: readonly string[],
 ): (string | null)[] {
   const { entries, shareImage } = page;
   const single = frame !== undefined;
@@ -146,7 +147,17 @@ export function imagesForOffers(
   const anchors = evidences.map(lineOf);
   const taken = new Set(anchors.filter((i) => i >= 0));
 
-  return anchors.map((at) => {
+  const found = anchors.map((at): { image: string; at: number; index: number } | null => {
+    const image = nearby(at);
+    return image ? { image, at: entries.findIndex((e) => e.image === image), index: at } : null;
+  });
+  if (single || !names) return found.map((f, i) => f?.image ?? fallback());
+  return checkNames(
+    found.map((f) => f && { image: f.image, distance: Math.abs(f.at - f.index) }),
+    names,
+  );
+
+  function nearby(at: number): string | null {
     if (at >= 0) {
       for (let i = at - 1, steps = 0; i >= 0 && steps < 8; i--) {
         if (taken.has(i)) break; // the card above belongs to another offer
@@ -167,9 +178,83 @@ export function imagesForOffers(
         steps++;
       }
     }
+    return null;
+  }
+
+  function fallback(): string | null {
     if (!single) return null;
     if (shareImage) return shareImage;
     const first = entries.findIndex((_, i) => ok(i));
     return first >= 0 ? entries[first]!.image! : null;
+  }
+}
+
+const GENERIC = new Set(
+  "new project image images img banner banners offer offers promo promotion promotions card cards web final copy post artwork creative cover thumb thumbnail main desktop mobile large small blob media upload uploads photo pic untitled screenshot slider slide hero home page merchant merchants group jpeg jpg png webp edit edited version design artboard frame layer resized scaled".split(" "),
+);
+/** Words of a picture's file name ("ekoh/safari-tissa.jpg" → safari, tissa), without generic words. */
+function fileWords(url: string): string[] {
+  let file = url.split(/[?#]/)[0]!.split("/").pop() ?? "";
+  try {
+    file = decodeURIComponent(file);
+  } catch {
+    /* keep as is */
+  }
+  file = file.replace(/\.[a-z0-9]+$/i, "");
+  if (/[0-9a-f]{8,}/i.test(file.replace(/[-_]/g, "")) && /\d/.test(file)) return []; // a hash, not a name
+  return file
+    .replace(/([a-z])([A-Z])/g, "$1 $2")
+    .toLowerCase()
+    .split(/[^a-z]+/)
+    .filter((w) => w.length >= 3 && !GENERIC.has(w));
+}
+const nameWords = (title: string) =>
+  title
+    .split(" – ")[0]!
+    .toLowerCase()
+    .split(/[^\p{L}\p{N}]+/u)
+    .filter((w) => w.length >= 3 && !["the", "and", "hotel", "hotels", "resort", "restaurant", "pvt", "ltd", "plc"].includes(w));
+/** How many of the name's words the file name carries ("thegoldavenue" counts "gold" and "avenue"). */
+function overlap(file: readonly string[], name: readonly string[]): number {
+  const joined = file.join("");
+  return name.filter(
+    (w) =>
+      file.includes(w) ||
+      (w.length >= 4 && joined.includes(w)) ||
+      file.some((f) => (f.length >= 4 && w.startsWith(f)) || (f.length >= 5 && w.length >= 5 && oneEditApart(f, w))),
+  ).length;
+}
+/** "orichid" and "orchid", "akmaara" and "amaara": a typo in the file name. */
+function oneEditApart(a: string, b: string): boolean {
+  if (Math.abs(a.length - b.length) > 1) return false;
+  let i = 0;
+  while (i < a.length && i < b.length && a[i] === b[i]) i++;
+  const tail = (x: string, n: number) => x.slice(i + n);
+  return tail(a, 1) === tail(b, 1) || tail(a, 1) === tail(b, 0) || tail(a, 0) === tail(b, 1);
+}
+
+/**
+ * On a listing, a picture whose file is named after something only goes to offers of that name
+ * (a picture named "thilakma.jpg" is never Dress Line's; "orichid.jpg" is Orchid Plaza's). A picture that would go to several offers
+ * of different merchants stays only with the best-named one, else the closest one.
+ */
+function checkNames(found: readonly ({ image: string; distance: number } | null)[], names: readonly string[]): (string | null)[] {
+  const words = names.map(nameWords);
+  const result = found.map((f, i) => {
+    if (!f) return null;
+    // A file named after someone (a word of 4+ letters) must be named after this offer's merchant.
+    const file = fileWords(f.image);
+    return !file.some((w) => w.length >= 4) || overlap(file, words[i]!) > 0 ? f.image : null;
   });
+  const byImage = new Map<string, number[]>();
+  result.forEach((image, i) => image && byImage.set(image, [...(byImage.get(image) ?? []), i]));
+  for (const [image, holders] of byImage) {
+    const merchants = new Set(holders.map((i) => words[i]!.join(" ")));
+    if (merchants.size < 2) continue;
+    const file = fileWords(image);
+    const score = (i: number) => overlap(file, words[i]!) * 1000 - (found[i]?.distance ?? 0);
+    const best = holders.reduce((a, b) => (score(b) > score(a) ? b : a));
+    for (const i of holders) if (words[i]!.join(" ") !== words[best]!.join(" ")) result[i] = null;
+  }
+  return result;
 }
