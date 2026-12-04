@@ -883,3 +883,13 @@ describe("offer names for de-duplication", () => {
     expect(offerName("Abans PLC – 0% instalments up to 40 months")).toBe("abans");
   });
 });
+
+describe("de-duplication across runs", () => {
+  it("drops a fresh listing copy when an earlier run kept the dated offer-page copy", () => {
+    const page = makeOffer({ id: "auto-sampath-aaa", merchantId: "sampath", title: "Oceanfront Condos – 20% off", kind: "percent", discountPercent: 20, validUntil: "2027-03-31", sourceUrl: "https://www.sampath.lk/offer/3839", isSample: false });
+    const listing = makeOffer({ id: "auto-sampath-bbb", merchantId: "sampath", title: "Oceanfront Condos (Pvt) Ltd – 20% off", kind: "percent", discountPercent: 20, validUntil: null, sourceUrl: "https://www.sampath.lk/offers", isSample: false });
+    const other = makeOffer({ id: "auto-sampath-ccc", merchantId: "sampath", title: "Oceanfront Villas – 20% off", kind: "percent", discountPercent: 20, validUntil: null, sourceUrl: "https://www.sampath.lk/offers", isSample: false });
+    const out = applyResults([page], [{ adapterId: "official-pages", offers: [listing, other] } as never], "2026-12-03");
+    expect(out.offers.map((o) => o.id).sort()).toEqual(["auto-sampath-aaa", "auto-sampath-ccc"]);
+  });
+});

@@ -1,4 +1,5 @@
 import { readFile } from "node:fs/promises";
+import { dedupeOffers } from "../dedupe";
 import { fileURLToPath } from "node:url";
 import { z } from "zod";
 import type { Offer } from "../../../src/data/types";
@@ -339,32 +340,7 @@ export async function refreshOfficialPages(ctx: AdapterContext, options: Officia
 
   log(`AI calls: ${aiCalls}. Offers kept: ${offers.length}. Rejected by verification: ${rejected}.`);
 
-  // The same offer is often listed on several of a site's pages (a card on a listing and its own
-  // page); keep it once, preferring the copy with more detail (dates).
-  const sameOffer = (o: Offer) =>
-    [o.merchantId, o.title.toLowerCase(), o.kind, o.discountPercent ?? "", o.discountAmountLKR ?? "", o.emiMonths ?? ""].join("|");
-  const detail = (o: Offer) => (o.validUntil ? 2 : 0) + (o.validFrom ? 1 : 0) + (o.minSpendLKR ? 1 : 0);
-  const best = new Map<string, Offer>();
-  for (const o of offers) {
-    const key = sameOffer(o);
-    const current = best.get(key);
-    if (!current || detail(o) > detail(current)) best.set(key, o);
-  }
-  const exact = offers.filter((o) => best.get(sameOffer(o)) === o);
-  // A listing card often names the shop more briefly than its own page ("Laugfs Supermarkets" vs
-  // "Laugfs Supermarkets (Pvt) Limited", "Mzion Hotel" vs "Mzion Hotel Weligama"): the same offer.
-  const value = (o: Offer) => [o.merchantId, o.kind, o.discountPercent ?? "", o.discountAmountLKR ?? "", o.emiMonths ?? ""].join("|");
-  const unique = exact.filter(
-    (o) =>
-      !exact.some((other) => {
-        if (other === o || value(other) !== value(o)) return false;
-        const a = offerName(o.title);
-        const b = offerName(other.title);
-        if (a.length < 4 || b.length < 4 || !(a === b || a.startsWith(`${b} `) || b.startsWith(`${a} `))) return false;
-        // Keep the more detailed copy; on a tie, the one seen first.
-        return detail(other) > detail(o) || (detail(other) === detail(o) && exact.indexOf(other) < exact.indexOf(o));
-      }),
-  );
+  const unique = dedupeOffers(offers);
 
   return {
     offers: [...new Map(unique.map((o) => [o.id, o])).values()],
@@ -388,12 +364,5 @@ export function createOfficialPagesAdapter(options: OfficialPagesOptions = {}): 
   };
 }
 
-/** "Laugfs Supermarkets (Pvt) Limited – 20% off" → "laugfs supermarkets". */
-export function offerName(title: string): string {
-  return title
-    .split(" – ")[0]!
-    .toLowerCase()
-    .replace(/\((?:pvt|private)\)|\b(?:pvt|private|ltd|limited|plc|inc|co|company|group(?:\s+of\s+companies)?)\b\.?/g, " ")
-    .replace(/[^\p{L}\p{N}]+/gu, " ")
-    .trim();
-}
+
+export { offerName } from "../dedupe";
