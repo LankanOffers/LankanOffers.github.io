@@ -51,6 +51,10 @@ For every merchant and bank in `src/data/merchants.json`:
    - bank and merchant names are mapped to known ids. Unknown names are ignored.
 5. Kept offers get ids starting with `auto-`, `isSample: false`, `lastVerified` = today and
    `sourceUrl` = the official page. The site shows an "Auto-imported" badge on them.
+6. Each kept offer also gets the picture shown with it on that page, if there is one (`imageUrl`):
+   the picture on its card on a listing, or its own page's picture (`images.ts`). Only https
+   pictures that look like content are used: no logos, icons, svg/gif, tiny or repeated images.
+   The site loads them from the publisher's site, without a referrer, and hides any that fail.
 
 `run.ts` then:
 

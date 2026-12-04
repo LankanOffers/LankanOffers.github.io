@@ -21,7 +21,8 @@ const outDir = join(root, "out");
 
 const BASE_POLICY = {
   "default-src": ["'self'"],
-  "img-src": ["'self'", "data:"],
+  // Offer pictures are shown from the publishers' own sites (https only).
+  "img-src": ["'self'", "data:", "https:"],
   "style-src": ["'self'", "'unsafe-inline'"],
   "script-src": ["'self'"],
   "connect-src": ["'self'"],

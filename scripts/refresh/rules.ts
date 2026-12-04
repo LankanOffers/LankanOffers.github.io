@@ -190,7 +190,7 @@ const MAX_OFFERS_PER_PAGE = 120; // bank listings (HNB, Sampath) carry 50+ real 
  * Bump when the rules change, so pages read with older rules are read again
  * (otherwise unchanged pages keep the offers the old rules produced).
  */
-export const RULES_ID = "rules@6";
+export const RULES_ID = "rules@7";
 
 const PRICE = /(?:Rs\.?|LKR|US\$|USD)\s?\d[\d,]*(?:\.\d+)?/gi;
 
@@ -253,7 +253,7 @@ export function isNotAName(name: string): boolean {
     // Card products and their benefits ("Rewards Visa Signature Credit Card"), not shop offers.
     /\b(?:credit|debit|prepaid)\s+cards?\b|\bmastercard\b|\bvisa\s+(?:signature|infinite|platinum|gold|classic|card)\b|\bamex\b|\bamerican\s+express\b|\bcards?$/i.test(name) ||
     // Navigation words.
-    /^(?:menu|home|navigation|main\s+menu|back|next|previous|close|search|earn|save|redeem|highlights?(?:\s+links)?|downloads?(?:\s+(?:&|and)\s+notices)?|notices|quick\s+links|useful\s+links)$/i.test(name.trim()) ||
+    /^(?:menu|home|navigation|main\s+menu|back|next|previous|close|search|earn|save|redeem|information|more\s+information|overview|highlights?(?:\s+links)?|downloads?(?:\s+(?:&|and)\s+notices)?|notices|quick\s+links|useful\s+links)$/i.test(name.trim()) ||
     /\b(?:savings|deposit)\s+promotions?\b/i.test(name) ||
     // Field labels on offer pages ("Eligible Card Categories", "Promotion Period", "Partner", "Location").
     /^(?:partner|location|address|promotion\s+(?:period|details)|offer\s+(?:period|details)|validity|valid\s+period|eligible\s+cards?(?:\s+categories)?|card\s+categories|reservations?(?:\s+(?:numbers?|email))?|discount\s+breakdown|what\s+is\s+it\??|how\s+to\s+(?:redeem|avail)|who\s+can\s+apply|eligibility)$/i.test(name.trim())

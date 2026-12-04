@@ -13,6 +13,7 @@ import { useApp } from "./AppProvider";
 import { Dialog } from "./Dialog";
 import { CloseIcon, ExternalIcon, HeartIcon, ShareIcon } from "./Icons";
 import { MonogramAvatar } from "./MonogramAvatar";
+import { OfferImage } from "./OfferImage";
 
 import { OfferBadges } from "./OfferBadges";
 import { ValueBadge } from "./ValueBadge";
@@ -77,6 +78,7 @@ function OfferDetailBody({ offer, titleId, onClose }: { offer: Offer; titleId: s
         </button>
       </div>
 
+      {offer.imageUrl && <OfferImage src={offer.imageUrl} className="mt-4 max-h-72 rounded-xl" />}
       <div className="mt-4">
         <ValueBadge offer={offer} muted={expired} size="lg" />
       </div>
