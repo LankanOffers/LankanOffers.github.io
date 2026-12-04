@@ -151,7 +151,7 @@ export function imagesForOffers(
     const image = nearby(at);
     return image ? { image, at: entries.findIndex((e) => e.image === image), index: at } : null;
   });
-  if (single || !names) return found.map((f, i) => f?.image ?? fallback());
+  if (single || !names) return found.map((f) => f?.image ?? fallback());
   return checkNames(
     found.map((f) => f && { image: f.image, distance: Math.abs(f.at - f.index) }),
     names,
