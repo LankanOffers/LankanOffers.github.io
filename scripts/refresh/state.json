@@ -208,12 +208,12 @@
     },
     "https://hameedia.com/collections/adidas-clearance-sale": {
       "merchantId": "hameedia",
-      "hash": "690ca5f8d9",
+      "hash": "31383e91d8",
       "extractor": "rules@7"
     },
     "https://hameedia.com/pages/offers": {
       "merchantId": "hameedia",
-      "hash": "980a771903",
+      "hash": "afacfcb5c8",
       "extractor": "rules@7"
     },
     "https://hikkaduwa.citrusleisure.com/": {
@@ -228,7 +228,12 @@
     },
     "https://kellyfelder.com/collections/sale": {
       "merchantId": "kelly-felder",
-      "hash": "14cbfd8904",
+      "hash": "9114f6daa3",
+      "extractor": "rules@7"
+    },
+    "https://lavivente.lk/sale-products/": {
+      "merchantId": "la-vivente",
+      "hash": "719e6061de",
       "extractor": "rules@7"
     },
     "https://marinebaycolombo.com/offers": {
@@ -263,17 +268,17 @@
     },
     "https://mecolombo.com/special-offers-me-colombo/": {
       "merchantId": "me-colombo",
-      "hash": "370f69e2cb",
+      "hash": "5e13da07df",
       "extractor": "rules@7"
     },
     "https://mecolombo.com/special-offers/": {
       "merchantId": "me-colombo",
-      "hash": "ff0884a41e",
+      "hash": "f9985eb705",
       "extractor": "rules@7"
     },
     "https://myarpico.com/index.php": {
       "merchantId": "arpico",
-      "hash": "31d42b30fd",
+      "hash": "6c590e2e04",
       "extractor": "rules@7"
     },
     "https://nilsonline.lk/collections/sale": {
@@ -354,6 +359,11 @@
     "https://thethinnai.com/offers/": {
       "merchantId": "the-thinnai",
       "hash": "cc871d5e9b",
+      "extractor": "rules@7"
+    },
+    "https://travelco.lk/offers/": {
+      "merchantId": "travelco-holidays",
+      "hash": "2f1fc3804f",
       "extractor": "rules@7"
     },
     "https://upalis.com/promotions/": {
@@ -648,7 +658,7 @@
     },
     "https://www.dfcc.lk/properties-for-sale": {
       "merchantId": "dfcc",
-      "hash": "ba4934a557",
+      "hash": "e9eae849a1",
       "extractor": "rules@7"
     },
     "https://www.dlounge.lk/on-sale-products/": {
@@ -668,7 +678,7 @@
     },
     "https://www.ekko.style/collections/womens-wear-on-sale": {
       "merchantId": "ekko",
-      "hash": "f342791622",
+      "hash": "289ee7eac2",
       "extractor": "rules@7"
     },
     "https://www.ekko.style/pages/black-friday": {
@@ -1023,12 +1033,12 @@
     },
     "https://www.kapruka.com/online/christmas": {
       "merchantId": "kapruka",
-      "hash": "070bd04c71",
+      "hash": "43c94172b2",
       "extractor": "rules@7"
     },
     "https://www.kapruka.com/online/promotions": {
       "merchantId": "kapruka",
-      "hash": "3f9ab009d7",
+      "hash": "edd8230c25",
       "extractor": "rules@7"
     },
     "https://www.kapruka.com/online/promotions/price/action_figures_and_playsets": {
@@ -1448,7 +1458,7 @@
     },
     "https://www.ndbbank.com/cards/card-offers": {
       "merchantId": "ndb",
-      "hash": "e0e9410de7",
+      "hash": "cc3c1ffccd",
       "extractor": "rules@7"
     },
     "https://www.ndbbank.com/cards/card-offers/automobile": {
@@ -1553,12 +1563,12 @@
     },
     "https://www.ndbbank.com/si/cards/card-offers": {
       "merchantId": "ndb",
-      "hash": "8dac50d8f3",
+      "hash": "ff05d39216",
       "extractor": "rules@7"
     },
     "https://www.ndbbank.com/ta/cards/card-offers": {
       "merchantId": "ndb",
-      "hash": "20d54fed36",
+      "hash": "49ad42c503",
       "extractor": "rules@7"
     },
     "https://www.ndbbank.com/wholesale-banking/chinese-business-desk": {
@@ -1648,7 +1658,7 @@
     },
     "https://www.sampath.lk/sampath-cards/credit-card-offer?firstTab=hotels": {
       "merchantId": "sampath",
-      "hash": "3af80474bf",
+      "hash": "82536cfb84",
       "extractor": "rules@7"
     },
     "https://www.sampath.lk/sampath-cards/credit-card-offer/1439": {
@@ -2438,7 +2448,7 @@
     },
     "https://www.seylan.lk/promotions/cards": {
       "merchantId": "seylan",
-      "hash": "88ec0f6f2c",
+      "hash": "94f7263b4d",
       "extractor": "rules@7"
     },
     "https://www.seylan.lk/promotions/cards/auto": {
@@ -2543,7 +2553,7 @@
     },
     "https://www.seylan.lk/promotions/cards/style": {
       "merchantId": "seylan",
-      "hash": "87f572c7ed",
+      "hash": "65ba7ed689",
       "extractor": "rules@7"
     },
     "https://www.seylan.lk/promotions/cards/style/prasad-fashion-square": {
@@ -2573,7 +2583,7 @@
     },
     "https://www.singersl.com/products?availability=-%401&offers=-%402090%402091%402097%402119&order_by=popular": {
       "merchantId": "singer",
-      "hash": "d92cd3fe25",
+      "hash": "be7d43f9ce",
       "extractor": "rules@7"
     },
     "https://www.sltmobitel.lk/personal/mobitel-rewards": {
@@ -2618,7 +2628,7 @@
     },
     "https://www.unionb.com/credit-cards-offers/": {
       "merchantId": "union-bank",
-      "hash": "2e99fef534",
+      "hash": "b858f8db85",
       "extractor": "rules@7"
     },
     "https://www.unionb.com/debit-card-offers/": {
@@ -2696,6 +2706,11 @@
       "hash": "791d3e9620",
       "extractor": "rules@7"
     },
+    "https://www.unionb.com/offer/be-desi/": {
+      "merchantId": "union-bank",
+      "hash": "3155891a5f",
+      "extractor": "rules@7"
+    },
     "https://www.unionb.com/offer/cargills-mondays/": {
       "merchantId": "union-bank",
       "hash": "52fc93155c",
@@ -2704,6 +2719,11 @@
     "https://www.unionb.com/offer/d-blaq/": {
       "merchantId": "union-bank",
       "hash": "ca039249fb",
+      "extractor": "rules@7"
+    },
+    "https://www.unionb.com/offer/giggles-lk/": {
+      "merchantId": "union-bank",
+      "hash": "5fe371bcdd",
       "extractor": "rules@7"
     },
     "https://www.unionb.com/offer/jia-moda/": {
@@ -2719,6 +2739,16 @@
     "https://www.unionb.com/offer/r-v-fashion/": {
       "merchantId": "union-bank",
       "hash": "5b184ab693",
+      "extractor": "rules@7"
+    },
+    "https://www.unionb.com/offer/raja-rani-by-be-desi/": {
+      "merchantId": "union-bank",
+      "hash": "8346840749",
+      "extractor": "rules@7"
+    },
+    "https://www.unionb.com/offer/sultan-by-be-desi/": {
+      "merchantId": "union-bank",
+      "hash": "ff9854325f",
       "extractor": "rules@7"
     },
     "https://www.unionb.com/offer/taj-samudra-colombo-ports-of-call/": {
@@ -2741,9 +2771,14 @@
       "hash": "549b73baf5",
       "extractor": "rules@7"
     },
+    "https://www.unionb.com/offer/urban-kids-studio/": {
+      "merchantId": "union-bank",
+      "hash": "b78466bbfe",
+      "extractor": "rules@7"
+    },
     "https://www.unionb.com/si/credit-cards-offers-sinhala/": {
       "merchantId": "union-bank",
-      "hash": "1340c0461b",
+      "hash": "d857195fb3",
       "extractor": "rules@7"
     },
     "https://www.unionb.com/si/visa-debit-card-offers-sinhala/": {
@@ -2753,7 +2788,7 @@
     },
     "https://www.unionb.com/ta/credit-cards-offers-tamil/": {
       "merchantId": "union-bank",
-      "hash": "1c2fd74e26",
+      "hash": "4a43014463",
       "extractor": "rules@7"
     },
     "https://www.unionb.com/ta/visa-debit-card-offers-tamil/": {
