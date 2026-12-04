@@ -213,7 +213,7 @@
     },
     "https://hameedia.com/pages/offers": {
       "merchantId": "hameedia",
-      "hash": "afacfcb5c8",
+      "hash": "64439c867a",
       "extractor": "rules@7"
     },
     "https://hikkaduwa.citrusleisure.com/": {
@@ -228,7 +228,7 @@
     },
     "https://kellyfelder.com/collections/sale": {
       "merchantId": "kelly-felder",
-      "hash": "9114f6daa3",
+      "hash": "14cbfd8904",
       "extractor": "rules@7"
     },
     "https://lavivente.lk/sale-products/": {
@@ -268,12 +268,12 @@
     },
     "https://mecolombo.com/special-offers-me-colombo/": {
       "merchantId": "me-colombo",
-      "hash": "5e13da07df",
+      "hash": "cbfc6eb6d0",
       "extractor": "rules@7"
     },
     "https://mecolombo.com/special-offers/": {
       "merchantId": "me-colombo",
-      "hash": "f9985eb705",
+      "hash": "ff0884a41e",
       "extractor": "rules@7"
     },
     "https://myarpico.com/index.php": {
@@ -283,12 +283,12 @@
     },
     "https://nilsonline.lk/collections/sale": {
       "merchantId": "nils-store",
-      "hash": "88cfc618bc",
+      "hash": "8f1bfad52a",
       "extractor": "rules@7"
     },
     "https://nilsonline.lk/collections/sale-dresses": {
       "merchantId": "nils-store",
-      "hash": "35c8e87b86",
+      "hash": "b4f0b394c7",
       "extractor": "rules@7"
     },
     "https://nilsonline.lk/collections/sale-tops": {
@@ -318,12 +318,12 @@
     },
     "https://spar2u.lk/collections/offers-promotions": {
       "merchantId": "spar",
-      "hash": "35f670a65e",
+      "hash": "7a4bd32225",
       "extractor": "rules@7"
     },
     "https://spar2u.lk/collections/weekly-freshline-promotion": {
       "merchantId": "spar",
-      "hash": "60de9d527c",
+      "hash": "8a75c568ea",
       "extractor": "rules@7"
     },
     "https://springandsummer.lk/collections/sale": {
@@ -333,7 +333,7 @@
     },
     "https://springandsummer.lk/pages/promotions": {
       "merchantId": "spring-summer",
-      "hash": "cfc9e9728e",
+      "hash": "8620595b2c",
       "extractor": "rules@7"
     },
     "https://steuart.citrusleisure.com/": {
@@ -668,7 +668,7 @@
     },
     "https://www.ekko.style/collections/all-sale-offers": {
       "merchantId": "ekko",
-      "hash": "c9a721ee8f",
+      "hash": "1fd5d5744e",
       "extractor": "rules@7"
     },
     "https://www.ekko.style/collections/mens-wear-on-sale": {
@@ -1598,7 +1598,7 @@
     },
     "https://www.nolimit.lk/collections/offers": {
       "merchantId": "nolimit",
-      "hash": "d52a0337c6",
+      "hash": "03b79fa512",
       "extractor": "rules@7"
     },
     "https://www.nolimit.lk/promotions": {
@@ -1658,7 +1658,7 @@
     },
     "https://www.sampath.lk/sampath-cards/credit-card-offer?firstTab=hotels": {
       "merchantId": "sampath",
-      "hash": "82536cfb84",
+      "hash": "40bb73ba3c",
       "extractor": "rules@7"
     },
     "https://www.sampath.lk/sampath-cards/credit-card-offer/1439": {
@@ -2578,12 +2578,12 @@
     },
     "https://www.singersl.com/products?availability=-%401&brands=-&category=-&lastChange=availability&offers=-%402091&page=1&search=&order_by=popular": {
       "merchantId": "singer",
-      "hash": "cdbd3ecdd2",
+      "hash": "529e6e8d7f",
       "extractor": "rules@7"
     },
     "https://www.singersl.com/products?availability=-%401&offers=-%402090%402091%402097%402119&order_by=popular": {
       "merchantId": "singer",
-      "hash": "be7d43f9ce",
+      "hash": "8e64b4c34e",
       "extractor": "rules@7"
     },
     "https://www.sltmobitel.lk/personal/mobitel-rewards": {
