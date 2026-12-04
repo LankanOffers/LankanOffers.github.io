@@ -3,7 +3,7 @@
   "pages": {
     "https://amante.lk/collections/bras-1": {
       "merchantId": "amante",
-      "hash": "b066d4d047",
+      "hash": "e5bcd71291",
       "extractor": "rules@7"
     },
     "https://amante.lk/collections/sale-1": {
@@ -13,32 +13,32 @@
     },
     "https://buyabans.com/todays-offer": {
       "merchantId": "abans",
-      "hash": "cb7a7ee6bd",
+      "hash": "0d1851cb9d",
       "extractor": "rules@7"
     },
     "https://buyabans.com/todays-offer/air-conditioners-limited-time-offer": {
       "merchantId": "abans",
-      "hash": "ad4653e4db",
+      "hash": "4e5af6c2c8",
       "extractor": "rules@7"
     },
     "https://buyabans.com/todays-offer/jolly-holly-christmas-sale": {
       "merchantId": "abans",
-      "hash": "e35b3d4aef",
+      "hash": "e8a9501237",
       "extractor": "rules@7"
     },
     "https://buyabans.com/todays-offer/jvc-audio-flash-sale": {
       "merchantId": "abans",
-      "hash": "08215e9c0e",
+      "hash": "37c7d24bb2",
       "extractor": "rules@7"
     },
     "https://buyabans.com/todays-offer/pre-order": {
       "merchantId": "abans",
-      "hash": "dcf44386ec",
+      "hash": "10507be1e6",
       "extractor": "rules@7"
     },
     "https://buyabans.com/todays-offer/price-rush": {
       "merchantId": "abans",
-      "hash": "28fd4cfe5a",
+      "hash": "3e5ce92579",
       "extractor": "rules@7"
     },
     "https://coolplanet.lk/collections/loli-tees-value-deal-1-for-rs-1-290-2-for-rs-2-290": {
@@ -48,12 +48,12 @@
     },
     "https://coolplanet.lk/collections/pongal-offer": {
       "merchantId": "cool-planet",
-      "hash": "17d20915ba",
+      "hash": "f289bdfe75",
       "extractor": "rules@7"
     },
     "https://coolplanet.lk/collections/sale": {
       "merchantId": "cool-planet",
-      "hash": "f0ea6610be",
+      "hash": "f9f3d2a502",
       "extractor": "rules@7"
     },
     "https://dialog.lk/club-vision/partner-offers": {
@@ -98,22 +98,22 @@
     },
     "https://hameedia.com/collections/adidas-clearance-sale": {
       "merchantId": "hameedia",
-      "hash": "690ca5f8d9",
+      "hash": "e87f4062ad",
       "extractor": "rules@7"
     },
     "https://hameedia.com/pages/offers": {
       "merchantId": "hameedia",
-      "hash": "c8b9409675",
+      "hash": "48298eec1b",
       "extractor": "rules@7"
     },
     "https://kellyfelder.com/collections/sale": {
       "merchantId": "kelly-felder",
-      "hash": "406eedda86",
+      "hash": "14cbfd8904",
       "extractor": "rules@7"
     },
     "https://myarpico.com/index.php": {
       "merchantId": "arpico",
-      "hash": "feda5f54e1",
+      "hash": "31d42b30fd",
       "extractor": "rules@7"
     },
     "https://pages.daraz.lk/wow/gcp/daraz/channel/lk/nuj22/app-installation?scm=1003.4.icms-zebra-100024412-2878660.OTHER_6041601824_2528272": {
@@ -133,12 +133,12 @@
     },
     "https://spar2u.lk/collections/offers-promotions": {
       "merchantId": "spar",
-      "hash": "4c34dd3027",
+      "hash": "93bcf5ccd4",
       "extractor": "rules@7"
     },
     "https://spar2u.lk/collections/weekly-freshline-promotion": {
       "merchantId": "spar",
-      "hash": "bd74472385",
+      "hash": "60de9d527c",
       "extractor": "rules@7"
     },
     "https://www.airtel.lk/airtel-airpay-first-telco-to-offer-direct-carrier-billing-for-google-play-store-in-sri-lanka-since-2017/": {
@@ -158,12 +158,12 @@
     },
     "https://www.amanabank.lk/personal/services/visa-debit-card/offers/": {
       "merchantId": "amana-bank",
-      "hash": "094beee65c",
+      "hash": "a450f59ae7",
       "extractor": "rules@7"
     },
     "https://www.amanabank.lk/personal/services/visa-debit-card/offers/clothing-and-retail.html": {
       "merchantId": "amana-bank",
-      "hash": "8552799944",
+      "hash": "1dd294ef7a",
       "extractor": "rules@7"
     },
     "https://www.amanabank.lk/personal/services/visa-debit-card/offers/dining.html": {
@@ -178,7 +178,7 @@
     },
     "https://www.amanabank.lk/personal/services/visa-debit-card/offers/leisure-and-hospitality.html": {
       "merchantId": "amana-bank",
-      "hash": "a078e955c5",
+      "hash": "6d11545b05",
       "extractor": "rules@7"
     },
     "https://www.amanabank.lk/personal/services/visa-debit-card/offers/lifestyle-and-others.html": {
@@ -373,12 +373,12 @@
     },
     "https://www.hdfc.lk/about/newsroom/news-and-events/a-step-towards-promoting-urban-agriculture-by-hdfc-bank-2": {
       "merchantId": "hdfc-bank",
-      "hash": "6ca720b46a",
+      "hash": "16272ecaea",
       "extractor": "rules@7"
     },
     "https://www.hdfc.lk/about/newsroom/news-and-events/hayleys-mobility-partners-with-hdfc-bank-to-offer-flexible-vehicle-financing": {
       "merchantId": "hdfc-bank",
-      "hash": "1b7dcb246b",
+      "hash": "06ae127e11",
       "extractor": "rules@7"
     },
     "https://www.hdfc.lk/promotions": {
@@ -413,12 +413,12 @@
     },
     "https://www.hdfc.lk/si/about/newsroom/news-and-events/hayleys-mobility-partners-with-hdfc-bank-to-offer-flexible-vehicle-financing": {
       "merchantId": "hdfc-bank",
-      "hash": "225cd218a0",
+      "hash": "2b7d2b5a57",
       "extractor": "rules@7"
     },
     "https://www.hdfc.lk/ta/about/newsroom/news-and-events/hayleys-mobility-partners-with-hdfc-bank-to-offer-flexible-vehicle-financing": {
       "merchantId": "hdfc-bank",
-      "hash": "5f2c10c14c",
+      "hash": "d990eb74b6",
       "extractor": "rules@7"
     },
     "https://www.hnb.lk/card-promotion": {
@@ -468,7 +468,7 @@
     },
     "https://www.kapruka.com/online/christmas": {
       "merchantId": "kapruka",
-      "hash": "dceec7e328",
+      "hash": "33eb77ef86",
       "extractor": "rules@7"
     },
     "https://www.kapruka.com/online/promotions": {
@@ -594,7 +594,7 @@
     "https://www.kapruka.com/online/promotions/price/tools_-and-_diy_-and-_outdoor": {
       "merchantId": "kapruka",
       "hash": "03c2d848c7",
-      "extractor": "rules@6"
+      "extractor": "rules@7"
     },
     "https://www.kapruka.com/online/promotions/price/wearable_technology": {
       "merchantId": "kapruka",
@@ -888,7 +888,7 @@
     },
     "https://www.nolimit.lk/collections/offers": {
       "merchantId": "nolimit",
-      "hash": "dfa1cac946",
+      "hash": "68bc679bda",
       "extractor": "rules@7"
     },
     "https://www.nolimit.lk/promotions": {
@@ -943,7 +943,7 @@
     },
     "https://www.sampath.lk/sampath-cards/credit-card-offer?firstTab=hotels": {
       "merchantId": "sampath",
-      "hash": "82536cfb84",
+      "hash": "3af80474bf",
       "extractor": "rules@7"
     },
     "https://www.sampath.lk/sampath-cards/credit-card-offer/1439": {
@@ -1858,18 +1858,18 @@
     },
     "https://www.singersl.com/products?availability=-%401&brands=-&category=-&lastChange=availability&offers=-%402091&page=1&search=&order_by=popular": {
       "merchantId": "singer",
-      "hash": "46c7cd261e",
+      "hash": "909b864ffc",
       "extractor": "rules@7"
     },
     "https://www.singersl.com/products?availability=-%401&offers=-%402090%402091%402097%402119&order_by=popular": {
       "merchantId": "singer",
-      "hash": "9b5dd10ddb",
+      "hash": "6b59138df9",
       "extractor": "rules@7"
     },
     "https://www.sltmobitel.lk/personal/mobitel-rewards": {
       "merchantId": "slt-mobitel",
       "hash": "f7559947d0",
-      "extractor": "rules@6"
+      "extractor": "rules@7"
     },
     "https://www.ubereats.com/promo": {
       "merchantId": "uber-eats",
@@ -1878,7 +1878,7 @@
     },
     "https://www.unionb.com/credit-cards-offers/": {
       "merchantId": "union-bank",
-      "hash": "0472d4120a",
+      "hash": "2daa4523e0",
       "extractor": "rules@7"
     },
     "https://www.unionb.com/debit-card-offers/": {
@@ -1933,7 +1933,7 @@
     },
     "https://www.unionb.com/offer/0-autocare-accessories/": {
       "merchantId": "union-bank",
-      "hash": "fec5a747fa",
+      "hash": "f8871f6c9c",
       "extractor": "rules@7"
     },
     "https://www.unionb.com/offer/0-gadgets-home-appliances/": {
@@ -1944,56 +1944,61 @@
     "https://www.unionb.com/offer/0-travel-leisure/": {
       "merchantId": "union-bank",
       "hash": "c73494d1ed",
-      "extractor": "rules@6"
+      "extractor": "rules@7"
     },
     "https://www.unionb.com/offer/32176/": {
       "merchantId": "union-bank",
-      "hash": "9d2000025c",
+      "hash": "e4c23198ac",
       "extractor": "rules@7"
     },
     "https://www.unionb.com/offer/cargills-mondays/": {
       "merchantId": "union-bank",
-      "hash": "40c7080cab",
+      "hash": "52fc93155c",
+      "extractor": "rules@7"
+    },
+    "https://www.unionb.com/offer/d-blaq/": {
+      "merchantId": "union-bank",
+      "hash": "ca039249fb",
       "extractor": "rules@7"
     },
     "https://www.unionb.com/offer/jia-moda/": {
       "merchantId": "union-bank",
-      "hash": "4b7007ddbb",
+      "hash": "f81d95ba55",
       "extractor": "rules@7"
     },
     "https://www.unionb.com/offer/keells-fridays/": {
       "merchantId": "union-bank",
-      "hash": "df9fef4efe",
+      "hash": "72712d9732",
       "extractor": "rules@7"
     },
     "https://www.unionb.com/offer/r-v-fashion/": {
       "merchantId": "union-bank",
-      "hash": "edcddeeb03",
+      "hash": "5b184ab693",
       "extractor": "rules@7"
     },
     "https://www.unionb.com/offer/taj-samudra-colombo-ports-of-call/": {
       "merchantId": "union-bank",
-      "hash": "c0388761c3",
+      "hash": "4e3f2d5dcb",
       "extractor": "rules@7"
     },
     "https://www.unionb.com/offer/taj-samudra-colombo-yumi/": {
       "merchantId": "union-bank",
-      "hash": "62eb2713be",
+      "hash": "7a5831506d",
       "extractor": "rules@7"
     },
     "https://www.unionb.com/offer/taj-samudra-golden-dragon/": {
       "merchantId": "union-bank",
-      "hash": "e9ddf5de71",
+      "hash": "921b048534",
       "extractor": "rules@7"
     },
     "https://www.unionb.com/offer/taj-samudra-navaratna/": {
       "merchantId": "union-bank",
-      "hash": "c93bf254c1",
+      "hash": "549b73baf5",
       "extractor": "rules@7"
     },
     "https://www.unionb.com/si/credit-cards-offers-sinhala/": {
       "merchantId": "union-bank",
-      "hash": "c9839c95cf",
+      "hash": "88d3435b4b",
       "extractor": "rules@7"
     },
     "https://www.unionb.com/si/visa-debit-card-offers-sinhala/": {
@@ -2003,7 +2008,7 @@
     },
     "https://www.unionb.com/ta/credit-cards-offers-tamil/": {
       "merchantId": "union-bank",
-      "hash": "c7532885ba",
+      "hash": "db5ae8d74e",
       "extractor": "rules@7"
     },
     "https://www.unionb.com/ta/visa-debit-card-offers-tamil/": {
