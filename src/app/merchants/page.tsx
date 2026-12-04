@@ -4,7 +4,7 @@ import { MerchantsDirectory } from "@/components/views/MerchantsDirectory";
 
 export const metadata: Metadata = {
   title: "Merchants",
-  description: "Sri Lankan retailers, supermarkets and food delivery apps with their current offers.",
+  description: "Sri Lankan retailers, supermarkets, restaurants and hotels with their current offers.",
 };
 
 export default function MerchantsPage() {

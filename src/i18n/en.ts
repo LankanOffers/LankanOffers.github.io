@@ -30,6 +30,7 @@ export const en = {
   "type.retail": "Retail & Electronics",
   "type.supermarket": "Supermarkets & Grocery",
   "type.food": "Food & Delivery",
+  "type.travel": "Hotels & Travel",
   "type.bank": "Banks & Cards",
   "type.supermarket.short": "Supermarkets",
 

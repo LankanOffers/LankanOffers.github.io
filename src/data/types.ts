@@ -1,4 +1,4 @@
-export type MerchantType = "retail" | "supermarket" | "food" | "bank";
+export type MerchantType = "retail" | "supermarket" | "food" | "travel" | "bank";
 
 export type OfferKind =
   | "percent"
@@ -71,7 +71,7 @@ export interface Offer {
   featured?: boolean;
 }
 
-export const MERCHANT_TYPES: readonly MerchantType[] = ["retail", "supermarket", "food", "bank"];
+export const MERCHANT_TYPES: readonly MerchantType[] = ["retail", "supermarket", "food", "travel", "bank"];
 
 export const OFFER_KINDS: readonly OfferKind[] = [
   "percent",

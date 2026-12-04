@@ -39,11 +39,6 @@ jobs:
       - name: Install headless Chromium
         run: npx playwright install --with-deps chromium
 
-      # Businesses and banks with promotions on mypromo.lk, and their official websites (review aid).
-      - name: List mypromo.lk businesses
-        continue-on-error: true
-        run: npx tsx scripts/refresh/mypromo-businesses.ts
-
       - name: Check GitHub Models access
         continue-on-error: true
         env:

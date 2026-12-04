@@ -293,7 +293,7 @@
     "id": "pan-asia-bank",
     "name": "Pan Asia Bank",
     "type": "bank",
-    "website": "https://www.pabc.com",
+    "website": "https://www.pabcbank.com",
     "categories": [
       "cards"
     ]
@@ -531,6 +531,1009 @@
     "website": "https://www.airtel.lk",
     "categories": [
       "telecom"
+    ]
+  },
+  {
+    "id": "crystal-jade",
+    "name": "Crystal Jade",
+    "type": "food",
+    "website": "https://crystaljade.lk",
+    "categories": [
+      "food"
+    ]
+  },
+  {
+    "id": "cinnamon-hotels-resorts",
+    "name": "Cinnamon Hotels & Resorts",
+    "type": "travel",
+    "website": "https://www.cinnamonhotels.com",
+    "categories": [
+      "hotels",
+      "travel"
+    ]
+  },
+  {
+    "id": "popeyes-sri-lanka",
+    "name": "Popeyes Sri Lanka",
+    "type": "food",
+    "website": "https://popeyes.com.lk",
+    "categories": [
+      "food"
+    ]
+  },
+  {
+    "id": "mandarina-colombo",
+    "name": "Mandarina Colombo",
+    "type": "travel",
+    "website": "https://www.mandarinacolombo.com",
+    "categories": [
+      "hotels",
+      "travel"
+    ]
+  },
+  {
+    "id": "serendib-leisure",
+    "name": "Serendib Leisure",
+    "type": "travel",
+    "website": "https://www.serendibleisure.com",
+    "categories": [
+      "hotels",
+      "travel"
+    ]
+  },
+  {
+    "id": "jetwing-hotels",
+    "name": "Jetwing Hotels",
+    "type": "travel",
+    "website": "https://www.jetwinghotels.com",
+    "categories": [
+      "hotels",
+      "travel"
+    ]
+  },
+  {
+    "id": "waters-edge",
+    "name": "Waters Edge",
+    "type": "travel",
+    "website": "https://www.watersedge.lk",
+    "categories": [
+      "hotels",
+      "travel"
+    ]
+  },
+  {
+    "id": "dominos-pizza-sri-lanka",
+    "name": "Domino's Pizza Sri Lanka",
+    "type": "food",
+    "website": "https://m.dominoslk.com",
+    "categories": [
+      "food"
+    ]
+  },
+  {
+    "id": "marino-beach-colombo",
+    "name": "Marino Beach Colombo",
+    "type": "travel",
+    "website": "https://www.marinobeach.com",
+    "categories": [
+      "hotels",
+      "travel"
+    ]
+  },
+  {
+    "id": "suriya-resort",
+    "name": "Suriya Resort",
+    "type": "travel",
+    "website": "https://www.suriyaresort.com",
+    "categories": [
+      "hotels",
+      "travel"
+    ]
+  },
+  {
+    "id": "the-thinnai",
+    "name": "The Thinnai",
+    "type": "travel",
+    "website": "https://www.thethinnai.com",
+    "categories": [
+      "hotels",
+      "travel"
+    ]
+  },
+  {
+    "id": "clements-restaurant-and-banquet",
+    "name": "Clement's Restaurant and Banquet",
+    "type": "food",
+    "website": "https://clementsrestaurants.lk",
+    "categories": [
+      "food"
+    ]
+  },
+  {
+    "id": "heritance-hotels",
+    "name": "Heritance Hotels",
+    "type": "travel",
+    "website": "https://www.heritancehotels.com",
+    "categories": [
+      "hotels",
+      "travel"
+    ]
+  },
+  {
+    "id": "amagi-aria",
+    "name": "Amagi Aria",
+    "type": "travel",
+    "website": "https://www.amagihotels.com",
+    "categories": [
+      "hotels",
+      "travel"
+    ]
+  },
+  {
+    "id": "browns-hotels",
+    "name": "Browns Hotels",
+    "type": "travel",
+    "website": "https://www.brownshotels.com",
+    "categories": [
+      "hotels",
+      "travel"
+    ]
+  },
+  {
+    "id": "marine-bay-colombo",
+    "name": "Marine Bay Colombo",
+    "type": "travel",
+    "website": "https://www.marinebaycolombo.com",
+    "categories": [
+      "hotels",
+      "travel"
+    ]
+  },
+  {
+    "id": "fullr-burgers",
+    "name": "Full'r Burgers",
+    "type": "food",
+    "website": "https://fullrburgers.lk",
+    "categories": [
+      "food"
+    ]
+  },
+  {
+    "id": "pegasus-reef-hotel",
+    "name": "Pegasus Reef Hotel",
+    "type": "travel",
+    "website": "https://www.pegasusreefhotel.com",
+    "categories": [
+      "hotels",
+      "travel"
+    ]
+  },
+  {
+    "id": "araliya-resorts",
+    "name": "Araliya Resorts",
+    "type": "travel",
+    "website": "https://www.araliyaresorts.com",
+    "categories": [
+      "hotels",
+      "travel"
+    ]
+  },
+  {
+    "id": "cib-shopping-centre",
+    "name": "CIB Shopping Centre",
+    "type": "retail",
+    "website": "https://www.cibshoppingcentre.lk",
+    "categories": [
+      "fashion"
+    ]
+  },
+  {
+    "id": "harpos-pizza",
+    "name": "Harpo's Pizza",
+    "type": "food",
+    "website": "https://www.harpospizzas.com",
+    "categories": [
+      "food"
+    ]
+  },
+  {
+    "id": "goldi-sands-hotel",
+    "name": "Goldi Sands Hotel",
+    "type": "travel",
+    "website": "https://www.goldisands.com",
+    "categories": [
+      "hotels",
+      "travel"
+    ]
+  },
+  {
+    "id": "wet-water-resort",
+    "name": "Wet Water Resort",
+    "type": "travel",
+    "website": "https://www.wetwaterresort.com",
+    "categories": [
+      "hotels",
+      "travel"
+    ]
+  },
+  {
+    "id": "sigiriya-village",
+    "name": "Sigiriya Village",
+    "type": "travel",
+    "website": "https://sigiriyavillage.com",
+    "categories": [
+      "hotels",
+      "travel"
+    ]
+  },
+  {
+    "id": "aitken-spence-hotels",
+    "name": "Aitken Spence Hotels",
+    "type": "travel",
+    "website": "https://www.aitkenspencehotels.com",
+    "categories": [
+      "hotels",
+      "travel"
+    ]
+  },
+  {
+    "id": "tea-avenue",
+    "name": "Tea Avenue",
+    "type": "food",
+    "website": "https://www.tea-avenue.com",
+    "categories": [
+      "food"
+    ]
+  },
+  {
+    "id": "grandeeza",
+    "name": "GRANDEEZA",
+    "type": "travel",
+    "website": "https://www.grandeeza.com",
+    "categories": [
+      "hotels",
+      "travel"
+    ]
+  },
+  {
+    "id": "subway",
+    "name": "Subway",
+    "type": "food",
+    "website": "https://www.subway.lk",
+    "categories": [
+      "food"
+    ]
+  },
+  {
+    "id": "toyota-lanka",
+    "name": "Toyota Lanka",
+    "type": "retail",
+    "website": "https://www.toyota.lk",
+    "categories": [
+      "vehicles"
+    ]
+  },
+  {
+    "id": "gabo-travels",
+    "name": "Gabo Travels",
+    "type": "travel",
+    "website": "https://www.gabos.com",
+    "categories": [
+      "travel"
+    ]
+  },
+  {
+    "id": "the-kingsbury-hotel",
+    "name": "The Kingsbury Hotel",
+    "type": "travel",
+    "website": "https://www.thekingsburyhotel.com",
+    "categories": [
+      "hotels",
+      "travel"
+    ]
+  },
+  {
+    "id": "mitsis-delicacies",
+    "name": "Mitsis Delicacies",
+    "type": "food",
+    "website": "https://mitsis.lk",
+    "categories": [
+      "food"
+    ]
+  },
+  {
+    "id": "the-blue-water",
+    "name": "The Blue Water",
+    "type": "travel",
+    "website": "https://www.bluewatersrilanka.com",
+    "categories": [
+      "hotels",
+      "travel"
+    ]
+  },
+  {
+    "id": "grand-serendib-hotel",
+    "name": "Grand Serendib Hotel",
+    "type": "travel",
+    "website": "https://grandserendibhotel.com",
+    "categories": [
+      "hotels",
+      "travel"
+    ]
+  },
+  {
+    "id": "me-colombo",
+    "name": "ME Colombo",
+    "type": "travel",
+    "website": "https://mecolombo.com",
+    "categories": [
+      "hotels",
+      "travel"
+    ]
+  },
+  {
+    "id": "seethawaka-regency",
+    "name": "Seethawaka Regency",
+    "type": "travel",
+    "website": "https://www.seethawakaregency.com",
+    "categories": [
+      "hotels",
+      "travel"
+    ]
+  },
+  {
+    "id": "tangerine-hotels",
+    "name": "Tangerine Hotels",
+    "type": "travel",
+    "website": "https://tangerinehotels.com",
+    "categories": [
+      "hotels",
+      "travel"
+    ]
+  },
+  {
+    "id": "ekko",
+    "name": "EKKO",
+    "type": "retail",
+    "website": "https://www.ekko.style",
+    "categories": [
+      "fashion"
+    ]
+  },
+  {
+    "id": "ceylon-curry-club",
+    "name": "Ceylon Curry Club",
+    "type": "food",
+    "website": "https://ceyloncurryclub.com",
+    "categories": [
+      "food"
+    ]
+  },
+  {
+    "id": "shanmugas",
+    "name": "Shanmugas",
+    "type": "food",
+    "website": "https://www.shanmugas.com",
+    "categories": [
+      "food"
+    ]
+  },
+  {
+    "id": "hayleys-travels",
+    "name": "Hayleys Travels",
+    "type": "travel",
+    "website": "https://www.hayleystravels.com",
+    "categories": [
+      "travel"
+    ]
+  },
+  {
+    "id": "mandaram-eco-resort",
+    "name": "Mandaram Eco Resort",
+    "type": "travel",
+    "website": "https://www.mandarameco.com",
+    "categories": [
+      "hotels",
+      "travel"
+    ]
+  },
+  {
+    "id": "citrus-hotels",
+    "name": "Citrus Hotels",
+    "type": "travel",
+    "website": "https://www.citrusleisure.com",
+    "categories": [
+      "hotels",
+      "travel"
+    ]
+  },
+  {
+    "id": "wimaladharma-sons",
+    "name": "Wimaladharma & Sons",
+    "type": "retail",
+    "website": "https://www.wimaladharmaandsons.lk",
+    "categories": [
+      "shopping"
+    ]
+  },
+  {
+    "id": "golden-pearl-tangalle-beach",
+    "name": "Golden Pearl Tangalle Beach",
+    "type": "travel",
+    "website": "https://www.goldenpearl.lk",
+    "categories": [
+      "hotels",
+      "travel"
+    ]
+  },
+  {
+    "id": "gnext-sri-lanka",
+    "name": "GNEXT Sri Lanka",
+    "type": "retail",
+    "website": "https://www.gnextstore.lk",
+    "categories": [
+      "electronics"
+    ]
+  },
+  {
+    "id": "blue-orbit-by-citrus",
+    "name": "Blue Orbit by Citrus",
+    "type": "food",
+    "website": "https://www.blueorbit.lk",
+    "categories": [
+      "food"
+    ]
+  },
+  {
+    "id": "thalduwa-island-villas",
+    "name": "Thalduwa Island Villas",
+    "type": "travel",
+    "website": "https://thalduwaislandvillas.com",
+    "categories": [
+      "hotels",
+      "travel"
+    ]
+  },
+  {
+    "id": "ozo-hotels",
+    "name": "OZO Hotels",
+    "type": "travel",
+    "website": "https://www.ozohotels.com",
+    "categories": [
+      "hotels",
+      "travel"
+    ]
+  },
+  {
+    "id": "super-fashion",
+    "name": "Super fashion",
+    "type": "retail",
+    "website": "https://www.superfashion.lk",
+    "categories": [
+      "fashion"
+    ]
+  },
+  {
+    "id": "dinemore",
+    "name": "Dinemore",
+    "type": "food",
+    "website": "https://www.dinemore.lk",
+    "categories": [
+      "food"
+    ]
+  },
+  {
+    "id": "emerald-sri-lanka",
+    "name": "Emerald Sri Lanka",
+    "type": "retail",
+    "website": "https://www.emerald.lk",
+    "categories": [
+      "shopping"
+    ]
+  },
+  {
+    "id": "the-kids-warehouse",
+    "name": "The Kids Warehouse",
+    "type": "retail",
+    "website": "https://www.thekidswarehouse.lk",
+    "categories": [
+      "shopping"
+    ]
+  },
+  {
+    "id": "breadtalk",
+    "name": "BreadTalk",
+    "type": "food",
+    "website": "https://breadtalksrilanka.com",
+    "categories": [
+      "food"
+    ]
+  },
+  {
+    "id": "zuzi",
+    "name": "ZUZI",
+    "type": "retail",
+    "website": "https://www.zuzi.lk",
+    "categories": [
+      "fashion"
+    ]
+  },
+  {
+    "id": "house-of-fashion",
+    "name": "House of Fashion",
+    "type": "retail",
+    "website": "https://www.houseoffashions.lk",
+    "categories": [
+      "fashion"
+    ]
+  },
+  {
+    "id": "bata-sri-lanka",
+    "name": "Bata Sri Lanka",
+    "type": "retail",
+    "website": "https://www.bata.lk",
+    "categories": [
+      "fashion"
+    ]
+  },
+  {
+    "id": "avirate",
+    "name": "Avirate",
+    "type": "retail",
+    "website": "https://www.aviratefashion.com",
+    "categories": [
+      "fashion"
+    ]
+  },
+  {
+    "id": "elegant-smockers",
+    "name": "Elegant Smockers",
+    "type": "retail",
+    "website": "https://www.elegantsmockers.lk",
+    "categories": [
+      "fashion"
+    ]
+  },
+  {
+    "id": "the-argyle",
+    "name": "The Argyle",
+    "type": "travel",
+    "website": "https://www.theargyle.lk",
+    "categories": [
+      "hotels",
+      "travel"
+    ]
+  },
+  {
+    "id": "junior-kuppanna",
+    "name": "Junior Kuppanna Restaurant",
+    "type": "food",
+    "website": "https://juniorkuppanna.lk",
+    "categories": [
+      "food"
+    ]
+  },
+  {
+    "id": "sriyani-dress-point",
+    "name": "Sriyani Dress Point",
+    "type": "retail",
+    "website": "https://www.sriyanidresspoint.lk",
+    "categories": [
+      "fashion"
+    ]
+  },
+  {
+    "id": "the-golden-crown-hotel",
+    "name": "The Golden Crown Hotel",
+    "type": "travel",
+    "website": "https://www.thegoldencrownhotel.com",
+    "categories": [
+      "hotels",
+      "travel"
+    ]
+  },
+  {
+    "id": "the-grand-kandyan-hotel",
+    "name": "The Grand Kandyan Hotel",
+    "type": "travel",
+    "website": "https://www.grandkandyan.com",
+    "categories": [
+      "hotels",
+      "travel"
+    ]
+  },
+  {
+    "id": "chinese-dragon-cafe",
+    "name": "Chinese Dragon Cafe",
+    "type": "food",
+    "website": "https://www.chinesedragoncafe.com",
+    "categories": [
+      "food"
+    ]
+  },
+  {
+    "id": "spring-summer",
+    "name": "Spring & Summer",
+    "type": "retail",
+    "website": "https://www.springandsummer.lk",
+    "categories": [
+      "fashion"
+    ]
+  },
+  {
+    "id": "nils-store",
+    "name": "Nils Store",
+    "type": "retail",
+    "website": "https://nilsonline.lk",
+    "categories": [
+      "fashion"
+    ]
+  },
+  {
+    "id": "travelco-holidays",
+    "name": "Travelco Holidays",
+    "type": "travel",
+    "website": "https://www.travelco.lk",
+    "categories": [
+      "travel"
+    ]
+  },
+  {
+    "id": "fort-hotels",
+    "name": "Fort Hotels",
+    "type": "travel",
+    "website": "https://www.forthotels.lk",
+    "categories": [
+      "hotels",
+      "travel"
+    ]
+  },
+  {
+    "id": "diliganz",
+    "name": "Diliganz",
+    "type": "retail",
+    "website": "https://www.diliganz.com",
+    "categories": [
+      "fashion"
+    ]
+  },
+  {
+    "id": "panthera-styles",
+    "name": "Panthera Styles",
+    "type": "retail",
+    "website": "https://www.pantherastyles.com",
+    "categories": [
+      "fashion"
+    ]
+  },
+  {
+    "id": "exclusive-lines",
+    "name": "Exclusive Lines",
+    "type": "retail",
+    "website": "https://exclusivelines.lk",
+    "categories": [
+      "shopping"
+    ]
+  },
+  {
+    "id": "la-vivente",
+    "name": "La Vivente",
+    "type": "retail",
+    "website": "https://www.lavivente.lk",
+    "categories": [
+      "fashion"
+    ]
+  },
+  {
+    "id": "leather-collection",
+    "name": "Leather Collection",
+    "type": "retail",
+    "website": "https://www.leathercollection.lk",
+    "categories": [
+      "fashion"
+    ]
+  },
+  {
+    "id": "pearl-grand-by-rathna",
+    "name": "Pearl Grand By Rathna",
+    "type": "travel",
+    "website": "https://www.pearlgrand.lk",
+    "categories": [
+      "hotels",
+      "travel"
+    ]
+  },
+  {
+    "id": "blooming-breakfast",
+    "name": "Blooming Breakfast Resto Bar & Cafe",
+    "type": "food",
+    "website": "https://www.bloomingbreakfast.com",
+    "categories": [
+      "food"
+    ]
+  },
+  {
+    "id": "hunters",
+    "name": "Hunters",
+    "type": "retail",
+    "website": "https://www.hunters.lk",
+    "categories": [
+      "electronics"
+    ]
+  },
+  {
+    "id": "d-lounge-cafe-restaurant",
+    "name": "D Lounge Cafe & Restaurant",
+    "type": "food",
+    "website": "https://www.dlounge.lk",
+    "categories": [
+      "food"
+    ]
+  },
+  {
+    "id": "maharaja-palace",
+    "name": "Maharaja Palace",
+    "type": "food",
+    "website": "https://www.maharajapalacecolombo.com",
+    "categories": [
+      "food"
+    ]
+  },
+  {
+    "id": "upalis-by-nawaloka",
+    "name": "Upali's By Nawaloka",
+    "type": "food",
+    "website": "https://www.upalis.com",
+    "categories": [
+      "food"
+    ]
+  },
+  {
+    "id": "athulya-villas",
+    "name": "Athulya Villas",
+    "type": "travel",
+    "website": "https://athulyavillas.com",
+    "categories": [
+      "hotels",
+      "travel"
+    ]
+  },
+  {
+    "id": "idealz-lanka",
+    "name": "iDealz Lanka",
+    "type": "retail",
+    "website": "https://www.idealz.lk",
+    "categories": [
+      "electronics"
+    ]
+  },
+  {
+    "id": "living-heritage-koslanda",
+    "name": "Living Heritage Koslanda",
+    "type": "travel",
+    "website": "https://www.koslanda.com",
+    "categories": [
+      "hotels",
+      "travel"
+    ]
+  },
+  {
+    "id": "fairway-colombo",
+    "name": "Fairway Colombo",
+    "type": "travel",
+    "website": "https://www.fairwaycolombo.com",
+    "categories": [
+      "hotels",
+      "travel"
+    ]
+  },
+  {
+    "id": "takas-lk",
+    "name": "Takas.lk",
+    "type": "retail",
+    "website": "https://takas.lk",
+    "categories": [
+      "shopping"
+    ]
+  },
+  {
+    "id": "fazlys-halal-refreshment",
+    "name": "Fazly's Halal Refreshment",
+    "type": "food",
+    "website": "https://fazlys.com",
+    "categories": [
+      "food"
+    ]
+  },
+  {
+    "id": "united-motors-lanka-plc",
+    "name": "United Motors Lanka PLC",
+    "type": "retail",
+    "website": "https://www.unitedmotors.lk",
+    "categories": [
+      "vehicles"
+    ]
+  },
+  {
+    "id": "the-blackberry-retreat",
+    "name": "The Blackberry Retreat",
+    "type": "travel",
+    "website": "https://www.theblackberryretreat.com",
+    "categories": [
+      "hotels",
+      "travel"
+    ]
+  },
+  {
+    "id": "avenra-gardens-hotel-negombo",
+    "name": "Avenra Gardens Hotel Negombo",
+    "type": "travel",
+    "website": "https://www.avenragardenhotel.com",
+    "categories": [
+      "hotels",
+      "travel"
+    ]
+  },
+  {
+    "id": "colombo-court-hotel-spa",
+    "name": "Colombo Court Hotel & Spa",
+    "type": "travel",
+    "website": "https://www.colombocourthotel.com",
+    "categories": [
+      "hotels",
+      "travel"
+    ]
+  },
+  {
+    "id": "the-commons-coffee-house",
+    "name": "The Commons Coffee House",
+    "type": "food",
+    "website": "https://thecommonscolombo.com",
+    "categories": [
+      "food"
+    ]
+  },
+  {
+    "id": "thalappakatti-restaurant",
+    "name": "Thalappakatti Restaurant",
+    "type": "food",
+    "website": "https://www.thalappakatti.com",
+    "categories": [
+      "food"
+    ]
+  },
+  {
+    "id": "mackinnons-travels",
+    "name": "Mackinnons Travels",
+    "type": "travel",
+    "website": "https://www.mackinnonstravels.com",
+    "categories": [
+      "travel"
+    ]
+  },
+  {
+    "id": "pledge-scape-negombo",
+    "name": "Pledge Scape Negombo",
+    "type": "travel",
+    "website": "https://www.pledgescape.com",
+    "categories": [
+      "hotels",
+      "travel"
+    ]
+  },
+  {
+    "id": "the-factory-outlet",
+    "name": "The Factory Outlet",
+    "type": "retail",
+    "website": "https://www.tfostore.com",
+    "categories": [
+      "fashion"
+    ]
+  },
+  {
+    "id": "papparich",
+    "name": "PappaRich",
+    "type": "food",
+    "website": "https://www.papparich.lk",
+    "categories": [
+      "food"
+    ]
+  },
+  {
+    "id": "mapakada-village",
+    "name": "Mapakada Village",
+    "type": "travel",
+    "website": "https://www.mapakadavillage.lk",
+    "categories": [
+      "hotels",
+      "travel"
+    ]
+  },
+  {
+    "id": "galle-face-hotel",
+    "name": "Galle Face Hotel",
+    "type": "travel",
+    "website": "https://www.gallefacehotel.com",
+    "categories": [
+      "hotels",
+      "travel"
+    ]
+  },
+  {
+    "id": "gwm-sri-lanka-senok",
+    "name": "GWM Sri Lanka - SENOK",
+    "type": "retail",
+    "website": "https://www.gwm.lk",
+    "categories": [
+      "vehicles"
+    ]
+  },
+  {
+    "id": "royal-group-hotels",
+    "name": "Royal Group Hotels",
+    "type": "travel",
+    "website": "https://royalgroup.lk",
+    "categories": [
+      "hotels",
+      "travel"
+    ]
+  },
+  {
+    "id": "the-mango-tree",
+    "name": "The Mango Tree",
+    "type": "food",
+    "website": "https://www.themangotree.net",
+    "categories": [
+      "food"
+    ]
+  },
+  {
+    "id": "kay-jay-hotels",
+    "name": "Kay Jay Hotels",
+    "type": "travel",
+    "website": "https://www.kayjayhotels.com",
+    "categories": [
+      "hotels",
+      "travel"
+    ]
+  },
+  {
+    "id": "manor-house",
+    "name": "Manor House",
+    "type": "travel",
+    "website": "https://manorhousekandy.com",
+    "categories": [
+      "hotels",
+      "travel"
+    ]
+  },
+  {
+    "id": "anantaya-resort-spa-chilaw",
+    "name": "Anantaya Resort & Spa - Chilaw",
+    "type": "travel",
+    "website": "https://www.anantaya.lk",
+    "categories": [
+      "hotels",
+      "travel"
+    ]
+  },
+  {
+    "id": "kandoori",
+    "name": "Kandoori",
+    "type": "food",
+    "website": "https://www.kandoori.com",
+    "categories": [
+      "food"
+    ]
+  },
+  {
+    "id": "siddhalepa-ayurveda",
+    "name": "Siddhalepa Ayurveda",
+    "type": "travel",
+    "website": "https://www.siddhaleparesort.com",
+    "categories": [
+      "hotels",
+      "health"
     ]
   }
 ]
