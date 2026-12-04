@@ -3,7 +3,7 @@
   "pages": {
     "https://amante.lk/collections/bras-1": {
       "merchantId": "amante",
-      "hash": "72194c9d34",
+      "hash": "b03c853821",
       "extractor": "rules@7"
     },
     "https://amante.lk/collections/sale-1": {
@@ -28,7 +28,7 @@
     },
     "https://buyabans.com/todays-offer": {
       "merchantId": "abans",
-      "hash": "0d1851cb9d",
+      "hash": "9515ac6bc1",
       "extractor": "rules@7"
     },
     "https://buyabans.com/todays-offer/air-conditioners-limited-time-offer": {
@@ -228,7 +228,7 @@
     },
     "https://kellyfelder.com/collections/sale": {
       "merchantId": "kelly-felder",
-      "hash": "14cbfd8904",
+      "hash": "b85939e4ef",
       "extractor": "rules@7"
     },
     "https://lavivente.lk/sale-products/": {
@@ -268,17 +268,17 @@
     },
     "https://mecolombo.com/special-offers-me-colombo/": {
       "merchantId": "me-colombo",
-      "hash": "cbfc6eb6d0",
+      "hash": "5788f46b60",
       "extractor": "rules@7"
     },
     "https://mecolombo.com/special-offers/": {
       "merchantId": "me-colombo",
-      "hash": "ff0884a41e",
+      "hash": "f9985eb705",
       "extractor": "rules@7"
     },
     "https://myarpico.com/index.php": {
       "merchantId": "arpico",
-      "hash": "6c590e2e04",
+      "hash": "88ccb9d377",
       "extractor": "rules@7"
     },
     "https://nilsonline.lk/collections/sale": {
@@ -318,7 +318,7 @@
     },
     "https://spar2u.lk/collections/offers-promotions": {
       "merchantId": "spar",
-      "hash": "7a4bd32225",
+      "hash": "0c9ca35488",
       "extractor": "rules@7"
     },
     "https://spar2u.lk/collections/weekly-freshline-promotion": {
@@ -343,12 +343,12 @@
     },
     "https://thalappakatti.com/promo-codes": {
       "merchantId": "thalappakatti-restaurant",
-      "hash": "2b158e8ebe",
+      "hash": "23c77f933b",
       "extractor": "rules@7"
     },
     "https://thalappakatti.com/wallet": {
       "merchantId": "thalappakatti-restaurant",
-      "hash": "00146ccadf",
+      "hash": "61cfb5c9a6",
       "extractor": "rules@7"
     },
     "https://thecommonscolombo.com/promotions": {
@@ -1033,7 +1033,7 @@
     },
     "https://www.kapruka.com/online/christmas": {
       "merchantId": "kapruka",
-      "hash": "43c94172b2",
+      "hash": "2b9a66a99b",
       "extractor": "rules@7"
     },
     "https://www.kapruka.com/online/promotions": {
@@ -1059,17 +1059,17 @@
     "https://www.kapruka.com/online/promotions/price/bath_and_skincare": {
       "merchantId": "kapruka",
       "hash": "371abc942b",
-      "extractor": "rules@6"
+      "extractor": "rules@7"
     },
     "https://www.kapruka.com/online/promotions/price/bedding_and_nursery": {
       "merchantId": "kapruka",
-      "hash": "7daad99a3f",
-      "extractor": "rules@6"
+      "hash": "6513df44d2",
+      "extractor": "rules@7"
     },
     "https://www.kapruka.com/online/promotions/price/bedroom": {
       "merchantId": "kapruka",
       "hash": "ba9d9c4d04",
-      "extractor": "rules@6"
+      "extractor": "rules@7"
     },
     "https://www.kapruka.com/online/promotions/price/building_blocks_and_lego_sets": {
       "merchantId": "kapruka",
@@ -1079,7 +1079,7 @@
     "https://www.kapruka.com/online/promotions/price/children%60s_book": {
       "merchantId": "kapruka",
       "hash": "41fba423de",
-      "extractor": "rules@2"
+      "extractor": "rules@7"
     },
     "https://www.kapruka.com/online/promotions/price/education_and_textbooks": {
       "merchantId": "kapruka",
@@ -1094,7 +1094,7 @@
     "https://www.kapruka.com/online/promotions/price/gift_sets": {
       "merchantId": "kapruka",
       "hash": "10715cb47e",
-      "extractor": "rules@6"
+      "extractor": "rules@7"
     },
     "https://www.kapruka.com/online/promotions/price/hair_care": {
       "merchantId": "kapruka",
@@ -1138,8 +1138,8 @@
     },
     "https://www.kapruka.com/online/promotions/price/other": {
       "merchantId": "kapruka",
-      "hash": "5aac8369eb",
-      "extractor": "rules@2"
+      "hash": "2dd0f81962",
+      "extractor": "rules@7"
     },
     "https://www.kapruka.com/online/promotions/price/special_offers": {
       "merchantId": "kapruka",
@@ -1458,7 +1458,7 @@
     },
     "https://www.ndbbank.com/cards/card-offers": {
       "merchantId": "ndb",
-      "hash": "cc3c1ffccd",
+      "hash": "3b5c87905f",
       "extractor": "rules@7"
     },
     "https://www.ndbbank.com/cards/card-offers/automobile": {
@@ -1468,7 +1468,7 @@
     },
     "https://www.ndbbank.com/cards/card-offers/clothing-accessories": {
       "merchantId": "ndb",
-      "hash": "87ec53c5bf",
+      "hash": "5b4db7465d",
       "extractor": "rules@7"
     },
     "https://www.ndbbank.com/cards/card-offers/education": {
@@ -1563,12 +1563,12 @@
     },
     "https://www.ndbbank.com/si/cards/card-offers": {
       "merchantId": "ndb",
-      "hash": "ff05d39216",
+      "hash": "f8ecedddeb",
       "extractor": "rules@7"
     },
     "https://www.ndbbank.com/ta/cards/card-offers": {
       "merchantId": "ndb",
-      "hash": "49ad42c503",
+      "hash": "17f7095ada",
       "extractor": "rules@7"
     },
     "https://www.ndbbank.com/wholesale-banking/chinese-business-desk": {
@@ -1598,7 +1598,7 @@
     },
     "https://www.nolimit.lk/collections/offers": {
       "merchantId": "nolimit",
-      "hash": "03b79fa512",
+      "hash": "fcfaaa1488",
       "extractor": "rules@7"
     },
     "https://www.nolimit.lk/promotions": {
@@ -2578,12 +2578,12 @@
     },
     "https://www.singersl.com/products?availability=-%401&brands=-&category=-&lastChange=availability&offers=-%402091&page=1&search=&order_by=popular": {
       "merchantId": "singer",
-      "hash": "529e6e8d7f",
+      "hash": "7687e1ea8b",
       "extractor": "rules@7"
     },
     "https://www.singersl.com/products?availability=-%401&offers=-%402090%402091%402097%402119&order_by=popular": {
       "merchantId": "singer",
-      "hash": "8e64b4c34e",
+      "hash": "f48e2c13ff",
       "extractor": "rules@7"
     },
     "https://www.sltmobitel.lk/personal/mobitel-rewards": {
