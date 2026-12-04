@@ -21,6 +21,20 @@ for (const origin of origins) {
 }
 const renderer = await createRenderer(console.log);
 for (const url of urls) {
+  // Plain fetch first: shows whether the page needs JavaScript at all, and prints sitemaps raw.
+  try {
+    const res = await fetch(url, { headers: { "User-Agent": USER_AGENT } });
+    const body = await res.text();
+    const locs = [...body.matchAll(/<loc>([^<]+)<\/loc>/g)].map((m) => m[1]);
+    console.log(`\n=== FETCH ${url} → ${res.status} ${res.headers.get("content-type")} (${body.length} bytes, text ${htmlToText(body).length} chars, ${locs.length} <loc>)`);
+    if (locs.length > 0 || /xml/.test(res.headers.get("content-type") ?? "")) {
+      console.log(body.slice(0, 4000));
+      continue;
+    }
+  } catch (error) {
+    console.log(`\n=== FETCH ${url} failed: ${(error as Error).message}`);
+  }
+  await new Promise((r) => setTimeout(r, 2000));
   try {
     const page = renderer ? await renderer.render(url) : null;
     if (!page) throw new Error("no headless browser");
