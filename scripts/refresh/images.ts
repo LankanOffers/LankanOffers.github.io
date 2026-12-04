@@ -7,7 +7,7 @@ import { htmlToText, normalizeForMatch } from "./html";
 
 const MARK = "\u0007IMG\u0007";
 
-const NOT_CONTENT = /(?:logo|icon|sprite|favicon|placeholder|loader|loading|spinner|avatar|flag|arrow|social|facebook|twitter|instagram|youtube|whatsapp|linkedin|tiktok|app-?store|google-?play|play-?store|blank|spacer|pixel|badge|qr-?code)/i;
+const NOT_CONTENT = /(?:logo|icon|sprite|favicon|placeholder|loader|loading|spinner|avatar|flag|arrow|social|facebook|twitter|instagram|youtube|whatsapp|linkedin|tiktok|app-?store|google-?play|play-?store|blank|spacer|pixel|badge|qr-?code|about-?us)/i;
 
 /** An https address of a picture worth showing, or null. */
 export function usableImage(raw: string | undefined, baseUrl: string, width?: number, height?: number): string | null {

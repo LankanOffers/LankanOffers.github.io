@@ -12,6 +12,7 @@ describe("offer pictures", () => {
     expect(usableImage("http://insecure.lk/x.jpg", BASE)).toBeNull();
     expect(usableImage("data:image/png;base64,AAAA", BASE)).toBeNull();
     expect(usableImage("/x.jpg", BASE, 40, 40)).toBeNull();
+    expect(usableImage("/uploads/about-us.jpg", BASE)).toBeNull();
   });
 
   it("gives each card on a listing its own picture, including lazy and background pictures", () => {
