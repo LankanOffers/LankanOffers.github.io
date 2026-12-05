@@ -3,7 +3,7 @@
   "pages": {
     "https://amante.lk/collections/bras-1": {
       "merchantId": "amante",
-      "hash": "353d4e4346",
+      "hash": "d27cb312fb",
       "extractor": "rules@7"
     },
     "https://amante.lk/collections/sale-1": {
@@ -83,7 +83,7 @@
     },
     "https://coolplanet.lk/collections/pongal-offer": {
       "merchantId": "cool-planet",
-      "hash": "85258ccb07",
+      "hash": "97f007341c",
       "extractor": "rules@7"
     },
     "https://coolplanet.lk/collections/sale": {
@@ -208,17 +208,17 @@
     },
     "https://hameedia.com/collections/adidas-clearance-sale": {
       "merchantId": "hameedia",
-      "hash": "111b4c7334",
+      "hash": "1c2a9782ad",
       "extractor": "rules@7"
     },
     "https://hameedia.com/collections/bank-card-offers": {
       "merchantId": "hameedia",
-      "hash": "eef5748ceb",
+      "hash": "3d1c6ba7d1",
       "extractor": "rules@7"
     },
     "https://hameedia.com/pages/offers": {
       "merchantId": "hameedia",
-      "hash": "7501865a1d",
+      "hash": "350cde0949",
       "extractor": "rules@7"
     },
     "https://hikkaduwa.citrusleisure.com/": {
@@ -233,7 +233,7 @@
     },
     "https://kellyfelder.com/collections/sale": {
       "merchantId": "kelly-felder",
-      "hash": "a30514d90d",
+      "hash": "61fe2847d1",
       "extractor": "rules@7"
     },
     "https://lavivente.lk/sale-products/": {
@@ -273,12 +273,12 @@
     },
     "https://mecolombo.com/special-offers-me-colombo/": {
       "merchantId": "me-colombo",
-      "hash": "5788f46b60",
+      "hash": "370f69e2cb",
       "extractor": "rules@7"
     },
     "https://mecolombo.com/special-offers/": {
       "merchantId": "me-colombo",
-      "hash": "40989d7647",
+      "hash": "f9985eb705",
       "extractor": "rules@7"
     },
     "https://myarpico.com/index.php": {
@@ -318,12 +318,12 @@
     },
     "https://spar2u.lk/collections/exclusive-deals": {
       "merchantId": "spar",
-      "hash": "f74382961b",
+      "hash": "581da7b37b",
       "extractor": "rules@7"
     },
     "https://spar2u.lk/collections/offers-promotions": {
       "merchantId": "spar",
-      "hash": "63621fd5e3",
+      "hash": "5279ab8d3b",
       "extractor": "rules@7"
     },
     "https://spar2u.lk/collections/weekly-freshline-promotion": {
@@ -1038,7 +1038,7 @@
     },
     "https://www.kapruka.com/online/christmas": {
       "merchantId": "kapruka",
-      "hash": "616d34029c",
+      "hash": "387a2d0cec",
       "extractor": "rules@7"
     },
     "https://www.kapruka.com/online/promotions": {
@@ -1123,7 +1123,7 @@
     },
     "https://www.kapruka.com/online/promotions/price/kitchen_and_dining": {
       "merchantId": "kapruka",
-      "hash": "e1e90262b8",
+      "hash": "3a151d4767",
       "extractor": "rules@7"
     },
     "https://www.kapruka.com/online/promotions/price/kitchen_appliances": {
@@ -1603,7 +1603,7 @@
     },
     "https://www.nolimit.lk/collections/offers": {
       "merchantId": "nolimit",
-      "hash": "b9b5e14e53",
+      "hash": "072b19e388",
       "extractor": "rules@7"
     },
     "https://www.nolimit.lk/promotions": {
@@ -2583,12 +2583,12 @@
     },
     "https://www.singersl.com/products?availability=-%401&brands=-&category=-&lastChange=availability&offers=-%402091&page=1&search=&order_by=popular": {
       "merchantId": "singer",
-      "hash": "6d4c35070a",
+      "hash": "28d66af7fb",
       "extractor": "rules@7"
     },
     "https://www.singersl.com/products?availability=-%401&offers=-%402090%402091%402097%402119&order_by=popular": {
       "merchantId": "singer",
-      "hash": "43fa721209",
+      "hash": "54a50484b9",
       "extractor": "rules@7"
     },
     "https://www.sltmobitel.lk/personal/mobitel-rewards": {

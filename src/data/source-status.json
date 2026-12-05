@@ -195,7 +195,7 @@
     "https://coolplanet.lk/collections/loli-tees-value-deal-1-for-rs-1-290-2-for-rs-2-290": {
       "merchantId": "cool-planet",
       "origin": "discovered",
-      "result": "no-offers",
+      "result": "unchanged",
       "offers": 0,
       "extractor": "rules@7",
       "checkedOn": "2026-12-05"
@@ -203,7 +203,7 @@
     "https://coolplanet.lk/collections/pongal-offer": {
       "merchantId": "cool-planet",
       "origin": "discovered",
-      "result": "unchanged",
+      "result": "no-offers",
       "offers": 0,
       "extractor": "rules@7",
       "checkedOn": "2026-12-05"
@@ -268,7 +268,7 @@
     "https://elegantsmockers.com/collections/discount-valid-products": {
       "merchantId": "elegant-smockers",
       "origin": "discovered",
-      "result": "no-offers",
+      "result": "unchanged",
       "offers": 0,
       "extractor": "rules@7",
       "checkedOn": "2026-12-05"
@@ -375,80 +375,80 @@
     "https://gallefacehotel.com/promotion/book-early-stay-more-save-more": {
       "merchantId": "galle-face-hotel",
       "origin": "discovered",
-      "checkedOn": "2026-12-05",
       "result": "unchanged",
       "offers": 0,
-      "extractor": "rules@7"
+      "extractor": "rules@7",
+      "checkedOn": "2026-12-05"
     },
     "https://gallefacehotel.com/promotion/cellar-noir-dining-experience-at-1864-limited-edition": {
       "merchantId": "galle-face-hotel",
       "origin": "discovered",
-      "checkedOn": "2026-12-05",
       "result": "unchanged",
       "offers": 0,
+      "via": "https://gallefacehotel.com/promotions",
       "extractor": "rules@7",
-      "via": "https://gallefacehotel.com/promotions"
+      "checkedOn": "2026-12-05"
     },
     "https://gallefacehotel.com/promotion/executive-business-lunch-at-1864-limited-edition": {
       "merchantId": "galle-face-hotel",
       "origin": "discovered",
-      "checkedOn": "2026-12-05",
       "result": "unchanged",
       "offers": 0,
+      "via": "https://gallefacehotel.com/promotions",
       "extractor": "rules@7",
-      "via": "https://gallefacehotel.com/promotions"
+      "checkedOn": "2026-12-05"
     },
     "https://gallefacehotel.com/promotion/firebeach-sunset-dinner-for-two": {
       "merchantId": "galle-face-hotel",
       "origin": "discovered",
-      "checkedOn": "2026-12-05",
       "result": "unchanged",
       "offers": 0,
+      "via": "https://gallefacehotel.com/promotions",
       "extractor": "rules@7",
-      "via": "https://gallefacehotel.com/promotions"
+      "checkedOn": "2026-12-05"
     },
     "https://gallefacehotel.com/promotion/flight-crew-offer": {
       "merchantId": "galle-face-hotel",
       "origin": "discovered",
-      "checkedOn": "2026-12-05",
       "result": "unchanged",
       "offers": 1,
+      "via": "https://gallefacehotel.com/promotions",
       "extractor": "rules@7",
-      "via": "https://gallefacehotel.com/promotions"
+      "checkedOn": "2026-12-05"
     },
     "https://gallefacehotel.com/promotion/local-getaway-offer": {
       "merchantId": "galle-face-hotel",
       "origin": "discovered",
-      "checkedOn": "2026-12-05",
       "result": "unchanged",
       "offers": 1,
+      "via": "https://gallefacehotel.com/promotions",
       "extractor": "rules@7",
-      "via": "https://gallefacehotel.com/promotions"
+      "checkedOn": "2026-12-05"
     },
     "https://gallefacehotel.com/promotion/sangria-sundown-at-firebeach": {
       "merchantId": "galle-face-hotel",
       "origin": "discovered",
-      "checkedOn": "2026-12-05",
       "result": "unchanged",
       "offers": 0,
-      "extractor": "rules@7"
+      "extractor": "rules@7",
+      "checkedOn": "2026-12-05"
     },
     "https://gallefacehotel.com/promotion/seaside-romance-dinner-experience-at-king-of-the-mambo": {
       "merchantId": "galle-face-hotel",
       "origin": "discovered",
-      "checkedOn": "2026-12-05",
       "result": "unchanged",
       "offers": 0,
+      "via": "https://gallefacehotel.com/promotions",
       "extractor": "rules@7",
-      "via": "https://gallefacehotel.com/promotions"
+      "checkedOn": "2026-12-05"
     },
     "https://gallefacehotel.com/promotions": {
       "merchantId": "galle-face-hotel",
       "origin": "discovered",
-      "checkedOn": "2026-12-05",
       "result": "unchanged",
       "offers": 0,
-      "extractor": "rules@7"
+      "extractor": "rules@7",
+      "checkedOn": "2026-12-05"
     },
     "https://glomark.lk/deal-page": {
       "merchantId": "glomark",
@@ -605,7 +605,7 @@
     "https://mecolombo.com/special-offers-me-colombo": {
       "merchantId": "me-colombo",
       "origin": "discovered",
-      "result": "unchanged",
+      "result": "no-offers",
       "offers": 0,
       "extractor": "rules@7",
       "checkedOn": "2026-12-05"
@@ -613,7 +613,7 @@
     "https://myarpico.com/index.php": {
       "merchantId": "arpico",
       "origin": "discovered",
-      "result": "no-offers",
+      "result": "unchanged",
       "offers": 0,
       "extractor": "rules@7",
       "checkedOn": "2026-12-05"
@@ -670,7 +670,7 @@
     "https://spar2u.lk/collections/exclusive-deals": {
       "merchantId": "spar",
       "origin": "discovered",
-      "result": "unchanged",
+      "result": "no-offers",
       "offers": 0,
       "extractor": "rules@7",
       "checkedOn": "2026-12-05"
@@ -678,7 +678,7 @@
     "https://spar2u.lk/collections/offers-promotions": {
       "merchantId": "spar",
       "origin": "discovered",
-      "result": "unchanged",
+      "result": "no-offers",
       "offers": 0,
       "extractor": "rules@7",
       "checkedOn": "2026-12-05"
@@ -726,35 +726,35 @@
     "https://thecommonscolombo.com/promotions": {
       "merchantId": "the-commons-coffee-house",
       "origin": "discovered",
-      "checkedOn": "2026-12-05",
       "result": "unchanged",
       "offers": 0,
-      "extractor": "rules@7"
+      "extractor": "rules@7",
+      "checkedOn": "2026-12-05"
     },
     "https://thecommonscolombo.com/promotions.php": {
       "merchantId": "the-commons-coffee-house",
       "origin": "discovered",
-      "checkedOn": "2026-12-05",
       "result": "error",
       "offers": 0,
-      "message": "https://thecommonscolombo.com/promotions.php answered 404"
+      "message": "https://thecommonscolombo.com/promotions.php answered 404",
+      "checkedOn": "2026-12-05"
     },
     "https://thethinnai.com/offers": {
       "merchantId": "the-thinnai",
       "origin": "discovered",
-      "checkedOn": "2026-12-05",
       "result": "unchanged",
       "offers": 0,
-      "extractor": "rules@7"
+      "extractor": "rules@7",
+      "checkedOn": "2026-12-05"
     },
     "https://thethinnai.com/offers/info@thethinnai.com": {
       "merchantId": "the-thinnai",
       "origin": "discovered",
-      "checkedOn": "2026-12-05",
       "result": "error",
       "offers": 0,
+      "via": "https://thethinnai.com/offers",
       "message": "https://thethinnai.com/offers/info@thethinnai.com answered 404",
-      "via": "https://thethinnai.com/offers"
+      "checkedOn": "2026-12-05"
     },
     "https://travelco.lk/offers": {
       "merchantId": "travelco-holidays",
@@ -792,7 +792,7 @@
     "https://wimaladharmaandsons.lk/collections/special-deals": {
       "merchantId": "wimaladharma-sons",
       "origin": "discovered",
-      "result": "no-offers",
+      "result": "unchanged",
       "offers": 0,
       "extractor": "rules@7",
       "checkedOn": "2026-12-05"
@@ -1318,9 +1318,9 @@
     "https://www.dfcc.lk/properties-for-sale": {
       "merchantId": "dfcc",
       "origin": "discovered",
-      "result": "unchanged",
+      "result": "error",
       "offers": 0,
-      "extractor": "rules@7",
+      "message": "https://www.dfcc.lk/properties-for-sale answered 404",
       "checkedOn": "2026-12-05"
     },
     "https://www.dlounge.lk/on-sale-products": {
@@ -1491,10 +1491,10 @@
     "https://www.goldisands.com/special_offers.html": {
       "merchantId": "goldi-sands-hotel",
       "origin": "discovered",
-      "checkedOn": "2026-12-05",
       "result": "unchanged",
       "offers": 0,
-      "extractor": "rules@7"
+      "extractor": "rules@7",
+      "checkedOn": "2026-12-05"
     },
     "https://www.grandeeza.com/offers": {
       "merchantId": "grandeeza",
@@ -1715,10 +1715,10 @@
     "https://www.harpospizzas.com/deal.html": {
       "merchantId": "harpos-pizza",
       "origin": "discovered",
-      "checkedOn": "2026-12-05",
       "result": "unchanged",
       "offers": 0,
-      "extractor": "rules@7"
+      "extractor": "rules@7",
+      "checkedOn": "2026-12-05"
     },
     "https://www.hayleystravels.com/deal/0-12-month-installment-facility-ntb": {
       "merchantId": "hayleys-travels",
@@ -2078,10 +2078,10 @@
     "https://www.kapruka.com/online/promotions/price/bags": {
       "merchantId": "kapruka",
       "origin": "discovered",
-      "result": "unchanged",
+      "result": "blocked",
       "offers": 0,
       "via": "https://www.kapruka.com/online/promotions",
-      "extractor": "rules@7",
+      "message": "www.kapruka.com answered 429. Stopping: do not try to bypass access controls.",
       "checkedOn": "2026-12-05"
     },
     "https://www.kapruka.com/online/promotions/price/bath_and_skincare": {
@@ -2132,10 +2132,10 @@
     "https://www.kapruka.com/online/promotions/price/education_and_textbooks": {
       "merchantId": "kapruka",
       "origin": "discovered",
-      "result": "blocked",
+      "result": "unchanged",
       "offers": 0,
       "via": "https://www.kapruka.com/online/promotions",
-      "message": "www.kapruka.com answered 429. Stopping: do not try to bypass access controls.",
+      "extractor": "rules@7",
       "checkedOn": "2026-12-05"
     },
     "https://www.kapruka.com/online/promotions/price/fitness-and-_personal_care": {
@@ -2195,7 +2195,7 @@
     "https://www.kapruka.com/online/promotions/price/kitchen_and_dining": {
       "merchantId": "kapruka",
       "origin": "discovered",
-      "result": "unchanged",
+      "result": "no-offers",
       "offers": 0,
       "via": "https://www.kapruka.com/online/promotions",
       "extractor": "rules@7",
@@ -2213,10 +2213,10 @@
     "https://www.kapruka.com/online/promotions/price/lighting": {
       "merchantId": "kapruka",
       "origin": "discovered",
-      "result": "blocked",
+      "result": "unchanged",
       "offers": 0,
       "via": "https://www.kapruka.com/online/promotions",
-      "message": "www.kapruka.com answered 429. Stopping: do not try to bypass access controls.",
+      "extractor": "rules@7",
       "checkedOn": "2026-12-05"
     },
     "https://www.kapruka.com/online/promotions/price/medical_care_and_aid": {
@@ -2267,10 +2267,10 @@
     "https://www.kapruka.com/online/promotions/price/tools_-and-_diy_-and-_outdoor": {
       "merchantId": "kapruka",
       "origin": "discovered",
-      "result": "unchanged",
+      "result": "blocked",
       "offers": 0,
       "via": "https://www.kapruka.com/online/promotions",
-      "extractor": "rules@7",
+      "message": "www.kapruka.com answered 429. Stopping: do not try to bypass access controls.",
       "checkedOn": "2026-12-05"
     },
     "https://www.kapruka.com/online/promotions/price/wearable_technology": {
@@ -4675,8 +4675,8 @@
     "https://www.seylan.lk/promotions/cards": {
       "merchantId": "seylan",
       "origin": "discovered",
-      "result": "ok",
-      "offers": 6,
+      "result": "unchanged",
+      "offers": 4,
       "extractor": "rules@7",
       "checkedOn": "2026-12-05"
     },
@@ -4863,8 +4863,8 @@
     "https://www.seylan.lk/promotions/cards/style": {
       "merchantId": "seylan",
       "origin": "discovered",
-      "result": "ok",
-      "offers": 1,
+      "result": "unchanged",
+      "offers": 0,
       "via": "https://www.seylan.lk/promotions/cards",
       "extractor": "rules@7",
       "checkedOn": "2026-12-05"
@@ -5210,10 +5210,10 @@
     "https://www.unionb.com/offer/jia-moda": {
       "merchantId": "union-bank",
       "origin": "discovered",
-      "result": "error",
+      "result": "unchanged",
       "offers": 0,
       "via": "https://www.unionb.com/credit-cards-offers",
-      "message": "fetch failed",
+      "extractor": "rules@7",
       "checkedOn": "2026-12-05"
     },
     "https://www.unionb.com/offer/keells-fridays": {
