@@ -44,10 +44,10 @@
     "validFrom": null,
     "validUntil": null,
     "sourceUrl": "https://www.seylan.lk/promotions/cards",
-    "imageUrl": "https://www.seylan.lk/uploads/GALIS-LINGERIE.jpg",
     "lastVerified": "2026-12-05",
     "terms": "Imported automatically from the official page. Check it before you buy.",
-    "isSample": false
+    "isSample": false,
+    "imageUrl": "https://www.seylan.lk/uploads/GALIS-LINGERIE.jpg"
   },
   {
     "id": "auto-seylan-d3f69de9b3",
@@ -72,10 +72,10 @@
     "validFrom": null,
     "validUntil": null,
     "sourceUrl": "https://www.seylan.lk/promotions/cards",
-    "imageUrl": "https://www.seylan.lk/uploads/SOFTLOGIC-BRANDS-COMPILATION.jpg",
     "lastVerified": "2026-12-05",
     "terms": "Imported automatically from the official page. Check it before you buy.",
-    "isSample": false
+    "isSample": false,
+    "imageUrl": "https://www.seylan.lk/uploads/SOFTLOGIC-BRANDS-COMPILATION.jpg"
   },
   {
     "id": "auto-seylan-7d90d557de",
@@ -98,10 +98,10 @@
     "validFrom": null,
     "validUntil": null,
     "sourceUrl": "https://www.seylan.lk/promotions/cards",
-    "imageUrl": "https://www.seylan.lk/uploads/5FPoUZNoxtizsQTZXQiGwukWe4NB__Piyarathna.png",
     "lastVerified": "2026-12-05",
     "terms": "Imported automatically from the official page. Check it before you buy.",
-    "isSample": false
+    "isSample": false,
+    "imageUrl": "https://www.seylan.lk/uploads/5FPoUZNoxtizsQTZXQiGwukWe4NB__Piyarathna.png"
   },
   {
     "id": "auto-seylan-66ad96c06f",
@@ -1217,7 +1217,7 @@
     "validUntil": null,
     "sourceUrl": "https://www.boc.lk/personal-banking/card-offers",
     "imageUrl": "https://s3.ap-southeast-1.amazonaws.com/static.boc.lk/9671/media-261123103016.png",
-    "lastVerified": "2026-12-04",
+    "lastVerified": "2026-12-05",
     "terms": "Imported automatically from the official page. Check it before you buy.",
     "isSample": false
   },
@@ -1244,7 +1244,7 @@
     "validUntil": null,
     "sourceUrl": "https://www.boc.lk/personal-banking/card-offers",
     "imageUrl": "https://s3.ap-southeast-1.amazonaws.com/static.boc.lk/9646/media-261113024425.jpg",
-    "lastVerified": "2026-12-04",
+    "lastVerified": "2026-12-05",
     "terms": "Imported automatically from the official page. Check it before you buy.",
     "isSample": false
   },
@@ -1271,7 +1271,7 @@
     "validUntil": null,
     "sourceUrl": "https://www.boc.lk/personal-banking/card-offers",
     "imageUrl": "https://s3.ap-southeast-1.amazonaws.com/static.boc.lk/8795/media-260520104821.jpg",
-    "lastVerified": "2026-12-04",
+    "lastVerified": "2026-12-05",
     "terms": "Imported automatically from the official page. Check it before you buy.",
     "isSample": false
   },
@@ -1298,7 +1298,7 @@
     "validUntil": null,
     "sourceUrl": "https://www.boc.lk/personal-banking/card-offers",
     "imageUrl": "https://s3.ap-southeast-1.amazonaws.com/static.boc.lk/9325/media-260930012212.jpg",
-    "lastVerified": "2026-12-04",
+    "lastVerified": "2026-12-05",
     "terms": "Imported automatically from the official page. Check it before you buy.",
     "isSample": false
   },
@@ -1325,7 +1325,7 @@
     "validUntil": null,
     "sourceUrl": "https://www.boc.lk/personal-banking/card-offers",
     "imageUrl": "https://s3.ap-southeast-1.amazonaws.com/static.boc.lk/7924/media-250910120031.jpg",
-    "lastVerified": "2026-12-04",
+    "lastVerified": "2026-12-05",
     "terms": "Imported automatically from the official page. Check it before you buy.",
     "isSample": false
   },
@@ -1351,7 +1351,7 @@
     "validUntil": null,
     "sourceUrl": "https://www.boc.lk/personal-banking/card-offers",
     "imageUrl": "https://s3.ap-southeast-1.amazonaws.com/static.boc.lk/9294/media-260924124353.jpg",
-    "lastVerified": "2026-12-04",
+    "lastVerified": "2026-12-05",
     "terms": "Imported automatically from the official page. Check it before you buy.",
     "isSample": false
   },
@@ -1378,7 +1378,7 @@
     "validUntil": null,
     "sourceUrl": "https://www.boc.lk/personal-banking/card-offers",
     "imageUrl": "https://s3.ap-southeast-1.amazonaws.com/static.boc.lk/5663/media-230905085216.JPG",
-    "lastVerified": "2026-12-04",
+    "lastVerified": "2026-12-05",
     "terms": "Imported automatically from the official page. Check it before you buy.",
     "isSample": false
   },
@@ -1404,7 +1404,7 @@
     "validFrom": null,
     "validUntil": null,
     "sourceUrl": "https://www.boc.lk/personal-banking/card-offers",
-    "lastVerified": "2026-12-04",
+    "lastVerified": "2026-12-05",
     "terms": "Imported automatically from the official page. Check it before you buy.",
     "isSample": false
   },
@@ -1431,7 +1431,7 @@
     "validUntil": null,
     "sourceUrl": "https://www.boc.lk/personal-banking/card-offers",
     "imageUrl": "https://s3.ap-southeast-1.amazonaws.com/static.boc.lk/7517/media-250425123228.jpg",
-    "lastVerified": "2026-12-04",
+    "lastVerified": "2026-12-05",
     "terms": "Imported automatically from the official page. Check it before you buy.",
     "isSample": false
   },
@@ -1458,7 +1458,7 @@
     "validUntil": null,
     "sourceUrl": "https://www.boc.lk/personal-banking/card-offers",
     "imageUrl": "https://s3.ap-southeast-1.amazonaws.com/static.boc.lk/9576/media-261105124725.jpg",
-    "lastVerified": "2026-12-04",
+    "lastVerified": "2026-12-05",
     "terms": "Imported automatically from the official page. Check it before you buy.",
     "isSample": false
   },
@@ -1485,7 +1485,7 @@
     "validUntil": null,
     "sourceUrl": "https://www.boc.lk/personal-banking/card-offers",
     "imageUrl": "https://s3.ap-southeast-1.amazonaws.com/static.boc.lk/5504/media-230819050945.jpg",
-    "lastVerified": "2026-12-04",
+    "lastVerified": "2026-12-05",
     "terms": "Imported automatically from the official page. Check it before you buy.",
     "isSample": false
   },
@@ -1512,7 +1512,7 @@
     "validUntil": null,
     "sourceUrl": "https://www.boc.lk/personal-banking/card-offers",
     "imageUrl": "https://s3.ap-southeast-1.amazonaws.com/static.boc.lk/7251/media-250130101507.jpg",
-    "lastVerified": "2026-12-04",
+    "lastVerified": "2026-12-05",
     "terms": "Imported automatically from the official page. Check it before you buy.",
     "isSample": false
   },
@@ -1539,7 +1539,7 @@
     "validUntil": null,
     "sourceUrl": "https://www.boc.lk/personal-banking/card-offers",
     "imageUrl": "https://s3.ap-southeast-1.amazonaws.com/static.boc.lk/6832/media-240920083834.jpg",
-    "lastVerified": "2026-12-04",
+    "lastVerified": "2026-12-05",
     "terms": "Imported automatically from the official page. Check it before you buy.",
     "isSample": false
   },
@@ -1566,7 +1566,7 @@
     "validUntil": null,
     "sourceUrl": "https://www.boc.lk/personal-banking/card-offers",
     "imageUrl": "https://s3.ap-southeast-1.amazonaws.com/static.boc.lk/5140/media-230615092025.JPG",
-    "lastVerified": "2026-12-04",
+    "lastVerified": "2026-12-05",
     "terms": "Imported automatically from the official page. Check it before you buy.",
     "isSample": false
   },
@@ -1592,7 +1592,7 @@
     "validFrom": null,
     "validUntil": null,
     "sourceUrl": "https://www.boc.lk/personal-banking/card-offers",
-    "lastVerified": "2026-12-04",
+    "lastVerified": "2026-12-05",
     "terms": "Imported automatically from the official page. Check it before you buy.",
     "isSample": false
   },
@@ -1618,7 +1618,7 @@
     "validFrom": null,
     "validUntil": null,
     "sourceUrl": "https://www.boc.lk/personal-banking/card-offers",
-    "lastVerified": "2026-12-04",
+    "lastVerified": "2026-12-05",
     "terms": "Imported automatically from the official page. Check it before you buy.",
     "isSample": false
   },
@@ -1644,7 +1644,7 @@
     "validFrom": null,
     "validUntil": null,
     "sourceUrl": "https://www.boc.lk/personal-banking/card-offers",
-    "lastVerified": "2026-12-04",
+    "lastVerified": "2026-12-05",
     "terms": "Imported automatically from the official page. Check it before you buy.",
     "isSample": false
   },
@@ -1670,7 +1670,7 @@
     "validFrom": null,
     "validUntil": null,
     "sourceUrl": "https://www.boc.lk/personal-banking/card-offers",
-    "lastVerified": "2026-12-04",
+    "lastVerified": "2026-12-05",
     "terms": "Imported automatically from the official page. Check it before you buy.",
     "isSample": false
   },
@@ -1697,7 +1697,7 @@
     "validUntil": null,
     "sourceUrl": "https://www.boc.lk/personal-banking/card-offers",
     "imageUrl": "https://s3.ap-southeast-1.amazonaws.com/static.boc.lk/7229/media-250127101048.jpg",
-    "lastVerified": "2026-12-04",
+    "lastVerified": "2026-12-05",
     "terms": "Imported automatically from the official page. Check it before you buy.",
     "isSample": false
   },
@@ -1723,7 +1723,7 @@
     "validFrom": null,
     "validUntil": null,
     "sourceUrl": "https://www.boc.lk/personal-banking/card-offers",
-    "lastVerified": "2026-12-04",
+    "lastVerified": "2026-12-05",
     "terms": "Imported automatically from the official page. Check it before you buy.",
     "isSample": false
   },
@@ -1751,7 +1751,7 @@
     "validUntil": "2026-12-30",
     "sourceUrl": "https://www.boc.lk/personal-banking/card-offers",
     "imageUrl": "https://s3.ap-southeast-1.amazonaws.com/static.boc.lk/8591/media-260326111125.jpg",
-    "lastVerified": "2026-12-04",
+    "lastVerified": "2026-12-05",
     "terms": "Imported automatically from the official page. Check it before you buy.",
     "isSample": false
   },
@@ -1782,7 +1782,7 @@
     "validUntil": "2026-12-27",
     "sourceUrl": "https://www.boc.lk/personal-banking/card-offers",
     "imageUrl": "https://s3.ap-southeast-1.amazonaws.com/static.boc.lk/4595/media-230429121625.JPG",
-    "lastVerified": "2026-12-04",
+    "lastVerified": "2026-12-05",
     "terms": "Imported automatically from the official page. Check it before you buy.",
     "isSample": false
   },
@@ -1813,7 +1813,7 @@
     "validUntil": "2026-12-31",
     "sourceUrl": "https://www.boc.lk/personal-banking/card-offers",
     "imageUrl": "https://s3.ap-southeast-1.amazonaws.com/static.boc.lk/6232/media-240403094135.JPG",
-    "lastVerified": "2026-12-04",
+    "lastVerified": "2026-12-05",
     "terms": "Imported automatically from the official page. Check it before you buy.",
     "isSample": false
   },
@@ -1841,7 +1841,7 @@
     "validUntil": "2026-12-22",
     "sourceUrl": "https://www.boc.lk/personal-banking/card-offers",
     "imageUrl": "https://s3.ap-southeast-1.amazonaws.com/static.boc.lk/4593/media-230429120049.JPG",
-    "lastVerified": "2026-12-04",
+    "lastVerified": "2026-12-05",
     "terms": "Imported automatically from the official page. Check it before you buy.",
     "isSample": false
   },
@@ -1872,7 +1872,7 @@
     "validUntil": "2026-12-24",
     "sourceUrl": "https://www.boc.lk/personal-banking/card-offers",
     "imageUrl": "https://s3.ap-southeast-1.amazonaws.com/static.boc.lk/8737/media-260429110804.jpg",
-    "lastVerified": "2026-12-04",
+    "lastVerified": "2026-12-05",
     "terms": "Imported automatically from the official page. Check it before you buy.",
     "isSample": false
   },
@@ -12467,7 +12467,7 @@
     "validUntil": "2026-12-25",
     "sourceUrl": "https://www.boc.lk/personal-banking/card-offers",
     "imageUrl": "https://s3.ap-southeast-1.amazonaws.com/static.boc.lk/4597/media-230429122158.JPG",
-    "lastVerified": "2026-12-04",
+    "lastVerified": "2026-12-05",
     "terms": "Imported automatically from the official page. Check it before you buy.",
     "isSample": false
   },
@@ -12494,7 +12494,7 @@
     "validUntil": null,
     "sourceUrl": "https://www.boc.lk/personal-banking/card-offers",
     "imageUrl": "https://s3.ap-southeast-1.amazonaws.com/static.boc.lk/6169/media-240322105557.jpg",
-    "lastVerified": "2026-12-04",
+    "lastVerified": "2026-12-05",
     "terms": "Imported automatically from the official page. Check it before you buy.",
     "isSample": false
   },
@@ -12521,7 +12521,7 @@
     "validUntil": null,
     "sourceUrl": "https://www.boc.lk/personal-banking/card-offers",
     "imageUrl": "https://s3.ap-southeast-1.amazonaws.com/static.boc.lk/9296/media-260924013211.jpg",
-    "lastVerified": "2026-12-04",
+    "lastVerified": "2026-12-05",
     "terms": "Imported automatically from the official page. Check it before you buy.",
     "isSample": false
   },
@@ -12548,7 +12548,7 @@
     "validUntil": null,
     "sourceUrl": "https://www.boc.lk/personal-banking/card-offers",
     "imageUrl": "https://s3.ap-southeast-1.amazonaws.com/static.boc.lk/7255/media-250130114727.jpg",
-    "lastVerified": "2026-12-04",
+    "lastVerified": "2026-12-05",
     "terms": "Imported automatically from the official page. Check it before you buy.",
     "isSample": false
   },
@@ -12575,7 +12575,7 @@
     "validUntil": "2026-12-31",
     "sourceUrl": "https://www.boc.lk/personal-banking/card-offers",
     "imageUrl": "https://s3.ap-southeast-1.amazonaws.com/static.boc.lk/9594/media-261106034444.jpg",
-    "lastVerified": "2026-12-04",
+    "lastVerified": "2026-12-05",
     "terms": "Imported automatically from the official page. Check it before you buy.",
     "isSample": false
   },
@@ -12602,7 +12602,7 @@
     "validUntil": null,
     "sourceUrl": "https://www.boc.lk/personal-banking/card-offers",
     "imageUrl": "https://s3.ap-southeast-1.amazonaws.com/static.boc.lk/9356/media-261009091315.jpg",
-    "lastVerified": "2026-12-04",
+    "lastVerified": "2026-12-05",
     "terms": "Imported automatically from the official page. Check it before you buy.",
     "isSample": false
   },
@@ -12630,7 +12630,7 @@
     "validUntil": null,
     "sourceUrl": "https://www.boc.lk/personal-banking/card-offers",
     "imageUrl": "https://s3.ap-southeast-1.amazonaws.com/static.boc.lk/8281/media-260107043023.jpg",
-    "lastVerified": "2026-12-04",
+    "lastVerified": "2026-12-05",
     "terms": "Imported automatically from the official page. Check it before you buy.",
     "isSample": false
   },
@@ -12657,7 +12657,7 @@
     "validUntil": null,
     "sourceUrl": "https://www.boc.lk/personal-banking/card-offers",
     "imageUrl": "https://s3.ap-southeast-1.amazonaws.com/static.boc.lk/8279/media-260107041632.jpg",
-    "lastVerified": "2026-12-04",
+    "lastVerified": "2026-12-05",
     "terms": "Imported automatically from the official page. Check it before you buy.",
     "isSample": false
   },
@@ -12683,7 +12683,7 @@
     "validUntil": null,
     "sourceUrl": "https://www.boc.lk/personal-banking/card-offers",
     "imageUrl": "https://s3.ap-southeast-1.amazonaws.com/static.boc.lk/9345/media-261007090522.jpg",
-    "lastVerified": "2026-12-04",
+    "lastVerified": "2026-12-05",
     "terms": "Imported automatically from the official page. Check it before you buy.",
     "isSample": false
   },
@@ -12711,7 +12711,7 @@
     "validUntil": "2026-12-31",
     "sourceUrl": "https://www.boc.lk/personal-banking/card-offers",
     "imageUrl": "https://s3.ap-southeast-1.amazonaws.com/static.boc.lk/5516/media-230819051554.jpg",
-    "lastVerified": "2026-12-04",
+    "lastVerified": "2026-12-05",
     "terms": "Imported automatically from the official page. Check it before you buy.",
     "isSample": false
   },
@@ -12738,7 +12738,7 @@
     "validUntil": null,
     "sourceUrl": "https://www.boc.lk/personal-banking/card-offers",
     "imageUrl": "https://s3.ap-southeast-1.amazonaws.com/static.boc.lk/9250/media-260908082029.jpg",
-    "lastVerified": "2026-12-04",
+    "lastVerified": "2026-12-05",
     "terms": "Imported automatically from the official page. Check it before you buy.",
     "isSample": false
   },
@@ -12764,7 +12764,7 @@
     "validUntil": null,
     "sourceUrl": "https://www.boc.lk/personal-banking/card-offers",
     "imageUrl": "https://s3.ap-southeast-1.amazonaws.com/static.boc.lk/9341/media-261006102801.jpg",
-    "lastVerified": "2026-12-04",
+    "lastVerified": "2026-12-05",
     "terms": "Imported automatically from the official page. Check it before you buy.",
     "isSample": false
   },
@@ -12790,7 +12790,7 @@
     "validUntil": null,
     "sourceUrl": "https://www.boc.lk/personal-banking/card-offers",
     "imageUrl": "https://s3.ap-southeast-1.amazonaws.com/static.boc.lk/7863/media-250813125737.jpg",
-    "lastVerified": "2026-12-04",
+    "lastVerified": "2026-12-05",
     "terms": "Imported automatically from the official page. Check it before you buy.",
     "isSample": false
   },
@@ -12816,7 +12816,7 @@
     "validUntil": null,
     "sourceUrl": "https://www.boc.lk/personal-banking/card-offers",
     "imageUrl": "https://s3.ap-southeast-1.amazonaws.com/static.boc.lk/7865/media-250813010308.jpg",
-    "lastVerified": "2026-12-04",
+    "lastVerified": "2026-12-05",
     "terms": "Imported automatically from the official page. Check it before you buy.",
     "isSample": false
   },
@@ -12842,7 +12842,7 @@
     "validUntil": null,
     "sourceUrl": "https://www.boc.lk/personal-banking/card-offers",
     "imageUrl": "https://s3.ap-southeast-1.amazonaws.com/static.boc.lk/7867/media-250813010548.jpg",
-    "lastVerified": "2026-12-04",
+    "lastVerified": "2026-12-05",
     "terms": "Imported automatically from the official page. Check it before you buy.",
     "isSample": false
   },
@@ -12868,7 +12868,7 @@
     "validUntil": null,
     "sourceUrl": "https://www.boc.lk/personal-banking/card-offers",
     "imageUrl": "https://s3.ap-southeast-1.amazonaws.com/static.boc.lk/9574/media-261105110151.jpg",
-    "lastVerified": "2026-12-04",
+    "lastVerified": "2026-12-05",
     "terms": "Imported automatically from the official page. Check it before you buy.",
     "isSample": false
   },
@@ -12891,7 +12891,7 @@
     "validUntil": null,
     "sourceUrl": "https://www.boc.lk/personal-banking/card-offers",
     "imageUrl": "https://s3.ap-southeast-1.amazonaws.com/static.boc.lk/9718/media-261201083541.jpg",
-    "lastVerified": "2026-12-04",
+    "lastVerified": "2026-12-05",
     "terms": "Imported automatically from the official page. Check it before you buy.",
     "isSample": false
   },
@@ -12913,7 +12913,7 @@
     "validFrom": null,
     "validUntil": null,
     "sourceUrl": "https://www.boc.lk/personal-banking/card-offers",
-    "lastVerified": "2026-12-04",
+    "lastVerified": "2026-12-05",
     "terms": "Imported automatically from the official page. Check it before you buy.",
     "isSample": false
   },
@@ -12939,10 +12939,10 @@
     "validFrom": null,
     "validUntil": "2026-12-31",
     "sourceUrl": "https://www.nationstrust.com/promotions/enjoy-installment-plans-at-a-range-of-merchant-partners-9",
-    "imageUrl": "https://assets.nationstrust.com/4195/Installment.png",
-    "lastVerified": "2026-12-04",
+    "lastVerified": "2026-12-05",
     "terms": "Imported automatically from the official page. Check it before you buy.",
-    "isSample": false
+    "isSample": false,
+    "imageUrl": "https://assets.nationstrust.com/4195/Installment.png"
   },
   {
     "id": "auto-boc-7dd6661e45",
@@ -12967,7 +12967,7 @@
     "validUntil": "2026-12-31",
     "sourceUrl": "https://www.boc.lk/personal-banking/card-offers/health-beauty",
     "imageUrl": "https://s3.ap-southeast-1.amazonaws.com/static.boc.lk/4600/media-230502093532.jpg",
-    "lastVerified": "2026-12-04",
+    "lastVerified": "2026-12-05",
     "terms": "Imported automatically from the official page. Check it before you buy.",
     "isSample": false
   },
@@ -12993,7 +12993,7 @@
     "validUntil": "2026-12-31",
     "sourceUrl": "https://www.boc.lk/personal-banking/card-offers/zero-plans",
     "imageUrl": "https://www.boc.lk/assets/images/seo/default.jpg",
-    "lastVerified": "2026-12-04",
+    "lastVerified": "2026-12-05",
     "terms": "Imported automatically from the official page. Check it before you buy.",
     "isSample": false
   },
@@ -13018,7 +13018,7 @@
     "validUntil": null,
     "sourceUrl": "https://www.boc.lk/personal-banking/card-offers",
     "imageUrl": "https://s3.ap-southeast-1.amazonaws.com/static.boc.lk/9765/media-261204100426.jpg",
-    "lastVerified": "2026-12-04",
+    "lastVerified": "2026-12-05",
     "terms": "Imported automatically from the official page. Check it before you buy.",
     "isSample": false
   },
@@ -13040,7 +13040,7 @@
     "validFrom": null,
     "validUntil": null,
     "sourceUrl": "https://www.boc.lk/personal-banking/card-offers",
-    "lastVerified": "2026-12-04",
+    "lastVerified": "2026-12-05",
     "terms": "Imported automatically from the official page. Check it before you buy.",
     "isSample": false
   },
@@ -13062,7 +13062,7 @@
     "validFrom": null,
     "validUntil": null,
     "sourceUrl": "https://www.boc.lk/personal-banking/card-offers",
-    "lastVerified": "2026-12-04",
+    "lastVerified": "2026-12-05",
     "terms": "Imported automatically from the official page. Check it before you buy.",
     "isSample": false
   },
@@ -13084,7 +13084,7 @@
     "validFrom": null,
     "validUntil": null,
     "sourceUrl": "https://www.boc.lk/personal-banking/card-offers",
-    "lastVerified": "2026-12-04",
+    "lastVerified": "2026-12-05",
     "terms": "Imported automatically from the official page. Check it before you buy.",
     "isSample": false
   },
@@ -13106,7 +13106,7 @@
     "validFrom": null,
     "validUntil": null,
     "sourceUrl": "https://www.boc.lk/personal-banking/card-offers",
-    "lastVerified": "2026-12-04",
+    "lastVerified": "2026-12-05",
     "terms": "Imported automatically from the official page. Check it before you buy.",
     "isSample": false
   },
@@ -13254,10 +13254,10 @@
     "validFrom": null,
     "validUntil": null,
     "sourceUrl": "https://www.seylan.lk/promotions/cards",
-    "imageUrl": "https://www.seylan.lk/uploads/90ulSaUkbhCuNEd3qP25e1qRSele__prasad%20textiles.png",
     "lastVerified": "2026-12-05",
     "terms": "Imported automatically from the official page. Check it before you buy.",
-    "isSample": false
+    "isSample": false,
+    "imageUrl": "https://www.seylan.lk/uploads/90ulSaUkbhCuNEd3qP25e1qRSele__prasad%20textiles.png"
   },
   {
     "id": "auto-amana-bank-736b8d1aa5",
@@ -13361,7 +13361,7 @@
     "validUntil": null,
     "sourceUrl": "https://www.boc.lk/personal-banking/card-offers",
     "imageUrl": "https://s3.ap-southeast-1.amazonaws.com/static.boc.lk/9787/media-261204120206.jpg",
-    "lastVerified": "2026-12-04",
+    "lastVerified": "2026-12-05",
     "terms": "Imported automatically from the official page. Check it before you buy.",
     "isSample": false
   },
@@ -13386,7 +13386,7 @@
     "validUntil": null,
     "sourceUrl": "https://www.boc.lk/personal-banking/card-offers",
     "imageUrl": "https://s3.ap-southeast-1.amazonaws.com/static.boc.lk/9777/media-261204104045.jpg",
-    "lastVerified": "2026-12-04",
+    "lastVerified": "2026-12-05",
     "terms": "Imported automatically from the official page. Check it before you buy.",
     "isSample": false
   },
@@ -13411,7 +13411,7 @@
     "validUntil": null,
     "sourceUrl": "https://www.boc.lk/personal-banking/card-offers",
     "imageUrl": "https://s3.ap-southeast-1.amazonaws.com/static.boc.lk/9783/media-261204110834.jpg",
-    "lastVerified": "2026-12-04",
+    "lastVerified": "2026-12-05",
     "terms": "Imported automatically from the official page. Check it before you buy.",
     "isSample": false
   },
@@ -13434,7 +13434,7 @@
     "validUntil": null,
     "sourceUrl": "https://www.boc.lk/personal-banking/card-offers",
     "imageUrl": "https://s3.ap-southeast-1.amazonaws.com/static.boc.lk/9775/media-261204103040.jpg",
-    "lastVerified": "2026-12-04",
+    "lastVerified": "2026-12-05",
     "terms": "Imported automatically from the official page. Check it before you buy.",
     "isSample": false
   },
@@ -13457,7 +13457,7 @@
     "validUntil": null,
     "sourceUrl": "https://www.boc.lk/personal-banking/card-offers",
     "imageUrl": "https://s3.ap-southeast-1.amazonaws.com/static.boc.lk/9779/media-261204105238.jpg",
-    "lastVerified": "2026-12-04",
+    "lastVerified": "2026-12-05",
     "terms": "Imported automatically from the official page. Check it before you buy.",
     "isSample": false
   },
@@ -13480,56 +13480,7 @@
     "validUntil": null,
     "sourceUrl": "https://www.boc.lk/personal-banking/card-offers",
     "imageUrl": "https://s3.ap-southeast-1.amazonaws.com/static.boc.lk/9773/media-261204102154.jpg",
-    "lastVerified": "2026-12-04",
-    "terms": "Imported automatically from the official page. Check it before you buy.",
-    "isSample": false
-  },
-  {
-    "id": "auto-ntb-18761b4814",
-    "merchantId": "ntb",
-    "title": "K.L.P. Heaven City – 10% off",
-    "description": "## 10% Savings",
-    "kind": "percent",
-    "discountPercent": 10,
-    "bankIds": [
-      "ntb"
-    ],
-    "merchantIds": [],
-    "cardTypes": [
-      "credit"
-    ],
-    "channel": [
-      "in_store"
-    ],
-    "category": "groceries",
-    "validFrom": "2026-11-29",
-    "validUntil": "2026-12-31",
-    "sourceUrl": "https://www.nationstrust.com/promotions/special-rates",
-    "imageUrl": "https://assets.nationstrust.com/4175/New-Project-(9).jpg",
-    "lastVerified": "2026-12-04",
-    "terms": "Imported automatically from the official page. Check it before you buy.",
-    "isSample": false
-  },
-  {
-    "id": "auto-ntb-04e3916553",
-    "merchantId": "ntb",
-    "title": "Pullman - Colombo DownTown – 20% off",
-    "description": "## Up to 20% savings",
-    "kind": "percent",
-    "discountPercent": 20,
-    "bankIds": [
-      "ntb"
-    ],
-    "merchantIds": [],
-    "channel": [
-      "in_store"
-    ],
-    "category": "food",
-    "validFrom": "2026-12-07",
-    "validUntil": "2026-12-31",
-    "sourceUrl": "https://www.nationstrust.com/promotions/special-rates-with-mastercard-credit-cards-1-1-1",
-    "imageUrl": "https://assets.nationstrust.com/3558/New-Project---2026-11-04T111619.971.jpg",
-    "lastVerified": "2026-12-04",
+    "lastVerified": "2026-12-05",
     "terms": "Imported automatically from the official page. Check it before you buy.",
     "isSample": false
   },
@@ -13666,5 +13617,74 @@
     "lastVerified": "2026-12-05",
     "terms": "Imported automatically from the official page. Check it before you buy.",
     "isSample": false
+  },
+  {
+    "id": "auto-ntb-5811908ede",
+    "merchantId": "ntb",
+    "title": "The Pickle Lab (Pvt) Limited – 20% off",
+    "description": "## 20% Savings",
+    "kind": "percent",
+    "discountPercent": 20,
+    "bankIds": [
+      "ntb"
+    ],
+    "merchantIds": [],
+    "channel": [
+      "in_store"
+    ],
+    "category": "food",
+    "validFrom": "2026-11-01",
+    "validUntil": "2027-02-26",
+    "sourceUrl": "https://www.nationstrust.com/promotions/special-rates-2",
+    "lastVerified": "2026-12-05",
+    "terms": "Imported automatically from the official page. Check it before you buy.",
+    "isSample": false,
+    "imageUrl": "https://assets.nationstrust.com/4179/New-Project-(10).jpg"
+  },
+  {
+    "id": "auto-ntb-0c861373c2",
+    "merchantId": "ntb",
+    "title": "British Cosmetics – 25% off",
+    "description": "## 25% Savings",
+    "kind": "percent",
+    "discountPercent": 25,
+    "bankIds": [
+      "ntb"
+    ],
+    "merchantIds": [],
+    "channel": [
+      "online"
+    ],
+    "category": "fashion",
+    "validFrom": "2026-12-04",
+    "validUntil": "2026-12-15",
+    "sourceUrl": "https://www.nationstrust.com/promotions/special-rates",
+    "lastVerified": "2026-12-05",
+    "terms": "Imported automatically from the official page. Check it before you buy.",
+    "isSample": false,
+    "imageUrl": "https://assets.nationstrust.com/3470/image_processing20241125-1-1r9w0k.png"
+  },
+  {
+    "id": "auto-ntb-d9325a9ca7",
+    "merchantId": "ntb",
+    "title": "Jetwing Sea – 20% off",
+    "description": "## 20% Savings",
+    "kind": "percent",
+    "discountPercent": 20,
+    "bankIds": [
+      "ntb"
+    ],
+    "merchantIds": [],
+    "channel": [
+      "in_store"
+    ],
+    "category": "food",
+    "validFrom": "2026-11-01",
+    "validUntil": "2026-12-31",
+    "sourceUrl": "https://www.nationstrust.com/promotions/special-rates-with-mastercard-credit-cards-1-1-1",
+    "lastVerified": "2026-12-05",
+    "terms": "Imported automatically from the official page. Check it before you buy.",
+    "isSample": false,
+    "imageUrl": "https://assets.nationstrust.com/3403/New-Project-(50).jpg"
   }
 ]

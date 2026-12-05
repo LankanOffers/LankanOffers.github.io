@@ -84,7 +84,7 @@
     "https://buyabans.com/todays-offer/jvc-audio-flash-sale": {
       "merchantId": "abans",
       "origin": "discovered",
-      "result": "no-offers",
+      "result": "unchanged",
       "offers": 0,
       "extractor": "rules@7",
       "checkedOn": "2026-12-05"
@@ -260,7 +260,7 @@
     "https://elegantsmockers.com/collections/childrens-day-offers": {
       "merchantId": "elegant-smockers",
       "origin": "discovered",
-      "result": "no-offers",
+      "result": "unchanged",
       "offers": 0,
       "extractor": "rules@7",
       "checkedOn": "2026-12-05"
@@ -268,7 +268,7 @@
     "https://elegantsmockers.com/collections/discount-valid-products": {
       "merchantId": "elegant-smockers",
       "origin": "discovered",
-      "result": "no-offers",
+      "result": "unchanged",
       "offers": 0,
       "extractor": "rules@7",
       "checkedOn": "2026-12-05"
@@ -359,10 +359,9 @@
     "https://fullrburgers.lk/fullrs-menu/fullr-may-promos-revamped-rrice-1920x1080": {
       "merchantId": "fullr-burgers",
       "origin": "discovered",
-      "result": "no-text",
+      "result": "error",
       "offers": 0,
-      "finalUrl": "https://fullrburgers.lk/wp-content/uploads/2025/05/Fullr-May-Promos-Revamped-RRice-1920x1080-1.jpg",
-      "message": "not a web page (image/jpeg)",
+      "message": "https://fullrburgers.lk/fullrs-menu/fullr-may-promos-revamped-rrice-1920x1080 answered 406",
       "checkedOn": "2026-12-05"
     },
     "https://fullrburgers.lk/fullrs-menu/promo-fb-website-july-aw-1": {
@@ -376,80 +375,80 @@
     "https://gallefacehotel.com/promotion/book-early-stay-more-save-more": {
       "merchantId": "galle-face-hotel",
       "origin": "discovered",
+      "checkedOn": "2026-12-05",
       "result": "unchanged",
       "offers": 0,
-      "extractor": "rules@7",
-      "checkedOn": "2026-12-05"
+      "extractor": "rules@7"
     },
     "https://gallefacehotel.com/promotion/cellar-noir-dining-experience-at-1864-limited-edition": {
       "merchantId": "galle-face-hotel",
       "origin": "discovered",
+      "checkedOn": "2026-12-05",
       "result": "unchanged",
       "offers": 0,
-      "via": "https://gallefacehotel.com/promotions",
       "extractor": "rules@7",
-      "checkedOn": "2026-12-05"
+      "via": "https://gallefacehotel.com/promotions"
     },
     "https://gallefacehotel.com/promotion/executive-business-lunch-at-1864-limited-edition": {
       "merchantId": "galle-face-hotel",
       "origin": "discovered",
+      "checkedOn": "2026-12-05",
       "result": "unchanged",
       "offers": 0,
-      "via": "https://gallefacehotel.com/promotions",
       "extractor": "rules@7",
-      "checkedOn": "2026-12-05"
+      "via": "https://gallefacehotel.com/promotions"
     },
     "https://gallefacehotel.com/promotion/firebeach-sunset-dinner-for-two": {
       "merchantId": "galle-face-hotel",
       "origin": "discovered",
+      "checkedOn": "2026-12-05",
       "result": "unchanged",
       "offers": 0,
-      "via": "https://gallefacehotel.com/promotions",
       "extractor": "rules@7",
-      "checkedOn": "2026-12-05"
+      "via": "https://gallefacehotel.com/promotions"
     },
     "https://gallefacehotel.com/promotion/flight-crew-offer": {
       "merchantId": "galle-face-hotel",
       "origin": "discovered",
+      "checkedOn": "2026-12-05",
       "result": "unchanged",
       "offers": 1,
-      "via": "https://gallefacehotel.com/promotions",
       "extractor": "rules@7",
-      "checkedOn": "2026-12-05"
+      "via": "https://gallefacehotel.com/promotions"
     },
     "https://gallefacehotel.com/promotion/local-getaway-offer": {
       "merchantId": "galle-face-hotel",
       "origin": "discovered",
+      "checkedOn": "2026-12-05",
       "result": "unchanged",
       "offers": 1,
-      "via": "https://gallefacehotel.com/promotions",
       "extractor": "rules@7",
-      "checkedOn": "2026-12-05"
+      "via": "https://gallefacehotel.com/promotions"
     },
     "https://gallefacehotel.com/promotion/sangria-sundown-at-firebeach": {
       "merchantId": "galle-face-hotel",
       "origin": "discovered",
+      "checkedOn": "2026-12-05",
       "result": "unchanged",
       "offers": 0,
-      "extractor": "rules@7",
-      "checkedOn": "2026-12-05"
+      "extractor": "rules@7"
     },
     "https://gallefacehotel.com/promotion/seaside-romance-dinner-experience-at-king-of-the-mambo": {
       "merchantId": "galle-face-hotel",
       "origin": "discovered",
+      "checkedOn": "2026-12-05",
       "result": "unchanged",
       "offers": 0,
-      "via": "https://gallefacehotel.com/promotions",
       "extractor": "rules@7",
-      "checkedOn": "2026-12-05"
+      "via": "https://gallefacehotel.com/promotions"
     },
     "https://gallefacehotel.com/promotions": {
       "merchantId": "galle-face-hotel",
       "origin": "discovered",
+      "checkedOn": "2026-12-05",
       "result": "unchanged",
       "offers": 0,
-      "extractor": "rules@7",
-      "checkedOn": "2026-12-05"
+      "extractor": "rules@7"
     },
     "https://glomark.lk/deal-page": {
       "merchantId": "glomark",
@@ -598,7 +597,7 @@
     "https://mecolombo.com/special-offers": {
       "merchantId": "me-colombo",
       "origin": "discovered",
-      "result": "unchanged",
+      "result": "no-offers",
       "offers": 0,
       "extractor": "rules@7",
       "checkedOn": "2026-12-05"
@@ -622,7 +621,7 @@
     "https://nilsonline.lk/collections/sale": {
       "merchantId": "nils-store",
       "origin": "discovered",
-      "result": "no-offers",
+      "result": "unchanged",
       "offers": 0,
       "extractor": "rules@7",
       "checkedOn": "2026-12-05"
@@ -671,7 +670,7 @@
     "https://spar2u.lk/collections/exclusive-deals": {
       "merchantId": "spar",
       "origin": "discovered",
-      "result": "no-offers",
+      "result": "unchanged",
       "offers": 0,
       "extractor": "rules@7",
       "checkedOn": "2026-12-05"
@@ -679,7 +678,7 @@
     "https://spar2u.lk/collections/offers-promotions": {
       "merchantId": "spar",
       "origin": "discovered",
-      "result": "no-offers",
+      "result": "unchanged",
       "offers": 0,
       "extractor": "rules@7",
       "checkedOn": "2026-12-05"
@@ -687,7 +686,7 @@
     "https://spar2u.lk/collections/weekly-freshline-promotion": {
       "merchantId": "spar",
       "origin": "discovered",
-      "result": "no-offers",
+      "result": "unchanged",
       "offers": 0,
       "extractor": "rules@7",
       "checkedOn": "2026-12-05"
@@ -695,7 +694,7 @@
     "https://springandsummer.lk/collections/sale": {
       "merchantId": "spring-summer",
       "origin": "discovered",
-      "result": "unchanged",
+      "result": "no-offers",
       "offers": 0,
       "extractor": "rules@7",
       "checkedOn": "2026-12-05"
@@ -711,7 +710,7 @@
     "https://thalappakatti.com/promo-codes": {
       "merchantId": "thalappakatti-restaurant",
       "origin": "discovered",
-      "result": "no-offers",
+      "result": "unchanged",
       "offers": 0,
       "extractor": "rules@7",
       "checkedOn": "2026-12-05"
@@ -719,7 +718,7 @@
     "https://thalappakatti.com/wallet": {
       "merchantId": "thalappakatti-restaurant",
       "origin": "discovered",
-      "result": "no-offers",
+      "result": "unchanged",
       "offers": 0,
       "extractor": "rules@7",
       "checkedOn": "2026-12-05"
@@ -727,35 +726,35 @@
     "https://thecommonscolombo.com/promotions": {
       "merchantId": "the-commons-coffee-house",
       "origin": "discovered",
+      "checkedOn": "2026-12-05",
       "result": "unchanged",
       "offers": 0,
-      "extractor": "rules@7",
-      "checkedOn": "2026-12-05"
+      "extractor": "rules@7"
     },
     "https://thecommonscolombo.com/promotions.php": {
       "merchantId": "the-commons-coffee-house",
       "origin": "discovered",
+      "checkedOn": "2026-12-05",
       "result": "error",
       "offers": 0,
-      "message": "https://thecommonscolombo.com/promotions.php answered 404",
-      "checkedOn": "2026-12-05"
+      "message": "https://thecommonscolombo.com/promotions.php answered 404"
     },
     "https://thethinnai.com/offers": {
       "merchantId": "the-thinnai",
       "origin": "discovered",
+      "checkedOn": "2026-12-05",
       "result": "unchanged",
       "offers": 0,
-      "extractor": "rules@7",
-      "checkedOn": "2026-12-05"
+      "extractor": "rules@7"
     },
     "https://thethinnai.com/offers/info@thethinnai.com": {
       "merchantId": "the-thinnai",
       "origin": "discovered",
+      "checkedOn": "2026-12-05",
       "result": "error",
       "offers": 0,
-      "via": "https://thethinnai.com/offers",
       "message": "https://thethinnai.com/offers/info@thethinnai.com answered 404",
-      "checkedOn": "2026-12-05"
+      "via": "https://thethinnai.com/offers"
     },
     "https://travelco.lk/offers": {
       "merchantId": "travelco-holidays",
@@ -971,134 +970,134 @@
     "https://www.boc.lk/offers": {
       "merchantId": "boc",
       "origin": "discovered",
-      "checkedOn": "2026-12-04",
       "result": "no-text",
       "offers": 0,
-      "message": "The page has almost no text without JavaScript, so offers can't be read from it."
+      "message": "The page has almost no text without JavaScript, so offers can't be read from it.",
+      "checkedOn": "2026-12-05"
     },
     "https://www.boc.lk/personal-banking/card-offers": {
       "merchantId": "boc",
       "origin": "discovered",
-      "checkedOn": "2026-12-04",
-      "result": "ok",
-      "offers": 55,
-      "extractor": "rules@7"
+      "result": "unchanged",
+      "offers": 54,
+      "extractor": "rules@7",
+      "checkedOn": "2026-12-05"
     },
     "https://www.boc.lk/personal-banking/card-offers/automobile": {
       "merchantId": "boc",
       "origin": "discovered",
-      "checkedOn": "2026-12-04",
-      "result": "no-offers",
+      "result": "unchanged",
       "offers": 0,
+      "via": "https://www.boc.lk/personal-banking/card-offers",
       "extractor": "rules@7",
-      "via": "https://www.boc.lk/personal-banking/card-offers"
+      "checkedOn": "2026-12-05"
     },
     "https://www.boc.lk/personal-banking/card-offers/dining": {
       "merchantId": "boc",
       "origin": "discovered",
-      "checkedOn": "2026-12-04",
-      "result": "no-offers",
+      "result": "unchanged",
       "offers": 0,
+      "via": "https://www.boc.lk/personal-banking/card-offers",
       "extractor": "rules@7",
-      "via": "https://www.boc.lk/personal-banking/card-offers"
+      "checkedOn": "2026-12-05"
     },
     "https://www.boc.lk/personal-banking/card-offers/health-beauty": {
       "merchantId": "boc",
       "origin": "discovered",
-      "checkedOn": "2026-12-04",
-      "result": "ok",
+      "result": "unchanged",
       "offers": 1,
+      "via": "https://www.boc.lk/personal-banking/card-offers",
       "extractor": "rules@7",
-      "via": "https://www.boc.lk/personal-banking/card-offers"
+      "checkedOn": "2026-12-05"
     },
     "https://www.boc.lk/personal-banking/card-offers/lifestyle": {
       "merchantId": "boc",
       "origin": "discovered",
-      "checkedOn": "2026-12-04",
-      "result": "no-offers",
+      "result": "unchanged",
       "offers": 0,
+      "via": "https://www.boc.lk/personal-banking/card-offers",
       "extractor": "rules@7",
-      "via": "https://www.boc.lk/personal-banking/card-offers"
+      "checkedOn": "2026-12-05"
     },
     "https://www.boc.lk/personal-banking/card-offers/mastercard-offers": {
       "merchantId": "boc",
       "origin": "discovered",
-      "checkedOn": "2026-12-04",
-      "result": "no-offers",
+      "result": "unchanged",
       "offers": 0,
+      "via": "https://www.boc.lk/personal-banking/card-offers",
       "extractor": "rules@7",
-      "via": "https://www.boc.lk/personal-banking/card-offers"
+      "checkedOn": "2026-12-05"
     },
     "https://www.boc.lk/personal-banking/card-offers/online": {
       "merchantId": "boc",
       "origin": "discovered",
-      "checkedOn": "2026-12-04",
-      "result": "no-offers",
+      "result": "unchanged",
       "offers": 0,
+      "via": "https://www.boc.lk/personal-banking/card-offers",
       "extractor": "rules@7",
-      "via": "https://www.boc.lk/personal-banking/card-offers"
+      "checkedOn": "2026-12-05"
     },
     "https://www.boc.lk/personal-banking/card-offers/supermarkets": {
       "merchantId": "boc",
       "origin": "discovered",
-      "checkedOn": "2026-12-04",
-      "result": "no-offers",
+      "result": "unchanged",
       "offers": 0,
+      "via": "https://www.boc.lk/personal-banking/card-offers",
       "extractor": "rules@7",
-      "via": "https://www.boc.lk/personal-banking/card-offers"
+      "checkedOn": "2026-12-05"
     },
     "https://www.boc.lk/personal-banking/card-offers/travel-and-leisure": {
       "merchantId": "boc",
       "origin": "discovered",
-      "checkedOn": "2026-12-04",
-      "result": "no-offers",
+      "result": "unchanged",
       "offers": 0,
+      "via": "https://www.boc.lk/personal-banking/card-offers",
       "extractor": "rules@7",
-      "via": "https://www.boc.lk/personal-banking/card-offers"
+      "checkedOn": "2026-12-05"
     },
     "https://www.boc.lk/personal-banking/card-offers/visa-offers": {
       "merchantId": "boc",
       "origin": "discovered",
-      "checkedOn": "2026-12-04",
-      "result": "no-offers",
+      "result": "unchanged",
       "offers": 0,
+      "via": "https://www.boc.lk/personal-banking/card-offers",
       "extractor": "rules@7",
-      "via": "https://www.boc.lk/personal-banking/card-offers"
+      "checkedOn": "2026-12-05"
     },
     "https://www.boc.lk/personal-banking/card-offers/zero-plans": {
       "merchantId": "boc",
       "origin": "discovered",
-      "checkedOn": "2026-12-04",
-      "result": "ok",
+      "result": "unchanged",
       "offers": 1,
+      "via": "https://www.boc.lk/personal-banking/card-offers",
       "extractor": "rules@7",
-      "via": "https://www.boc.lk/personal-banking/card-offers"
+      "checkedOn": "2026-12-05"
     },
     "https://www.boc.lk/personal-banking/promotions": {
       "merchantId": "boc",
       "origin": "discovered",
-      "checkedOn": "2026-12-04",
-      "result": "ok",
-      "offers": 4,
-      "extractor": "rules@7"
+      "result": "unchanged",
+      "offers": 0,
+      "extractor": "rules@7",
+      "checkedOn": "2026-12-05"
     },
     "https://www.boc.lk/personal-banking/promotions/special": {
       "merchantId": "boc",
       "origin": "discovered",
-      "checkedOn": "2026-12-04",
-      "result": "no-offers",
+      "result": "unchanged",
       "offers": 0,
+      "via": "https://www.boc.lk/personal-banking/promotions",
       "extractor": "rules@7",
-      "via": "https://www.boc.lk/personal-banking/promotions"
+      "checkedOn": "2026-12-05"
     },
     "https://www.boc.lk/personal-banking/promotions/special/nanajaya": {
       "merchantId": "boc",
       "origin": "discovered",
-      "checkedOn": "2026-12-04",
-      "result": "no-offers",
+      "result": "unchanged",
       "offers": 0,
+      "via": "https://www.boc.lk/personal-banking/promotions",
       "extractor": "rules@7",
-      "via": "https://www.boc.lk/personal-banking/promotions"
+      "checkedOn": "2026-12-05"
     },
     "https://www.cargillsbank.com/christmas-offers-2026": {
       "merchantId": "cargills-bank",
@@ -1492,10 +1491,10 @@
     "https://www.goldisands.com/special_offers.html": {
       "merchantId": "goldi-sands-hotel",
       "origin": "discovered",
+      "checkedOn": "2026-12-05",
       "result": "unchanged",
       "offers": 0,
-      "extractor": "rules@7",
-      "checkedOn": "2026-12-05"
+      "extractor": "rules@7"
     },
     "https://www.grandeeza.com/offers": {
       "merchantId": "grandeeza",
@@ -1716,10 +1715,10 @@
     "https://www.harpospizzas.com/deal.html": {
       "merchantId": "harpos-pizza",
       "origin": "discovered",
+      "checkedOn": "2026-12-05",
       "result": "unchanged",
       "offers": 0,
-      "extractor": "rules@7",
-      "checkedOn": "2026-12-05"
+      "extractor": "rules@7"
     },
     "https://www.hayleystravels.com/deal/0-12-month-installment-facility-ntb": {
       "merchantId": "hayleys-travels",
@@ -2088,10 +2087,10 @@
     "https://www.kapruka.com/online/promotions/price/bath_and_skincare": {
       "merchantId": "kapruka",
       "origin": "discovered",
-      "result": "blocked",
+      "result": "unchanged",
       "offers": 0,
       "via": "https://www.kapruka.com/online/promotions",
-      "message": "www.kapruka.com answered 429. Stopping: do not try to bypass access controls.",
+      "extractor": "rules@7",
       "checkedOn": "2026-12-05"
     },
     "https://www.kapruka.com/online/promotions/price/bedding_and_nursery": {
@@ -2295,7 +2294,7 @@
     "https://www.kfc.lk/menu/promotions": {
       "merchantId": "kfc",
       "origin": "discovered",
-      "result": "no-offers",
+      "result": "unchanged",
       "offers": 0,
       "finalUrl": "https://www.kfc.lk/menu/promotions/promtn--others",
       "extractor": "rules@7",
@@ -2610,118 +2609,118 @@
     "https://www.nationstrust.com/promotions": {
       "merchantId": "ntb",
       "origin": "discovered",
-      "checkedOn": "2026-12-04",
       "result": "no-offers",
       "offers": 0,
-      "extractor": "rules@7"
+      "extractor": "rules@7",
+      "checkedOn": "2026-12-05"
     },
     "https://www.nationstrust.com/promotions/10-off-with-mastercard-credit-cards-13": {
       "merchantId": "ntb",
       "origin": "discovered",
-      "checkedOn": "2026-12-04",
       "result": "no-offers",
       "offers": 0,
+      "via": "https://www.nationstrust.com/promotions",
       "extractor": "rules@7",
-      "via": "https://www.nationstrust.com/promotions"
+      "checkedOn": "2026-12-05"
     },
     "https://www.nationstrust.com/promotions/15-off-for-credit-cards-and-10-for-debit-cards": {
       "merchantId": "ntb",
       "origin": "discovered",
-      "checkedOn": "2026-12-04",
       "result": "no-offers",
       "offers": 0,
+      "via": "https://www.nationstrust.com/promotions",
       "extractor": "rules@7",
-      "via": "https://www.nationstrust.com/promotions"
+      "checkedOn": "2026-12-05"
     },
     "https://www.nationstrust.com/promotions/15-off-with-mastercard-credit-cards-13": {
       "merchantId": "ntb",
       "origin": "discovered",
-      "checkedOn": "2026-12-04",
       "result": "no-offers",
       "offers": 0,
+      "via": "https://www.nationstrust.com/promotions",
       "extractor": "rules@7",
-      "via": "https://www.nationstrust.com/promotions"
+      "checkedOn": "2026-12-05"
     },
     "https://www.nationstrust.com/promotions/15-off-with-mastercard-credit-cards-14": {
       "merchantId": "ntb",
       "origin": "discovered",
-      "checkedOn": "2026-12-04",
       "result": "no-offers",
       "offers": 0,
+      "via": "https://www.nationstrust.com/promotions",
       "extractor": "rules@7",
-      "via": "https://www.nationstrust.com/promotions"
+      "checkedOn": "2026-12-05"
     },
     "https://www.nationstrust.com/promotions/15-off-with-mastercard-credit-cards-3-1": {
       "merchantId": "ntb",
       "origin": "discovered",
-      "checkedOn": "2026-12-04",
       "result": "no-offers",
       "offers": 0,
+      "via": "https://www.nationstrust.com/promotions",
       "extractor": "rules@7",
-      "via": "https://www.nationstrust.com/promotions"
+      "checkedOn": "2026-12-05"
     },
     "https://www.nationstrust.com/promotions/15-off-with-mastercard-credit-debit-cards": {
       "merchantId": "ntb",
       "origin": "discovered",
-      "checkedOn": "2026-12-04",
       "result": "no-offers",
       "offers": 0,
+      "via": "https://www.nationstrust.com/promotions",
       "extractor": "rules@7",
-      "via": "https://www.nationstrust.com/promotions"
+      "checkedOn": "2026-12-05"
     },
     "https://www.nationstrust.com/promotions/15-off-with-mastercard-credit-debit-cards-1": {
       "merchantId": "ntb",
       "origin": "discovered",
-      "checkedOn": "2026-12-04",
       "result": "no-offers",
       "offers": 0,
+      "via": "https://www.nationstrust.com/promotions",
       "extractor": "rules@7",
-      "via": "https://www.nationstrust.com/promotions"
+      "checkedOn": "2026-12-05"
     },
     "https://www.nationstrust.com/promotions/20-off-with-mastercard-credit-cards-23-1": {
       "merchantId": "ntb",
       "origin": "discovered",
-      "checkedOn": "2026-12-04",
       "result": "no-offers",
       "offers": 0,
+      "via": "https://www.nationstrust.com/promotions",
       "extractor": "rules@7",
-      "via": "https://www.nationstrust.com/promotions"
+      "checkedOn": "2026-12-05"
     },
     "https://www.nationstrust.com/promotions/20-off-with-mastercard-credit-cards-24-1": {
       "merchantId": "ntb",
       "origin": "discovered",
-      "checkedOn": "2026-12-04",
       "result": "no-offers",
       "offers": 0,
+      "via": "https://www.nationstrust.com/promotions",
       "extractor": "rules@7",
-      "via": "https://www.nationstrust.com/promotions"
+      "checkedOn": "2026-12-05"
     },
     "https://www.nationstrust.com/promotions/20-off-with-mastercard-credit-cards-25-1": {
       "merchantId": "ntb",
       "origin": "discovered",
-      "checkedOn": "2026-12-04",
       "result": "no-offers",
       "offers": 0,
+      "via": "https://www.nationstrust.com/promotions",
       "extractor": "rules@7",
-      "via": "https://www.nationstrust.com/promotions"
+      "checkedOn": "2026-12-05"
     },
     "https://www.nationstrust.com/promotions/20-off-with-mastercard-credit-cards-26-1": {
       "merchantId": "ntb",
       "origin": "discovered",
-      "checkedOn": "2026-12-04",
       "result": "no-offers",
       "offers": 0,
+      "via": "https://www.nationstrust.com/promotions",
       "extractor": "rules@7",
-      "via": "https://www.nationstrust.com/promotions"
+      "checkedOn": "2026-12-05"
     },
     "https://www.nationstrust.com/promotions/20-off-with-mastercard-credit-cards-27-1": {
       "merchantId": "ntb",
       "origin": "discovered",
-      "checkedOn": "2026-12-04",
       "result": "no-offers",
       "offers": 0,
+      "via": "https://www.nationstrust.com/promotions",
       "extractor": "rules@7",
-      "via": "https://www.nationstrust.com/promotions"
+      "checkedOn": "2026-12-05"
     },
     "https://www.nationstrust.com/promotions/20-off-with-mastercard-credit-cards-52": {
       "merchantId": "ntb",
@@ -2735,92 +2734,101 @@
     "https://www.nationstrust.com/promotions/20-off-with-mastercard-credit-debit-cards-2": {
       "merchantId": "ntb",
       "origin": "discovered",
-      "checkedOn": "2026-12-04",
       "result": "no-offers",
       "offers": 0,
+      "via": "https://www.nationstrust.com/promotions",
       "extractor": "rules@7",
-      "via": "https://www.nationstrust.com/promotions"
+      "checkedOn": "2026-12-05"
     },
     "https://www.nationstrust.com/promotions/25-off-with-mastercard-credit-cards-2-1": {
       "merchantId": "ntb",
       "origin": "discovered",
-      "checkedOn": "2026-12-04",
       "result": "no-offers",
       "offers": 0,
+      "via": "https://www.nationstrust.com/promotions",
       "extractor": "rules@7",
-      "via": "https://www.nationstrust.com/promotions"
+      "checkedOn": "2026-12-05"
     },
     "https://www.nationstrust.com/promotions/25-off-with-mastercard-credit-debit-cards-4-1": {
       "merchantId": "ntb",
       "origin": "discovered",
-      "checkedOn": "2026-12-04",
       "result": "no-offers",
       "offers": 0,
+      "via": "https://www.nationstrust.com/promotions",
       "extractor": "rules@7",
-      "via": "https://www.nationstrust.com/promotions"
+      "checkedOn": "2026-12-05"
     },
     "https://www.nationstrust.com/promotions/30-off-with-mastercard-credit-cards-10-1": {
       "merchantId": "ntb",
       "origin": "discovered",
-      "checkedOn": "2026-12-04",
       "result": "no-offers",
       "offers": 0,
+      "via": "https://www.nationstrust.com/promotions",
       "extractor": "rules@7",
-      "via": "https://www.nationstrust.com/promotions"
+      "checkedOn": "2026-12-05"
     },
     "https://www.nationstrust.com/promotions/30-off-with-mastercard-credit-debit-cards-3-1": {
       "merchantId": "ntb",
       "origin": "discovered",
-      "checkedOn": "2026-12-04",
       "result": "no-offers",
       "offers": 0,
+      "via": "https://www.nationstrust.com/promotions",
       "extractor": "rules@7",
-      "via": "https://www.nationstrust.com/promotions"
+      "checkedOn": "2026-12-05"
     },
     "https://www.nationstrust.com/promotions/40-off-with-mastercard-credit-debit-cards-1-1": {
       "merchantId": "ntb",
       "origin": "discovered",
-      "checkedOn": "2026-12-04",
       "result": "no-offers",
       "offers": 0,
+      "via": "https://www.nationstrust.com/promotions",
       "extractor": "rules@7",
-      "via": "https://www.nationstrust.com/promotions"
+      "checkedOn": "2026-12-05"
     },
     "https://www.nationstrust.com/promotions/enjoy-installment-plans-at-a-range-of-merchant-partners-9": {
       "merchantId": "ntb",
       "origin": "discovered",
-      "checkedOn": "2026-12-04",
       "result": "ok",
       "offers": 1,
+      "via": "https://www.nationstrust.com/promotions",
       "extractor": "rules@7",
-      "via": "https://www.nationstrust.com/promotions"
+      "checkedOn": "2026-12-05"
     },
     "https://www.nationstrust.com/promotions/enjoy-up-to-50-off-with-mastercard-credit-cards": {
       "merchantId": "ntb",
       "origin": "discovered",
-      "checkedOn": "2026-12-04",
       "result": "no-offers",
       "offers": 0,
+      "via": "https://www.nationstrust.com/promotions",
       "extractor": "rules@7",
-      "via": "https://www.nationstrust.com/promotions"
+      "checkedOn": "2026-12-05"
     },
     "https://www.nationstrust.com/promotions/special-rates": {
       "merchantId": "ntb",
       "origin": "discovered",
-      "checkedOn": "2026-12-04",
       "result": "ok",
       "offers": 1,
+      "via": "https://www.nationstrust.com/promotions",
       "extractor": "rules@7",
-      "via": "https://www.nationstrust.com/promotions"
+      "checkedOn": "2026-12-05"
+    },
+    "https://www.nationstrust.com/promotions/special-rates-2": {
+      "merchantId": "ntb",
+      "origin": "discovered",
+      "result": "ok",
+      "offers": 1,
+      "via": "https://www.nationstrust.com/promotions",
+      "extractor": "rules@7",
+      "checkedOn": "2026-12-05"
     },
     "https://www.nationstrust.com/promotions/special-rates-with-mastercard-credit-cards-1-1-1": {
       "merchantId": "ntb",
       "origin": "discovered",
-      "checkedOn": "2026-12-04",
       "result": "ok",
       "offers": 1,
+      "via": "https://www.nationstrust.com/promotions",
       "extractor": "rules@7",
-      "via": "https://www.nationstrust.com/promotions"
+      "checkedOn": "2026-12-05"
     },
     "https://www.nationstrust.com/promotions/special-tour-offer": {
       "merchantId": "ntb",
@@ -2834,20 +2842,20 @@
     "https://www.nationstrust.com/promotions/up-to-15-off-with-mastercard-credit-cards-2": {
       "merchantId": "ntb",
       "origin": "discovered",
-      "checkedOn": "2026-12-04",
       "result": "no-offers",
       "offers": 0,
+      "via": "https://www.nationstrust.com/promotions",
       "extractor": "rules@7",
-      "via": "https://www.nationstrust.com/promotions"
+      "checkedOn": "2026-12-05"
     },
     "https://www.nationstrust.com/promotions/up-to-35-off-with-mastercard-credit-cards-1": {
       "merchantId": "ntb",
       "origin": "discovered",
-      "checkedOn": "2026-12-04",
       "result": "no-offers",
       "offers": 0,
+      "via": "https://www.nationstrust.com/promotions",
       "extractor": "rules@7",
-      "via": "https://www.nationstrust.com/promotions"
+      "checkedOn": "2026-12-05"
     },
     "https://www.ndbbank.com/cards/card-offers": {
       "merchantId": "ndb",
@@ -4667,8 +4675,8 @@
     "https://www.seylan.lk/promotions/cards": {
       "merchantId": "seylan",
       "origin": "discovered",
-      "result": "unchanged",
-      "offers": 4,
+      "result": "ok",
+      "offers": 6,
       "extractor": "rules@7",
       "checkedOn": "2026-12-05"
     },
@@ -4855,8 +4863,8 @@
     "https://www.seylan.lk/promotions/cards/style": {
       "merchantId": "seylan",
       "origin": "discovered",
-      "result": "unchanged",
-      "offers": 0,
+      "result": "ok",
+      "offers": 1,
       "via": "https://www.seylan.lk/promotions/cards",
       "extractor": "rules@7",
       "checkedOn": "2026-12-05"
@@ -4909,7 +4917,7 @@
     "https://www.singersl.com/hot-deals": {
       "merchantId": "singer",
       "origin": "discovered",
-      "result": "no-offers",
+      "result": "unchanged",
       "offers": 0,
       "finalUrl": "https://www.singersl.com/products?availability=-%401&brands=-&category=-&lastChange=availability&offers=-%402091&page=1&search=&order_by=popular",
       "extractor": "rules@7",
@@ -4943,10 +4951,10 @@
     "https://www.sltmobitel.lk/personal/mobitel-rewards": {
       "merchantId": "slt-mobitel",
       "origin": "discovered",
+      "checkedOn": "2026-12-05",
       "result": "unchanged",
       "offers": 0,
-      "extractor": "rules@7",
-      "checkedOn": "2026-12-05"
+      "extractor": "rules@7"
     },
     "https://www.sriyanidresspoint.lk/offline-offers": {
       "merchantId": "sriyani-dress-point",
@@ -5024,99 +5032,99 @@
     "https://www.unionb.com/credit-cards-offers": {
       "merchantId": "union-bank",
       "origin": "discovered",
+      "checkedOn": "2026-12-05",
       "result": "unchanged",
       "offers": 2,
-      "extractor": "rules@7",
-      "checkedOn": "2026-12-05"
+      "extractor": "rules@7"
     },
     "https://www.unionb.com/debit-card-offers": {
       "merchantId": "union-bank",
       "origin": "discovered",
+      "checkedOn": "2026-12-05",
       "result": "unchanged",
       "offers": 0,
-      "extractor": "rules@7",
-      "checkedOn": "2026-12-05"
+      "extractor": "rules@7"
     },
     "https://www.unionb.com/offer-category/e-commerce": {
       "merchantId": "union-bank",
       "origin": "discovered",
+      "checkedOn": "2026-12-05",
       "result": "unchanged",
       "offers": 0,
-      "via": "https://www.unionb.com/credit-cards-offers",
       "extractor": "rules@7",
-      "checkedOn": "2026-12-05"
+      "via": "https://www.unionb.com/credit-cards-offers"
     },
     "https://www.unionb.com/offer-category/health-wellness": {
       "merchantId": "union-bank",
       "origin": "discovered",
+      "checkedOn": "2026-12-05",
       "result": "unchanged",
       "offers": 0,
-      "via": "https://www.unionb.com/credit-cards-offers",
       "extractor": "rules@7",
-      "checkedOn": "2026-12-05"
+      "via": "https://www.unionb.com/credit-cards-offers"
     },
     "https://www.unionb.com/offer-category/household-electronics": {
       "merchantId": "union-bank",
       "origin": "discovered",
+      "checkedOn": "2026-12-05",
       "result": "unchanged",
       "offers": 1,
-      "via": "https://www.unionb.com/credit-cards-offers",
       "extractor": "rules@7",
-      "checkedOn": "2026-12-05"
+      "via": "https://www.unionb.com/credit-cards-offers"
     },
     "https://www.unionb.com/offer-category/instalment-plans": {
       "merchantId": "union-bank",
       "origin": "discovered",
+      "checkedOn": "2026-12-05",
       "result": "unchanged",
       "offers": 1,
-      "via": "https://www.unionb.com/credit-cards-offers",
       "extractor": "rules@7",
-      "checkedOn": "2026-12-05"
+      "via": "https://www.unionb.com/credit-cards-offers"
     },
     "https://www.unionb.com/offer-category/jewellery-watches": {
       "merchantId": "union-bank",
       "origin": "discovered",
+      "checkedOn": "2026-12-05",
       "result": "unchanged",
       "offers": 0,
-      "via": "https://www.unionb.com/credit-cards-offers",
       "extractor": "rules@7",
-      "checkedOn": "2026-12-05"
+      "via": "https://www.unionb.com/credit-cards-offers"
     },
     "https://www.unionb.com/offer-category/solar-offers": {
       "merchantId": "union-bank",
       "origin": "discovered",
+      "checkedOn": "2026-12-05",
       "result": "unchanged",
       "offers": 0,
-      "via": "https://www.unionb.com/credit-cards-offers",
       "extractor": "rules@7",
-      "checkedOn": "2026-12-05"
+      "via": "https://www.unionb.com/credit-cards-offers"
     },
     "https://www.unionb.com/offer-category/ub-supper-offer": {
       "merchantId": "union-bank",
       "origin": "discovered",
+      "checkedOn": "2026-12-05",
       "result": "unchanged",
       "offers": 0,
-      "via": "https://www.unionb.com/credit-cards-offers",
       "extractor": "rules@7",
-      "checkedOn": "2026-12-05"
+      "via": "https://www.unionb.com/credit-cards-offers"
     },
     "https://www.unionb.com/offer-category/union-bank-elite-circle-offers": {
       "merchantId": "union-bank",
       "origin": "discovered",
+      "checkedOn": "2026-12-05",
       "result": "unchanged",
       "offers": 0,
-      "via": "https://www.unionb.com/credit-cards-offers",
       "extractor": "rules@7",
-      "checkedOn": "2026-12-05"
+      "via": "https://www.unionb.com/credit-cards-offers"
     },
     "https://www.unionb.com/offer-category/visa-offers": {
       "merchantId": "union-bank",
       "origin": "discovered",
+      "checkedOn": "2026-12-05",
       "result": "unchanged",
       "offers": 0,
-      "via": "https://www.unionb.com/credit-cards-offers",
       "extractor": "rules@7",
-      "checkedOn": "2026-12-05"
+      "via": "https://www.unionb.com/credit-cards-offers"
     },
     "https://www.unionb.com/offer/0-autocare-accessories": {
       "merchantId": "union-bank",
@@ -5157,20 +5165,20 @@
     "https://www.unionb.com/offer/be-dapper-2": {
       "merchantId": "union-bank",
       "origin": "discovered",
+      "checkedOn": "2026-12-05",
       "result": "unchanged",
       "offers": 0,
-      "via": "https://www.unionb.com/credit-cards-offers",
       "extractor": "rules@7",
-      "checkedOn": "2026-12-05"
+      "via": "https://www.unionb.com/credit-cards-offers"
     },
     "https://www.unionb.com/offer/be-desi": {
       "merchantId": "union-bank",
       "origin": "discovered",
+      "checkedOn": "2026-12-05",
       "result": "unchanged",
       "offers": 0,
-      "via": "https://www.unionb.com/credit-cards-offers",
       "extractor": "rules@7",
-      "checkedOn": "2026-12-05"
+      "via": "https://www.unionb.com/credit-cards-offers"
     },
     "https://www.unionb.com/offer/cargills-mondays": {
       "merchantId": "union-bank",
@@ -5184,29 +5192,29 @@
     "https://www.unionb.com/offer/d-blaq": {
       "merchantId": "union-bank",
       "origin": "discovered",
+      "checkedOn": "2026-12-05",
       "result": "unchanged",
       "offers": 0,
-      "via": "https://www.unionb.com/credit-cards-offers",
       "extractor": "rules@7",
-      "checkedOn": "2026-12-05"
+      "via": "https://www.unionb.com/credit-cards-offers"
     },
     "https://www.unionb.com/offer/giggles-lk": {
       "merchantId": "union-bank",
       "origin": "discovered",
+      "checkedOn": "2026-12-05",
       "result": "unchanged",
       "offers": 0,
-      "via": "https://www.unionb.com/credit-cards-offers",
       "extractor": "rules@7",
-      "checkedOn": "2026-12-05"
+      "via": "https://www.unionb.com/credit-cards-offers"
     },
     "https://www.unionb.com/offer/jia-moda": {
       "merchantId": "union-bank",
       "origin": "discovered",
+      "checkedOn": "2026-12-05",
       "result": "unchanged",
       "offers": 0,
-      "via": "https://www.unionb.com/credit-cards-offers",
       "extractor": "rules@7",
-      "checkedOn": "2026-12-05"
+      "via": "https://www.unionb.com/credit-cards-offers"
     },
     "https://www.unionb.com/offer/keells-fridays": {
       "merchantId": "union-bank",
@@ -5220,29 +5228,29 @@
     "https://www.unionb.com/offer/r-v-fashion": {
       "merchantId": "union-bank",
       "origin": "discovered",
+      "checkedOn": "2026-12-05",
       "result": "unchanged",
       "offers": 0,
-      "via": "https://www.unionb.com/credit-cards-offers",
       "extractor": "rules@7",
-      "checkedOn": "2026-12-05"
+      "via": "https://www.unionb.com/credit-cards-offers"
     },
     "https://www.unionb.com/offer/raja-rani-by-be-desi": {
       "merchantId": "union-bank",
       "origin": "discovered",
+      "checkedOn": "2026-12-05",
       "result": "unchanged",
       "offers": 0,
-      "via": "https://www.unionb.com/credit-cards-offers",
       "extractor": "rules@7",
-      "checkedOn": "2026-12-05"
+      "via": "https://www.unionb.com/credit-cards-offers"
     },
     "https://www.unionb.com/offer/sultan-by-be-desi": {
       "merchantId": "union-bank",
       "origin": "discovered",
+      "checkedOn": "2026-12-05",
       "result": "unchanged",
       "offers": 0,
-      "via": "https://www.unionb.com/credit-cards-offers",
       "extractor": "rules@7",
-      "checkedOn": "2026-12-05"
+      "via": "https://www.unionb.com/credit-cards-offers"
     },
     "https://www.unionb.com/offer/taj-samudra-colombo-ports-of-call": {
       "merchantId": "union-bank",
@@ -5274,83 +5282,83 @@
     "https://www.unionb.com/offer/taj-samudra-navaratna": {
       "merchantId": "union-bank",
       "origin": "discovered",
+      "checkedOn": "2026-12-05",
       "result": "unchanged",
       "offers": 0,
-      "via": "https://www.unionb.com/credit-cards-offers",
       "extractor": "rules@7",
-      "checkedOn": "2026-12-05"
+      "via": "https://www.unionb.com/credit-cards-offers"
     },
     "https://www.unionb.com/offer/urban-kids-studio": {
       "merchantId": "union-bank",
       "origin": "discovered",
+      "checkedOn": "2026-12-05",
       "result": "unchanged",
       "offers": 0,
-      "via": "https://www.unionb.com/credit-cards-offers",
       "extractor": "rules@7",
-      "checkedOn": "2026-12-05"
+      "via": "https://www.unionb.com/credit-cards-offers"
     },
     "https://www.unionb.com/personal-banking/credit-cards-offers": {
       "merchantId": "union-bank",
       "origin": "discovered",
+      "checkedOn": "2026-12-05",
       "result": "unchanged",
       "offers": 2,
-      "finalUrl": "https://www.unionb.com/credit-cards-offers/",
       "extractor": "rules@7",
-      "checkedOn": "2026-12-05"
+      "finalUrl": "https://www.unionb.com/credit-cards-offers/"
     },
     "https://www.unionb.com/personal-banking/credit-cards/credit-cards-offers-dining": {
       "merchantId": "union-bank",
       "origin": "discovered",
+      "checkedOn": "2026-12-05",
       "result": "error",
       "offers": 0,
-      "via": "https://www.unionb.com/debit-card-offers",
       "message": "https://www.unionb.com/personal-banking/credit-cards/credit-cards-offers-dining answered 404",
-      "checkedOn": "2026-12-05"
+      "via": "https://www.unionb.com/debit-card-offers"
     },
     "https://www.unionb.com/personal-banking/union-bank-debit-card/debit-card-offers": {
       "merchantId": "union-bank",
       "origin": "discovered",
+      "checkedOn": "2026-12-05",
       "result": "error",
       "offers": 0,
-      "via": "https://www.unionb.com/debit-card-offers",
       "message": "https://www.unionb.com/personal-banking/union-bank-debit-card/debit-card-offers answered 404",
-      "checkedOn": "2026-12-05"
+      "via": "https://www.unionb.com/debit-card-offers"
     },
     "https://www.unionb.com/si/credit-cards-offers-sinhala": {
       "merchantId": "union-bank",
       "origin": "discovered",
+      "checkedOn": "2026-12-05",
       "result": "unchanged",
       "offers": 0,
-      "via": "https://www.unionb.com/credit-cards-offers",
       "extractor": "rules@7",
-      "checkedOn": "2026-12-05"
+      "via": "https://www.unionb.com/credit-cards-offers"
     },
     "https://www.unionb.com/si/visa-debit-card-offers-sinhala": {
       "merchantId": "union-bank",
       "origin": "discovered",
+      "checkedOn": "2026-12-05",
       "result": "unchanged",
       "offers": 0,
-      "via": "https://www.unionb.com/debit-card-offers",
       "extractor": "rules@7",
-      "checkedOn": "2026-12-05"
+      "via": "https://www.unionb.com/debit-card-offers"
     },
     "https://www.unionb.com/ta/credit-cards-offers-tamil": {
       "merchantId": "union-bank",
       "origin": "discovered",
+      "checkedOn": "2026-12-05",
       "result": "unchanged",
       "offers": 0,
-      "via": "https://www.unionb.com/credit-cards-offers",
       "extractor": "rules@7",
-      "checkedOn": "2026-12-05"
+      "via": "https://www.unionb.com/credit-cards-offers"
     },
     "https://www.unionb.com/ta/visa-debit-card-offers-tamil": {
       "merchantId": "union-bank",
       "origin": "discovered",
+      "checkedOn": "2026-12-05",
       "result": "unchanged",
       "offers": 0,
-      "via": "https://www.unionb.com/debit-card-offers",
       "extractor": "rules@7",
-      "checkedOn": "2026-12-05"
+      "via": "https://www.unionb.com/debit-card-offers"
     },
     "https://www.unitedmotors.lk/parts-services/after-sales-services": {
       "merchantId": "united-motors-lanka-plc",
