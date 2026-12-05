@@ -3,7 +3,7 @@
     "https://amante.lk/collections/bras-1": {
       "merchantId": "amante",
       "origin": "discovered",
-      "result": "unchanged",
+      "result": "no-offers",
       "offers": 0,
       "extractor": "rules@7",
       "checkedOn": "2026-12-05"
@@ -168,17 +168,19 @@
     "https://citrusleisure.com/hikkaduwa": {
       "merchantId": "citrus-hotels",
       "origin": "discovered",
-      "result": "error",
+      "result": "unchanged",
       "offers": 0,
-      "message": "https://citrusleisure.com/hikkaduwa answered 508",
+      "finalUrl": "https://hikkaduwa.citrusleisure.com/",
+      "extractor": "rules@7",
       "checkedOn": "2026-12-05"
     },
     "https://citrusleisure.com/steuart": {
       "merchantId": "citrus-hotels",
       "origin": "discovered",
-      "result": "error",
+      "result": "unchanged",
       "offers": 0,
-      "message": "https://citrusleisure.com/steuart answered 508",
+      "finalUrl": "https://steuart.citrusleisure.com/",
+      "extractor": "rules@7",
       "checkedOn": "2026-12-05"
     },
     "https://citrusleisure.com/waskaduwa": {
@@ -201,7 +203,7 @@
     "https://coolplanet.lk/collections/pongal-offer": {
       "merchantId": "cool-planet",
       "origin": "discovered",
-      "result": "no-offers",
+      "result": "unchanged",
       "offers": 0,
       "extractor": "rules@7",
       "checkedOn": "2026-12-05"
@@ -258,7 +260,7 @@
     "https://elegantsmockers.com/collections/childrens-day-offers": {
       "merchantId": "elegant-smockers",
       "origin": "discovered",
-      "result": "unchanged",
+      "result": "no-offers",
       "offers": 0,
       "extractor": "rules@7",
       "checkedOn": "2026-12-05"
@@ -266,7 +268,7 @@
     "https://elegantsmockers.com/collections/discount-valid-products": {
       "merchantId": "elegant-smockers",
       "origin": "discovered",
-      "result": "unchanged",
+      "result": "no-offers",
       "offers": 0,
       "extractor": "rules@7",
       "checkedOn": "2026-12-05"
@@ -325,7 +327,7 @@
     "https://fashionbug.lk/collections/sale": {
       "merchantId": "fashion-bug",
       "origin": "discovered",
-      "result": "unchanged",
+      "result": "no-offers",
       "offers": 0,
       "extractor": "rules@7",
       "checkedOn": "2026-12-05"
@@ -341,7 +343,7 @@
     "https://fashionbug.lk/pages/corporate-sale-1": {
       "merchantId": "fashion-bug",
       "origin": "discovered",
-      "result": "unchanged",
+      "result": "no-offers",
       "offers": 0,
       "extractor": "rules@7",
       "checkedOn": "2026-12-05"
@@ -357,9 +359,10 @@
     "https://fullrburgers.lk/fullrs-menu/fullr-may-promos-revamped-rrice-1920x1080": {
       "merchantId": "fullr-burgers",
       "origin": "discovered",
-      "result": "error",
+      "result": "no-text",
       "offers": 0,
-      "message": "https://fullrburgers.lk/fullrs-menu/fullr-may-promos-revamped-rrice-1920x1080 answered 406",
+      "finalUrl": "https://fullrburgers.lk/wp-content/uploads/2025/05/Fullr-May-Promos-Revamped-RRice-1920x1080-1.jpg",
+      "message": "not a web page (image/jpeg)",
       "checkedOn": "2026-12-05"
     },
     "https://fullrburgers.lk/fullrs-menu/promo-fb-website-july-aw-1": {
@@ -467,8 +470,17 @@
     "https://hameedia.com/collections/adidas-clearance-sale": {
       "merchantId": "hameedia",
       "origin": "discovered",
-      "result": "unchanged",
+      "result": "no-offers",
       "offers": 0,
+      "extractor": "rules@7",
+      "checkedOn": "2026-12-05"
+    },
+    "https://hameedia.com/collections/bank-card-offers": {
+      "merchantId": "hameedia",
+      "origin": "discovered",
+      "result": "no-offers",
+      "offers": 0,
+      "via": "https://hameedia.com/pages/offers",
       "extractor": "rules@7",
       "checkedOn": "2026-12-05"
     },
@@ -484,7 +496,7 @@
     "https://hameedia.com/pages/offers": {
       "merchantId": "hameedia",
       "origin": "discovered",
-      "result": "unchanged",
+      "result": "no-offers",
       "offers": 0,
       "extractor": "rules@7",
       "checkedOn": "2026-12-05"
@@ -586,7 +598,7 @@
     "https://mecolombo.com/special-offers": {
       "merchantId": "me-colombo",
       "origin": "discovered",
-      "result": "no-offers",
+      "result": "unchanged",
       "offers": 0,
       "extractor": "rules@7",
       "checkedOn": "2026-12-05"
@@ -610,7 +622,7 @@
     "https://nilsonline.lk/collections/sale": {
       "merchantId": "nils-store",
       "origin": "discovered",
-      "result": "unchanged",
+      "result": "no-offers",
       "offers": 0,
       "extractor": "rules@7",
       "checkedOn": "2026-12-05"
@@ -659,7 +671,7 @@
     "https://spar2u.lk/collections/exclusive-deals": {
       "merchantId": "spar",
       "origin": "discovered",
-      "result": "unchanged",
+      "result": "no-offers",
       "offers": 0,
       "extractor": "rules@7",
       "checkedOn": "2026-12-05"
@@ -667,7 +679,7 @@
     "https://spar2u.lk/collections/offers-promotions": {
       "merchantId": "spar",
       "origin": "discovered",
-      "result": "unchanged",
+      "result": "no-offers",
       "offers": 0,
       "extractor": "rules@7",
       "checkedOn": "2026-12-05"
@@ -675,7 +687,7 @@
     "https://spar2u.lk/collections/weekly-freshline-promotion": {
       "merchantId": "spar",
       "origin": "discovered",
-      "result": "unchanged",
+      "result": "no-offers",
       "offers": 0,
       "extractor": "rules@7",
       "checkedOn": "2026-12-05"
@@ -699,7 +711,7 @@
     "https://thalappakatti.com/promo-codes": {
       "merchantId": "thalappakatti-restaurant",
       "origin": "discovered",
-      "result": "unchanged",
+      "result": "no-offers",
       "offers": 0,
       "extractor": "rules@7",
       "checkedOn": "2026-12-05"
@@ -707,7 +719,7 @@
     "https://thalappakatti.com/wallet": {
       "merchantId": "thalappakatti-restaurant",
       "origin": "discovered",
-      "result": "unchanged",
+      "result": "no-offers",
       "offers": 0,
       "extractor": "rules@7",
       "checkedOn": "2026-12-05"
@@ -2033,7 +2045,7 @@
     "https://www.kapruka.com/online/christmas": {
       "merchantId": "kapruka",
       "origin": "discovered",
-      "result": "unchanged",
+      "result": "no-offers",
       "offers": 0,
       "extractor": "rules@7",
       "checkedOn": "2026-12-05"
@@ -2067,10 +2079,10 @@
     "https://www.kapruka.com/online/promotions/price/bags": {
       "merchantId": "kapruka",
       "origin": "discovered",
-      "result": "unchanged",
+      "result": "blocked",
       "offers": 0,
       "via": "https://www.kapruka.com/online/promotions",
-      "extractor": "rules@7",
+      "message": "www.kapruka.com answered 429. Stopping: do not try to bypass access controls.",
       "checkedOn": "2026-12-05"
     },
     "https://www.kapruka.com/online/promotions/price/bath_and_skincare": {
@@ -2247,19 +2259,19 @@
     "https://www.kapruka.com/online/promotions/price/surgical_accessories": {
       "merchantId": "kapruka",
       "origin": "discovered",
-      "result": "unchanged",
+      "result": "blocked",
       "offers": 0,
       "via": "https://www.kapruka.com/online/promotions",
-      "extractor": "rules@7",
+      "message": "www.kapruka.com answered 429. Stopping: do not try to bypass access controls.",
       "checkedOn": "2026-12-05"
     },
     "https://www.kapruka.com/online/promotions/price/tools_-and-_diy_-and-_outdoor": {
       "merchantId": "kapruka",
       "origin": "discovered",
-      "result": "unchanged",
+      "result": "blocked",
       "offers": 0,
       "via": "https://www.kapruka.com/online/promotions",
-      "extractor": "rules@7",
+      "message": "www.kapruka.com answered 429. Stopping: do not try to bypass access controls.",
       "checkedOn": "2026-12-05"
     },
     "https://www.kapruka.com/online/promotions/price/wearable_technology": {
@@ -2283,7 +2295,7 @@
     "https://www.kfc.lk/menu/promotions": {
       "merchantId": "kfc",
       "origin": "discovered",
-      "result": "unchanged",
+      "result": "no-offers",
       "offers": 0,
       "finalUrl": "https://www.kfc.lk/menu/promotions/promtn--others",
       "extractor": "rules@7",
@@ -3098,7 +3110,7 @@
     "https://www.nolimit.lk/collections/offers": {
       "merchantId": "nolimit",
       "origin": "discovered",
-      "result": "unchanged",
+      "result": "no-offers",
       "offers": 0,
       "extractor": "rules@7",
       "checkedOn": "2026-12-05"
@@ -4897,7 +4909,7 @@
     "https://www.singersl.com/hot-deals": {
       "merchantId": "singer",
       "origin": "discovered",
-      "result": "unchanged",
+      "result": "no-offers",
       "offers": 0,
       "finalUrl": "https://www.singersl.com/products?availability=-%401&brands=-&category=-&lastChange=availability&offers=-%402091&page=1&search=&order_by=popular",
       "extractor": "rules@7",
@@ -4906,7 +4918,7 @@
     "https://www.singersl.com/offers": {
       "merchantId": "singer",
       "origin": "discovered",
-      "result": "unchanged",
+      "result": "no-offers",
       "offers": 0,
       "finalUrl": "https://www.singersl.com/products?availability=-%401&offers=-%402090%402091%402097%402119&order_by=popular",
       "extractor": "rules@7",

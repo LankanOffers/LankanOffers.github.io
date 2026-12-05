@@ -3,7 +3,7 @@
   "pages": {
     "https://amante.lk/collections/bras-1": {
       "merchantId": "amante",
-      "hash": "9ba6ac08b7",
+      "hash": "b3231ec276",
       "extractor": "rules@7"
     },
     "https://amante.lk/collections/sale-1": {
@@ -118,12 +118,12 @@
     },
     "https://elegantsmockers.com/collections/childrens-day-offers": {
       "merchantId": "elegant-smockers",
-      "hash": "4b5d43d844",
+      "hash": "b5ba258979",
       "extractor": "rules@7"
     },
     "https://elegantsmockers.com/collections/discount-valid-products": {
       "merchantId": "elegant-smockers",
-      "hash": "104e509e87",
+      "hash": "4b5c2b6d2c",
       "extractor": "rules@7"
     },
     "https://elegantsmockers.com/collections/sale": {
@@ -143,12 +143,12 @@
     },
     "https://fashionbug.lk/collections/sale": {
       "merchantId": "fashion-bug",
-      "hash": "6ab8dc4734",
+      "hash": "5ed2e7d277",
       "extractor": "rules@7"
     },
     "https://fashionbug.lk/pages/corporate-sale-1": {
       "merchantId": "fashion-bug",
-      "hash": "682ac3b215",
+      "hash": "8fb2443251",
       "extractor": "rules@7"
     },
     "https://gallefacehotel.com/promotion/book-early-stay-more-save-more/": {
@@ -208,12 +208,17 @@
     },
     "https://hameedia.com/collections/adidas-clearance-sale": {
       "merchantId": "hameedia",
-      "hash": "111b4c7334",
+      "hash": "e87f4062ad",
+      "extractor": "rules@7"
+    },
+    "https://hameedia.com/collections/bank-card-offers": {
+      "merchantId": "hameedia",
+      "hash": "30666990af",
       "extractor": "rules@7"
     },
     "https://hameedia.com/pages/offers": {
       "merchantId": "hameedia",
-      "hash": "c76e3423e7",
+      "hash": "350cde0949",
       "extractor": "rules@7"
     },
     "https://hikkaduwa.citrusleisure.com/": {
@@ -228,7 +233,7 @@
     },
     "https://kellyfelder.com/collections/sale": {
       "merchantId": "kelly-felder",
-      "hash": "14cbfd8904",
+      "hash": "e7d8da0827",
       "extractor": "rules@7"
     },
     "https://lavivente.lk/sale-products/": {
@@ -268,7 +273,7 @@
     },
     "https://mecolombo.com/special-offers-me-colombo/": {
       "merchantId": "me-colombo",
-      "hash": "5788f46b60",
+      "hash": "e288bcd1cf",
       "extractor": "rules@7"
     },
     "https://mecolombo.com/special-offers/": {
@@ -283,7 +288,7 @@
     },
     "https://nilsonline.lk/collections/sale": {
       "merchantId": "nils-store",
-      "hash": "8f1bfad52a",
+      "hash": "5d97b20c73",
       "extractor": "rules@7"
     },
     "https://nilsonline.lk/collections/sale-dresses": {
@@ -313,17 +318,17 @@
     },
     "https://spar2u.lk/collections/exclusive-deals": {
       "merchantId": "spar",
-      "hash": "26e7d3e1f2",
+      "hash": "f74382961b",
       "extractor": "rules@7"
     },
     "https://spar2u.lk/collections/offers-promotions": {
       "merchantId": "spar",
-      "hash": "7a4bd32225",
+      "hash": "63621fd5e3",
       "extractor": "rules@7"
     },
     "https://spar2u.lk/collections/weekly-freshline-promotion": {
       "merchantId": "spar",
-      "hash": "de2ddb3e52",
+      "hash": "33c2c06d7c",
       "extractor": "rules@7"
     },
     "https://springandsummer.lk/collections/sale": {
@@ -343,12 +348,12 @@
     },
     "https://thalappakatti.com/promo-codes": {
       "merchantId": "thalappakatti-restaurant",
-      "hash": "04ac55b2cf",
+      "hash": "2b158e8ebe",
       "extractor": "rules@7"
     },
     "https://thalappakatti.com/wallet": {
       "merchantId": "thalappakatti-restaurant",
-      "hash": "5df07eee0e",
+      "hash": "00146ccadf",
       "extractor": "rules@7"
     },
     "https://thecommonscolombo.com/promotions": {
@@ -1033,7 +1038,7 @@
     },
     "https://www.kapruka.com/online/christmas": {
       "merchantId": "kapruka",
-      "hash": "97c309ea5f",
+      "hash": "049a4fae01",
       "extractor": "rules@7"
     },
     "https://www.kapruka.com/online/promotions": {
@@ -1173,7 +1178,7 @@
     },
     "https://www.kfc.lk/menu/promotions/promtn--others": {
       "merchantId": "kfc",
-      "hash": "a147747e4b",
+      "hash": "1fa8a81458",
       "extractor": "rules@7"
     },
     "https://www.koslanda.com/offers/": {
@@ -1598,7 +1603,7 @@
     },
     "https://www.nolimit.lk/collections/offers": {
       "merchantId": "nolimit",
-      "hash": "27173f44cd",
+      "hash": "733c9e134b",
       "extractor": "rules@7"
     },
     "https://www.nolimit.lk/promotions": {
@@ -1658,7 +1663,7 @@
     },
     "https://www.sampath.lk/sampath-cards/credit-card-offer?firstTab=hotels": {
       "merchantId": "sampath",
-      "hash": "c98a672c59",
+      "hash": "3af80474bf",
       "extractor": "rules@7"
     },
     "https://www.sampath.lk/sampath-cards/credit-card-offer/1439": {
@@ -2578,12 +2583,12 @@
     },
     "https://www.singersl.com/products?availability=-%401&brands=-&category=-&lastChange=availability&offers=-%402091&page=1&search=&order_by=popular": {
       "merchantId": "singer",
-      "hash": "e896fa31cb",
+      "hash": "67dcbcd717",
       "extractor": "rules@7"
     },
     "https://www.singersl.com/products?availability=-%401&offers=-%402090%402091%402097%402119&order_by=popular": {
       "merchantId": "singer",
-      "hash": "5f706cb963",
+      "hash": "d19c7e8d53",
       "extractor": "rules@7"
     },
     "https://www.sltmobitel.lk/personal/mobitel-rewards": {
