@@ -2512,10 +2512,10 @@
     "validFrom": "2026-11-22",
     "validUntil": "2026-12-20",
     "sourceUrl": "https://www.unionb.com/credit-cards-offers/",
+    "imageUrl": "https://www.unionb.com/wp-content/uploads/2019/04/Glomark.jpg",
     "lastVerified": "2026-12-05",
     "terms": "Imported automatically from the official page. Check it before you buy.",
-    "isSample": false,
-    "imageUrl": "https://www.unionb.com/wp-content/uploads/2019/04/Glomark.jpg"
+    "isSample": false
   },
   {
     "id": "auto-union-bank-9c3e201bda",
@@ -2540,10 +2540,10 @@
     "validFrom": null,
     "validUntil": "2026-12-25",
     "sourceUrl": "https://www.unionb.com/credit-cards-offers/",
+    "imageUrl": "https://www.unionb.com/wp-content/uploads/2021/03/keells.jpg",
     "lastVerified": "2026-12-05",
     "terms": "Imported automatically from the official page. Check it before you buy.",
-    "isSample": false,
-    "imageUrl": "https://www.unionb.com/wp-content/uploads/2021/03/keells.jpg"
+    "isSample": false
   },
   {
     "id": "auto-standard-chartered-c7dd19016c",
