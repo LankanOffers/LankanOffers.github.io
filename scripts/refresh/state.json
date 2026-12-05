@@ -83,7 +83,7 @@
     },
     "https://coolplanet.lk/collections/pongal-offer": {
       "merchantId": "cool-planet",
-      "hash": "8c1134b5ad",
+      "hash": "85258ccb07",
       "extractor": "rules@7"
     },
     "https://coolplanet.lk/collections/sale": {
@@ -228,7 +228,7 @@
     },
     "https://kellyfelder.com/collections/sale": {
       "merchantId": "kelly-felder",
-      "hash": "b85939e4ef",
+      "hash": "14cbfd8904",
       "extractor": "rules@7"
     },
     "https://lavivente.lk/sale-products/": {
@@ -268,12 +268,12 @@
     },
     "https://mecolombo.com/special-offers-me-colombo/": {
       "merchantId": "me-colombo",
-      "hash": "370f69e2cb",
+      "hash": "5788f46b60",
       "extractor": "rules@7"
     },
     "https://mecolombo.com/special-offers/": {
       "merchantId": "me-colombo",
-      "hash": "ff0884a41e",
+      "hash": "c01a3d2f57",
       "extractor": "rules@7"
     },
     "https://myarpico.com/index.php": {
@@ -1658,7 +1658,7 @@
     },
     "https://www.sampath.lk/sampath-cards/credit-card-offer?firstTab=hotels": {
       "merchantId": "sampath",
-      "hash": "40bb73ba3c",
+      "hash": "c98a672c59",
       "extractor": "rules@7"
     },
     "https://www.sampath.lk/sampath-cards/credit-card-offer/1439": {
