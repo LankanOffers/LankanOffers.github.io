@@ -3200,10 +3200,10 @@
     "validFrom": null,
     "validUntil": null,
     "sourceUrl": "https://www.sampath.lk/sampath-cards/credit-card-offer?firstTab=hotels",
+    "imageUrl": "https://www.sampath.lk/api/uploads/Media_542fa0f08b_e58073099a_0d3251eca0.jpg",
     "lastVerified": "2026-12-05",
     "terms": "Imported automatically from the official page. Check it before you buy.",
-    "isSample": false,
-    "imageUrl": "https://www.sampath.lk/api/uploads/Media_542fa0f08b_e58073099a_0d3251eca0.jpg"
+    "isSample": false
   },
   {
     "id": "auto-sampath-10166ccd52",
@@ -12939,10 +12939,10 @@
     "validFrom": null,
     "validUntil": "2026-12-31",
     "sourceUrl": "https://www.nationstrust.com/promotions/enjoy-installment-plans-at-a-range-of-merchant-partners-9",
+    "imageUrl": "https://assets.nationstrust.com/4195/Installment.png",
     "lastVerified": "2026-12-05",
     "terms": "Imported automatically from the official page. Check it before you buy.",
-    "isSample": false,
-    "imageUrl": "https://assets.nationstrust.com/4195/Installment.png"
+    "isSample": false
   },
   {
     "id": "auto-boc-7dd6661e45",
@@ -13636,10 +13636,10 @@
     "validFrom": "2026-11-01",
     "validUntil": "2027-02-26",
     "sourceUrl": "https://www.nationstrust.com/promotions/special-rates-2",
+    "imageUrl": "https://assets.nationstrust.com/4179/New-Project-(10).jpg",
     "lastVerified": "2026-12-05",
     "terms": "Imported automatically from the official page. Check it before you buy.",
-    "isSample": false,
-    "imageUrl": "https://assets.nationstrust.com/4179/New-Project-(10).jpg"
+    "isSample": false
   },
   {
     "id": "auto-ntb-0c861373c2",
@@ -13659,10 +13659,10 @@
     "validFrom": "2026-12-04",
     "validUntil": "2026-12-15",
     "sourceUrl": "https://www.nationstrust.com/promotions/special-rates",
+    "imageUrl": "https://assets.nationstrust.com/3470/image_processing20241125-1-1r9w0k.png",
     "lastVerified": "2026-12-05",
     "terms": "Imported automatically from the official page. Check it before you buy.",
-    "isSample": false,
-    "imageUrl": "https://assets.nationstrust.com/3470/image_processing20241125-1-1r9w0k.png"
+    "isSample": false
   },
   {
     "id": "auto-ntb-d9325a9ca7",
@@ -13682,9 +13682,9 @@
     "validFrom": "2026-11-01",
     "validUntil": "2026-12-31",
     "sourceUrl": "https://www.nationstrust.com/promotions/special-rates-with-mastercard-credit-cards-1-1-1",
+    "imageUrl": "https://assets.nationstrust.com/3403/New-Project-(50).jpg",
     "lastVerified": "2026-12-05",
     "terms": "Imported automatically from the official page. Check it before you buy.",
-    "isSample": false,
-    "imageUrl": "https://assets.nationstrust.com/3403/New-Project-(50).jpg"
+    "isSample": false
   }
 ]

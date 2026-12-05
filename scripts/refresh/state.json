@@ -3,7 +3,7 @@
   "pages": {
     "https://amante.lk/collections/bras-1": {
       "merchantId": "amante",
-      "hash": "b265e476c1",
+      "hash": "353d4e4346",
       "extractor": "rules@7"
     },
     "https://amante.lk/collections/sale-1": {
@@ -78,7 +78,7 @@
     },
     "https://coolplanet.lk/collections/loli-tees-value-deal-1-for-rs-1-290-2-for-rs-2-290": {
       "merchantId": "cool-planet",
-      "hash": "2805247a38",
+      "hash": "3a87955ade",
       "extractor": "rules@7"
     },
     "https://coolplanet.lk/collections/pongal-offer": {
@@ -123,7 +123,7 @@
     },
     "https://elegantsmockers.com/collections/discount-valid-products": {
       "merchantId": "elegant-smockers",
-      "hash": "4b5c2b6d2c",
+      "hash": "9ea6c7b48f",
       "extractor": "rules@7"
     },
     "https://elegantsmockers.com/collections/sale": {
@@ -208,17 +208,17 @@
     },
     "https://hameedia.com/collections/adidas-clearance-sale": {
       "merchantId": "hameedia",
-      "hash": "7b1fb30cae",
+      "hash": "111b4c7334",
       "extractor": "rules@7"
     },
     "https://hameedia.com/collections/bank-card-offers": {
       "merchantId": "hameedia",
-      "hash": "d8b77e37f3",
+      "hash": "eef5748ceb",
       "extractor": "rules@7"
     },
     "https://hameedia.com/pages/offers": {
       "merchantId": "hameedia",
-      "hash": "2e0278ee85",
+      "hash": "7501865a1d",
       "extractor": "rules@7"
     },
     "https://hikkaduwa.citrusleisure.com/": {
@@ -233,7 +233,7 @@
     },
     "https://kellyfelder.com/collections/sale": {
       "merchantId": "kelly-felder",
-      "hash": "1c8b6b86b8",
+      "hash": "a30514d90d",
       "extractor": "rules@7"
     },
     "https://lavivente.lk/sale-products/": {
@@ -278,12 +278,12 @@
     },
     "https://mecolombo.com/special-offers/": {
       "merchantId": "me-colombo",
-      "hash": "f9985eb705",
+      "hash": "40989d7647",
       "extractor": "rules@7"
     },
     "https://myarpico.com/index.php": {
       "merchantId": "arpico",
-      "hash": "88ccb9d377",
+      "hash": "13780f7362",
       "extractor": "rules@7"
     },
     "https://nilsonline.lk/collections/sale": {
@@ -388,7 +388,7 @@
     },
     "https://wimaladharmaandsons.lk/collections/special-deals": {
       "merchantId": "wimaladharma-sons",
-      "hash": "18a076fbd8",
+      "hash": "8475486c3a",
       "extractor": "rules@7"
     },
     "https://www.airtel.lk/airtel-airpay-first-telco-to-offer-direct-carrier-billing-for-google-play-store-in-sri-lanka-since-2017/": {
@@ -1038,12 +1038,12 @@
     },
     "https://www.kapruka.com/online/christmas": {
       "merchantId": "kapruka",
-      "hash": "eea2d79e72",
+      "hash": "616d34029c",
       "extractor": "rules@7"
     },
     "https://www.kapruka.com/online/promotions": {
       "merchantId": "kapruka",
-      "hash": "9f1da0ae38",
+      "hash": "cfff5486ea",
       "extractor": "rules@7"
     },
     "https://www.kapruka.com/online/promotions/price/action_figures_and_playsets": {
@@ -1603,7 +1603,7 @@
     },
     "https://www.nolimit.lk/collections/offers": {
       "merchantId": "nolimit",
-      "hash": "dd29eca32c",
+      "hash": "b9b5e14e53",
       "extractor": "rules@7"
     },
     "https://www.nolimit.lk/promotions": {
@@ -2453,7 +2453,7 @@
     },
     "https://www.seylan.lk/promotions/cards": {
       "merchantId": "seylan",
-      "hash": "60a9175304",
+      "hash": "190446925c",
       "extractor": "rules@7"
     },
     "https://www.seylan.lk/promotions/cards/auto": {
@@ -2558,7 +2558,7 @@
     },
     "https://www.seylan.lk/promotions/cards/style": {
       "merchantId": "seylan",
-      "hash": "4931607c87",
+      "hash": "6af40a936a",
       "extractor": "rules@7"
     },
     "https://www.seylan.lk/promotions/cards/style/prasad-fashion-square": {
@@ -2583,12 +2583,12 @@
     },
     "https://www.singersl.com/products?availability=-%401&brands=-&category=-&lastChange=availability&offers=-%402091&page=1&search=&order_by=popular": {
       "merchantId": "singer",
-      "hash": "67dcbcd717",
+      "hash": "6d4c35070a",
       "extractor": "rules@7"
     },
     "https://www.singersl.com/products?availability=-%401&offers=-%402090%402091%402097%402119&order_by=popular": {
       "merchantId": "singer",
-      "hash": "ddfbb0ba15",
+      "hash": "43fa721209",
       "extractor": "rules@7"
     },
     "https://www.sltmobitel.lk/personal/mobitel-rewards": {
