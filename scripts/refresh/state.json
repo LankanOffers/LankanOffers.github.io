@@ -208,12 +208,12 @@
     },
     "https://hameedia.com/collections/adidas-clearance-sale": {
       "merchantId": "hameedia",
-      "hash": "111b4c7334",
+      "hash": "1c2a9782ad",
       "extractor": "rules@7"
     },
     "https://hameedia.com/pages/offers": {
       "merchantId": "hameedia",
-      "hash": "5312fd701a",
+      "hash": "34ade12659",
       "extractor": "rules@7"
     },
     "https://hikkaduwa.citrusleisure.com/": {
@@ -228,7 +228,7 @@
     },
     "https://kellyfelder.com/collections/sale": {
       "merchantId": "kelly-felder",
-      "hash": "585c43e2e0",
+      "hash": "14cbfd8904",
       "extractor": "rules@7"
     },
     "https://lavivente.lk/sale-products/": {
@@ -273,7 +273,7 @@
     },
     "https://mecolombo.com/special-offers/": {
       "merchantId": "me-colombo",
-      "hash": "0161f94643",
+      "hash": "40989d7647",
       "extractor": "rules@7"
     },
     "https://myarpico.com/index.php": {
@@ -318,12 +318,12 @@
     },
     "https://spar2u.lk/collections/offers-promotions": {
       "merchantId": "spar",
-      "hash": "0c9ca35488",
+      "hash": "7a4bd32225",
       "extractor": "rules@7"
     },
     "https://spar2u.lk/collections/weekly-freshline-promotion": {
       "merchantId": "spar",
-      "hash": "8a75c568ea",
+      "hash": "de2ddb3e52",
       "extractor": "rules@7"
     },
     "https://springandsummer.lk/collections/sale": {
@@ -1658,7 +1658,7 @@
     },
     "https://www.sampath.lk/sampath-cards/credit-card-offer?firstTab=hotels": {
       "merchantId": "sampath",
-      "hash": "40bb73ba3c",
+      "hash": "3af80474bf",
       "extractor": "rules@7"
     },
     "https://www.sampath.lk/sampath-cards/credit-card-offer/1439": {
@@ -2628,7 +2628,7 @@
     },
     "https://www.unionb.com/credit-cards-offers/": {
       "merchantId": "union-bank",
-      "hash": "b858f8db85",
+      "hash": "5fe2a6c5da",
       "extractor": "rules@7"
     },
     "https://www.unionb.com/debit-card-offers/": {
@@ -2778,7 +2778,7 @@
     },
     "https://www.unionb.com/si/credit-cards-offers-sinhala/": {
       "merchantId": "union-bank",
-      "hash": "d857195fb3",
+      "hash": "58e2aa106d",
       "extractor": "rules@7"
     },
     "https://www.unionb.com/si/visa-debit-card-offers-sinhala/": {
@@ -2788,7 +2788,7 @@
     },
     "https://www.unionb.com/ta/credit-cards-offers-tamil/": {
       "merchantId": "union-bank",
-      "hash": "4a43014463",
+      "hash": "dacc3c255a",
       "extractor": "rules@7"
     },
     "https://www.unionb.com/ta/visa-debit-card-offers-tamil/": {

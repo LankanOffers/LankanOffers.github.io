@@ -168,29 +168,29 @@
     "https://citrusleisure.com/hikkaduwa": {
       "merchantId": "citrus-hotels",
       "origin": "discovered",
+      "checkedOn": "2026-12-05",
       "result": "unchanged",
       "offers": 0,
-      "finalUrl": "https://hikkaduwa.citrusleisure.com/",
       "extractor": "rules@7",
-      "checkedOn": "2026-12-05"
+      "finalUrl": "https://hikkaduwa.citrusleisure.com/"
     },
     "https://citrusleisure.com/steuart": {
       "merchantId": "citrus-hotels",
       "origin": "discovered",
+      "checkedOn": "2026-12-05",
       "result": "unchanged",
       "offers": 0,
-      "finalUrl": "https://steuart.citrusleisure.com/",
       "extractor": "rules@7",
-      "checkedOn": "2026-12-05"
+      "finalUrl": "https://steuart.citrusleisure.com/"
     },
     "https://citrusleisure.com/waskaduwa": {
       "merchantId": "citrus-hotels",
       "origin": "discovered",
+      "checkedOn": "2026-12-05",
       "result": "unchanged",
       "offers": 0,
-      "finalUrl": "https://waskaduwa.citrusleisure.com/",
       "extractor": "rules@7",
-      "checkedOn": "2026-12-05"
+      "finalUrl": "https://waskaduwa.citrusleisure.com/"
     },
     "https://coolplanet.lk/collections/loli-tees-value-deal-1-for-rs-1-290-2-for-rs-2-290": {
       "merchantId": "cool-planet",
@@ -596,7 +596,7 @@
     "https://mecolombo.com/special-offers-me-colombo": {
       "merchantId": "me-colombo",
       "origin": "discovered",
-      "result": "no-offers",
+      "result": "unchanged",
       "offers": 0,
       "extractor": "rules@7",
       "checkedOn": "2026-12-05"
@@ -669,7 +669,7 @@
     "https://spar2u.lk/collections/offers-promotions": {
       "merchantId": "spar",
       "origin": "discovered",
-      "result": "unchanged",
+      "result": "no-offers",
       "offers": 0,
       "extractor": "rules@7",
       "checkedOn": "2026-12-05"
@@ -677,7 +677,7 @@
     "https://spar2u.lk/collections/weekly-freshline-promotion": {
       "merchantId": "spar",
       "origin": "discovered",
-      "result": "unchanged",
+      "result": "no-offers",
       "offers": 0,
       "extractor": "rules@7",
       "checkedOn": "2026-12-05"
@@ -766,11 +766,11 @@
     "https://waskaduwa.citrusleisure.com/dining/aqua-peel": {
       "merchantId": "citrus-hotels",
       "origin": "discovered",
+      "checkedOn": "2026-12-05",
       "result": "unchanged",
       "offers": 0,
-      "via": "https://citrusleisure.com/waskaduwa",
       "extractor": "rules@7",
-      "checkedOn": "2026-12-05"
+      "via": "https://citrusleisure.com/waskaduwa"
     },
     "https://wimaladharmaandsons.lk/collections/big-discounts": {
       "merchantId": "wimaladharma-sons",
@@ -2078,19 +2078,19 @@
     "https://www.kapruka.com/online/promotions/price/bath_and_skincare": {
       "merchantId": "kapruka",
       "origin": "discovered",
-      "result": "blocked",
+      "result": "unchanged",
       "offers": 0,
       "via": "https://www.kapruka.com/online/promotions",
-      "message": "www.kapruka.com answered 429. Stopping: do not try to bypass access controls.",
+      "extractor": "rules@7",
       "checkedOn": "2026-12-05"
     },
     "https://www.kapruka.com/online/promotions/price/bedding_and_nursery": {
       "merchantId": "kapruka",
       "origin": "discovered",
-      "result": "unchanged",
+      "result": "blocked",
       "offers": 0,
       "via": "https://www.kapruka.com/online/promotions",
-      "extractor": "rules@7",
+      "message": "www.kapruka.com answered 429. Stopping: do not try to bypass access controls.",
       "checkedOn": "2026-12-05"
     },
     "https://www.kapruka.com/online/promotions/price/bedroom": {
@@ -2177,10 +2177,10 @@
     "https://www.kapruka.com/online/promotions/price/hot_wheels_and_toy_vehicles": {
       "merchantId": "kapruka",
       "origin": "discovered",
-      "result": "blocked",
+      "result": "unchanged",
       "offers": 0,
       "via": "https://www.kapruka.com/online/promotions",
-      "message": "www.kapruka.com answered 429. Stopping: do not try to bypass access controls.",
+      "extractor": "rules@7",
       "checkedOn": "2026-12-05"
     },
     "https://www.kapruka.com/online/promotions/price/kitchen_and_dining": {
@@ -2249,10 +2249,10 @@
     "https://www.kapruka.com/online/promotions/price/surgical_accessories": {
       "merchantId": "kapruka",
       "origin": "discovered",
-      "result": "blocked",
+      "result": "unchanged",
       "offers": 0,
       "via": "https://www.kapruka.com/online/promotions",
-      "message": "www.kapruka.com answered 429. Stopping: do not try to bypass access controls.",
+      "extractor": "rules@7",
       "checkedOn": "2026-12-05"
     },
     "https://www.kapruka.com/online/promotions/price/tools_-and-_diy_-and-_outdoor": {
@@ -4908,7 +4908,7 @@
     "https://www.singersl.com/offers": {
       "merchantId": "singer",
       "origin": "discovered",
-      "result": "unchanged",
+      "result": "no-offers",
       "offers": 0,
       "finalUrl": "https://www.singersl.com/products?availability=-%401&offers=-%402090%402091%402097%402119&order_by=popular",
       "extractor": "rules@7",
@@ -5014,8 +5014,8 @@
     "https://www.unionb.com/credit-cards-offers": {
       "merchantId": "union-bank",
       "origin": "discovered",
-      "result": "unchanged",
-      "offers": 2,
+      "result": "ok",
+      "offers": 3,
       "extractor": "rules@7",
       "checkedOn": "2026-12-05"
     },
@@ -5273,10 +5273,10 @@
     "https://www.unionb.com/offer/urban-kids-studio": {
       "merchantId": "union-bank",
       "origin": "discovered",
-      "result": "error",
+      "result": "unchanged",
       "offers": 0,
       "via": "https://www.unionb.com/credit-cards-offers",
-      "message": "fetch failed",
+      "extractor": "rules@7",
       "checkedOn": "2026-12-05"
     },
     "https://www.unionb.com/personal-banking/credit-cards-offers": {
@@ -5309,7 +5309,7 @@
     "https://www.unionb.com/si/credit-cards-offers-sinhala": {
       "merchantId": "union-bank",
       "origin": "discovered",
-      "result": "unchanged",
+      "result": "no-offers",
       "offers": 0,
       "via": "https://www.unionb.com/credit-cards-offers",
       "extractor": "rules@7",
@@ -5327,7 +5327,7 @@
     "https://www.unionb.com/ta/credit-cards-offers-tamil": {
       "merchantId": "union-bank",
       "origin": "discovered",
-      "result": "unchanged",
+      "result": "no-offers",
       "offers": 0,
       "via": "https://www.unionb.com/credit-cards-offers",
       "extractor": "rules@7",
